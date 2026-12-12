@@ -1,0 +1,12 @@
+m=4 k=6 p=12 sector size 2704156, buffer 155117520 doubles
+start vector loaded
+it 0  rayleigh 5198068326.50136  cw_approx 5198385651.9403896  gap 2.371e-04  drq 1.000e+00  (250.5 s)
+it 1  rayleigh 5198068327.51508  cw_approx 5198097232.5448942  gap 2.977e-05  drq 1.950e-10  (264.6 s)
+it 2  rayleigh 5198068327.52263  cw_approx 5198072305.1075382  gap 4.100e-06  drq 1.454e-12  (259.7 s)
+it 3  rayleigh 5198068327.52255  cw_approx 5198068881.4866009  gap 5.706e-07  drq 1.670e-14  (244.7 s)
+it 4  rayleigh 5198068327.52337  cw_approx 5198068405.3063889  gap 7.996e-08  drq 1.581e-13  (219.9 s)
+it 5  rayleigh 5198068327.52312  cw_approx 5198068338.4927197  gap 1.124e-08  drq 4.715e-14  (235.3 s)
+it 6  rayleigh 5198068327.52412  cw_approx 5198068329.0736561  gap 1.584e-09  drq 1.915e-13  (248.0 s)
+it 7  rayleigh 5198068327.52387  cw_approx 5198068327.742774  gap 2.233e-10  drq 4.770e-14  (239.0 s)
+it 8  rayleigh 5198068327.52488  cw_approx 5198068327.5545292  gap 3.150e-11  drq 1.948e-13  (220.8 s)
+stop: gap <= 2e-10

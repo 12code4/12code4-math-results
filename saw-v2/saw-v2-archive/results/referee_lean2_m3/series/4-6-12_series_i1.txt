@@ -1,0 +1,2 @@
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=1 threads=1
+# total 0.1s

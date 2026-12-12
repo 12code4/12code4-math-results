@@ -1,0 +1,4 @@
+# Checker B (src/hall_dec3/d1l_d2cl_B/every_n.py -> band070/d3l_B.py, mpmath intervals), every n, M0 = ceil(11/20 n^2); commit 859e52a5; cloud container, 3 runs in parallel; 2026-12-06
+# command: ROW=D2nL python3 -B every_n.py 11/20 <lo> <hi>
+D2nL checker B every n  c=11/20  n in [269, 596]: certified PASS 328 of 328; not certified: none; 12 s
+  point from n=269: (T, lam)=(11/5, 1)

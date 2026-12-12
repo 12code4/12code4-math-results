@@ -1,0 +1,278 @@
+## 2026-11-26T17:18:49Z /tmp/claude-0/-home-user-math-lab/a6ecceac-fe07-57d3-b3fa-bd6b9ad64c75/scratchpad/b/bper problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --threads 1 --starts 1 --beamval 18 0x1.919ca3ab7fda7p-2 0,1000,30000,300000,1000000
+# bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=1 threads=1
+# BEAM top span: K=0 mem=0 classes=0 1 2 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=1 W=2): 103 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.919ca3ab7fda7p-2 0.39219909414529258
+CERT 1 1 2 0x1.919ca3ab7fda7p-2 0x1.919ca3ab7fda7p-2 0x0p+0 0x0p+0
+# i=1 W=1 states=2 maxstage=1 edges=1 rows=2 (0.0s)
+# beam i=1 W=1 K=0 mem=0 rows=4 known=2 expanded=2 moves=2 maxstage=1 maxactive=1 pruned=0 dropped_moves=0 (0.0s, rss=2MB)
+BEAMLOW 1 1 2 0 0x1.919ca3ab7fda7p-2 4
+# beam i=1 W=1 K=1000 mem=0 rows=4 known=2 expanded=2 moves=2 maxstage=1 maxactive=1 pruned=0 dropped_moves=0 (0.0s, rss=2MB)
+BEAMLOW 1 1 2 1000 0x1.919ca3ab7fda7p-2 4
+# beam i=1 W=1 K=30000 mem=0 rows=4 known=2 expanded=2 moves=2 maxstage=1 maxactive=1 pruned=0 dropped_moves=0 (0.0s, rss=2MB)
+BEAMLOW 1 1 2 30000 0x1.919ca3ab7fda7p-2 4
+# beam i=1 W=1 K=300000 mem=0 rows=4 known=2 expanded=2 moves=2 maxstage=1 maxactive=1 pruned=0 dropped_moves=0 (0.0s, rss=2MB)
+BEAMLOW 1 1 2 300000 0x1.919ca3ab7fda7p-2 4
+# beam i=1 W=1 K=1000000 mem=0 rows=4 known=2 expanded=2 moves=2 maxstage=1 maxactive=1 pruned=0 dropped_moves=0 (0.0s, rss=2MB)
+BEAMLOW 1 1 2 1000000 0x1.919ca3ab7fda7p-2 4
+CERT 1 2 0 0x1.847c601b326c6p-2 0x1.847c601b326dep-2 0x1.01f5a115ce441p-44 0x1.b6935ae2056c8p-3
+CERT 1 2 1 0x1.847c601b325a6p-2 0x1.847c601b325bcp-2 0x1.0651420d03c82p-43 0x1.b6935ae2056c8p-3
+# i=1 W=2 states=23 maxstage=11 edges=30 rows=20 (0.0s)
+# beam i=1 W=2 K=0 mem=0 rows=26 known=23 expanded=23 moves=40 maxstage=11 maxactive=8 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 2 0 0 0x1.847c601b327ddp-2 26
+BEAMLOW 1 2 1 0 0x1.847c601b327dfp-2 26
+# beam i=1 W=2 K=1000 mem=0 rows=26 known=23 expanded=23 moves=40 maxstage=11 maxactive=8 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 2 0 1000 0x1.847c601b327ddp-2 26
+BEAMLOW 1 2 1 1000 0x1.847c601b327dfp-2 26
+# beam i=1 W=2 K=30000 mem=0 rows=26 known=23 expanded=23 moves=40 maxstage=11 maxactive=8 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 2 0 30000 0x1.847c601b327ddp-2 26
+BEAMLOW 1 2 1 30000 0x1.847c601b327dfp-2 26
+# beam i=1 W=2 K=300000 mem=0 rows=26 known=23 expanded=23 moves=40 maxstage=11 maxactive=8 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 2 0 300000 0x1.847c601b327ddp-2 26
+BEAMLOW 1 2 1 300000 0x1.847c601b327dfp-2 26
+# beam i=1 W=2 K=1000000 mem=0 rows=26 known=23 expanded=23 moves=40 maxstage=11 maxactive=8 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 2 0 1000000 0x1.847c601b327ddp-2 26
+BEAMLOW 1 2 1 1000000 0x1.847c601b327dfp-2 26
+CERT 1 3 2 0x1.55316551fa812p-2 0x1.55316551fa832p-2 0x1.4c844a3d4b6b9p-45 0x1.314ad2e2a48acp-2
+# i=1 W=3 states=25 maxstage=7 edges=32 rows=26 (0.0s)
+# beam i=1 W=3 K=0 mem=0 rows=32 known=25 expanded=25 moves=36 maxstage=7 maxactive=5 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 3 2 0 0x1.55316551fa92ap-2 32
+# beam i=1 W=3 K=1000 mem=0 rows=32 known=25 expanded=25 moves=36 maxstage=7 maxactive=5 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 3 2 1000 0x1.55316551fa92ap-2 32
+# beam i=1 W=3 K=30000 mem=0 rows=32 known=25 expanded=25 moves=36 maxstage=7 maxactive=5 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 3 2 30000 0x1.55316551fa92ap-2 32
+# beam i=1 W=3 K=300000 mem=0 rows=32 known=25 expanded=25 moves=36 maxstage=7 maxactive=5 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 3 2 300000 0x1.55316551fa92ap-2 32
+# beam i=1 W=3 K=1000000 mem=0 rows=32 known=25 expanded=25 moves=36 maxstage=7 maxactive=5 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 3 2 1000000 0x1.55316551fa92ap-2 32
+CERT 1 4 0 0x1.5b13ff456ebb9p-2 0x1.5b13ff456ebeap-2 0x1.41b6a89ea693ep-45 0x1.99f797f4ac284p-2
+CERT 1 4 1 0x1.5b13ff456ec13p-2 0x1.5b13ff456ec44p-2 0x1.f82a824a12e0bp-46 0x1.99f797f4ac284p-2
+# i=1 W=4 states=168 maxstage=37 edges=236 rows=34 (0.0s)
+# beam i=1 W=4 K=0 mem=0 rows=41 known=168 expanded=168 moves=258 maxstage=37 maxactive=35 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 4 0 0 0x1.5b13ff456ed63p-2 41
+BEAMLOW 1 4 1 0 0x1.5b13ff456ed5fp-2 41
+# beam i=1 W=4 K=1000 mem=0 rows=41 known=168 expanded=168 moves=258 maxstage=37 maxactive=35 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 4 0 1000 0x1.5b13ff456ed63p-2 41
+BEAMLOW 1 4 1 1000 0x1.5b13ff456ed5fp-2 41
+# beam i=1 W=4 K=30000 mem=0 rows=41 known=168 expanded=168 moves=258 maxstage=37 maxactive=35 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 4 0 30000 0x1.5b13ff456ed63p-2 41
+BEAMLOW 1 4 1 30000 0x1.5b13ff456ed5fp-2 41
+# beam i=1 W=4 K=300000 mem=0 rows=41 known=168 expanded=168 moves=258 maxstage=37 maxactive=35 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 4 0 300000 0x1.5b13ff456ed63p-2 41
+BEAMLOW 1 4 1 300000 0x1.5b13ff456ed5fp-2 41
+# beam i=1 W=4 K=1000000 mem=0 rows=41 known=168 expanded=168 moves=258 maxstage=37 maxactive=35 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 4 0 1000000 0x1.5b13ff456ed63p-2 41
+BEAMLOW 1 4 1 1000000 0x1.5b13ff456ed5fp-2 41
+CERT 1 5 2 0x1.392dd549af1bep-2 0x1.392dd549af1f6p-2 0x1.f0673784e5f67p-46 0x1.d7fcdc26bf228p-2
+# i=1 W=5 states=156 maxstage=32 edges=216 rows=40 (0.0s)
+# beam i=1 W=5 K=0 mem=0 rows=48 known=156 expanded=156 moves=226 maxstage=32 maxactive=28 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 5 2 0 0x1.392dd549af362p-2 48
+# beam i=1 W=5 K=1000 mem=0 rows=48 known=156 expanded=156 moves=226 maxstage=32 maxactive=28 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 5 2 1000 0x1.392dd549af362p-2 48
+# beam i=1 W=5 K=30000 mem=0 rows=48 known=156 expanded=156 moves=226 maxstage=32 maxactive=28 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 5 2 30000 0x1.392dd549af362p-2 48
+# beam i=1 W=5 K=300000 mem=0 rows=48 known=156 expanded=156 moves=226 maxstage=32 maxactive=28 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 5 2 300000 0x1.392dd549af362p-2 48
+# beam i=1 W=5 K=1000000 mem=0 rows=48 known=156 expanded=156 moves=226 maxstage=32 maxactive=28 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 5 2 1000000 0x1.392dd549af362p-2 48
+CERT 1 6 0 0x1.452fe7026d29ap-2 0x1.452fe7026d2e7p-2 0x1.890932783a0aep-46 0x1.0cd9f495f42f5p-1
+CERT 1 6 1 0x1.452fe7026d261p-2 0x1.452fe7026d2aep-2 0x1.bd5125a9e5448p-46 0x1.0cd9f495f42f5p-1
+# i=1 W=6 states=912 maxstage=194 edges=1347 rows=48 (0.0s)
+# beam i=1 W=6 K=0 mem=0 rows=57 known=912 expanded=912 moves=1398 maxstage=194 maxactive=188 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 6 0 0 0x1.452fe7026d447p-2 57
+BEAMLOW 1 6 1 0 0x1.452fe7026d446p-2 57
+# beam i=1 W=6 K=1000 mem=0 rows=57 known=912 expanded=912 moves=1398 maxstage=194 maxactive=188 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 6 0 1000 0x1.452fe7026d447p-2 57
+BEAMLOW 1 6 1 1000 0x1.452fe7026d446p-2 57
+# beam i=1 W=6 K=30000 mem=0 rows=57 known=912 expanded=912 moves=1398 maxstage=194 maxactive=188 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 6 0 30000 0x1.452fe7026d447p-2 57
+BEAMLOW 1 6 1 30000 0x1.452fe7026d446p-2 57
+# beam i=1 W=6 K=300000 mem=0 rows=57 known=912 expanded=912 moves=1398 maxstage=194 maxactive=188 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 6 0 300000 0x1.452fe7026d447p-2 57
+BEAMLOW 1 6 1 300000 0x1.452fe7026d446p-2 57
+# beam i=1 W=6 K=1000000 mem=0 rows=57 known=912 expanded=912 moves=1398 maxstage=194 maxactive=188 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 6 0 1000000 0x1.452fe7026d447p-2 57
+BEAMLOW 1 6 1 1000000 0x1.452fe7026d446p-2 57
+CERT 1 7 2 0x1.29293e0053f9p-2 0x1.29293e0053fe7p-2 0x1.e2ccac2c036fdp-47 0x1.2200743e48219p-1
+# i=1 W=7 states=857 maxstage=124 edges=1231 rows=55 (0.0s)
+# beam i=1 W=7 K=0 mem=0 rows=64 known=857 expanded=857 moves=1255 maxstage=124 maxactive=120 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 7 2 0 0x1.29293e00540c4p-2 64
+# beam i=1 W=7 K=1000 mem=0 rows=64 known=857 expanded=857 moves=1255 maxstage=124 maxactive=120 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 7 2 1000 0x1.29293e00540c4p-2 64
+# beam i=1 W=7 K=30000 mem=0 rows=64 known=857 expanded=857 moves=1255 maxstage=124 maxactive=120 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 7 2 30000 0x1.29293e00540c4p-2 64
+# beam i=1 W=7 K=300000 mem=0 rows=64 known=857 expanded=857 moves=1255 maxstage=124 maxactive=120 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 7 2 300000 0x1.29293e00540c4p-2 64
+# beam i=1 W=7 K=1000000 mem=0 rows=64 known=857 expanded=857 moves=1255 maxstage=124 maxactive=120 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 7 2 1000000 0x1.29293e00540c4p-2 64
+CERT 1 8 0 0x1.380a7e4424f0cp-2 0x1.380a7e4424f89p-2 0x1.df4e17216f8a2p-47 0x1.38378ad8839c5p-1
+CERT 1 8 1 0x1.380a7e4424f29p-2 0x1.380a7e4424fa3p-2 0x1.badc408bcdcap-47 0x1.38378ad8839c5p-1
+# i=1 W=8 states=5164 maxstage=727 edges=7635 rows=63 (0.0s)
+# beam i=1 W=8 K=0 mem=0 rows=73 known=5164 expanded=5164 moves=7745 maxstage=727 maxactive=724 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 8 0 0 0x1.380a7e442507cp-2 73
+BEAMLOW 1 8 1 0 0x1.380a7e442507cp-2 73
+# beam i=1 W=8 K=1000 mem=0 rows=73 known=5164 expanded=5164 moves=7745 maxstage=727 maxactive=724 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 8 0 1000 0x1.380a7e442507cp-2 73
+BEAMLOW 1 8 1 1000 0x1.380a7e442507cp-2 73
+# beam i=1 W=8 K=30000 mem=0 rows=73 known=5164 expanded=5164 moves=7745 maxstage=727 maxactive=724 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 8 0 30000 0x1.380a7e442507cp-2 73
+BEAMLOW 1 8 1 30000 0x1.380a7e442507cp-2 73
+# beam i=1 W=8 K=300000 mem=0 rows=73 known=5164 expanded=5164 moves=7745 maxstage=727 maxactive=724 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 8 0 300000 0x1.380a7e442507cp-2 73
+BEAMLOW 1 8 1 300000 0x1.380a7e442507cp-2 73
+# beam i=1 W=8 K=1000000 mem=0 rows=73 known=5164 expanded=5164 moves=7745 maxstage=727 maxactive=724 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 8 0 1000000 0x1.380a7e442507cp-2 73
+BEAMLOW 1 8 1 1000000 0x1.380a7e442507cp-2 73
+CERT 1 9 2 0x1.1f496e7d0823cp-2 0x1.1f496e7d082b8p-2 0x1.fa5d615c80c94p-47 0x1.4746dc02906cdp-1
+# i=1 W=9 states=4507 maxstage=618 edges=6603 rows=69 (0.0s)
+# beam i=1 W=9 K=0 mem=0 rows=80 known=4507 expanded=4507 moves=6655 maxstage=618 maxactive=610 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 9 2 0 0x1.1f496e7d083f5p-2 80
+# beam i=1 W=9 K=1000 mem=0 rows=80 known=4507 expanded=4507 moves=6655 maxstage=618 maxactive=610 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 9 2 1000 0x1.1f496e7d083f5p-2 80
+# beam i=1 W=9 K=30000 mem=0 rows=80 known=4507 expanded=4507 moves=6655 maxstage=618 maxactive=610 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 9 2 30000 0x1.1f496e7d083f5p-2 80
+# beam i=1 W=9 K=300000 mem=0 rows=80 known=4507 expanded=4507 moves=6655 maxstage=618 maxactive=610 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 9 2 300000 0x1.1f496e7d083f5p-2 80
+# beam i=1 W=9 K=1000000 mem=0 rows=80 known=4507 expanded=4507 moves=6655 maxstage=618 maxactive=610 pruned=0 dropped_moves=0 (0.0s, rss=3MB)
+BEAMLOW 1 9 2 1000000 0x1.1f496e7d083f5p-2 80
+CERT 1 10 0 0x1.2fdb2c9ca6f35p-2 0x1.2fdb2c9ca6fe2p-2 0x1.e95d18ec61522p-47 0x1.573f1fba04f8fp-1
+CERT 1 10 1 0x1.2fdb2c9ca6f18p-2 0x1.2fdb2c9ca6fc4p-2 0x1.027272e40b3bfp-46 0x1.573f1fba04f8fp-1
+# i=1 W=10 states=25075 maxstage=4014 edges=37997 rows=77 (0.0s)
+# beam i=1 W=10 K=0 mem=0 rows=89 known=25075 expanded=25075 moves=38233 maxstage=4014 maxactive=4002 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 10 0 0 0x1.2fdb2c9ca711dp-2 89
+BEAMLOW 1 10 1 0 0x1.2fdb2c9ca711cp-2 89
+# beam i=1 W=10 K=1000 mem=0 rows=85 known=19907 expanded=17284 moves=28958 maxstage=3624 maxactive=1000 pruned=179199 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 10 0 1000 0x1.e168470d72be1p-3 85
+BEAMLOW 1 10 1 1000 0x1.c3d974e455634p-3 85
+# beam i=1 W=10 K=30000 mem=0 rows=89 known=25075 expanded=25075 moves=38233 maxstage=4014 maxactive=4002 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 10 0 30000 0x1.2fdb2c9ca711dp-2 89
+BEAMLOW 1 10 1 30000 0x1.2fdb2c9ca711cp-2 89
+# beam i=1 W=10 K=300000 mem=0 rows=89 known=25075 expanded=25075 moves=38233 maxstage=4014 maxactive=4002 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 10 0 300000 0x1.2fdb2c9ca711dp-2 89
+BEAMLOW 1 10 1 300000 0x1.2fdb2c9ca711cp-2 89
+# beam i=1 W=10 K=1000000 mem=0 rows=89 known=25075 expanded=25075 moves=38233 maxstage=4014 maxactive=4002 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 10 0 1000000 0x1.2fdb2c9ca711dp-2 89
+BEAMLOW 1 10 1 1000000 0x1.2fdb2c9ca711cp-2 89
+CERT 1 11 2 0x1.1929a2b6d6cfp-2 0x1.1929a2b6d6d9ep-2 0x1.82a6b67e9527dp-47 0x1.6273cf644deb2p-1
+# i=1 W=11 states=22654 maxstage=2524 edges=33552 rows=84 (0.0s)
+# beam i=1 W=11 K=0 mem=0 rows=96 known=22654 expanded=22654 moves=33664 maxstage=2524 maxactive=2516 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 11 2 0 0x1.1929a2b6d6e98p-2 96
+# beam i=1 W=11 K=1000 mem=0 rows=94 known=19524 expanded=17971 moves=28144 maxstage=2452 maxactive=1000 pruned=138326 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 11 2 1000 0x1.e869883534601p-3 94
+# beam i=1 W=11 K=30000 mem=0 rows=96 known=22654 expanded=22654 moves=33664 maxstage=2524 maxactive=2516 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 11 2 30000 0x1.1929a2b6d6e98p-2 96
+# beam i=1 W=11 K=300000 mem=0 rows=96 known=22654 expanded=22654 moves=33664 maxstage=2524 maxactive=2516 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 11 2 300000 0x1.1929a2b6d6e98p-2 96
+# beam i=1 W=11 K=1000000 mem=0 rows=96 known=22654 expanded=22654 moves=33664 maxstage=2524 maxactive=2516 pruned=0 dropped_moves=0 (0.0s, rss=4MB)
+BEAMLOW 1 11 2 1000000 0x1.1929a2b6d6e98p-2 96
+CERT 1 12 0 0x1.2ae6bac5edff8p-2 0x1.2ae6bac5ee11ep-2 0x1.2cdd42926084p-47 0x1.6e7a3cb11f668p-1
+CERT 1 12 1 0x1.2ae6bac5ee006p-2 0x1.2ae6bac5ee128p-2 0x1.20d7e48dbcadp-47 0x1.6e7a3cb11f668p-1
+# i=1 W=12 states=132195 maxstage=15655 edges=198964 rows=93 (0.1s)
+# beam i=1 W=12 K=0 mem=0 rows=105 known=132195 expanded=132195 moves=199448 maxstage=15655 maxactive=15649 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 12 0 0 0x1.2ae6bac5ee167p-2 105
+BEAMLOW 1 12 1 0 0x1.2ae6bac5ee164p-2 105
+# beam i=1 W=12 K=1000 mem=0 rows=94 known=50027 expanded=35874 moves=65879 maxstage=6673 maxactive=1000 pruned=739569 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 12 0 1000 0x1.ec75d447ca2dcp-5 94
+BEAMLOW 1 12 1 1000 0x1.e00fbb733f565p-5 94
+# beam i=1 W=12 K=30000 mem=0 rows=105 known=132195 expanded=132195 moves=199448 maxstage=15655 maxactive=15649 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 12 0 30000 0x1.2ae6bac5ee167p-2 105
+BEAMLOW 1 12 1 30000 0x1.2ae6bac5ee164p-2 105
+# beam i=1 W=12 K=300000 mem=0 rows=105 known=132195 expanded=132195 moves=199448 maxstage=15655 maxactive=15649 pruned=0 dropped_moves=0 (0.1s, rss=10MB)
+BEAMLOW 1 12 0 300000 0x1.2ae6bac5ee167p-2 105
+BEAMLOW 1 12 1 300000 0x1.2ae6bac5ee164p-2 105
+# beam i=1 W=12 K=1000000 mem=0 rows=105 known=132195 expanded=132195 moves=199448 maxstage=15655 maxactive=15649 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 12 0 1000000 0x1.2ae6bac5ee167p-2 105
+BEAMLOW 1 12 1 1000000 0x1.2ae6bac5ee164p-2 105
+CERT 1 13 2 0x1.1599090184b9p-2 0x1.1599090184c9ep-2 0x1.5722fc6ecbf67p-47 0x1.771ff1db90b53p-1
+# i=1 W=13 states=112718 maxstage=12960 edges=168597 rows=99 (0.1s)
+# beam i=1 W=13 K=0 mem=0 rows=113 known=112718 expanded=112718 moves=168829 maxstage=12960 maxactive=12944 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 13 2 0 0x1.1599090184d5bp-2 113
+# beam i=1 W=13 K=1000 mem=0 rows=101 known=46373 expanded=33881 moves=60500 maxstage=5215 maxactive=1000 pruned=686924 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 13 2 1000 0x1.38a88ac12beecp-4 101
+# beam i=1 W=13 K=30000 mem=0 rows=113 known=112718 expanded=112718 moves=168829 maxstage=12960 maxactive=12944 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 13 2 30000 0x1.1599090184d5bp-2 113
+# beam i=1 W=13 K=300000 mem=0 rows=113 known=112718 expanded=112718 moves=168829 maxstage=12960 maxactive=12944 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 13 2 300000 0x1.1599090184d5bp-2 113
+# beam i=1 W=13 K=1000000 mem=0 rows=113 known=112718 expanded=112718 moves=168829 maxstage=12960 maxactive=12944 pruned=0 dropped_moves=0 (0.1s, rss=9MB)
+BEAMLOW 1 13 2 1000000 0x1.1599090184d5bp-2 113
+CERT 1 14 0 0x1.2841015c453cfp-2 0x1.2841015c45574p-2 0x1.1c27f5ce0713dp-47 0x1.8081f3f8d9e8p-1
+CERT 1 14 1 0x1.2841015c453c3p-2 0x1.2841015c45561p-2 0x1.253c8351282cep-47 0x1.8081f3f8d9e8p-1
+# i=1 W=14 states=622617 maxstage=87574 edges=954299 rows=108 (0.6s)
+# beam i=1 W=14 K=0 mem=0 rows=122 known=622617 expanded=622617 moves=955307 maxstage=87574 maxactive=87550 pruned=0 dropped_moves=0 (0.6s, rss=32MB)
+BEAMLOW 1 14 0 0 0x1.2841015c4556ep-2 122
+BEAMLOW 1 14 1 0 0x1.2841015c4556fp-2 122
+# beam i=1 W=14 K=1000 mem=0 rows=99 known=80519 expanded=48378 moves=95680 maxstage=9371 maxactive=1000 pruned=1322640 dropped_moves=0 (0.1s, rss=32MB)
+BEAMLOW 1 14 0 1000 0x1.5bdd2563d93dbp-8 99
+BEAMLOW 1 14 1 1000 0x1.d210b88ac78bbp-8 99
+# beam i=1 W=14 K=30000 mem=0 rows=120 known=534843 expanded=491389 moves=800189 maxstage=81889 maxactive=30000 pruned=5706628 dropped_moves=0 (0.7s, rss=32MB)
+BEAMLOW 1 14 0 30000 0x1.20ac4e8f45b9p-2 120
+BEAMLOW 1 14 1 30000 0x1.1eae90efa5c8cp-2 120
+# beam i=1 W=14 K=300000 mem=0 rows=122 known=622617 expanded=622617 moves=955307 maxstage=87574 maxactive=87550 pruned=0 dropped_moves=0 (0.7s, rss=32MB)
+BEAMLOW 1 14 0 300000 0x1.2841015c4556ep-2 122
+BEAMLOW 1 14 1 300000 0x1.2841015c4556fp-2 122
+# beam i=1 W=14 K=1000000 mem=0 rows=122 known=622617 expanded=622617 moves=955307 maxstage=87574 maxactive=87550 pruned=0 dropped_moves=0 (0.6s, rss=33MB)
+BEAMLOW 1 14 0 1000000 0x1.2841015c4556ep-2 122
+BEAMLOW 1 14 1 1000000 0x1.2841015c4556fp-2 122
+CERT 1 15 2 0x1.13ecc8612ec07p-2 0x1.13ecc8612ed9cp-2 0x1.03ca09e2e493fp-47 0x1.87612c082a703p-1
+# i=1 W=15 states=552556 maxstage=54513 edges=830130 rows=115 (0.6s)
+# beam i=1 W=15 K=0 mem=0 rows=130 known=552556 expanded=552556 moves=830610 maxstage=54513 maxactive=54497 pruned=0 dropped_moves=0 (0.5s, rss=33MB)
+BEAMLOW 1 15 2 0 0x1.13ecc8612ed9dp-2 130
+# beam i=1 W=15 K=1000 mem=0 rows=104 known=75669 expanded=46546 moves=90001 maxstage=7807 maxactive=1000 pruned=1387395 dropped_moves=0 (0.1s, rss=33MB)
+BEAMLOW 1 15 2 1000 0x1.1bb3903984cefp-7 104
+# beam i=1 W=15 K=30000 mem=0 rows=129 known=502236 expanded=478446 moves=744786 maxstage=54042 maxactive=30000 pruned=3334224 dropped_moves=0 (0.6s, rss=33MB)
+BEAMLOW 1 15 2 30000 0x1.12232fd006066p-2 129
+# beam i=1 W=15 K=300000 mem=0 rows=130 known=552556 expanded=552556 moves=830610 maxstage=54513 maxactive=54497 pruned=0 dropped_moves=0 (0.5s, rss=33MB)
+BEAMLOW 1 15 2 300000 0x1.13ecc8612ed9dp-2 130
+# beam i=1 W=15 K=1000000 mem=0 rows=130 known=552556 expanded=552556 moves=830610 maxstage=54513 maxactive=54497 pruned=0 dropped_moves=0 (0.5s, rss=33MB)
+BEAMLOW 1 15 2 1000000 0x1.13ecc8612ed9dp-2 130
+CERT 1 16 0 0x1.275f8bd6cd14dp-2 0x1.275f8bd6cd477p-2 0x1.e5594d5b4e86cp-48 0x1.8ee897616af33p-1
+CERT 1 16 1 0x1.275f8bd6cd165p-2 0x1.275f8bd6cd477p-2 0x1.d945091642407p-48 0x1.8ee897616af33p-1
+# i=1 W=16 states=3218132 maxstage=352009 edges=4885445 rows=124 (4.0s)
+# beam i=1 W=16 K=0 mem=0 rows=139 known=3218132 expanded=3218132 moves=4887469 maxstage=352009 maxactive=351997 pruned=0 dropped_moves=0 (4.0s, rss=154MB)
+BEAMLOW 1 16 0 0 0x1.275f8bd6cd2e7p-2 139
+BEAMLOW 1 16 1 0 0x1.275f8bd6cd2f3p-2 139
+# beam i=1 W=16 K=1000 mem=0 rows=97 known=111776 expanded=61536 moves=127043 maxstage=13004 maxactive=1000 pruned=1880767 dropped_moves=0 (0.2s, rss=154MB)
+BEAMLOW 1 16 0 1000 0x1.0c61ff1827414p-11 97
+BEAMLOW 1 16 1 1000 0x1.0ee3a28e79c51p-11 97
+# beam i=1 W=16 K=30000 mem=0 rows=132 known=1305110 expanded=990394 moves=1809310 maxstage=152585 maxactive=30000 pruned=28753856 dropped_moves=0 (3.5s, rss=154MB)
+BEAMLOW 1 16 0 30000 0x1.8cfe3eab246cdp-3 132
+BEAMLOW 1 16 1 30000 0x1.8618e734b385cp-3 132
+# beam i=1 W=16 K=300000 mem=0 rows=138 known=3204290 expanded=3192899 moves=4858217 maxstage=349959 maxactive=300000 pruned=2405829 dropped_moves=0 (8.7s, rss=154MB)
+BEAMLOW 1 16 0 300000 0x1.275e44525167bp-2 138
+BEAMLOW 1 16 1 300000 0x1.275e027c5a0d5p-2 138
+# beam i=1 W=16 K=1000000 mem=0 rows=139 known=3218132 expanded=3218132 moves=4887469 maxstage=352009 maxactive=351997 pruned=0 dropped_moves=0 (5.4s, rss=154MB)
+BEAMLOW 1 16 0 1000000 0x1.275f8bd6cd2e7p-2 139
+BEAMLOW 1 16 1 1000000 0x1.275f8bd6cd2f3p-2 139
+CERT 1 17 2 0x1.13bd5ef428a22p-2 0x1.13bd5ef428ceap-2 0x1.c62e030bd42e1p-48 0x1.94806a30d18bbp-1
+# i=1 W=17 states=2710641 maxstage=286846 edges=4095213 rows=131 (2.8s)
+# beam i=1 W=17 K=0 mem=0 rows=147 known=2710641 expanded=2710641 moves=4096189 maxstage=286846 maxactive=286814 pruned=0 dropped_moves=0 (3.0s, rss=154MB)
+BEAMLOW 1 17 2 0 0x1.13bd5ef428bbap-2 147
+# beam i=1 W=17 K=1000 mem=0 rows=102 known=102537 expanded=58720 moves=116884 maxstage=10165 maxactive=1000 pruned=1919247 dropped_moves=0 (0.2s, rss=154MB)
+BEAMLOW 1 17 2 1000 0x1.03b9d1b3aff78p-10 102
+# beam i=1 W=17 K=30000 mem=0 rows=140 known=1290357 expanded=1017465 moves=1800490 maxstage=131017 maxactive=30000 pruned=26185860 dropped_moves=0 (1.9s, rss=154MB)
+BEAMLOW 1 17 2 30000 0x1.9711275489837p-3 140
+# beam i=1 W=17 K=300000 mem=0 rows=147 known=2710641 expanded=2710641 moves=4096189 maxstage=286846 maxactive=286814 pruned=0 dropped_moves=0 (3.3s, rss=154MB)
+BEAMLOW 1 17 2 300000 0x1.13bd5ef428bbap-2 147
+# beam i=1 W=17 K=1000000 mem=0 rows=147 known=2710641 expanded=2710641 moves=4096189 maxstage=286846 maxactive=286814 pruned=0 dropped_moves=0 (3.3s, rss=154MB)
+BEAMLOW 1 17 2 1000000 0x1.13bd5ef428bbap-2 147
+CERT 1 18 0 0x1.27ebeb514dee5p-2 0x1.27ebeb514e3ap-2 0x1.bc49e7660f669p-48 0x1.9aae417562f12p-1
+CERT 1 18 1 0x1.27ebeb514dee8p-2 0x1.27ebeb514e38fp-2 0x1.c585010fecd5ap-48 0x1.9aae417562f12p-1
+# i=1 W=18 states=15085792 maxstage=1993361 edges=23262991 rows=140 (21.0s)
+# beam i=1 W=18 K=0 mem=0 rows=156 known=15085792 expanded=15085792 moves=23267151 maxstage=1993361 maxactive=1993313 pruned=0 dropped_moves=0 (20.9s, rss=695MB)
+BEAMLOW 1 18 0 0 0x1.27ebeb514e093p-2 156
+BEAMLOW 1 18 1 0 0x1.27ebeb514e09fp-2 156
+# beam i=1 W=18 K=1000 mem=0 rows=106 known=136345 expanded=72160 moves=151066 maxstage=12956 maxactive=1000 pruned=2485478 dropped_moves=0 (0.2s, rss=695MB)
+BEAMLOW 1 18 0 1000 0x1.903ada950040fp-19 106
+BEAMLOW 1 18 1 1000 0x1.6469f9d3c876cp-16 106
+# beam i=1 W=18 K=30000 mem=0 rows=138 known=2328270 expanded=1522400 moves=2939366 maxstage=223253 maxactive=30000 pruned=60410372 dropped_moves=0 (3.1s, rss=695MB)
+BEAMLOW 1 18 0 30000 0x1.3b85061866488p-4 138
+BEAMLOW 1 18 1 30000 0x1.40d98a21ecabp-4 138
+# beam i=1 W=18 K=300000 mem=0 rows=153 known=9042675 expanded=7558160 moves=13204582 maxstage=1189317 maxactive=300000 pruned=207529053 dropped_moves=0 (16.1s, rss=695MB)
+BEAMLOW 1 18 0 300000 0x1.1735160e8a91fp-2 153
+BEAMLOW 1 18 1 300000 0x1.15533ada90de1p-2 153
+# beam i=1 W=18 K=1000000 mem=0 rows=156 known=13939984 expanded=13272691 moves=21238081 maxstage=1987106 maxactive=1000000 pruned=114456469 dropped_moves=0 (22.9s, rss=695MB)
+BEAMLOW 1 18 0 1000000 0x1.279e247b779f9p-2 156
+BEAMLOW 1 18 1 1000000 0x1.278b73df8f9ecp-2 156
+# total 132.4s
+## rtime wall=132.4s user=122.8s maxrss=695MB rc=0

@@ -1,0 +1,122 @@
+L  K        rows  beam/exact_lo-1   beam<=bt_hi  beam<=indep_hi
+L=2: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 8.1e-18, bt width 2.5e-14)
+ 2        0   450  -4.774e-14        True         True
+ 2       12   450  -4.774e-14        True         True
+ 2        9   450  -1.096e-01        True         True
+ 2        7   450  -1.738e-01        True         True
+ 2        4   450  -5.309e-01        True         True
+ 2        1   450  -1.000e+00        True         True
+ 2       10   450  -6.758e-02        True         True
+ 2        3   450  -5.108e-01        True         True
+ 2        1   450  -1.000e+00        True         True
+L=3: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 8.2e-18, bt width 3.0e-14)
+ 3        0   450  -5.127e-14        True         True
+ 3       30   450  -1.452e-03        True         True
+ 3       23   450  -1.026e-01        True         True
+ 3       17   450  -2.418e-01        True         True
+ 3       10   450  -5.134e-01        True         True
+ 3        3   450  -9.241e-01        True         True
+ 3        1   450  -1.000e+00        True         True
+ 3       10   450  -5.134e-01        True         True
+ 3        3   450  -9.241e-01        True         True
+ 3        1   450  -1.000e+00        True         True
+L=4: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 8.8e-18, bt width 3.8e-14)
+ 4        0   450  -4.980e-14        True         True
+ 4       75   450  -8.040e-04        True         True
+ 4       58   450  -2.034e-02        True         True
+ 4       42   450  -1.735e-01        True         True
+ 4       25   450  -5.246e-01        True         True
+ 4        8   450  -9.979e-01        True         True
+ 4        2   450  -1.000e+00        True         True
+ 4       10   450  -9.841e-01        True         True
+ 4        3   450  -1.000e+00        True         True
+ 4        1   450  -1.000e+00        True         True
+L=5: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 9.8e-18, bt width 4.6e-14)
+ 5        0   450  -4.954e-14        True         True
+ 5      190   450  -3.874e-04        True         True
+ 5      148   450  -1.137e-02        True         True
+ 5      106   450  -9.802e-02        True         True
+ 5       63   450  -4.150e-01        True         True
+ 5       21   450  -8.553e-01        True         True
+ 5        6   450  -1.000e+00        True         True
+ 5       10   450  -1.000e+00        True         True
+ 5        3   450  -1.000e+00        True         True
+ 5        1   450  -1.000e+00        True         True
+L=6: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 8.6e-18, bt width 5.4e-14)
+ 6        0   450  -4.849e-14        True         True
+ 6      489   450  -1.377e-04        True         True
+ 6      380   450  -4.515e-03        True         True
+ 6      272   450  -2.949e-02        True         True
+ 6      163   450  -2.831e-01        True         True
+ 6       54   450  -7.778e-01        True         True
+ 6       16   450  -1.000e+00        True         True
+ 6       10   450  -1.000e+00        True         True
+ 6        3   450  -1.000e+00        True         True
+ 6        1   450  -1.000e+00        True         True
+L=7: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 8.2e-18, bt width 6.3e-14)
+ 7        0   450  -4.638e-14        True         True
+ 7     1274   450  -2.162e-05        True         True
+ 7      991   450  -1.931e-03        True         True
+ 7      708   450  -1.535e-02        True         True
+ 7      424   450  -1.362e-01        True         True
+ 7      141   450  -6.870e-01        True         True
+ 7       42   450  -9.530e-01        True         True
+ 7       10   450  -1.000e+00        True         True
+ 7        3   450  -1.000e+00        True         True
+ 7        1   450  -1.000e+00        True         True
+L=8: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 8.3e-18, bt width 7.3e-14)
+ 8        0   450  -4.360e-14        True         True
+ 8     3357   450  -5.452e-06        True         True
+ 8     2611   450  -6.616e-04        True         True
+ 8     1865   450  -7.390e-03        True         True
+ 8     1119   450  -4.939e-02        True         True
+ 8      373   450  -5.595e-01        True         True
+ 8      111   450  -9.145e-01        True         True
+ 8       10   450  -1.000e+00        True         True
+ 8        3   450  -1.000e+00        True         True
+ 8        1   450  -1.000e+00        True         True
+L=9: bb CERT lines byte-identical to bt: True; own bracket overlaps bt bracket: True (own width 4.2e-18, bt width 8.4e-14)
+ 9        0   450  -4.058e-14        True         True
+ 9     8933   450  -1.315e-06        True         True
+ 9     6948   450  -1.917e-04        True         True
+ 9     4963   450  -3.266e-03        True         True
+ 9     2977   450  -2.621e-02        True         True
+ 9      992   450  -3.906e-01        True         True
+ 9      297   450  -8.428e-01        True         True
+ 9       10   450  -1.000e+00        True         True
+ 9        3   450  -1.000e+00        True         True
+ 9        1   450  -1.000e+00        True         True
+L=10: bb CERT lines byte-identical to bt: True; 
+10        0   450  -3.809e-14        True         None
+10    23981   450  -2.601e-07        True         None
+10    18652   450  -5.349e-05        True         None
+10    13323   450  -1.226e-03        True         None
+10     7993   450  -1.329e-02        True         None
+10     2664   450  -2.293e-01        True         None
+10      799   450  -7.084e-01        True         None
+10       10   450  -1.000e+00        True         None
+10        3   450  -1.000e+00        True         None
+10        1   450  -1.000e+00        True         None
+L=11: bb CERT lines byte-identical to bt: True; 
+11        0   450  -3.490e-14        True         None
+11    64866   450  -4.387e-08        True         None
+11    50451   450  -1.600e-05        True         None
+11    36037   450  -4.408e-04        True         None
+11    21622   450  -6.232e-03        True         None
+11     7207   450  -1.156e-01        True         None
+11     2162   450  -5.517e-01        True         None
+11       10   450  -1.000e+00        True         None
+11        3   450  -1.000e+00        True         None
+11        1   450  -1.000e+00        True         None
+L=12: bb CERT lines byte-identical to bt: True; 
+12        0   450  -3.142e-14        True         None
+12   176621   450  -6.325e-09        True         None
+12   137372   450  -4.585e-06        True         None
+12    98123   450  -1.472e-04        True         None
+12    58873   450  -2.712e-03        True         None
+12    19624   450  -5.784e-02        True         None
+12     5887   450  -4.129e-01        True         None
+12       10   450  -1.000e+00        True         None
+12        3   450  -1.000e+00        True         None
+12        1   450  -1.000e+00        True         None
+CMP ALL OK

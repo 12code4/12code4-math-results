@@ -1,0 +1,8 @@
+# problems/saw-connective/results/arch_m3/3-3-3-4-4_W15_p1_cert.txt: XC 0x1.333b10aad1fep-2 = 168901876214015/562949953421312; 1/x = 562949953421312/168901876214015 = 3.3330000000000
+# Wmax = 15, C = 2, 28 CERT + 2 LOW; keys per W: 1:[(0, 1), (1, 0)] 2:[(0, 0), (1, 1)] 15:[(0, 1), (1, 0)]
+# max relative bracket width 3.6215e-13
+left : M = [[0.288084268236258, 0.589822291160027], [1.179644582322183, 0.023171569824613]], A^lo<0 entries 0; det(I-M) = -3.611436e-04 (<= 0: True); float rho - 1 = 2.1383e-04
+left : vector-free reserve delta in [3.8673e-08, 3.8696e-08] = 106787.1x widths
+right: M = [[0.288084268236430, 0.589822291160864], [1.179644582320453, 0.023171569824441]], A^lo<0 entries 0; det(I-M) = -3.611436e-04 (<= 0: True); float rho - 1 = 2.1383e-04
+right: vector-free reserve delta in [3.8673e-08, 3.8696e-08] = 106787.1x widths
+BOUND mu >= 562949953421312/168901876214015 >= 3.333000000; VERDICT HOLDS

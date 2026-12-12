@@ -1,0 +1,2 @@
+CERT a=5 B=8 c=2 N=40 lambda_upper=4045445053132.4033 argmax=27467385 vmin=0.000346847
+kappa3_upper(approx, outward-rounded later)=1.437431238666

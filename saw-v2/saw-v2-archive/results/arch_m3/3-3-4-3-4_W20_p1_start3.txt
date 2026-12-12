@@ -1,0 +1,83 @@
+## 2026-11-27T02:02:21Z start (ulimit -v 2000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper5 problems/saw-connective/src/lattices/3-3-4-3-4.lat 0 1 1 0 --threads 1 --starts 3 --lean --dbtoo --lean2 14 --lean2load /home/user/wt-sawarch/build/ltab --leansave /home/user/wt-sawarch/build/ltab --cert 20 0x1.317895ae49580p-2
+# bridges_per: problems/saw-connective/src/lattices/3-3-4-3-4.lat N=3 C=4 h=0x+1y off=0,0,0,0 s=1x+0y starts=3 threads=1
+# LEAN2: spans 14 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=3 W=3): 46 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 2 3 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=3 W=3): 343 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 46 strict dn<up, 0 order violations
+XC 0x1.317895ae4958p-2 0.29831155658970232
+CERT 3 2 0 0x1.1a9a0363c1ec3p-1 0x1.1a9a0363c1edp-1 0x1.d419d6c50c623p-42 0x1.6c808d75f5ae5p-4
+CERT 3 2 1 0x1.1a9a0363c1fc4p-1 0x1.1a9a0363c1fd2p-1 0x1.1747a35794e5ep-43 0x1.6c808d75f5ae5p-4
+# i=3 W=2 states=12 edges=15 rows=13 theta=0.088990 (0.0s)
+DB 3 2 0 0.55195627777812373 3.0620133638159275
+DB 3 2 1 0.55195627777812384 3.062013363815927
+CERT 3 3 2 0x1.1b2488f951f65p-1 0x1.1b2488f951f7fp-1 0x1.1e834367483d6p-44 0x1.c78462847b5dap-3
+CERT 3 3 3 0x1.ddb5b823ae9adp-2 0x1.ddb5b823ae9cbp-2 0x1.9cbdadbb66a2dp-44 0x1.c78462847b5dap-3
+# i=3 W=3 states=63 edges=105 rows=21 theta=0.222420 (0.0s)
+DB 3 3 2 0.55301311534367703 6.6169279295780639
+DB 3 3 3 0.46651351659573309 6.0296500905555375
+CERT 3 5 0 0x1.bd5482917dc79p-2 0x1.bd5482917dcaep-2 0x1.426a503a23847p-44 0x1.5e6e36574a146p-2
+CERT 3 5 1 0x1.0caaafd846f2ep-1 0x1.0caaafd846f58p-1 0x1.2df349c0a6545p-44 0x1.5e6e36574a146p-2
+# i=3 W=5 states=320 edges=567 rows=29 theta=0.342217 (0.0s)
+DB 3 5 0 0.43489269269001646 9.1979955958638442
+DB 3 5 1 0.52473973765473891 10.467920699681404
+CERT 3 6 2 0x1.01b67a96cedb4p-1 0x1.01b67a96cedfp-1 0x1.dedb29ee9d5dfp-46 0x1.be0a4e246c2f9p-2
+CERT 3 6 3 0x1.aa5e63410e2c5p-2 0x1.aa5e63410e312p-2 0x1.e37a380e3a1dbp-46 0x1.be0a4e246c2f9p-2
+# i=3 W=6 states=1192 edges=2144 rows=38 theta=0.435586 (0.0s)
+DB 3 6 2 0.50334532824440603 14.53919806369087
+DB 3 6 3 0.41637568554467042 12.545500677386071
+CERT 3 8 0 0x1.9ddb7a66eb99fp-2 0x1.9ddb7a66eba1p-2 0x1.0eb171aa12aeap-45 0x1.044329a87c988p-1
+CERT 3 8 1 0x1.f461e55fe1396p-2 0x1.f461e55fe141p-2 0x1.23e9e73a0ee86p-45 0x1.044329a87c988p-1
+# i=3 W=8 states=4872 edges=8903 rows=46 theta=0.508325 (0.0s)
+DB 3 8 0 0.40415755513362106 16.097602056986947
+DB 3 8 1 0.48865469358165342 18.850521341220805
+CERT 3 9 2 0x1.ea2347f69021dp-2 0x1.ea2347f6902c5p-2 0x1.729a65f2cd0ebp-46 0x1.21c5fb105be68p-1
+CERT 3 9 3 0x1.956282ec1bfc7p-2 0x1.956282ec1c056p-2 0x1.54c8175988391p-46 0x1.21c5fb105be68p-1
+# i=3 W=9 states=16518 edges=30466 rows=55 theta=0.565964 (0.0s)
+DB 3 9 2 0.47865021173862637 23.423414841931553
+DB 3 9 3 0.39588360372638437 19.870296767420076
+CERT 3 11 0 0x1.8fc47ea54d266p-2 0x1.8fc47ea54d33bp-2 0x1.a59da9c79f05ep-46 0x1.39a253f0f8f5dp-1
+CERT 3 11 1 0x1.e3576dc39b20fp-2 0x1.e3576dc39b2f7p-2 0x1.dcd6a88a611c7p-46 0x1.39a253f0f8f5dp-1
+# i=3 W=11 states=63366 edges=117796 rows=63 theta=0.612567 (0.1s)
+DB 3 11 0 0.39039800533221858 23.882066236462101
+DB 3 11 1 0.4720132017744868 28.281541355289566
+CERT 3 12 2 0x1.df27ddc81864cp-2 0x1.df27ddc818786p-2 0x1.7c46c3362b454p-46 0x1.4d4a18382f575p-1
+CERT 3 12 3 0x1.8c4ed5f6115dp-2 0x1.8c4ed5f6116dap-2 0x1.5036b95f510a4p-46 0x1.4d4a18382f575p-1
+# i=3 W=12 states=208251 edges=389656 rows=72 theta=0.650956 (0.2s)
+DB 3 12 2 0.46792551549709799 33.449711731252656
+DB 3 12 3 0.38701948465711711 28.152738996195893
+CERT 3 14 0 0x1.8a8f8bfc33062p-2 0x1.8a8f8bfc331f1p-2 0x1.2ac80af95c728p-46 0x1.5dbfb15680856p-1
+CERT 3 14 1 0x1.dd0aa2e9d47b9p-2 0x1.dd0aa2e9d496fp-2 0x1.599d9c15de5bbp-46 0x1.5dbfb15680856p-1
+# lean2 i=3 W=14 sweeps=5 states=778972 maxstage=70845 moves=1464611 rows=81 theta=0.683103 (build 1.5s, total 1.9s, rss=24MB)
+DB 3 14 0 0.38531321265034968 32.703852059540147
+DB 3 14 1 0.46586088707150314 38.954528764377145
+CERT 3 15 2 0x1.dca32cfd1a125p-2 0x1.dca32cfd1a371p-2 0x1.d3c18cd21cc43p-47 0x1.6bbae5a640d43p-1
+CERT 3 15 3 0x1.8a3a318957b78p-2 0x1.8a3a318957d5bp-2 0x1.9521454d38254p-47 0x1.6bbae5a640d43p-1
+# lean2 i=3 W=15 sweeps=5 states=2530647 maxstage=192732 moves=4781624 rows=91 theta=0.710410 (build 5.1s, total 6.6s, rss=39MB)
+DB 3 15 2 0.46546621603787003 44.824696340695652
+DB 3 15 3 0.38498761559271338 37.558824490141866
+CERT 3 17 0 0x1.8b19cdd9d470ep-2 0x1.8b19cdd9d4a0bp-2 0x1.aa7d6aadb0e4fp-47 0x1.77c126c500e1ap-1
+CERT 3 17 1 0x1.ddb15ca77bef3p-2 0x1.ddb15ca77c234p-2 0x1.f3a054a2632dbp-47 0x1.77c126c500e1ap-1
+# lean2 i=3 W=17 sweeps=5 states=9353580 maxstage=698256 moves=17712680 rows=100 theta=0.733896 (build 20.3s, total 27.0s, rss=121MB)
+DB 3 17 0 0.3858406223490527 42.743161462720572
+DB 3 17 1 0.46649689457171772 51.091331284528493
+CERT 3 18 2 0x1.e007cc5cad01cp-2 0x1.e007cc5cad48bp-2 0x1.9c15cc0277ccfp-47 0x1.823557c9dc156p-1
+CERT 3 18 3 0x1.8d08dd8c98aeep-2 0x1.8d08dd8c98e95p-2 0x1.608e1c877d1cp-47 0x1.823557c9dc156p-1
+# lean2 i=3 W=18 sweeps=6 states=30246608 maxstage=1923233 moves=57533312 rows=110 theta=0.754313 (build 88.6s, total 116.0s, rss=387MB)
+DB 3 18 2 0.4687797481121565 57.78826728790736
+DB 3 18 3 0.38772913141850801 48.284681034801118
+#   lean i=3 W=20 sweep 0: |S0| 1 -> 1186501, states 4156532, maxstage 1341677 (2.5s, rss=387MB)
+#   lean i=3 W=20 sweep 1: |S0| 1186501 -> 2975740, states 85697821, maxstage 6889076 (63.5s, rss=387MB)
+#   lean i=3 W=20 sweep 2: |S0| 2975740 -> 3030300, states 110598056, maxstage 7034910 (143.8s, rss=387MB)
+#   lean i=3 W=20 sweep 3: |S0| 3030300 -> 3030338, states 111078874, maxstage 7035022 (225.1s, rss=387MB)
+#   lean i=3 W=20 sweep 4: |S0| 3030338 -> 3030338, states 111079156, maxstage 7035022 (305.5s, rss=387MB)
+#   lean i=3 W=20 sweep 5 (final): |S0| 3030338 -> 3030338, states 111079156, maxstage 7035022 (385.0s, rss=1185MB)
+# leansave /home/user/wt-sawarch/build/ltab/lean_i3_W20.bin (checksum 6d8548ebb4ef57fb)
+# lean i=3 W=20 K=0 cap=0 sweeps=6 closed=1 states=111079156 maxstage=7035022 moves=211511229 dropped_moves=0 pruned=0 rows=134 (build 385.0s, total 644.1s, rss=1241MB)
+LOW 3 20 0 0x1.8fec8002c06d6p-2
+LOW 3 20 1 0x1.e385f7a71ba28p-2
+DB 3 20 0 0.39055061356338694 54.21376363013011
+DB 3 20 1 0.47219073255001687 64.952382054065865
+# total 820.2s
+## rtime wall=820.2s user=744.9s maxrss=1241MB rc=0
+## 2026-11-27T02:16:01Z done

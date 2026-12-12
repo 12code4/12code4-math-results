@@ -1,0 +1,5 @@
+numpy==2.5.4
+sympy==1.14.0
+gmpy2==2.3.2
+python-flint>=0.6
+mpmath>=1.3

@@ -1,0 +1,5 @@
+dump d33434.bin: states 86425796 transitions 199113356, states by degree: 0:6439076 1:13957836 2:26345572 3:26268876 4:13414432 5:4
+weighted float rho 1.000050406288
+refine_passes 5
+max_i (A M x)_i / x_i ~ 1.000050528707 ; exact check A M x <= (1 - 2^-20) x on ALL states: FAIL
+DONE

@@ -1,0 +1,20 @@
+Commit: 64a71308448b5f8b060affe31033ac640188bf2e
+Python version: Python 3.12.13
+Wall-clock runtime: 831 seconds (831s)
+==========================================
+[t3p] T3' at (3,3), all triples in (M/3,M], 12<=M<=120: failures {12: [(6, 8, 12), (6, 9, 12)], 13: [(6, 8, 12), (6, 9, 12)], 14: [(6, 8, 12), (6, 9, 12)], 15: [(6, 8, 12)], 16: [(8, 12, 16)], 17: [(8, 12, 16)], 18: [(8, 12, 16), (9, 12, 18)], 19: [(8, 12, 16), (9, 12, 18)], 20: [(9, 12, 18)], 21: [(9, 12, 18)], 22: [(9, 12, 18)], 23: [(9, 12, 18)]}
+[m21] contexts checked 4824; failures [] (total 0)
+[pl3] (2,2,0)/P1-P4 class at (3,3), 12<=M<=140: failures {}
+[pl3] P5 class at (3,3), 12<=M<=140: failures {}
+[gain] PL3 gain inequalities, profiles P0-P4: failures []
+[c2plus] C2+ at (2,4): 11577351 sets (all 4-subsets for M<=40, containing M for 41<=M<=220); failures [] (total 0)
+[r3p] R3' class at (2,4), 12<=M<=220: 15911142 cases, failures [] (total 0)
+[abstract sc] XMIN=111: nodes 181692, infeasible patterns 1, orbits 1 [{'r02': 2, 'r03': 'BIG', 'r12': 'BIG', 'r13': 3}] (84.7s)
+[abstract half] XMIN=111: nodes 358488, infeasible patterns 0, orbits 0 [] (100.2s)
+[abstract r3p] XMIN=111: nodes 214902, infeasible patterns 0, orbits 0 [] (131.2s)
+[abstract2 sc] big patterns 28, nodes 470238, orbits 1 [{'r02': 2, 'r03': 'BIG', 'r12': 'BIG', 'r13': 3}] (205.7s)
+[abstract2 half] big patterns 65, nodes 285210, orbits 0 [] (65.4s)
+[abstract2 r3p] big patterns 65, nodes 213385, orbits 0 [] (114.8s)
+[sanity] real core sets 221<=M<=260 satisfy the abstract constraints: {'sc': (563, 0), 'half': (600, 0), 'r3p': (89, 0)}
+[r5sc] SC 5-sets, 40<=M<=200: 6042 sets; plain (1,5) failures 0 (non-K4-e: []); Tops(2..6) failures 56 (non-K4-e: [(45, (24, 30, 36, 40, 45), 'other')]) [53.1s]
+total 830.6s

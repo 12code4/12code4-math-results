@@ -1,0 +1,75 @@
+# low2 ledger: core-seconds per item (getrusage of children)
+12.00 validation: modified code at M 261, 232 (identical survivor sets and H to Entry 202) + H10-stop/certifier test
+36.82 count 125,128,130,132,133,135,136,138 rc 0 wall 38
+50.50 count 140,143,144,145,147,152,153,154 rc 0 wall 51
+58.88 count 155,156,160,161,162,165,168,169 rc 0 wall 59
+51.46 count 170,171,174,175,176,180,182,184 rc 0 wall 52
+54.76 count 186,187,189,190,192,195,196,198 rc 0 wall 56
+38.82 count 203,204,207,208,209,210,216,217 rc 0 wall 39
+51.35 count 221,224,228,231,234,240,243,246 rc 0 wall 52
+27.36 count 248,253,256,260,264 rc 0 wall 28
+0.01 driver count self
+0.04 run M 145 rc 0 wall 0 est 0
+0.03 run M 155 rc 0 wall 0 est 0
+0.03 run M 174 rc 0 wall 0 est 0
+0.03 run M 186 rc 0 wall 0 est 0
+0.04 run M 246 rc 0 wall 0 est 0
+0.25 run M 217 rc 0 wall 0 est 0
+1.10 run M 203 rc 0 wall 1 est 1
+3.91 run M 138 rc 0 wall 4 est 4
+5.42 run M 248 rc 0 wall 6 est 4
+2.68 run M 161 rc 0 wall 3 est 7
+11.85 run M 184 rc 0 wall 12 est 12
+5.39 run M 133 rc 0 wall 6 est 13
+10.33 run M 207 rc 0 wall 11 est 14
+15.92 run M 152 rc 0 wall 16 est 26
+12.06 run M 253 rc 0 wall 12 est 28
+16.36 run M 136 rc 0 wall 17 est 34
+18.39 run M 209 rc 0 wall 19 est 37
+17.04 run M 171 rc 0 wall 18 est 38
+18.00 run M 153 rc 0 wall 18 est 48
+28.72 run M 221 rc 0 wall 29 est 55
+22.74 run M 187 rc 0 wall 26 est 55
+39.59 run M 190 rc 0 wall 42 est 80
+64.01 run M 234 rc 0 wall 78 est 82
+57.53 run M 228 rc 0 wall 70 est 84
+65.31 run M 208 rc 0 wall 67 est 88
+57.63 run M 204 rc 0 wall 59 est 93
+37.86 run M 256 rc 0 wall 39 est 103
+28.85 run M 143 rc 0 wall 30 est 103
+35.39 run M 243 rc 0 wall 37 est 104
+40.09 run M 170 rc 0 wall 41 est 107
+96.87 run M 216 rc 0 wall 100 est 110
+98.06 run M 264 rc 0 wall 101 est 112
+29.94 run M 128 rc 0 wall 31 est 115
+86.12 run M 198 rc 0 wall 87 est 124
+66.60 run M 182 rc 0 wall 67 est 125
+38.75 run M 130 rc 0 wall 39 est 129
+77.61 run M 231 rc 0 wall 78 est 134
+175.67 run M 240 rc 0 wall 177 est 136
+84.19 run M 192 rc 0 wall 85 est 142
+100.13 run M 260 rc 0 wall 101 est 149
+97.42 run M 224 rc 0 wall 98 est 159
+76.73 run M 176 rc 0 wall 77 est 181
+60.61 run M 162 rc 0 wall 61 est 183
+33.88 run M 125 rc 0 wall 34 est 184
+61.19 run M 196 rc 0 wall 62 est 187
+92.95 run M 189 rc 0 wall 94 est 193
+74.61 run M 156 rc 0 wall 75 est 201
+71.18 run M 144 rc 0 wall 72 est 203
+43.14 run M 169 rc 0 wall 43 est 209
+103.37 run M 195 rc 0 wall 104 est 210
+86.94 run M 160 rc 0 wall 88 est 229
+6.02 driver run self
+67.11 run M 132 rc 0 wall 67 est 248
+81.07 run M 154 rc 0 wall 82 est 260
+54.11 run M 147 rc 0 wall 54 est 260
+164.12 run M 180 rc 0 wall 166 est 268
+78.00 run M 135 rc 0 wall 79 est 285
+139.00 run M 168 rc 0 wall 140 est 292
+84.05 run M 175 rc 0 wall 85 est 295
+199.62 run M 210 rc 0 wall 201 est 307
+101.91 run M 140 rc 0 wall 103 est 382
+112.25 run M 165 rc 0 wall 113 est 400
+3.82 driver run self
+20.00 xcheck: low2_xcheck_claude.py (12.4 s child cmp + parent gzip reads, rounded up)

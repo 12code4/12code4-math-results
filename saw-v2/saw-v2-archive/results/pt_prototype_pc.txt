@@ -1,0 +1,50 @@
+# Poenitz-Tittmann automaton prototype: certified upper bounds (owner's PC, 2026-10-14)
+# Code: problems/saw-connective/src/pt_automaton.py (uncommitted working tree on top of 4a606b4)
+# Method: finite-memory automaton (memory = shortest walk suffix containing every vertex v with
+#   steps_since(v) + graph_dist(current, v) <= k), states lumped by the lattice point group,
+#   power iteration on M + I, then Collatz-Wielandt certificate: x = floor(v * 2^40) + 1 (int64),
+#   lam = max_s (Mx)_s / x_s computed exactly (Fraction), printed rounded UP to 9 decimals.
+#   mu <= lam is rigorous given the code is correct (remembered vertices are always visited ones).
+# Sanity check: accepted-walk counts for n <= k equal c_n (sq: 4,12,36,100,284,780,2172,5916,16268,44100;
+#   cub: 6,30,150,726,3534,16926,81390,387966; tri: 6,30,138,618,2730,11946,51882). All matched.
+# Compute: every run < 30 s; total PC time for all runs in this file ~2 min (incl. two 30 s timeouts).
+#
+# lattice  k   states   transitions  certified_upper   PT 2000 Table 2 (rounded up, 4 dp)
+sq         4        5         15     2.831177208       2.8312
+sq         6       17         45     2.775591143       2.7756
+sq         8       74        181     2.744458211       2.7445
+sq        10      364        854     2.724799018       2.7248
+sq        12     1907       4373     2.711252339       2.7113
+sq        14    10397      23528     2.701374269       2.7014
+Z^3        4        5         25     4.864536513       4.8646
+Z^3        6       25        113     4.807410858       4.8075
+Z^3        8      237       1015     4.777969894       4.7780
+Z^3       10     3084      12903     4.759837616       4.7599
+Z^3       12    46562     192576     4.747525093       4.7476
+Z^4        4        5         35     6.891670939       6.8917
+Z^4        6       25        163     6.851215529       6.8513
+Z^4        8      289       1810     6.830290489       6.8303
+Z^4       10     5727      35306     6.817855857       6.8179
+Z^4       12   149407     914979     6.809695215       6.8097
+Z^5        4        5         45     8.910420364       8.9105
+Z^5        6       25        213     8.881554012       8.8816
+Z^5        8      289       2388     8.867888067       8.8679
+Z^5       10     6192      50559     8.860158835       8.8602
+Z^6        4        5         55    10.923811539       (not in PT; Alm 1993 bound 10.903 per HSS 1993 Table 1)
+Z^6        6       25        263    10.902435999       (beats 10.903)
+Z^6        8      289       2966    10.893332489
+Z^6       10     6192      62943    10.888568924
+tri        3        3         15     4.645751312       (no automaton bound published for SAW on tri)
+tri        4        7         32     4.506406965
+tri        5       18         75     4.433592684
+tri        6       54        212     4.386421918
+tri        7      173        650     4.353058970
+tri        8      577       2107     4.328234202
+tri        9     1976       7065     4.308898857
+tri       10     6901      24297     4.293411583
+tri       11    24484      85247     4.280714656
+#
+# Notes: Z^3 and sq with --lattice cub / sq (48- and 8-element groups by brute force) and with
+# --lattice zd (first-appearance canonical form) give identical bounds; Z^d state counts are
+# from the zd mode (cub mode gives the same counts). Z^5 k=12 and Z^6 k=12 exceeded 30 s in Python
+# and were stopped.

@@ -1,0 +1,109 @@
+L=3: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +7.077e-12;  loss of A_L^lo +1.090e-10;  sumAlo-1 -4.814e-12
+   BEAM K=51: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +7.719e-03;  loss of A_L^lo +1.188e-01;  sumAlo-1 -6.367e-03
+   BEAM K=37: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.167e-01;  loss of A_L^lo +1.797e+00;  sumAlo-1 -9.626e-02
+   BEAM K=22: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.039e-01;  loss of A_L^lo +4.678e+00;  sumAlo-1 -2.507e-01
+   BEAM K=11: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +6.300e-01;  loss of A_L^lo +9.698e+00;  sumAlo-1 -5.196e-01
+   BEAM K=3: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.906e-01;  loss of A_L^lo +1.525e+01;  sumAlo-1 -8.171e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +7.077e-12;  loss of A_L^lo +1.090e-10;  sumAlo-1 -4.814e-12
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +6.401e-01;  loss of A_L^lo +9.855e+00;  sumAlo-1 -5.280e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +1.539e+01;  sumAlo-1 -8.249e-01
+   K=0, 59 rows (exact pass: 59): B^beam=0.82487759208635414 vs exact lo 0.82487759208635414: rel diff 0.00e+00, <= exact hi: True  -> True
+L=4: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.032e-12;  loss of A_L^lo +2.012e-10;  sumAlo-1 -5.120e-12
+   BEAM K=193: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.161e-03;  loss of A_L^lo +7.916e-02;  sumAlo-1 -2.463e-03
+   BEAM K=138: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.104e-02;  loss of A_L^lo +7.774e-01;  sumAlo-1 -2.419e-02
+   BEAM K=82: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.658e-01;  loss of A_L^lo +4.152e+00;  sumAlo-1 -1.292e-01
+   BEAM K=41: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.344e-01;  loss of A_L^lo +1.088e+01;  sumAlo-1 -3.385e-01
+   BEAM K=13: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.668e-01;  loss of A_L^lo +2.171e+01;  sumAlo-1 -6.753e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.032e-12;  loss of A_L^lo +2.012e-10;  sumAlo-1 -5.120e-12
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.416e-01;  loss of A_L^lo +2.108e+01;  sumAlo-1 -6.558e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +2.504e+01;  sumAlo-1 -7.791e-01
+   K=0, 76 rows (exact pass: 76): B^beam=0.77914847732510351 vs exact lo 0.77914847732510351: rel diff 0.00e+00, <= exact hi: True  -> True
+L=5: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.591e-12;  loss of A_L^lo +3.080e-10;  sumAlo-1 -5.190e-12
+   BEAM K=700: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.415e-03;  loss of A_L^lo +5.072e-02;  sumAlo-1 -1.053e-03
+   BEAM K=500: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.196e-02;  loss of A_L^lo +4.288e-01;  sumAlo-1 -8.901e-03
+   BEAM K=300: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.870e-02;  loss of A_L^lo +3.538e+00;  sumAlo-1 -7.345e-02
+   BEAM K=150: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.087e-01;  loss of A_L^lo +1.107e+01;  sumAlo-1 -2.297e-01
+   BEAM K=50: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +6.426e-01;  loss of A_L^lo +2.304e+01;  sumAlo-1 -4.782e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.591e-12;  loss of A_L^lo +3.080e-10;  sumAlo-1 -5.190e-12
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.655e-01;  loss of A_L^lo +3.461e+01;  sumAlo-1 -7.185e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +3.585e+01;  sumAlo-1 -7.441e-01
+   K=0, 92 rows (exact pass: 92): B^beam=0.74414642237367756 vs exact lo 0.74414642237367767: rel diff 1.49e-16, <= exact hi: True  -> True
+L=6: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.926e-12;  loss of A_L^lo +4.256e-10;  sumAlo-1 -5.212e-12
+   BEAM K=2520: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +6.242e-04;  loss of A_L^lo +2.976e-02;  sumAlo-1 -4.470e-04
+   BEAM K=1800: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +5.295e-03;  loss of A_L^lo +2.524e-01;  sumAlo-1 -3.791e-03
+   BEAM K=1080: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.405e-02;  loss of A_L^lo +2.100e+00;  sumAlo-1 -3.154e-02
+   BEAM K=540: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.211e-01;  loss of A_L^lo +1.054e+01;  sumAlo-1 -1.583e-01
+   BEAM K=180: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +5.467e-01;  loss of A_L^lo +2.607e+01;  sumAlo-1 -3.915e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +5.934e-02;  loss of A_L^lo +2.829e+00;  sumAlo-1 -4.249e-02
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.841e-01;  loss of A_L^lo +4.692e+01;  sumAlo-1 -7.046e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +4.768e+01;  sumAlo-1 -7.160e-01
+   K=0, 109 rows (exact pass: 109): B^beam=0.7159919988599216 vs exact lo 0.7159919988599216: rel diff 0.00e+00, <= exact hi: True  -> True
+L=7: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.126e-12;  loss of A_L^lo +5.517e-10;  sumAlo-1 -5.278e-12
+   BEAM K=9085: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.634e-04;  loss of A_L^lo +1.592e-02;  sumAlo-1 -1.824e-04
+   BEAM K=6489: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.493e-03;  loss of A_L^lo +1.507e-01;  sumAlo-1 -1.727e-03
+   BEAM K=3893: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.033e-02;  loss of A_L^lo +1.229e+00;  sumAlo-1 -1.408e-02
+   BEAM K=1946: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.261e-01;  loss of A_L^lo +7.623e+00;  sumAlo-1 -8.734e-02
+   BEAM K=648: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.430e-01;  loss of A_L^lo +2.678e+01;  sumAlo-1 -3.068e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.246e-01;  loss of A_L^lo +1.962e+01;  sumAlo-1 -2.248e-01
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +6.045e+01;  sumAlo-1 -6.926e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +6.045e+01;  sumAlo-1 -6.926e-01
+   K=0, 125 rows (exact pass: 125): B^beam=0.69257295498979266 vs exact lo 0.69257295498979277: rel diff 1.60e-16, <= exact hi: True  -> True
+L=8: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.249e-12;  loss of A_L^lo +6.852e-10;  sumAlo-1 -5.501e-12
+   BEAM K=32890: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.042e-04;  loss of A_L^lo +7.718e-03;  sumAlo-1 -7.007e-05
+   BEAM K=23493: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.149e-03;  loss of A_L^lo +8.512e-02;  sumAlo-1 -7.727e-04
+   BEAM K=14095: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.824e-03;  loss of A_L^lo +7.279e-01;  sumAlo-1 -6.608e-03
+   BEAM K=7047: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +6.514e-02;  loss of A_L^lo +4.826e+00;  sumAlo-1 -4.382e-02
+   BEAM K=2349: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.296e-01;  loss of A_L^lo +2.442e+01;  sumAlo-1 -2.217e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +5.440e-01;  loss of A_L^lo +4.031e+01;  sumAlo-1 -3.659e-01
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +7.409e+01;  sumAlo-1 -6.726e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +7.409e+01;  sumAlo-1 -6.726e-01
+   K=0, 141 rows (exact pass: 141): B^beam=0.672612418951966 vs exact lo 0.67261241895196611: rel diff 1.65e-16, <= exact hi: True  -> True
+L=9: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.324e-12;  loss of A_L^lo +8.256e-10;  sumAlo-1 -4.162e-12
+   BEAM K=119646: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.788e-05;  loss of A_L^lo +3.354e-03;  sumAlo-1 -2.482e-05
+   BEAM K=85461: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +5.025e-04;  loss of A_L^lo +4.449e-02;  sumAlo-1 -3.293e-04
+   BEAM K=51276: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.710e-03;  loss of A_L^lo +4.170e-01;  sumAlo-1 -3.086e-03
+   BEAM K=25638: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.393e-02;  loss of A_L^lo +3.004e+00;  sumAlo-1 -2.223e-02
+   BEAM K=8546: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.239e-01;  loss of A_L^lo +1.983e+01;  sumAlo-1 -1.467e-01
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +6.885e-01;  loss of A_L^lo +6.097e+01;  sumAlo-1 -4.512e-01
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.986e-01;  loss of A_L^lo +8.842e+01;  sumAlo-1 -6.544e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +8.854e+01;  sumAlo-1 -6.553e-01
+   K=0, 158 rows (exact pass: 158): B^beam=0.65528088023780151 vs exact lo 0.6552808802378014: rel diff 1.69e-16, <= exact hi: True  -> True
+L=10: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.368e-12;  loss of A_L^lo +9.721e-10;  sumAlo-1 -5.075e-12
+   BEAM K=437362: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.255e-05;  loss of A_L^lo +1.302e-03;  sumAlo-1 -8.030e-06
+   BEAM K=312402: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.084e-04;  loss of A_L^lo +2.162e-02;  sumAlo-1 -1.334e-04
+   BEAM K=187441: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +2.209e-03;  loss of A_L^lo +2.292e-01;  sumAlo-1 -1.414e-03
+   BEAM K=93720: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.680e-02;  loss of A_L^lo +1.744e+00;  sumAlo-1 -1.075e-02
+   BEAM K=31240: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.349e-01;  loss of A_L^lo +1.400e+01;  sumAlo-1 -8.635e-02
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +7.911e-01;  loss of A_L^lo +8.209e+01;  sumAlo-1 -5.063e-01
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.994e-01;  loss of A_L^lo +1.037e+02;  sumAlo-1 -6.396e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +1.038e+02;  sumAlo-1 -6.400e-01
+   K=0, 174 rows (exact pass: 174): B^beam=0.64001008570658457 vs exact lo 0.64001008570658446: rel diff 1.73e-16, <= exact hi: True  -> True
+L=11: 9 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=0: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.394e-12;  loss of A_L^lo +1.125e-09;  sumAlo-1 +5.134e-08
+   BEAM K=1606166: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +3.859e-06;  loss of A_L^lo +4.621e-04;  sumAlo-1 -2.366e-06
+   BEAM K=1147262: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.171e-05;  loss of A_L^lo +9.783e-03;  sumAlo-1 -5.113e-05
+   BEAM K=688357: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.004e-03;  loss of A_L^lo +1.202e-01;  sumAlo-1 -6.290e-04
+   BEAM K=344178: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.485e-03;  loss of A_L^lo +1.016e+00;  sumAlo-1 -5.315e-03
+   BEAM K=114726: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +7.703e-02;  loss of A_L^lo +9.223e+00;  sumAlo-1 -4.825e-02
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.524e-01;  loss of A_L^lo +1.021e+02;  sumAlo-1 -5.339e-01
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.997e-01;  loss of A_L^lo +1.197e+02;  sumAlo-1 -6.262e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +1.197e+02;  sumAlo-1 -6.264e-01
+   K=0, 191 rows (exact pass: 191): B^beam=0.62639466059824489 vs exact lo 0.62639466059824478: rel diff 1.77e-16, <= exact hi: True  -> True
+L=12: 6 beam passes, all B_L^beam <= B_L^hi in exact rationals: True
+   BEAM K=2538788: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.371e-04;  loss of A_L^lo +5.961e-02;  sumAlo-1 -2.684e-04
+   BEAM K=1269394: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.142e-03;  loss of A_L^lo +5.649e-01;  sumAlo-1 -2.544e-03
+   BEAM K=423131: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +4.269e-02;  loss of A_L^lo +5.822e+00;  sumAlo-1 -2.622e-02
+   BEAM K=1000: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +8.976e-01;  loss of A_L^lo +1.224e+02;  sumAlo-1 -5.512e-01
+   BEAM K=10: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +9.999e-01;  loss of A_L^lo +1.364e+02;  sumAlo-1 -6.141e-01
+   BEAM K=1: B_L^beam <= B_L^hi (exact): True;  rel deficit of B_L +1.000e+00;  loss of A_L^lo +1.364e+02;  sumAlo-1 -6.141e-01
+threads L=10: BEAMPASS lines (K=0 and K=0.3 mid) with 1, 2, 3 threads byte-identical: True  [('BEAMPASS', '10', '0', '0x1.47af66e6636c7p-1', '138'), ('BEAMPASS', '10', '187441', '0x1.46f61dbff6312p-1', '138')]
+threads L=11: BEAMPASS lines (K=0 and K=0.3 mid) with 1, 2, 3 threads byte-identical: True  [('BEAMPASS', '11', '0', '0x1.40b6cd0b4433bp-1', '151'), ('BEAMPASS', '11', '688357', '0x1.40645a10ef1d6p-1', '151')]
+CHECK OK

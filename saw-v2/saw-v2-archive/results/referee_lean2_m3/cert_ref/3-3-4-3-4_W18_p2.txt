@@ -1,0 +1,12 @@
+== results/arch_m3/3-3-4-3-4_W18_p2_cert.txt
+   (no header line in the file; heights h = 0x + 1y, offsets 0 from the command line)
+   x = 5376397281712567/18014398509481984;  1/x = 3.350644970146957;  Wmax = 18; C = 4; 88 CERT + 8 LOW
+   max theta = 0.735340;  max relative bracket width = 2.008e-13
+   completeness: 88 positive keys below Wmax, missing CERT 0, spurious lines 0; structurally zero start classes []; top-span keys without LOW: 0
+   certificate lines == union of the start files (results/arch_m3/3-3-4-3-4_W18_p2_start*.txt): True
+   naive renewal: A^lo < 0 entries 0; own vector: M v >= v exactly: True; min (Mv)_a/v_a - 1 = 2.953795e-06
+   file vector V: M V >= V exactly: True; min ratio - 1 = 2.9537953627351207e-06
+   >>> HOLDS: mu >= 1/x = 18014398509481984/5376397281712567 >= 335064497/100000000 = 3.350644970
+   naive reserve: holds at delta = 2.590e-09, fails at 2.619e-09 (12897.0x the max bracket width)
+   (1.3s)
+rc=0

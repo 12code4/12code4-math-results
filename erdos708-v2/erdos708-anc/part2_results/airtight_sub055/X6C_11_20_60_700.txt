@@ -1,0 +1,11 @@
+X6C checker A  c=11/20  n in [60, 700] (M0 = c n^2): last failing n = 121 (row holds on [122, 700]); 2 s
+  T used: 67/25: 579
+
+real	0m2.117s
+user	0m1.910s
+sys	0m0.055s
+X6C checker B  c=11/20: 112 values of n in [527, 700] (log-uniform, seed 13) at T=67/25 (other T for 0 n): not certified none; 401 s
+
+real	6m41.206s
+user	6m38.204s
+sys	0m0.024s

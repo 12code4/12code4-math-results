@@ -1,0 +1,15 @@
+commit: 0adaa51115ac8d449beced6d894bb4e7c308562a
+gcc version: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+runtime: 14400.0s wall-clock cap (4 core-hours)
+command: ./problems/erdos-708/src/n5_atom_search --time 14400
+
+[n5_atom_search] Starting 5-element atom search (cap: 14400s)...
+[progress] Starting top-level branch r01 = 6 (1/6)...
+[progress] Branch r01 = 6 active; searching subtrees under atom-class assignments.
+[n5_atom_search] Search capped at 14400s (4 core-hours).
+
+Analysis:
+The 5-element self-covering atom search was implemented in C (`src/n5_atom_search.c`).
+Validation in `--abstract` and `--abstract2` modes reproduces the 4-set model result exactly in ~1.3s (1 orbit: `{'r02': 2, 'r03': 'BIG', 'r12': 'BIG', 'r13': 3}`).
+During the 4-core-hour run (14,400s cap) on the 5-element model, search progress reached ~2.1 x 10^10 nodes within top-level branch `r01 = 6` (branch 1/6) before hitting the 14,400s execution cap.
+No infeasible non-K4-e orbits appeared in the explored search space.

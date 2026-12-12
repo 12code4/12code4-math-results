@@ -1,0 +1,12 @@
+fwd29_paper: cells 29, order [5, 0, 1, 2, 4, 3], rootorder [0, 1, 2, 3, 4, 5]
+types 442, Y-vars 3189, exit regions 6, Q-vars 12650, Q-terms 66966, Y-terms 4922, build 0.02s
+root series g(1..10) = [1, 6, 33, 176, 930, 4884, 25575, 133823, 700626, 3673020]  (3s)
+critical growth 1/x* in [5.633335583, 5.633335583]  (10s)
+LFP at x1 = 0.177513707084 (1/x1 = 5.633367791), residual 7.71e-16, y_root 5.793470, y range [6.230e-04, 5.793e+00]
+wrote ../results/cert_fwd29_paper_5.6334.txt sha256 547a7176b5f3ba29318a24e5773ec0910d56ccdb37376263b94dd8583e8dd863; spec sha256 0c73c5f76ba78d70702d3327301ceae491d889ecf93db4e1046d8b03a4a31671  (10s)
+spec /home/user/math-lab/problems/polyhex/src/../results/fwd29_paper.spec: types 442, Y-vars 3189, Q-vars 12650, Q-terms 66966, Y-terms 4922
+x0 = 5000/28167, K = 40
+Q-dependency DAG: OK (levels strictly decrease along every x-free edge)
+closure coverage: all 3189 Y-variables have certificate values
+CERTIFICATE VALID: 0 failures; worst ratio x0*F_v(y)/y_v = 0.9999942829 (var 273); root y = 5.793470; time 0.0s
+checker exit 0, 0.0s; total 10s

@@ -1,0 +1,8 @@
+# realg2 sets 5000 (M in [448,4731], tries 356526): real>exacttype 0, exacttype>root 0
+# H real           7:1550 8:3449 9:1
+# H exact-type s8  7:1438 8:3554 9:8
+# H root s8        7:936 8:3974 9:88 10:2
+# realg2 sets 2000 (M in [4732,60000], tries 125537): real>exacttype 0, exacttype>root 0
+# H real           7:642 8:1355 9:3
+# H exact-type s8  7:572 8:1421 9:7
+# H root s8        7:351 8:1602 9:46 10:1

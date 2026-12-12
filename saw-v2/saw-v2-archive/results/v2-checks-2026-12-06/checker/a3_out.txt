@@ -1,0 +1,42 @@
+  state 0/710  0s
+  state 100/710  2s
+  state 200/710  4s
+  state 300/710  6s
+  state 400/710  9s
+  state 500/710  11s
+  state 600/710  14s
+  state 700/710  16s
+d=4 k=6 p=43: 4850 weights recomputed in 16s
+  max relative radius of our balls (given CRAD=1e-30 on Green values): 2.43e-30
+  stored w_up < our upper end: 0 cases
+  relative excess (stored - ours)/ours: min 6.443e-11, median 7.907e-11, max 1.016e-10
+  CW with OUR weights (upper ends), OUR unmerged transitions, stored x and lambda: holds = True; min_s lambda x_s/(Tx)_s = 1.000000002845551
+A3 OK
+  state 0/736  0s
+  state 100/736  3s
+  state 200/736  6s
+  state 300/736  10s
+  state 400/736  14s
+  state 500/736  19s
+  state 600/736  23s
+  state 700/736  27s
+d=5 k=6 p=74: 6503 weights recomputed in 28s
+  max relative radius of our balls (given CRAD=1e-30 on Green values): 1.70e-30
+  stored w_up < our upper end: 0 cases
+  relative excess (stored - ours)/ours: min 1.248e-15, median 1.376e-15, max 1.659e-15
+  CW with OUR weights (upper ends), OUR unmerged transitions, stored x and lambda: holds = True; min_s lambda x_s/(Tx)_s = 1.000000000000104
+A3 OK
+  state 0/737  0s
+  state 100/737  4s
+  state 200/737  10s
+  state 300/737  18s
+  state 400/737  24s
+  state 500/737  31s
+  state 600/737  37s
+  state 700/737  43s
+d=6 k=6 p=109: 7986 weights recomputed in 45s
+  max relative radius of our balls (given CRAD=1e-30 on Green values): 1.44e-30
+  stored w_up < our upper end: 0 cases
+  relative excess (stored - ours)/ours: min 9.879e-16, median 1.098e-15, max 1.210e-15
+  CW with OUR weights (upper ends), OUR unmerged transitions, stored x and lambda: holds = True; min_s lambda x_s/(Tx)_s = 1.000000000000126
+A3 OK

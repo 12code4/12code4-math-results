@@ -1,0 +1,4 @@
+D4P checker B  c=1/2 n=849: certified PASS, 62 pieces (0 empty); 9.8 s
+D4P(k<=n+3, H=1/20, table to s=7) checker B  c=1/2 n=848: piece 60: every grid point certified FAILING; 15.2 s
+D4P checker B  c=1/2: 47 values of n in [849, 200000] (uniform, seed 1): not certified none; 391 s
+D4P checker B  c=1/2: 47 values of n in [200001, 63735044] (uniform, seed 2): not certified none; 401 s

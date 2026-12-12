@@ -1,0 +1,41 @@
+# bridges_tri.c threads=2 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (2 threads): scalar ok; kernel: 18034 strict dn<up, 0 order violations
+# build L=6: closure in 4 frontier rows, 0.0s, rss=4MB
+# beam rounding self-test (2 threads): K=0 (up-dn)/dn 2.07e-14, K=300 (up-dn)/dn 1.64e-14, K=300/K=0 0.608858, |beam-k_pass|/k_pass 0.00e+00: ok
+# build L=2: closure in 3 frontier rows, 0.0s, rss=4MB
+STRUCT 2 S=9 mid=18 nnz=60 invalid=0 build=0.0s mem=0MB rss=4MB
+# build L=3: closure in 3 frontier rows, 0.0s, rss=4MB
+STRUCT 3 S=31 mid=74 nnz=349 invalid=0 build=0.0s mem=0MB rss=4MB
+# build L=4: closure in 3 frontier rows, 0.0s, rss=4MB
+STRUCT 4 S=110 mid=276 nnz=1795 invalid=0 build=0.0s mem=0MB rss=4MB
+# build L=5: closure in 4 frontier rows, 0.0s, rss=4MB
+STRUCT 5 S=392 mid=1000 nnz=8505 invalid=0 build=0.0s mem=0MB rss=4MB
+# build L=6: closure in 4 frontier rows, 0.0s, rss=4MB
+STRUCT 6 S=1399 mid=3600 nnz=38205 invalid=0 build=0.0s mem=0MB rss=4MB
+# build L=7: closure in 5 frontier rows, 0.0s, rss=6MB
+STRUCT 7 S=5007 mid=12979 nnz=165794 invalid=0 build=0.0s mem=1MB rss=6MB
+# build L=8: closure in 5 frontier rows, 0.1s, rss=10MB
+STRUCT 8 S=17995 mid=46986 nnz=703205 invalid=0 build=0.1s mem=3MB rss=10MB
+# build L=9: closure in 6 frontier rows, 0.6s, rss=29MB
+STRUCT 9 S=64991 mid=170923 nnz=2936260 invalid=0 build=0.6s mem=13MB rss=29MB
+# build L=10: closure in 6 frontier rows, 3.7s, rss=112MB
+STRUCT 10 S=235925 mid=624804 nnz=12125355 invalid=0 build=3.7s mem=54MB rss=112MB
+# build L=11: closure in 7 frontier rows, 22.5s, rss=406MB
+STRUCT 11 S=860741 mid=2294524 nnz=49668881 invalid=0 build=22.5s mem=222MB rss=406MB
+# build L=12: closure in 7 frontier rows, 101.5s, rss=1491MB
+STRUCT 12 S=3155278 mid=8462628 nnz=202230834 invalid=0 build=101.5s mem=904MB rss=1491MB
+XC 12 0x1.f0d799be024p-3 0.2425987254248696
+CERT 12 2 0x1.701ce279d0e37p-1 0x1.701ce279d0e8ap-1 0x1.726db3d0edc07p-48 0x1.b056ff7112c09p-2 39   # lo=7.189703725529800e-01 relwidth=1.82e-14 theta=0.422207 minlo=5.38e-48 zerolo=0 0.0s rss=1491MB
+CERT 12 3 0x1.59b7dbcfb2268p-1 0x1.59b7dbcfb22ep-1 0x1.73271460f05cbp-48 0x1.14c840b739dbp-1 54   # lo=6.752308550868067e-01 relwidth=2.89e-14 theta=0.540590 minlo=5.99e-50 zerolo=0 0.0s rss=1491MB
+CERT 12 4 0x1.4b522c137cd0fp-1 0x1.4b522c137cdadp-1 0x1.d03186af2ab41p-49 0x1.3dcce2aa74444p-1 70   # lo=6.471112989223985e-01 relwidth=3.53e-14 theta=0.620704 minlo=2.79e-51 zerolo=0 0.0s rss=1491MB
+CERT 12 5 0x1.4190b6999ab34p-1 0x1.4190b6999abfcp-1 0x1.6154521dc602ap-49 0x1.5b263629cdde7p-1 86   # lo=6.280571997170683e-01 relwidth=4.38e-14 theta=0.678026 minlo=3.33e-52 zerolo=0 0.0s rss=1491MB
+CERT 12 6 0x1.3adb0219d4b4ep-1 0x1.3adb0219d4c3fp-1 0x1.303bbef94b182p-49 0x1.7124c70e66cdfp-1 102   # lo=6.149521500140993e-01 relwidth=5.25e-14 theta=0.720984 minlo=2.36e-53 zerolo=0 0.0s rss=1491MB
+CERT 12 7 0x1.36509b1ddf362p-1 0x1.36509b1ddf481p-1 0x1.aed76f23ab9e5p-50 0x1.823c3fd503a5bp-1 119   # lo=6.060837244000192e-01 relwidth=6.03e-14 theta=0.754366 minlo=4.89e-55 zerolo=0 0.1s rss=1491MB
+CERT 12 8 0x1.336a1f68070b3p-1 0x1.336a1f68071fcp-1 0x1.bea3d84c0b9cdp-50 0x1.8fe7358116fdbp-1 135   # lo=6.004190268027031e-01 relwidth=7.03e-14 theta=0.781061 minlo=3.45e-58 zerolo=0 0.3s rss=1491MB
+CERT 12 9 0x1.31d073bfc4cfcp-1 0x1.31d073bfc4e7ap-1 0x1.84416f12a3e0fp-50 0x1.9b16756ec529bp-1 152   # lo=5.972934886544006e-01 relwidth=8.03e-14 theta=0.802906 minlo=4.54e-60 zerolo=0 1.2s rss=1491MB
+CERT 12 10 0x1.3148e5c6c6ac9p-1 0x1.3148e5c6c6c76p-1 0x1.6de733a1ac368p-50 0x1.a46a2639f3e7ep-1 169   # lo=5.962592892786570e-01 relwidth=8.97e-14 theta=0.821122 minlo=1.16e-64 zerolo=0 5.5s rss=1491MB
+CERT 12 11 0x1.31aa9211a6cc1p-1 0x1.31aa9211a6ea9p-1 0x1.337fd607d4aafp-50 0x1.ac50d4ed1b2d4p-1 187   # lo=5.970044752642921e-01 relwidth=1.00e-13 theta=0.836554 minlo=4.00e-67 zerolo=0 30.5s rss=1491MB
+CERT 12 12 0x1.32d853e472fb2p-1 0x1.32d853e4731d9p-1 0x1.18e01fdc1eeb4p-50 0x1.b3193e3ba8a28p-1 205   # lo=5.993066994064888e-01 relwidth=1.12e-13 theta=0.849802 minlo=6.33e-73 zerolo=0 154.5s rss=1501MB
+CSUM 12 sumAlo=0.99607724181057256 ok=0 A_L>=4.230987e-03 1/x=4.122033198026
+# finished in 320.4s, peak rss 1501 MB

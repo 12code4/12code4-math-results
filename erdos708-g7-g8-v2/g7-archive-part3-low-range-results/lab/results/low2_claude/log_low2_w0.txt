@@ -1,0 +1,183 @@
+# low2 invocation Sat Nov 28 05:24:37 2026 cap 1000000000 tlim 2400 ledger_before 0.0 M=145
+M 145 G=125 DONE |C|=85 |Z|=48 leaves=0 kills=prune_p:1 surv=0 | zv - | search 0.00 dp 0.00 | SETTLED | wall 0.0
+# end Sat Nov 28 05:24:37 2026 cpu 0.0
+# low2 invocation Sat Nov 28 05:24:37 2026 cap 1000000000 tlim 2400 ledger_before 0.0 M=155
+M 155 G=125,147 DONE |C|=89 |Z|=52 leaves=0 kills=prune_p:1 surv=0 | zv - | search 0.00 dp 0.00 | SETTLED | wall 0.0
+# end Sat Nov 28 05:24:37 2026 cpu 0.0
+# low2 invocation Sat Nov 28 05:24:37 2026 cap 1000000000 tlim 2400 ledger_before 0.0 M=174
+M 174 G=125 DONE |C|=98 |Z|=53 leaves=0 kills=prune_p:1 surv=0 | zv - | search 0.00 dp 0.00 | SETTLED | wall 0.0
+# end Sat Nov 28 05:24:38 2026 cpu 0.0
+# low2 invocation Sat Nov 28 05:24:38 2026 cap 1000000000 tlim 2400 ledger_before 0.0 M=186
+M 186 G=125,175 DONE |C|=102 |Z|=54 leaves=0 kills=prune_p:1 surv=0 | zv - | search 0.00 dp 0.00 | SETTLED | wall 0.0
+# end Sat Nov 28 05:24:38 2026 cpu 0.0
+# low2 invocation Sat Nov 28 05:24:38 2026 cap 1000000000 tlim 2400 ledger_before 0.0 M=246
+M 246 G=245 DONE |C|=135 |Z|=48 leaves=0 kills=prune_p:1 surv=0 | zv - | search 0.00 dp 0.00 | SETTLED | wall 0.0
+# end Sat Nov 28 05:24:38 2026 cpu 0.0
+# low2 invocation Sat Nov 28 05:24:38 2026 cap 1000000000 tlim 2400 ledger_before 0.0 M=217
+M 217 G=- DONE |C|=119 |Z|=72 leaves=0 kills=prune_p:1386,prune_sum:2655 surv=0 | zv - | search 0.22 dp 0.00 | SETTLED | wall 0.2
+# end Sat Nov 28 05:24:38 2026 cpu 0.2
+# low2 invocation Sat Nov 28 05:24:38 2026 cap 1000000000 tlim 2400 ledger_before 0.2 M=203
+M 203 G=- DONE |C|=113 |Z|=68 leaves=13582 kills=nf0:185,nf2:384,nf2p:12813,prune_p:4929,prune_sum:19224 surv=200 | zv H7@s0:30,H8@s0:155,H9@s0:15 | search 0.41 dp 0.64 | SETTLED | wall 1.1
+# end Sat Nov 28 05:24:39 2026 cpu 1.1
+# low2 invocation Sat Nov 28 05:24:39 2026 cap 1000000000 tlim 2400 ledger_before 1.1 M=138
+M 138 G=125 DONE |C|=82 |Z|=54 leaves=24853 kills=nf0:67,nf2:435,nf2p:23556,prune_p:10301,prune_sum:36474 surv=795 | zv H7@s0:69,H8@s0:506,H8@s1:1,H9@s0:215,H9@s1:4 | search 0.46 dp 3.41 | SETTLED | wall 3.9
+# end Sat Nov 28 05:24:43 2026 cpu 3.9
+# low2 invocation Sat Nov 28 05:24:43 2026 cap 1000000000 tlim 2400 ledger_before 5.0 M=248
+M 248 G=245 DONE |C|=137 |Z|=76 leaves=21695 kills=nf0:100,nf2:150,nf2p:20618,prune_p:8080,prune_sum:42074 surv=827 | zv H7@s0:104,H8@s0:530,H8@s1:4,H9@s0:187,H9@s1:2 | search 0.55 dp 4.81 | SETTLED | wall 5.5
+# end Sat Nov 28 05:24:48 2026 cpu 5.4
+# low2 invocation Sat Nov 28 05:24:49 2026 cap 1000000000 tlim 2400 ledger_before 10.4 M=161
+M 161 G=125,147 DONE |C|=92 |Z|=66 leaves=54696 kills=nf0:231,nf2:801,nf2p:52423,prune_p:17395,prune_sum:78826 surv=1241 | zv H7@s0:125,H8@s0:895,H9@s0:221 | search 0.86 dp 1.78 | SETTLED | wall 2.7
+# end Sat Nov 28 05:24:51 2026 cpu 2.6
+# low2 invocation Sat Nov 28 05:24:51 2026 cap 1000000000 tlim 2400 ledger_before 13.0 M=184
+M 184 G=125,175 DONE |C|=101 |Z|=70 leaves=99362 kills=nf0:1163,nf2:3127,nf2p:92689,prune_p:31382,prune_sum:154805 surv=2383 | zv H7@s0:186,H8@s0:1581,H8@s1:14,H9@s0:599,H9@s1:3 | search 1.46 dp 10.30 | SETTLED | wall 12.0
+# end Sat Nov 28 05:25:03 2026 cpu 11.8
+# low2 invocation Sat Nov 28 05:25:03 2026 cap 1000000000 tlim 2400 ledger_before 24.8 M=133
+M 133 G=125 DONE |C|=76 |Z|=64 leaves=115002 kills=nf0:913,nf2:2845,nf2p:108616,prune_p:30576,prune_sum:112747 surv=2628 | zv H7@s0:399,H8@s0:1824,H8@s1:2,H9@s0:403 | search 1.31 dp 4.03 | SETTLED | wall 5.5
+# end Sat Nov 28 05:25:09 2026 cpu 5.3
+# low2 invocation Sat Nov 28 05:25:09 2026 cap 1000000000 tlim 2400 ledger_before 30.1 M=207
+M 207 G=- DONE |C|=115 |Z|=81 leaves=204588 kills=nf0:2234,nf2:5391,nf2p:194322,prune_p:47712,prune_sum:274060 surv=2641 | zv H7@s0:287,H7@s1:1,H8@s0:1796,H8@s1:7,H9@s0:550 | search 2.43 dp 7.82 | SETTLED | wall 10.5
+# end Sat Nov 28 05:25:19 2026 cpu 10.3
+# low2 invocation Sat Nov 28 05:25:19 2026 cap 1000000000 tlim 2400 ledger_before 40.4 M=152
+M 152 G=125,147 DONE |C|=87 |Z|=69 leaves=174779 kills=nf0:1493,nf2:4917,nf2p:163166,prune_p:39524,prune_sum:197693 surv=5203 | zv H7@s0:830,H8@s0:3406,H8@s1:21,H9@s0:946 | search 2.12 dp 13.71 | SETTLED | wall 16.2
+# end Sat Nov 28 05:25:36 2026 cpu 15.8
+# low2 invocation Sat Nov 28 05:25:36 2026 cap 1000000000 tlim 2400 ledger_before 56.2 M=253
+M 253 G=245 DONE |C|=139 |Z|=104 leaves=230365 kills=nf0:2284,nf2:6043,nf2p:216411,prune_p:45773,prune_sum:267362 surv=5627 | zv H7@s0:1162,H8@s0:3826,H9@s0:635,H9@s1:4 | search 3.26 dp 8.72 | SETTLED | wall 12.2
+# end Sat Nov 28 05:25:48 2026 cpu 12.0
+# low2 invocation Sat Nov 28 05:25:48 2026 cap 1000000000 tlim 2400 ledger_before 68.2 M=136
+M 136 G=125 DONE |C|=78 |Z|=64 leaves=214072 kills=nf0:3144,nf2:8066,nf2p:195930,prune_p:55752,prune_sum:224999 surv=6932 | zv H7@s0:1210,H8@s0:4587,H8@s1:22,H9@s0:1110,H9@s1:3 | search 2.48 dp 13.80 | SETTLED | wall 16.6
+# end Sat Nov 28 05:26:05 2026 cpu 16.3
+# low2 invocation Sat Nov 28 05:26:05 2026 cap 1000000000 tlim 2400 ledger_before 84.5 M=209
+M 209 G=- DONE |C|=117 |Z|=100 leaves=449891 kills=nf0:4393,nf2:9255,nf2p:428946,prune_p:67217,prune_sum:442850 surv=7297 | zv H7@s0:1231,H8@s0:4765,H8@s1:23,H9@s0:1278 | search 4.46 dp 13.85 | SETTLED | wall 18.7
+# end Sat Nov 28 05:26:24 2026 cpu 18.3
+# low2 invocation Sat Nov 28 05:26:24 2026 cap 1000000000 tlim 2400 ledger_before 102.8 M=171
+M 171 G=125 DONE |C|=97 |Z|=79 leaves=317317 kills=nf0:2392,nf2:8571,nf2p:298875,prune_p:67366,prune_sum:351377 surv=7479 | zv H7@s0:1179,H8@s0:4923,H8@s1:19,H9@s0:1356,H9@s1:2 | search 3.85 dp 13.11 | SETTLED | wall 17.4
+# end Sat Nov 28 05:26:41 2026 cpu 17.0
+# low2 invocation Sat Nov 28 05:26:41 2026 cap 1000000000 tlim 2400 ledger_before 119.8 M=153
+M 153 G=125,147 DONE |C|=88 |Z|=72 leaves=356337 kills=nf0:3355,nf2:11089,nf2p:331978,prune_p:63194,prune_sum:300381 surv=9915 | zv H7@s0:1758,H8@s0:6603,H8@s1:25,H9@s0:1528,H9@s1:1 | search 3.51 dp 14.39 | SETTLED | wall 18.3
+# end Sat Nov 28 05:27:00 2026 cpu 17.9
+# low2 invocation Sat Nov 28 05:27:00 2026 cap 1000000000 tlim 2400 ledger_before 137.7 M=221
+M 221 G=- DONE |C|=121 |Z|=104 leaves=530622 kills=nf0:4730,nf2:11450,nf2p:503517,prune_p:66166,prune_sum:459793 surv=10925 | zv H7@s0:2003,H8@s0:6507,H8@s1:43,H9@s0:2365,H9@s1:7 | search 5.67 dp 22.94 | SETTLED | wall 29.0
+# end Sat Nov 28 05:27:29 2026 cpu 28.6
+# low2 invocation Sat Nov 28 05:27:29 2026 cap 1000000000 tlim 2400 ledger_before 166.3 M=187
+M 187 G=125,175 DONE |C|=103 |Z|=88 leaves=555920 kills=nf0:5134,nf2:13363,nf2p:526368,prune_p:71222,prune_sum:415009 surv=11055 | zv H7@s0:2039,H8@s0:6832,H8@s1:43,H9@s0:2140,H9@s1:1 | search 4.83 dp 17.81 | SETTLED | wall 26.1
+# end Sat Nov 28 05:27:55 2026 cpu 22.6
+# low2 invocation Sat Nov 28 05:27:55 2026 cap 1000000000 tlim 2400 ledger_before 188.9 M=190
+M 190 G=125,175 DONE |C|=104 |Z|=83 leaves=403810 kills=nf0:1497,nf2:10644,nf2p:375072,prune_p:67591,prune_sum:393634 surv=16597 | zv H7@s0:1478,H8@s0:11105,H8@s1:73,H9@s0:3928,H9@s1:13 | search 4.98 dp 34.48 | SETTLED | wall 42.0
+# end Sat Nov 28 05:28:37 2026 cpu 39.5
+# low2 invocation Sat Nov 28 05:28:38 2026 cap 1000000000 tlim 2400 ledger_before 228.4 M=234
+M 234 G=- DONE |C|=127 |Z|=85 leaves=572287 kills=nf0:5587,nf2:15407,nf2p:534587,prune_p:100121,prune_sum:616674 surv=16706 | zv H7@s0:1492,H8@s0:10889,H8@s1:57,H9@s0:4212,H9@s1:56 | search 6.91 dp 56.90 | SETTLED | wall 77.5
+# end Sat Nov 28 05:29:55 2026 cpu 63.8
+# low2 invocation Sat Nov 28 05:29:55 2026 cap 1000000000 tlim 2400 ledger_before 292.2 M=228
+M 228 G=- DONE |C|=124 |Z|=97 leaves=464155 kills=nf0:3160,nf2:11605,nf2p:432008,prune_p:72892,prune_sum:487105 surv=17382 | zv H7@s0:1520,H8@s0:11384,H8@s1:68,H9@s0:4395,H9@s1:15 | search 6.32 dp 51.02 | SETTLED | wall 69.4
+# end Sat Nov 28 05:31:05 2026 cpu 57.3
+# low2 invocation Sat Nov 28 05:31:05 2026 cap 1000000000 tlim 2400 ledger_before 349.5 M=208
+M 208 G=- DONE |C|=116 |Z|=81 leaves=559176 kills=nf0:5986,nf2:21275,nf2p:513855,prune_p:100285,prune_sum:539243 surv=18060 | zv H7@s0:2003,H8@s0:10765,H8@s1:173,H9@s0:5059,H9@s1:60 | search 6.49 dp 58.58 | SETTLED | wall 66.6
+# end Sat Nov 28 05:32:12 2026 cpu 65.1
+# low2 invocation Sat Nov 28 05:32:12 2026 cap 1000000000 tlim 2400 ledger_before 414.6 M=204
+M 204 G=- DONE |C|=114 |Z|=92 leaves=529250 kills=nf0:5653,nf2:18251,nf2p:486052,prune_p:100308,prune_sum:488642 surv=19294 | zv H7@s0:1754,H8@s0:12477,H8@s1:115,H9@s0:4935,H9@s1:13 | search 6.32 dp 51.03 | SETTLED | wall 58.5
+# end Sat Nov 28 05:33:11 2026 cpu 57.3
+# low2 invocation Sat Nov 28 05:33:11 2026 cap 1000000000 tlim 2400 ledger_before 471.9 M=256
+M 256 G=245 DONE |C|=141 |Z|=80 leaves=605465 kills=nf0:4332,nf2:15065,nf2p:564738,prune_p:99688,prune_sum:613982 surv=21330 | zv H7@s0:4965,H8@s0:14654,H8@s1:3,H9@s0:1706,H9@s1:2 | search 7.73 dp 30.02 | SETTLED | wall 38.4
+# end Sat Nov 28 05:33:50 2026 cpu 37.7
+# low2 invocation Sat Nov 28 05:33:50 2026 cap 1000000000 tlim 2400 ledger_before 509.6 M=143
+M 143 G=125 DONE |C|=83 |Z|=83 leaves=717501 kills=nf0:9239,nf2:22792,nf2p:663924,prune_p:78978,prune_sum:377385 surv=21546 | zv H7@s0:4199,H8@s0:13534,H8@s1:63,H9@s0:3734,H9@s1:16 | search 5.31 dp 23.45 | SETTLED | wall 29.4
+# end Sat Nov 28 05:34:19 2026 cpu 28.8
+# low2 invocation Sat Nov 28 05:34:19 2026 cap 1000000000 tlim 2400 ledger_before 538.4 M=243
+M 243 G=- DONE |C|=134 |Z|=87 leaves=552673 kills=nf0:5241,nf2:18914,nf2p:506901,prune_p:108577,prune_sum:597174 surv=21617 | zv H7@s0:4918,H8@s0:14336,H8@s1:5,H9@s0:2357,H9@s1:1 | search 6.39 dp 28.87 | SETTLED | wall 36.6
+# end Sat Nov 28 05:34:56 2026 cpu 35.3
+# low2 invocation Sat Nov 28 05:34:56 2026 cap 1000000000 tlim 2400 ledger_before 573.7 M=170
+M 170 G=125 DONE |C|=96 |Z|=80 leaves=442626 kills=nf0:1169,nf2:10144,nf2p:408748,prune_p:85642,prune_sum:410381 surv=22565 | zv H7@s0:3885,H8@s0:14647,H8@s1:76,H9@s0:3954,H9@s1:3 | search 5.18 dp 34.79 | SETTLED | wall 41.2
+# end Sat Nov 28 05:35:38 2026 cpu 40.0
+# low2 invocation Sat Nov 28 05:35:38 2026 cap 1000000000 tlim 2400 ledger_before 613.7 M=216
+M 216 G=- DONE |C|=118 |Z|=76 leaves=571249 kills=nf0:4239,nf2:16880,nf2p:527297,prune_p:92870,prune_sum:576199 surv=22833 | zv H7@s0:1604,H8@s0:13644,H8@s1:142,H9@s0:7294,H9@s1:149 | search 6.93 dp 89.68 | SETTLED | wall 99.4
+# end Sat Nov 28 05:37:17 2026 cpu 96.6
+# low2 invocation Sat Nov 28 05:37:18 2026 cap 1000000000 tlim 2400 ledger_before 710.3 M=264
+M 264 G=245 DONE |C|=145 |Z|=84 leaves=652912 kills=nf0:2906,nf2:12100,nf2p:614660,prune_p:99861,prune_sum:582582 surv=23246 | zv H7@s0:2462,H8@s0:14979,H8@s1:56,H9@s0:5637,H9@s1:112 | search 7.48 dp 90.32 | SETTLED | wall 100.3
+# end Sat Nov 28 05:38:58 2026 cpu 97.8
+# low2 invocation Sat Nov 28 05:38:58 2026 cap 1000000000 tlim 2400 ledger_before 808.1 M=128
+M 128 G=125 DONE |C|=73 |Z|=62 leaves=360613 kills=nf0:8306,nf2:24344,nf2p:303482,prune_p:78375,prune_sum:212262 surv=24481 | zv H7@s0:7215,H8@s0:15026,H8@s1:25,H9@s0:2210,H9@s1:5 | search 4.45 dp 25.40 | SETTLED | wall 30.7
+# end Sat Nov 28 05:39:29 2026 cpu 29.9
+# low2 invocation Sat Nov 28 05:39:29 2026 cap 1000000000 tlim 2400 ledger_before 838.0 M=198
+M 198 G=125,175 DONE |C|=111 |Z|=78 leaves=635167 kills=nf0:8219,nf2:26607,nf2p:574462,prune_p:104402,prune_sum:534906 surv=25879 | zv H7@s0:2983,H8@s0:15778,H8@s1:273,H9@s0:6751,H9@s1:94 | search 6.98 dp 78.89 | SETTLED | wall 86.9
+# end Sat Nov 28 05:40:56 2026 cpu 85.9
+# low2 invocation Sat Nov 28 05:40:57 2026 cap 1000000000 tlim 2400 ledger_before 923.9 M=182
+M 182 G=125,175 DONE |C|=100 |Z|=76 leaves=676883 kills=nf0:11909,nf2:37406,nf2p:601503,prune_p:95074,prune_sum:392555 surv=26065 | zv H7@s0:3931,H8@s0:16236,H8@s1:189,H9@s0:5643,H9@s1:66 | search 6.78 dp 59.64 | SETTLED | wall 67.0
+# end Sat Nov 28 05:42:04 2026 cpu 66.4
+# low2 invocation Sat Nov 28 05:42:04 2026 cap 1000000000 tlim 2400 ledger_before 990.3 M=130
+M 130 G=125 DONE |C|=74 |Z|=71 leaves=357377 kills=nf0:2943,nf2:17033,nf2p:309886,prune_p:68564,prune_sum:208797 surv=27515 | zv H7@s0:5151,H8@s0:17640,H8@s1:107,H9@s0:4605,H9@s1:12 | search 4.63 dp 33.99 | SETTLED | wall 38.9
+# end Sat Nov 28 05:42:43 2026 cpu 38.6
+# low2 invocation Sat Nov 28 05:42:43 2026 cap 1000000000 tlim 2400 ledger_before 1028.9 M=231
+M 231 G=- DONE |C|=125 |Z|=83 leaves=860925 kills=nf0:6891,nf2:31725,nf2p:794538,prune_p:123143,prune_sum:616102 surv=27771 | zv H7@s0:3411,H8@s0:18164,H8@s1:73,H9@s0:6066,H9@s1:57 | search 9.14 dp 68.27 | SETTLED | wall 78.0
+# end Sat Nov 28 05:44:01 2026 cpu 77.4
+# low2 invocation Sat Nov 28 05:44:02 2026 cap 1000000000 tlim 2400 ledger_before 1106.3 M=240
+M 240 G=- DONE |C|=128 |Z|=75 leaves=497542 kills=nf0:64,nf2:7176,nf2p:461532,prune_p:96398,prune_sum:555124 surv=28770 | zv H7@s0:1755,H8@s0:15850,H8@s1:300,H9@s0:10562,H9@s1:303 | search 7.18 dp 168.07 | SETTLED | wall 176.6
+# end Sat Nov 28 05:46:58 2026 cpu 175.3
+# low2 invocation Sat Nov 28 05:46:59 2026 cap 1000000000 tlim 2400 ledger_before 1281.6 M=192
+M 192 G=125,175 DONE |C|=105 |Z|=76 leaves=679932 kills=nf0:5342,nf2:23650,nf2p:621176,prune_p:121059,prune_sum:618743 surv=29764 | zv H7@s0:3825,H8@s0:18795,H8@s1:164,H9@s0:6900,H9@s1:80 | search 7.75 dp 76.21 | SETTLED | wall 84.7
+# end Sat Nov 28 05:48:24 2026 cpu 84.0
+# low2 invocation Sat Nov 28 05:48:24 2026 cap 1000000000 tlim 2400 ledger_before 1365.6 M=260
+M 260 G=245 DONE |C|=143 |Z|=94 leaves=735716 kills=nf0:3075,nf2:14566,nf2p:687032,prune_p:106740,prune_sum:645018 surv=31043 | zv H7@s0:3485,H8@s0:20109,H8@s1:90,H9@s0:7265,H9@s1:94 | search 8.19 dp 91.58 | SETTLED | wall 100.8
+# end Sat Nov 28 05:50:05 2026 cpu 99.8
+# low2 invocation Sat Nov 28 05:50:05 2026 cap 1000000000 tlim 2400 ledger_before 1465.4 M=224
+M 224 G=- DONE |C|=122 |Z|=73 leaves=905667 kills=nf0:8731,nf2:28856,nf2p:834868,prune_p:131788,prune_sum:711016 surv=33212 | zv H7@s0:3790,H8@s0:20035,H8@s1:127,H9@s0:9146,H9@s1:114 | search 9.42 dp 87.80 | SETTLED | wall 97.9
+# end Sat Nov 28 05:51:43 2026 cpu 97.2
+# low2 invocation Sat Nov 28 05:51:44 2026 cap 1000000000 tlim 2400 ledger_before 1562.6 M=176
+M 176 G=125,175 DONE |C|=99 |Z|=73 leaves=783683 kills=nf0:11359,nf2:41980,nf2p:692227,prune_p:109267,prune_sum:513437 surv=38117 | zv H7@s0:6267,H7@s1:1,H8@s0:23894,H8@s1:245,H9@s0:7677,H9@s1:33 | search 9.18 dp 67.38 | SETTLED | wall 77.2
+# end Sat Nov 28 05:53:01 2026 cpu 76.6
+# low2 invocation Sat Nov 28 05:53:01 2026 cap 1000000000 tlim 2400 ledger_before 1639.2 M=162
+M 162 G=125,147 DONE |C|=93 |Z|=77 leaves=764771 kills=nf0:6783,nf2:27901,nf2p:691220,prune_p:140207,prune_sum:572144 surv=38867 | zv H7@s0:10828,H8@s0:23266,H8@s1:70,H9@s0:4694,H9@s1:9 | search 8.99 dp 51.44 | SETTLED | wall 60.8
+# end Sat Nov 28 05:54:02 2026 cpu 60.4
+# low2 invocation Sat Nov 28 05:54:03 2026 cap 1000000000 tlim 2400 ledger_before 1699.6 M=125
+M 125 G=125 DONE |C|=72 |Z|=71 leaves=567811 kills=nf0:8098,nf2:27796,nf2p:492548,prune_p:102176,prune_sum:327776 surv=39369 | zv H7@s0:11580,H8@s0:24567,H8@s1:2,H9@s0:3220 | search 7.12 dp 26.70 | SETTLED | wall 34.2
+# end Sat Nov 28 05:54:37 2026 cpu 33.8
+# low2 invocation Sat Nov 28 05:54:37 2026 cap 1000000000 tlim 2400 ledger_before 1733.4 M=196
+M 196 G=125,175 DONE |C|=110 |Z|=83 leaves=849093 kills=nf0:11339,nf2:46712,nf2p:751799,prune_p:140375,prune_sum:609060 surv=39243 | zv H7@s0:6203,H8@s0:27154,H8@s1:46,H9@s0:5830,H9@s1:10 | search 9.81 dp 51.19 | SETTLED | wall 61.5
+# end Sat Nov 28 05:55:39 2026 cpu 61.0
+# low2 invocation Sat Nov 28 05:55:39 2026 cap 1000000000 tlim 2400 ledger_before 1794.4 M=189
+M 189 G=125,175 DONE |C|=103 |Z|=73 leaves=899675 kills=nf0:11160,nf2:40530,nf2p:806999,prune_p:149331,prune_sum:589789 surv=40986 | zv H7@s0:3727,H8@s0:25715,H8@s1:292,H9@s0:11156,H9@s1:96 | search 9.40 dp 83.27 | SETTLED | wall 93.6
+# end Sat Nov 28 05:57:13 2026 cpu 92.7
+# low2 invocation Sat Nov 28 05:57:13 2026 cap 1000000000 tlim 2400 ledger_before 1887.1 M=156
+M 156 G=125,147 DONE |C|=90 |Z|=84 leaves=865772 kills=nf0:7254,nf2:30867,nf2p:784883,prune_p:130078,prune_sum:532535 surv=42768 | zv H7@s0:6226,H8@s0:27467,H8@s1:243,H9@s0:8796,H9@s1:36 | search 9.15 dp 65.18 | SETTLED | wall 74.9
+# end Sat Nov 28 05:58:28 2026 cpu 74.3
+# low2 invocation Sat Nov 28 05:58:29 2026 cap 1000000000 tlim 2400 ledger_before 1961.4 M=144
+M 144 G=125 DONE |C|=84 |Z|=67 leaves=682990 kills=nf0:7096,nf2:24396,nf2p:608191,prune_p:102759,prune_sum:414821 surv=43307 | zv H7@s0:7459,H8@s0:26667,H8@s1:323,H9@s0:8788,H9@s1:70 | search 7.24 dp 63.78 | SETTLED | wall 71.6
+# end Sat Nov 28 05:59:40 2026 cpu 71.0
+# low2 invocation Sat Nov 28 05:59:41 2026 cap 1000000000 tlim 2400 ledger_before 2032.4 M=169
+M 169 G=125 DONE |C|=95 |Z|=95 leaves=831192 kills=nf0:10645,nf2:42549,nf2p:733828,prune_p:123932,prune_sum:488412 surv=44170 | zv H7@s0:15803,H7@s1:1,H8@s0:26205,H8@s1:5,H9@s0:2156 | search 9.26 dp 33.79 | SETTLED | wall 43.3
+# end Sat Nov 28 06:00:24 2026 cpu 43.0
+# low2 invocation Sat Nov 28 06:00:24 2026 cap 1000000000 tlim 2400 ledger_before 2075.4 M=195
+M 195 G=125,175 DONE |C|=106 |Z|=90 leaves=655609 kills=nf0:1065,nf2:19951,nf2p:590091,prune_p:95721,prune_sum:548592 surv=44502 | zv H7@s0:5997,H8@s0:27659,H8@s1:267,H9@s0:10477,H9@s1:102 | search 9.71 dp 93.38 | SETTLED | wall 103.8
+# end Sat Nov 28 06:02:08 2026 cpu 103.1
+# low2 invocation Sat Nov 28 06:02:09 2026 cap 1000000000 tlim 2400 ledger_before 2178.5 M=160
+M 160 G=125,147 DONE |C|=91 |Z|=73 leaves=712450 kills=nf0:2935,nf2:20420,nf2p:640054,prune_p:122781,prune_sum:527589 surv=49041 | zv H7@s0:8523,H8@s0:30217,H8@s1:363,H9@s0:9868,H9@s1:70 | search 8.37 dp 78.36 | SETTLED | wall 87.6
+# end Sat Nov 28 06:03:36 2026 cpu 86.7
+# low2 invocation Sat Nov 28 06:03:50 2026 cap 1000000000 tlim 2400 ledger_before 2265.2 M=132
+M 132 G=125 DONE |C|=75 |Z|=72 leaves=605046 kills=nf0:11096,nf2:38648,nf2p:501953,prune_p:105702,prune_sum:267683 surv=53349 | zv H7@s0:11825,H8@s0:33724,H8@s1:145,H9@s0:7620,H9@s1:35 | search 8.93 dp 58.00 | SETTLED | wall 67.2
+# end Sat Nov 28 06:04:58 2026 cpu 66.9
+# low2 invocation Sat Nov 28 06:04:58 2026 cap 1000000000 tlim 2400 ledger_before 2332.1 M=154
+M 154 G=125,147 DONE |C|=88 |Z|=76 leaves=969664 kills=nf0:20432,nf2:64817,nf2p:829123,prune_p:141393,prune_sum:439738 surv=55292 | zv H7@s0:14857,H7@s1:1,H8@s0:33331,H8@s1:229,H9@s0:6840,H9@s1:34 | search 11.03 dp 69.87 | SETTLED | wall 81.6
+# end Sat Nov 28 06:06:20 2026 cpu 80.9
+# low2 invocation Sat Nov 28 06:06:20 2026 cap 1000000000 tlim 2400 ledger_before 2413.0 M=147
+M 147 G=125,147 DONE |C|=85 |Z|=73 leaves=772102 kills=nf0:7988,nf2:32795,nf2p:675336,prune_p:117867,prune_sum:345221 surv=55983 | zv H7@s0:13904,H8@s0:36036,H8@s1:36,H9@s0:6004,H9@s1:3 | search 7.85 dp 46.13 | SETTLED | wall 54.3
+# end Sat Nov 28 06:07:15 2026 cpu 54.0
+# low2 invocation Sat Nov 28 06:07:15 2026 cap 1000000000 tlim 2400 ledger_before 2467.0 M=180
+M 180 G=125,175 DONE |C|=100 |Z|=78 leaves=758056 kills=nf0:1363,nf2:17992,nf2p:681467,prune_p:128279,prune_sum:587212 surv=57234 | zv H7@s0:3972,H8@s0:34929,H8@s1:830,H9@s0:17330,H9@s1:173 | search 11.02 dp 152.62 | SETTLED | wall 165.1
+# end Sat Nov 28 06:10:00 2026 cpu 163.6
+# low2 invocation Sat Nov 28 06:10:01 2026 cap 1000000000 tlim 2400 ledger_before 2630.6 M=135
+M 135 G=125 DONE |C|=77 |Z|=65 leaves=671662 kills=nf0:2153,nf2:23829,nf2p:584341,prune_p:114253,prune_sum:376627 surv=61339 | zv H7@s0:13393,H8@s0:38690,H8@s1:236,H9@s0:8987,H9@s1:33 | search 9.36 dp 68.46 | SETTLED | wall 78.5
+# end Sat Nov 28 06:11:19 2026 cpu 77.8
+# low2 invocation Sat Nov 28 06:11:20 2026 cap 1000000000 tlim 2400 ledger_before 2708.4 M=168
+M 168 G=125 DONE |C|=94 |Z|=68 leaves=822168 kills=nf0:6650,nf2:38955,nf2p:714026,prune_p:135608,prune_sum:440152 surv=62537 | zv H7@s0:8405,H8@s0:37415,H8@s1:676,H9@s0:15898,H9@s1:143 | search 10.34 dp 128.32 | SETTLED | wall 139.7
+# end Sat Nov 28 06:13:40 2026 cpu 138.7
+# low2 invocation Sat Nov 28 06:13:40 2026 cap 1000000000 tlim 2400 ledger_before 2847.1 M=175
+M 175 G=125,175 DONE |C|=98 |Z|=75 leaves=1063355 kills=nf0:13932,nf2:48985,nf2p:937664,prune_p:172560,prune_sum:609965 surv=62774 | zv H7@s0:9229,H8@s0:42908,H8@s1:130,H9@s0:10471,H9@s1:36 | search 12.69 dp 71.19 | SETTLED | wall 84.5
+# end Sat Nov 28 06:15:05 2026 cpu 83.9
+# low2 invocation Sat Nov 28 06:15:06 2026 cap 1000000000 tlim 2400 ledger_before 2931.0 M=210
+M 210 G=- DONE |C|=117 |Z|=81 leaves=1001068 kills=nf0:125,nf2:18663,nf2p:916813,prune_p:155383,prune_sum:747922 surv=65467 | zv H7@s0:5274,H8@s0:40142,H8@s1:648,H9@s0:19078,H9@s1:325 | search 13.38 dp 185.74 | SETTLED | wall 200.6
+# end Sat Nov 28 06:18:26 2026 cpu 199.1
+# low2 invocation Sat Nov 28 06:18:27 2026 cap 1000000000 tlim 2400 ledger_before 3130.1 M=140
+M 140 G=125 DONE |C|=82 |Z|=69 leaves=859528 kills=nf0:5113,nf2:36313,nf2p:735760,prune_p:144091,prune_sum:323185 surv=82342 | zv H7@s0:14912,H8@s0:51488,H8@s1:496,H9@s0:15362,H9@s1:84 | search 11.06 dp 90.64 | SETTLED | wall 102.5
+# end Sat Nov 28 06:20:09 2026 cpu 101.7
+# low2 invocation Sat Nov 28 06:20:10 2026 cap 1000000000 tlim 2400 ledger_before 3231.8 M=165
+M 165 G=125,147 DONE |C|=94 |Z|=81 leaves=923507 kills=nf0:768,nf2:29417,nf2p:807024,prune_p:122717,prune_sum:532302 surv=86298 | zv H7@s0:20425,H8@s0:51631,H8@s1:431,H9@s0:13762,H9@s1:49 | search 12.31 dp 99.70 | SETTLED | wall 112.8
+# end Sat Nov 28 06:22:03 2026 cpu 112.0

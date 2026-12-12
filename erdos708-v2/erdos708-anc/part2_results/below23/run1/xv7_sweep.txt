@@ -1,0 +1,12 @@
+A sweep c=13/20 n in [20, 2200]: no certified pass at ([20, 21, 22, 23, 24], '...', [124, 125, 126, 127, 128]); every n in [129, 2200] certified PASS
+   n0 = 129 with (T, lam) = (Fraction(43, 20), Fraction(1, 1))
+A sweep c=3/5 n in [20, 2200]: no certified pass at ([20, 21, 22, 23, 24], '...', [149, 150, 151, 152, 153]); every n in [154, 2200] certified PASS
+   n0 = 154 with (T, lam) = (Fraction(54, 25), Fraction(1, 1))
+A sweep c=11/20 n in [20, 2200]: no certified pass at ([20, 21, 22, 23, 24], '...', [182, 183, 184, 185, 186]); every n in [187, 2200] certified PASS
+   n0 = 187 with (T, lam) = (Fraction(217, 100), Fraction(1, 1))
+A sweep c=1/2 n in [20, 2200]: no certified pass at ([20, 21, 22, 23, 24], '...', [226, 227, 228, 229, 230]); every n in [231, 2200] certified PASS
+   n0 = 231 with (T, lam) = (Fraction(109, 50), Fraction(1, 1))
+A sweep c=49/100 n in [20, 2200]: no certified pass at ([20, 21, 22, 23, 24], '...', [236, 237, 238, 239, 240]); every n in [241, 2200] certified PASS
+   n0 = 241 with (T, lam) = (Fraction(109, 50), Fraction(1, 1))
+A sweep c=2021/4200 n in [20, 2200]: no certified pass at ([20, 21, 22, 23, 24], '...', [244, 245, 246, 247, 248]); every n in [249, 2200] certified PASS
+   n0 = 249 with (T, lam) = (Fraction(109, 50), Fraction(1, 1))

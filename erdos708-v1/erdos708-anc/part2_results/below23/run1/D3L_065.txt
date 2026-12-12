@@ -1,0 +1,28 @@
+  ... n=900 blocks=500 last_fail=633 7s
+  ... n=1400 blocks=1000 last_fail=633 10s
+  ... n=1900 blocks=1500 last_fail=633 13s
+  ... n=2400 blocks=2000 last_fail=633 16s
+  ... n=2900 blocks=2500 last_fail=633 19s
+  ... n=3400 blocks=3000 last_fail=633 22s
+  ... n=3900 blocks=3500 last_fail=633 25s
+  ... n=4800 blocks=4000 last_fail=633 27s
+  ... n=5800 blocks=4500 last_fail=633 30s
+  ... n=7200 blocks=5000 last_fail=633 33s
+  ... n=8933 blocks=5500 last_fail=633 35s
+  ... n=11166 blocks=6000 last_fail=633 38s
+  ... n=13999 blocks=6500 last_fail=633 41s
+  ... n=17712 blocks=7000 last_fail=633 44s
+  ... n=22458 blocks=7500 last_fail=633 47s
+  ... n=28549 blocks=8000 last_fail=633 50s
+  ... n=36366 blocks=8500 last_fail=633 54s
+  ... n=46406 blocks=9000 last_fail=633 56s
+  ... n=59300 blocks=9500 last_fail=633 59s
+  ... n=75847 blocks=10000 last_fail=633 62s
+  ... n=97102 blocks=10500 last_fail=633 65s
+  ... n=124387 blocks=11000 last_fail=633 69s
+  ... n=159422 blocks=11500 last_fail=633 72s
+  ... n=204401 blocks=12000 last_fail=633 75s
+  ... n=262156 blocks=12500 last_fail=633 78s
+  ... n=336307 blocks=13000 last_fail=633 81s
+D3L checker A  c=13/20  n in [400, 400000]: last failing n = 633 (row holds on [634, 400000]); blocks 13348; 83 s
+  grid points used: (221/100, 1): 399367

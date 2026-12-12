@@ -1,0 +1,19 @@
+results/m3_4612 -- (4,6,12) bond upper bound, region F, free A-core law (machine 3, Claude), 2026-11-26
+Machine: cloud container, 4 cores / 15 GB (shared with other jobs); every run 1 thread, ulimit -v 600000
+(1.8 GB for the first Kelley run), nice -n 19 for the later runs. python 3.13.18, numpy 2.5.3, gcc 13.3.
+Code: src/fcore_m3.py + src/fcore_engine_m3.c (search, exact certify), src/claude_indep_core_m3.py +
+src/claude_indep_check.c (independent re-check). Code commits: c474897 (Search2 + certify), 6431752 (Search3).
+Range of every certificate: all up-sets of NC(12) (208012 nodes, 1961256 covers), exact rational laws
+(residues mod 62-bit primes + CRT), integer max-flow with W = floor(2^58 w), Python-int flow re-check.
+
+File                               | what                                                 | runtime
+search_F_kelley_run1_aborted.log   | pure Kelley cutting planes, no incumbent after 100 it | 782 s (stopped)
+search_F_slp_run2.log              | Search2 SLP in (p,x), piece fixed -> float 0.708908232 | 461 s
+search_F_slp_run2_incumbent.json   | its incumbent (p, x, piece)                          |
+cert_F_core_7089083.{json,log}     | CERT p* = 7089083/10^7 VERIFIED                      | ~40 s
+indep_F_core_7089083.log           | independent re-check VERIFIED; control 0.7089082 NOT  | 17 s each
+search_F_slp3_run3.log             | Search3 SLP in (p,x,piece) from run2 -> 0.707977593   | 5478 s (budget hit)
+search_F_slp3_incumbent.json       | its incumbent (piece rationalised, den 10^12)         |
+cert_F_core_7079777.log            | CERT p* = 7079777/10^7 VERIFIED                      | ~40 s
+cert_F_core_7079776.{json,log}     | CERT p* = 221243/312500 = 0.7079776 VERIFIED (BEST)   | 42.6 s
+indep_F_core_7079776.log           | independent re-check VERIFIED; control 0.7079775 NOT  | 16 s each, 0.24 GB

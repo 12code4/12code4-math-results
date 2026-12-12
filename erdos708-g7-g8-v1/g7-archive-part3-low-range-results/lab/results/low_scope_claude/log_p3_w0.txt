@@ -1,0 +1,5 @@
+# p3 invocation Sat Nov 28 04:16:13 2026 cap 5400 tlim 400 ledger_before 137.0 M=126,150,200,240
+M 126 G=125 DONE |C|=72 |Z|=61 leaves=491625 kills=nf0:11008,nf2:33664,nf2p:410281,prune_p:91883,prune_sum:206364 surv=36672 | zv H7@s0:5940,H8@s0:22942,H8@s1:311,H9@s0:7421,H9@s1:58 | search 6.51 dp 247.65 | SETTLED
+M 150 G=125,147 DONE |C|=86 |Z|=73 leaves=656976 kills=nf0:3974,nf2:18970,nf2p:578473,prune_p:110227,prune_sum:407012 surv=55559 | zv H7@s0:6914,H8@s0:36933,H8@s1:286,H9@s0:11382,H9@s1:44 | search 9.08 dp 377.65 | SETTLED
+M 200 G=- DONE |C|=112 |Z|=77 leaves=512377 kills=nf0:5115,nf2:20412,nf2p:459830,prune_p:102985,prune_sum:505649 surv=27020 | zv H7@s0:2189,H8@s0:17865,H8@s1:154,H9@s0:6772,H9@s1:40 | search 7.91 dp 228.73 | SETTLED
+# p3 killed by hand during M 240 (old non-memo code); M 240 redone in the sweep

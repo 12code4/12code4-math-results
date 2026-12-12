@@ -1,0 +1,16 @@
+# g_lower060.py 300 120,200,260,290,380,446 4 3/5 13/20 20261204
+Part S: 4093963 antichain triples with v3 <= 300; max ratio S1 1.000000000 at (2, 3, 5), S2 1.000000000 at (2, 3, 5); 5 s
+Part R: 24 values of M over n in [120, 200, 260, 290, 380, 446], 3/5 n^2 <= M < 13/20 n^2
+  R1 VVs at M: sum_ordered M/lcm <= Rh(y_V/y_o) y_V                   360 checks, 0 failures, worst ratio 0.400995
+  R2 cap y_V < (31/22)(k + 6)                                        1800 checks, 0 failures, worst ratio 0.792015
+  R2 |U_V ∩ I| > (22/31) y_V - 7                                     1800 checks, 0 failures
+  R3 D3Y Case 1: sum d^2 < Lambda* + max(tau-, m0-branch)            9000 checks, 0 failures, worst ratio 0.683607
+  S1 VVs shape                                                    4093963 checks, 0 failures, worst ratio 1.000000
+  S2 VV3 shape                                                    4093963 checks, 0 failures, worst ratio 1.000000
+  X1 chord r(r-1) + sum q/M <= max_t F0_t (Y >= 3 tau)                100 checks, 0 failures, worst ratio 0.939802
+  X1 pair counts <= r(r-1) + gcd mass (V empty)                       600 checks, 0 failures
+ALL GUARDS PASS ; 349 s
+
+real	5m49.279s
+user	5m29.060s
+sys	0m18.661s

@@ -1,0 +1,4 @@
+D2P checker B  c=1/2 n=218: certified PASS, 63 pieces (0 empty); 11.9 s
+D2P checker B  c=1/2 n=217: piece 10: every grid point certified FAILING; 46.8 s
+D2P checker B  c=1/2: 47 values of n in [218, 200000] (uniform, seed 1): not certified none; 322 s
+D2P checker B  c=1/2: 47 values of n in [200001, 2483346] (uniform, seed 2): not certified none; 317 s

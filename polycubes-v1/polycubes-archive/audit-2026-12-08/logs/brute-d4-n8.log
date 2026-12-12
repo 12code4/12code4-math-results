@@ -1,0 +1,3 @@
+d=4 N=8 order=std perm=[0, 1, 2, 3, 4, 5, 6, 7]
+a_d(n), n=1..N: [1, 4, 28, 234, 2162, 21272, 218740, 2323730]
+stats: {'slot': 0, 'window': 0, 'N': 0, 'N1': 0, 'rootrule': 0, 'nodes': 17694320, 'families': 9703055, 'xcheck': 9000, 'xfail': 0} time=279.3s

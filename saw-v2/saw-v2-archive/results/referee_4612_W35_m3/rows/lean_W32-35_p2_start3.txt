@@ -1,0 +1,28 @@
+## 2026-11-28T09:37:46Z start (ulimit -v 5000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/4-6-12.lat 1 1 1 -1 --threads 1 --starts 3 --lean --lean2 22 --certfrom 32 --cert 35 0x1.1f11d8daab5b6p-1
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=3 threads=1
+# LEAN2: spans 22 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=3 W=2): 64 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 2 3 4 5 6 7 8 9 10 11 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=3 W=2): 430 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 64 strict dn<up, 0 order violations
+XC 0x1.1f11d8daab5b6p-1 0.56068303746513126
+CERT 3 32 0 0x1.772d0819b8cabp-2 0x1.772d0819b8e52p-2 0x1.7985e7a863967p-47 0x1.7ad5b38195141p-1
+CERT 3 32 1 0x1.772d0837ba278p-2 0x1.772d0837ba41ep-2 0x1.7958279dcd509p-47 0x1.7ad5b38195141p-1
+CERT 3 32 8 0x1.4a35ef9415176p-2 0x1.4a35ef94152f9p-2 0x1.4e848780070b2p-47 0x1.7ad5b38195141p-1
+CERT 3 32 11 0x1.4a35efd075e74p-2 0x1.4a35efd075ff7p-2 0x1.4e2cf05600aedp-47 0x1.7ad5b38195141p-1
+# lean2 i=3 W=32 sweeps=5 states=95823104 maxstage=4585222 moves=135743480 rows=103 theta=0.739912 (build 189.4s, total 263.5s, rss=780MB)
+CERT 3 33 6 0x1.4e0d26624e76cp-2 0x1.4e0d26624e91p-2 0x1.629fe2f19f842p-47 0x1.8087cded023d8p-1
+CERT 3 33 7 0x1.4e0d2615638b9p-2 0x1.4e0d261563a56p-2 0x1.5915560f0969cp-47 0x1.8087cded023d8p-1
+# lean2 i=3 W=33 sweeps=6 states=75717211 maxstage=2654713 moves=107332978 rows=108 theta=0.751036 (build 181.4s, total 229.0s, rss=780MB)
+#   lean i=3 W=35 sweep 0: |S0| 1 -> 992058, states 9466168, maxstage 1143312 (4.1s, rss=780MB)
+#   lean i=3 W=35 sweep 1: |S0| 992058 -> 2083698, states 66723710, maxstage 2594076 (34.7s, rss=780MB)
+#   lean i=3 W=35 sweep 2: |S0| 2083698 -> 2121074, states 93040981, maxstage 2654686 (77.2s, rss=780MB)
+#   lean i=3 W=35 sweep 3: |S0| 2121074 -> 2121092, states 93746065, maxstage 2654713 (121.5s, rss=780MB)
+#   lean i=3 W=35 sweep 4: |S0| 2121092 -> 2121092, states 93746493, maxstage 2654713 (166.1s, rss=780MB)
+#   lean i=3 W=35 sweep 5 (final): |S0| 2121092 -> 2121092, states 93746493, maxstage 2654713 (212.4s, rss=780MB)
+# lean i=3 W=35 K=0 cap=0 sweeps=6 closed=1 states=93746493 maxstage=2654713 moves=129145445 dropped_moves=0 pruned=0 rows=125 (build 212.4s, total 253.5s, rss=780MB)
+LOW 3 35 3 0x1.33481aeb4e36bp-2
+LOW 3 35 4 0x1.33481b0732772p-2
+# total 746.2s
+## rtime wall=746.2s user=727.5s maxrss=781MB rc=0
+## 2026-11-28T09:50:13Z done

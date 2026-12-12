@@ -1,0 +1,8 @@
+0.5044672 lattice: DP 154600 glue 154600 identical: True 25.7s
+R3lo_cert.q reference: DP 28657 glue 28657 identical: True 29.6s
+0.5418416 lattice: DP 154600 glue 154600 identical: True 26.8s
+R3up_cert.q reference: DP 28657 glue 28657 identical: True 31.0s
+
+real	1m0.751s
+user	0m59.025s
+sys	0m1.027s

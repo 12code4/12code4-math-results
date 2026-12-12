@@ -1,0 +1,9 @@
+c 0: r47 2 lines, refB 2 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 1: r47 55 lines, refB 55 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 2: r47 1030 lines, refB 1030 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 3: r47 12815 lines, refB 12815 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 4: r47 86790 lines, refB 86790 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 5: r47 303002 lines, refB 303002 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 6: r47 500385 lines, refB 500385 lines, line mismatches 0 (stage-0 H mismatches 0)
+c 7: r47 316075 lines, refB 316075 lines, line mismatches 0 (stage-0 H mismatches 0)
+# total 1220154 types, mismatches 0

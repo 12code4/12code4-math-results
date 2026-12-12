@@ -1,0 +1,7 @@
+S=30 block s <= 15/2: |Sh_2..4| = [83, 7268, 566315] (43 s)
+S=40 block s <= 23/5: |Sh_2..4| = [54, 2079, 58783] (6 s)
+written ../../../results/hall_dec3/half/vvu/vvu_q4_d200_s75.txt
+
+real	0m49.281s
+user	0m48.665s
+sys	0m0.162s

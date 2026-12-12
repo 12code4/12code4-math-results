@@ -1,0 +1,4 @@
+W=10 i=0: full lines 21; a+b sorted == full: YES; a+c(load) == full: YES; # leanload SCRATCH/split/tab_W10_i0/lean
+W=10 i=1: full lines 21; a+b sorted == full: YES; a+c(load) == full: YES; # leanload SCRATCH/split/tab_W10_i1/lean
+W=12 i=0: full lines 25; a+b sorted == full: YES; a+c(load) == full: YES; # leanload SCRATCH/split/tab_W12_i0/lean
+W=12 i=1: full lines 25; a+b sorted == full: YES; a+c(load) == full: YES; # leanload SCRATCH/split/tab_W12_i1/lean

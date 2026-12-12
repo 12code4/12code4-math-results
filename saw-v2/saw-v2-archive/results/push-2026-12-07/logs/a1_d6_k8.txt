@@ -1,0 +1,8 @@
+dir=/tmp/thmH/d6_window_k8_p75 d=6 k=8 p=75 states=30173 trans=225683 weights=326983
+sum of mult per state: min 8 max 12 root 12
+weights used by transitions: 225683 of 326983
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 1007 -> uniform relative weight slack eps = 0.0
+lambda = 25.25849083179245080749224
+mu bound (50 digits) = 10.877124711377334215139510888
+claim mu >= 2719281177844331/250000000000000 (=10.877124711377324) exact-rational valid: True

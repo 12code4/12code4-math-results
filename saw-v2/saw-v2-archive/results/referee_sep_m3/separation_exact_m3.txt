@@ -1,0 +1,15 @@
+classes 4 N 3 height residues [1, 1, 2, 2] Wmax 17
+congruence-allowed triples 88 present 88 missing [] unexpected []
+file V vector positive and At^lo v >= v exactly: True  min ratio 1.0000000057676128
+x_c = 1345184928574023/4503599627370496  1/x_c = 4503599627370496/1345184928574023 = 3.347940890286797
+1/x_c == 4503599627370496/1345184928574023: True
+upper 9977420603/2980752851 = 3.347282079979465
+upper < lower: True  margin lower-upper = 2641607847603094488227/4009663810969250421789573 = 6.588103e-04
+relative margin 1.9678e-04
+
+$ python3 src/bridges_per_post.py post results/certs_arch_lower/cert_3-3-4-3-4_W17_run38831424434.txt   (code at f5f4ecf)
+# x_c = 0x1.31dc1174ca91cp-2 = 1345184928574023/4503599627370496
+# Wmax = 17, classes = [0, 1, 2, 3], max theta = 0.7378616025655087
+# max relative width of certified B brackets: 2.033e-13
+# float rho(At^lo) = 1.000000005767613; exact min_a (At v)_a / v_a = 1.000000005767613
+CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 4503599627370496/1345184928574023 = 3.347940890287 >= 3.347940890

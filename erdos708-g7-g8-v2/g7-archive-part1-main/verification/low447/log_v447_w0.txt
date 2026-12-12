@@ -1,0 +1,5 @@
+# v447 invocation Sat Nov 28 08:42:05 2026 cap 3000 tlim 1500 ledger_before 0.0 M=441,442,444
+M 441 G=- DONE |C|=234 |Z|=58 leaves=3658 kills=nf2:4,nf2p:3618,prune_p:3917,prune_sum:22498 surv=36 | zv H7@s0:4,H8@s0:32 | search 0.21 dp 0.38 | SETTLED | wall 0.6
+M 442 G=- DONE |C|=235 |Z|=133 leaves=57528 kills=nf0:655,nf2:637,nf2p:54130,prune_p:17748,prune_sum:100941 surv=2106 | zv H7@s0:529,H8@s0:1306,H8@s1:3,H9@s0:268 | search 1.29 dp 2.88 | SETTLED | wall 4.3
+M 444 G=- DONE |C|=236 |Z|=101 leaves=13986 kills=nf0:11,nf2:46,nf2p:13576,prune_p:7589,prune_sum:44624 surv=353 | zv H7@s0:19,H8@s0:233,H9@s0:101 | search 0.51 dp 1.31 | SETTLED | wall 1.9
+# end Sat Nov 28 08:42:12 2026 cpu 6.6

@@ -1,0 +1,33 @@
+dir=/mnt/project-files/saw-v2-checks/theoremH/d4_window_k6_p43 d=4 k=6 p=43 states=710 trans=3996 weights=4850
+sum of mult per state: min 5 max 8 root 8
+weights used by transitions: 3996 of 4850
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 257 -> uniform relative weight slack eps = 0.0
+lambda = 30.52178209753199320532439
+mu bound (50 digits) = 6.7588306905487505112890026154
+claim mu >= 675883069/100000000 (=6.75883069) exact-rational valid: True
+claim mu >= 6758830690548743/1000000000000000 (=6.758830690548743) exact-rational valid: True
+claim+1e-9 valid: False (expected False if digits are tight)
+largest lambda keeping the claim: lambda_max/lambda - 1 = 3.40999e-9 ; uniform relative weight inflation tolerated by the claim = 7.9302e-11
+dir=/mnt/project-files/saw-v2-checks/theoremH/d5_window_k6_p74 d=5 k=6 p=74 states=736 trans=4413 weights=6503
+sum of mult per state: min 7 max 10 root 10
+weights used by transitions: 4413 of 6503
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 480 -> uniform relative weight slack eps = 0.0
+lambda = 34.87875568373619967979348
+mu bound (50 digits) = 8.83452801511976458993198008167
+claim mu >= 1766905603/200000000 (=8.834528015) exact-rational valid: True
+claim mu >= 1766905603023951/200000000000000 (=8.834528015119755) exact-rational valid: True
+claim+1e-9 valid: False (expected False if digits are tight)
+largest lambda keeping the claim: lambda_max/lambda - 1 = 9.89619e-10 ; uniform relative weight inflation tolerated by the claim = 1.33732e-11
+dir=/mnt/project-files/saw-v2-checks/theoremH/d6_window_k6_p109 d=6 k=6 p=109 states=737 trans=4450 weights=7986
+sum of mult per state: min 9 max 12 root 12
+weights used by transitions: 4450 of 7986
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 201 -> uniform relative weight slack eps = 0.0
+lambda = 37.12592400068303217950694
+mu bound (50 digits) = 10.8768004585556958322697391821
+claim mu >= 5438400229/500000000 (=10.876800458) exact-rational valid: True
+claim mu >= 2175360091711137/200000000000000 (=10.876800458555685) exact-rational valid: True
+claim+1e-9 valid: False (expected False if digits are tight)
+largest lambda keeping the claim: lambda_max/lambda - 1 = 5.51772e-9 ; uniform relative weight inflation tolerated by the claim = 5.06213e-11

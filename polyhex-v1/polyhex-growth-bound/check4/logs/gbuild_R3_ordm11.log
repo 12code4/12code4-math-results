@@ -1,0 +1,12 @@
+round 1: 2127 types, 10130 exits
+round 2: 6066 types, 55180 exits
+round 3: 11152 types, 149308 exits
+round 4: 19386 types, 227161 exits
+round 5: 27504 types, 281109 exits
+round 6: 31840 types, 308806 exits
+round 7: 33351 types, 317331 exits
+round 8: 33432 types, 317952 exits
+round 9: 33432 types, 317952 exits
+closure: 33432 types, 317952 variables, 9 rounds
+DAG: 6110804 nodes, 18396745 edges, 3889297 ends; monomials 110817535
+exit 0 secs 7

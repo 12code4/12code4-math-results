@@ -1,0 +1,3 @@
+# realcheck: M in [4747, 4773], {'equal': 225, 'n': 282, 'real_H10': 22, 'real_H7': 58, 'real_H8': 127, 'real_H9': 75, 'type_H10': 29, 'type_H7': 27, 'type_H8': 138, 'type_H9': 88}
+# realcheck: M in [4805, 8427], {'equal': 263, 'n': 300, 'real_H10': 2, 'real_H7': 42, 'real_H8': 241, 'real_H9': 15, 'type_H10': 2, 'type_H7': 24, 'type_H8': 239, 'type_H9': 35}
+# realcheck: M in [484, 4588], {'equal': 263, 'n': 300, 'real_H10': 1, 'real_H7': 52, 'real_H8': 226, 'real_H9': 21, 'type_H10': 1, 'type_H7': 27, 'type_H8': 238, 'type_H9': 34}

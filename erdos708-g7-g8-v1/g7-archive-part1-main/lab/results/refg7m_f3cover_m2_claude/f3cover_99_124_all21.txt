@@ -1,0 +1,164 @@
+# RESULT (referee R35b, extension of R35): independent Theorem F3 coverage at ALL 21 composite M in [99, 124] (the 18 of Entry 169 plus 119, 121, 123 of Entry 172): 862,650 maxima, 862,650 covered, 0 uncovered (Method A, hint-free); 862,650 authors' F/G lines audited, 0 invalid (Method B); my frontier equals the authors' line vectors at every M (SAME).
+# Range: every composite M in [99, 124]; T = 9, P_F = 23, levels P0 in {11, 13, 17, 19, 23}.
+# Method A (hint-free): R29 stage 1 (all sets of A(M)), own exact Pareto maxima, own exhaustive Theorem F3 certificate search (plain first at every level, then pieces)
+#   from the K lines of 8 files (M0 <= M), K lines taken as true: cheap/{prod0,prod1,cmpB}, strip/main, front2/prod (as in R35) + close119/{parta,partb,partc} (Entry 172);
+#   70,612 K lines, ids unique over the 8 files.  The authors' F/G lines are NOT read in A.
+# Method B: every authors' F/G line checked by my own line_ok (unchanged from R35) against the K line its id names.
+# USE lines: (file, M0) of the representative K line of the certificate my search found (after the per-level Pareto reduction; one of possibly several lines that work).
+# AUTHORS lines: (file, M0) of the K line that the authors' F/G line names.
+# SRC index 0..7 = prod0, prod1, cmpB, strip/main, front2/prod, parta, partb, partc.
+# machine: cloud container 2, 4 cores, shared (1 core used), peak RSS < 0.4 GB; code commit f94c503 (src/refg7m_f3cover_m2_claude.{py,c}; R29 stage 1 unchanged); gcc -O2; 2026-11-27 UTC.
+# command (from src/, W scratch): python3 refg7m_f3cover_m2_claude.py W 99 100 102 104 105 106 108 110 111 112 114 115 116 117 118 119 120 121 122 123 124
+# wall 2026-11-27 09:50:53 to 09:56:52 UTC (359 s)
+# options: {}; K lines given to Method A: 70612
+# K lines loaded: 70612 (ids unique over the loaded files); by source {'cheap/prod0': 17449, 'cheap/prod1': 10982, 'cheap/cmpB': 2408, 'strip/main': 25375, 'front2/prod': 6886, 'close119/parta': 148, 'close119/partb': 6912, 'close119/partc': 452}
+# K lines with M0 in {119, 121, 123}: {119: 2765, 121: 6912, 123: 452}
+# load 3.5 s
+M 99 pool 64 sets 74974368 maxima 49375 | A: covered 49375 (plain 49201: 27944/20552/695/8/2; pieces 174: 174/0/0/0/0) uncovered 0 | B: lines 49375 (with pieces 2166) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 19.3 s
+  M 99 distinct 298724 maxima 49375 klines_used_pool 34669 plain 27944 20552 695 8 2 (empty 0) pieces 174 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 0 0 24549 7770 16882 0 0 0 pieces 0 0 100 19 55 0 0 0
+  USE by file: {'cheap/cmpB': 24649, 'front2/prod': 16937, 'strip/main': 7789}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/cmpB': 18863, 'front2/prod': 9914, 'strip/main': 20598}
+  AUTHORS M0>=110 by (file, M0): {}
+M 100 pool 66 sets 90858768 maxima 52039 | A: covered 52039 (plain 52039: 45122/6458/459/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 52039 (with pieces 1262) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 21.4 s
+  M 100 distinct 318664 maxima 52039 klines_used_pool 36625 plain 45122 6458 459 0 0 (empty 0) pieces 0 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 34228 0 5044 3434 9333 0 0 0 pieces 0 0 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 5044, 'cheap/prod0': 34228, 'front2/prod': 9333, 'strip/main': 3434}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/cmpB': 3812, 'cheap/prod0': 9199, 'front2/prod': 8321, 'strip/main': 30707}
+  AUTHORS M0>=110 by (file, M0): {}
+M 102 pool 49 sets 13983816 maxima 47576 | A: covered 47576 (plain 47463: 30615/13640/3156/51/1; pieces 113: 113/0/0/0/0) uncovered 0 | B: lines 47576 (with pieces 838) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 15.1 s
+  M 102 distinct 215694 maxima 47576 klines_used_pool 37843 plain 30615 13640 3156 51 1 (empty 0) pieces 113 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 11316 12871 7476 2994 12806 0 0 0 pieces 3 65 20 0 25 0 0 0
+  USE by file: {'cheap/cmpB': 7496, 'cheap/prod0': 11319, 'cheap/prod1': 12936, 'front2/prod': 12831, 'strip/main': 2994}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/cmpB': 9749, 'cheap/prod0': 2705, 'cheap/prod1': 6199, 'front2/prod': 7589, 'strip/main': 21334}
+  AUTHORS M0>=110 by (file, M0): {}
+M 104 pool 65 sets 82598880 maxima 52818 | A: covered 52818 (plain 52147: 29957/16491/5686/13/0; pieces 671: 398/273/0/0/0) uncovered 0 | B: lines 52818 (with pieces 3620) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 22.3 s
+  M 104 distinct 320954 maxima 52818 klines_used_pool 40691 plain 29957 16491 5686 13 0 (empty 0) pieces 398 273 0 0 0 (t0 0) uncovered 0
+  SRC plain 39794 1471 2682 1127 7073 0 0 0 pieces 593 0 41 19 18 0 0 0
+  USE by file: {'cheap/cmpB': 2723, 'cheap/prod0': 40387, 'cheap/prod1': 1471, 'front2/prod': 7091, 'strip/main': 1146}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/cmpB': 6010, 'cheap/prod0': 21898, 'front2/prod': 9434, 'strip/main': 15476}
+  AUTHORS M0>=110 by (file, M0): {}
+M 105 pool 69 sets 119110992 maxima 53390 | A: covered 53390 (plain 53376: 44775/7406/1165/30/0; pieces 14: 14/0/0/0/0) uncovered 0 | B: lines 53390 (with pieces 1920) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 23.3 s
+  M 105 distinct 355803 maxima 53390 klines_used_pool 42054 plain 44775 7406 1165 30 0 (empty 0) pieces 14 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 26116 17626 3452 1205 4977 0 0 0 pieces 11 3 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 3452, 'cheap/prod0': 26127, 'cheap/prod1': 17629, 'front2/prod': 4977, 'strip/main': 1205}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/cmpB': 6287, 'cheap/prod0': 8985, 'cheap/prod1': 4827, 'front2/prod': 9213, 'strip/main': 24078}
+  AUTHORS M0>=110 by (file, M0): {}
+M 106 pool 10 sets 210 maxima 210 | A: covered 210 (plain 210: 210/0/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 210 (with pieces 0) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 0.7 s
+  M 106 distinct 210 maxima 210 klines_used_pool 42054 plain 210 0 0 0 0 (empty 0) pieces 0 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 162 29 16 0 3 0 0 0 pieces 0 0 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 16, 'cheap/prod0': 162, 'cheap/prod1': 29, 'front2/prod': 3}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/prod0': 2, 'front2/prod': 23, 'strip/main': 185}
+  AUTHORS M0>=110 by (file, M0): {}
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55010 (plain 54920: 46614/7574/728/3/1; pieces 90: 90/0/0/0/0) uncovered 0 | B: lines 55010 (with pieces 2423) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 24.1 s
+  M 108 distinct 345818 maxima 55010 klines_used_pool 43374 plain 46614 7574 728 3 1 (empty 0) pieces 90 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 22270 27935 1143 450 3122 0 0 0 pieces 70 20 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 1143, 'cheap/prod0': 22340, 'cheap/prod1': 27955, 'front2/prod': 3122, 'strip/main': 450}
+  USE M0>=110 by (file, M0): {}
+  AUTHORS by file: {'cheap/cmpB': 6629, 'cheap/prod0': 8509, 'cheap/prod1': 5941, 'front2/prod': 11396, 'strip/main': 22535}
+  AUTHORS M0>=110 by (file, M0): {}
+M 110 pool 70 sets 131115985 maxima 55051 | A: covered 55051 (plain 54548: 29280/24215/1033/20/0; pieces 503: 419/84/0/0/0) uncovered 0 | B: lines 55051 (with pieces 12963) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 24.7 s
+  M 110 distinct 357570 maxima 55051 klines_used_pool 47024 plain 29280 24215 1033 20 0 (empty 0) pieces 419 84 0 0 0 (t0 0) uncovered 0
+  SRC plain 49312 3410 348 233 1245 0 0 0 pieces 468 0 19 0 16 0 0 0
+  USE by file: {'cheap/cmpB': 367, 'cheap/prod0': 49780, 'cheap/prod1': 3410, 'front2/prod': 1261, 'strip/main': 233}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 35245}
+  AUTHORS by file: {'cheap/cmpB': 7015, 'cheap/prod0': 28114, 'front2/prod': 7860, 'strip/main': 12062}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 12721}
+M 111 pool 25 sets 177100 maxima 7443 | A: covered 7443 (plain 7443: 6195/1245/3/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 7443 (with pieces 1168) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 1.2 s
+  M 111 distinct 17217 maxima 7443 klines_used_pool 47075 plain 6195 1245 3 0 0 (empty 0) pieces 0 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 5895 1324 47 3 174 0 0 0 pieces 0 0 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 47, 'cheap/prod0': 5895, 'cheap/prod1': 1324, 'front2/prod': 174, 'strip/main': 3}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 4385, 'cheap/prod1:111': 89}
+  AUTHORS by file: {'cheap/cmpB': 664, 'cheap/prod0': 873, 'cheap/prod1': 519, 'front2/prod': 2079, 'strip/main': 3308}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 19, 'cheap/prod1:111': 185}
+M 112 pool 56 sets 32468436 maxima 52294 | A: covered 52294 (plain 52170: 43395/7990/767/18/0; pieces 124: 124/0/0/0/0) uncovered 0 | B: lines 52294 (with pieces 7729) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 19.8 s
+  M 112 distinct 272795 maxima 52294 klines_used_pool 49180 plain 43395 7990 767 18 0 (empty 0) pieces 124 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 50466 1026 103 29 546 0 0 0 pieces 121 0 0 0 3 0 0 0
+  USE by file: {'cheap/cmpB': 103, 'cheap/prod0': 50587, 'cheap/prod1': 1026, 'front2/prod': 549, 'strip/main': 29}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 18435, 'cheap/prod0:112': 24919, 'cheap/prod1:111': 71}
+  AUTHORS by file: {'cheap/cmpB': 3120, 'cheap/prod0': 22624, 'front2/prod': 9958, 'strip/main': 16592}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 5443, 'cheap/prod0:112': 5814}
+M 114 pool 52 sets 20358520 maxima 52236 | A: covered 52236 (plain 51361: 32222/14861/4111/158/9; pieces 875: 652/223/0/0/0) uncovered 0 | B: lines 52236 (with pieces 10141) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 18.7 s
+  M 114 distinct 234777 maxima 52236 klines_used_pool 51178 plain 32222 14861 4111 158 9 (empty 0) pieces 652 223 0 0 0 (t0 0) uncovered 0
+  SRC plain 39126 11190 243 31 771 0 0 0 pieces 457 301 63 0 54 0 0 0
+  USE by file: {'cheap/cmpB': 306, 'cheap/prod0': 39583, 'cheap/prod1': 11491, 'front2/prod': 825, 'strip/main': 31}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 19685, 'cheap/prod0:112': 10463, 'cheap/prod1:111': 990, 'cheap/prod1:114': 6883}
+  AUTHORS by file: {'cheap/cmpB': 4783, 'cheap/prod0': 12757, 'cheap/prod1': 12486, 'front2/prod': 8481, 'strip/main': 13729}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 377, 'cheap/prod1:111': 740, 'cheap/prod1:114': 5758}
+M 115 pool 44 sets 7059052 maxima 40341 | A: covered 40341 (plain 39858: 25323/11450/2849/221/15; pieces 483: 359/124/0/0/0) uncovered 0 | B: lines 40341 (with pieces 6083) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 10.7 s
+  M 115 distinct 162922 maxima 40341 klines_used_pool 51997 plain 25323 11450 2849 221 15 (empty 0) pieces 359 124 0 0 0 (t0 0) uncovered 0
+  SRC plain 38401 910 86 23 438 0 0 0 pieces 480 0 3 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 89, 'cheap/prod0': 38881, 'cheap/prod1': 910, 'front2/prod': 438, 'strip/main': 23}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21755, 'cheap/prod0:112': 6875, 'cheap/prod0:115': 3697, 'cheap/prod1:111': 87, 'cheap/prod1:114': 548}
+  AUTHORS by file: {'cheap/cmpB': 2511, 'cheap/prod0': 22343, 'front2/prod': 6506, 'strip/main': 8981}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 6262, 'cheap/prod0:112': 1539, 'cheap/prod0:115': 2468}
+M 116 pool 33 sets 1107568 maxima 30087 | A: covered 30087 (plain 30035: 20833/7881/1277/41/3; pieces 52: 38/14/0/0/0) uncovered 0 | B: lines 30087 (with pieces 5715) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 5.5 s
+  M 116 distinct 74824 maxima 30087 klines_used_pool 52213 plain 20833 7881 1277 41 3 (empty 0) pieces 38 14 0 0 0 (t0 0) uncovered 0
+  SRC plain 28644 1010 17 13 351 0 0 0 pieces 52 0 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 17, 'cheap/prod0': 28696, 'cheap/prod1': 1010, 'front2/prod': 351, 'strip/main': 13}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 15288, 'cheap/prod0:112': 6504, 'cheap/prod0:115': 1902, 'cheap/prod1:111': 61, 'cheap/prod1:114': 485, 'cheap/prod1:116': 11}
+  AUTHORS by file: {'cheap/cmpB': 2025, 'cheap/prod0': 9123, 'cheap/prod1': 3781, 'front2/prod': 6350, 'strip/main': 8808}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 137, 'cheap/prod1:111': 239, 'cheap/prod1:114': 1430, 'cheap/prod1:116': 657}
+M 117 pool 75 sets 201359550 maxima 60116 | A: covered 60116 (plain 59358: 29678/17962/11590/107/21; pieces 758: 642/116/0/0/0) uncovered 0 | B: lines 60116 (with pieces 7546) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 31.9 s
+  M 117 distinct 410616 maxima 60116 klines_used_pool 55667 plain 29678 17962 11590 107 21 (empty 0) pieces 642 116 0 0 0 (t0 0) uncovered 0
+  SRC plain 56339 2326 116 24 553 0 0 0 pieces 669 33 40 0 16 0 0 0
+  USE by file: {'cheap/cmpB': 156, 'cheap/prod0': 57008, 'cheap/prod1': 2359, 'front2/prod': 569, 'strip/main': 24}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16371, 'cheap/prod0:112': 8057, 'cheap/prod0:115': 4256, 'cheap/prod0:117': 22914, 'cheap/prod1:111': 332, 'cheap/prod1:114': 1268, 'cheap/prod1:116': 13}
+  AUTHORS by file: {'cheap/cmpB': 2514, 'cheap/prod0': 41853, 'cheap/prod1': 2599, 'front2/prod': 7879, 'strip/main': 5271}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 9275, 'cheap/prod0:112': 3530, 'cheap/prod0:115': 3970, 'cheap/prod0:117': 13696, 'cheap/prod1:111': 355, 'cheap/prod1:114': 1281, 'cheap/prod1:116': 40}
+M 118 pool 6 sets 1 maxima 1 | A: covered 1 (plain 1: 1/0/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 1 (with pieces 0) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 1.1 s
+  M 118 distinct 1 maxima 1 klines_used_pool 55667 plain 1 0 0 0 0 (empty 0) pieces 0 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 1 0 0 0 0 0 0 0 pieces 0 0 0 0 0 0 0 0
+  USE by file: {'cheap/prod0': 1}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1}
+  AUTHORS by file: {'front2/prod': 1}
+  AUTHORS M0>=110 by (file, M0): {}
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61792 (plain 61126: 31019/18329/9946/1796/36; pieces 666: 512/154/0/0/0) uncovered 0 | B: lines 61792 (with pieces 7394) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 26.1 s
+  M 119 distinct 328109 maxima 61792 klines_used_pool 58432 plain 31019 18329 9946 1796 36 (empty 0) pieces 512 154 0 0 0 (t0 0) uncovered 0
+  SRC plain 58722 1568 71 0 296 469 0 0 pieces 622 44 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 71, 'cheap/prod0': 59344, 'cheap/prod1': 1612, 'close119/parta': 469, 'front2/prod': 296}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16471, 'cheap/prod0:112': 12863, 'cheap/prod0:115': 2614, 'cheap/prod0:117': 10233, 'cheap/prod0:119': 12689, 'cheap/prod1:111': 146, 'cheap/prod1:114': 879, 'cheap/prod1:116': 121, 'close119/parta:119': 469}
+  AUTHORS by file: {'cheap/cmpB': 2968, 'cheap/prod0': 42769, 'cheap/prod1': 1542, 'close119/parta': 393, 'front2/prod': 7377, 'strip/main': 6743}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 8989, 'cheap/prod0:112': 5160, 'cheap/prod0:115': 3113, 'cheap/prod0:117': 4834, 'cheap/prod0:119': 9267, 'cheap/prod1:111': 216, 'cheap/prod1:114': 656, 'cheap/prod1:116': 188, 'close119/parta:119': 393}
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 | B: lines 67491 (with pieces 10687) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 32.3 s
+  M 120 distinct 361216 maxima 67491 klines_used_pool 61498 plain 50201 13085 3402 184 4 (empty 0) pieces 615 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 50541 16043 0 0 286 6 0 0 pieces 586 29 0 0 0 0 0 0
+  USE by file: {'cheap/prod0': 51127, 'cheap/prod1': 16072, 'close119/parta': 6, 'front2/prod': 286}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21604, 'cheap/prod0:112': 12315, 'cheap/prod0:115': 3081, 'cheap/prod0:117': 9200, 'cheap/prod0:119': 1678, 'cheap/prod1:111': 96, 'cheap/prod1:114': 318, 'cheap/prod1:116': 13, 'cheap/prod1:120': 15284, 'close119/parta:119': 6}
+  AUTHORS by file: {'cheap/cmpB': 1872, 'cheap/prod0': 41377, 'cheap/prod1': 5435, 'front2/prod': 9286, 'strip/main': 9521}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 14851, 'cheap/prod0:112': 4924, 'cheap/prod0:115': 2603, 'cheap/prod0:117': 3088, 'cheap/prod0:119': 381, 'cheap/prod1:111': 64, 'cheap/prod1:114': 411, 'cheap/prod1:116': 32, 'cheap/prod1:120': 4353}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68400 (plain 68091: 11534/51421/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 0 | B: lines 68400 (with pieces 5783) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 41.6 s
+  M 121 distinct 464279 maxima 68400 klines_used_pool 68410 plain 11534 51421 4361 667 108 (empty 0) pieces 19 290 0 0 0 (t0 0) uncovered 0
+  SRC plain 20052 2640 6 0 42 85 45266 0 pieces 19 0 0 0 0 0 290 0
+  USE by file: {'cheap/cmpB': 6, 'cheap/prod0': 20071, 'cheap/prod1': 2640, 'close119/parta': 85, 'close119/partb': 45556, 'front2/prod': 42}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5432, 'cheap/prod0:112': 2928, 'cheap/prod0:115': 475, 'cheap/prod0:117': 7267, 'cheap/prod0:119': 3361, 'cheap/prod1:111': 59, 'cheap/prod1:114': 365, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2155, 'close119/parta:119': 85, 'close119/partb:121': 45556}
+  AUTHORS by file: {'cheap/cmpB': 1797, 'cheap/prod0': 31220, 'cheap/prod1': 2456, 'close119/parta': 96, 'close119/partb': 30975, 'front2/prod': 1474, 'strip/main': 382}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 10287, 'cheap/prod0:112': 3305, 'cheap/prod0:115': 1017, 'cheap/prod0:117': 6766, 'cheap/prod0:119': 3487, 'cheap/prod1:111': 118, 'cheap/prod1:114': 431, 'cheap/prod1:116': 37, 'cheap/prod1:120': 1604, 'close119/parta:119': 96, 'close119/partb:121': 30975}
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 7 (with pieces 2) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 1.4 s
+  M 122 distinct 7 maxima 7 klines_used_pool 68411 plain 1 6 0 0 0 (empty 0) pieces 0 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 0 1 0 0 0 0 6 0 pieces 0 0 0 0 0 0 0 0
+  USE by file: {'cheap/prod1': 1, 'close119/partb': 6}
+  USE M0>=110 by (file, M0): {'cheap/prod1:120': 1, 'close119/partb:121': 6}
+  AUTHORS by file: {'cheap/prod0': 5, 'cheap/prod1': 1, 'front2/prod': 1}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 3, 'cheap/prod0:117': 2, 'cheap/prod1:122': 1}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 14475 (with pieces 2001) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 2.8 s
+  M 123 distinct 32132 maxima 14475 klines_used_pool 68863 plain 8277 5693 487 18 0 (empty 0) pieces 0 0 0 0 0 (t0 0) uncovered 0
+  SRC plain 7279 1495 8 0 13 16 5449 215 pieces 0 0 0 0 0 0 0 0
+  USE by file: {'cheap/cmpB': 8, 'cheap/prod0': 7279, 'cheap/prod1': 1495, 'close119/parta': 16, 'close119/partb': 5449, 'close119/partc': 215, 'front2/prod': 13}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1235, 'cheap/prod0:112': 2207, 'cheap/prod0:115': 299, 'cheap/prod0:117': 2695, 'cheap/prod0:119': 706, 'cheap/prod1:111': 28, 'cheap/prod1:114': 86, 'cheap/prod1:120': 1325, 'close119/parta:119': 16, 'close119/partb:121': 5449, 'close119/partc:123': 215}
+  AUTHORS by file: {'cheap/cmpB': 825, 'cheap/prod0': 6284, 'cheap/prod1': 491, 'close119/parta': 14, 'close119/partb': 486, 'close119/partc': 819, 'front2/prod': 3920, 'strip/main': 1636}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 1398, 'cheap/prod0:112': 661, 'cheap/prod0:115': 624, 'cheap/prod0:117': 1288, 'cheap/prod0:119': 501, 'cheap/prod1:111': 114, 'cheap/prod1:114': 138, 'cheap/prod1:116': 4, 'cheap/prod1:120': 123, 'cheap/prod1:122': 3, 'close119/parta:119': 14, 'close119/partb:121': 486, 'close119/partc:123': 819}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3522/254/15; pieces 154: 127/27/0/0/0) uncovered 0 | B: lines 42498 (with pieces 5591) frontier SAME missing 0 notmax 0 dupvec 0 invalid 0  | 11.4 s
+  M 124 distinct 112324 maxima 42498 klines_used_pool 70612 plain 22644 15909 3522 254 15 (empty 0) pieces 127 27 0 0 0 (t0 0) uncovered 0
+  SRC plain 21596 8395 0 0 86 33 12224 10 pieces 136 18 0 0 0 0 0 0
+  USE by file: {'cheap/prod0': 21732, 'cheap/prod1': 8413, 'close119/parta': 33, 'close119/partb': 12224, 'close119/partc': 10, 'front2/prod': 86}
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5164, 'cheap/prod0:112': 5733, 'cheap/prod0:115': 1720, 'cheap/prod0:117': 4891, 'cheap/prod0:119': 2459, 'cheap/prod1:111': 44, 'cheap/prod1:114': 228, 'cheap/prod1:116': 24, 'cheap/prod1:120': 4950, 'cheap/prod1:124': 3031, 'close119/parta:119': 33, 'close119/partb:121': 12224, 'close119/partc:123': 10}
+  AUTHORS by file: {'cheap/cmpB': 1268, 'cheap/prod0': 22725, 'cheap/prod1': 6364, 'front2/prod': 6893, 'strip/main': 5248}
+  AUTHORS M0>=110 by (file, M0): {'cheap/prod0:110': 5126, 'cheap/prod0:112': 2181, 'cheap/prod0:115': 2432, 'cheap/prod0:117': 2317, 'cheap/prod0:119': 1061, 'cheap/prod1:111': 101, 'cheap/prod1:114': 231, 'cheap/prod1:116': 71, 'cheap/prod1:120': 726, 'cheap/prod1:124': 5025}
+# total 358.9 s

@@ -1,0 +1,8 @@
++ python3 -I <archive>/code/production/ssm/sym_check.py 51/20 8059/5000 452308086358/1099511627776 452366100622/1099511627776
+j=1 target 0.411371808112: PASS; best value found [0.411289505908, 0.411289505908]; boxes 118860; all boxes below target
+j=2 target 0.411424571777: PASS; best value found [0.411342245764, 0.411342245764]; boxes 223884; all boxes below target
+ALL PASS
+
+real	0m47.299s
+user	0m47.050s
+sys	0m0.038s

@@ -1,0 +1,8 @@
+K=14 ranks turn S,F2,B2,F3,B3,O = 9 7 1 3 5 4 ; straight S,F2,B2,F3,B3,O,P = 9 5 7 1 3 0 0
+states incl. root = 334017
+transitions (distinct (state,target) pairs, incl. the root's 1) = 1243182 ; sum of multiplicities = 1247385
+non-root states by out-degree 0..5: 685 7274 30963 80797 135697 78600 ; root degree 6
+max stored length = 13 ; build time 0.4 s
+a_n (n=1..14): 6 30 150 702 3222 14358 64014 281454 1238526 5408382 23632158 102799182 447965214 1948627854
+equivariance self-test: 1002048 (state,step) pairs OK
+total time 0.7 s

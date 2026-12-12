@@ -1,0 +1,18 @@
+/path/to/erdos-708/results/hall_dec3/hs4/../../../src/hall_dec3/hs4/g_hs4.py:7: SyntaxWarning: invalid escape sequence '\ '
+  values that are multiples of V_min), lcm(V_min) <= LCAP: whenever |U0_V \ G*| >= 1 + 7,
+n=16 done
+n=20 done
+n=24 done
+n=28 done
+n=32 done
+n=36 done
+n=40 done
+n=48 done
+counts {'G1': 13596, 'G2': 21180, 'G3': 2560, 'G3hyp': 2128, 'G4': 2560}
+failures {'G1': 0, 'G2': 0, 'G3': 0, 'G3a': 0, 'G3b': 0}
+window-loss histogram (4-antichains) {0: 2, 1: 24, 2: 125, 3: 316, 4: 592, 5: 848, 6: 653}
+least slack (min window - demand) where |U0 minus G*| >= 8: 10
+
+real	1m31.826s
+user	1m22.336s
+sys	0m8.625s

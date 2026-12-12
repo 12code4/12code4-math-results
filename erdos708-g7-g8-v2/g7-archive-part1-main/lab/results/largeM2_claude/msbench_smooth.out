@@ -1,0 +1,1 @@
+# bench smooth M in [10000, 1000000] seed 3 sigma1 35: {'H7': 55, 'M_tried': 3, 'leaves': 3514, 'pat_H8': 21, 'pat_H9': 34, 'pat_stage0': 55, 'sets': 55, 'stage0': 55} (60.8 s, cpu 48.2 s)  [copied from the terminal output of: largeM2_msdp_claude.py bench smooth 10000 1000000 200 60 3 35]

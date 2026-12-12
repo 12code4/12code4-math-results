@@ -1,0 +1,5 @@
+## 2026-11-27T01:30:57Z bash src/arch_m3/test_lean2load.sh (build/bper4 = sha dd7bc89c, source 76e2cd82; build/bper5 from source da34d66a = this commit); machine 3, 1 thread, nice 19, ulimit -v 2000000
+T1 no-flag output identical (33 lines)
+1
+T2 lean2load = build (41 lines)
+T3 rc=1 FATAL: leanload: checksum mismatch

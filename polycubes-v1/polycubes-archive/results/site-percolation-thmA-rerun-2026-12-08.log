@@ -1,0 +1,16 @@
+[A(i)] exact Taylor coefficients of Phi(s) (sympy): [1, 0, -71/60, 461/120]
+[A(i)] second computation (fmpq_series, analytic form): [1, 0, -71/60, 461/120]
+[A(i)] circle |s| = 1/40, 128000 arcs: M <= [5.2359927 +/- 3.00e-8]
+[A(i)] tail: Phi(1/(2d)) < 1 for every d >= 21
+perd OK for d in [2,200]; smallest (1-Phi)/s^2 = [0.0292714 +/- 4.30e-9] at d=2
+[A(ii)] exact Taylor coefficients of Phi(s) (sympy): [1, 0, -13/120, 659/120]
+[A(ii)] second computation (fmpq_series, analytic form): [1, 0, -13/120, 659/120]
+[A(ii)] circle |s| = 1/40, 128000 arcs: M <= [7.2701399 +/- 1.03e-8]
+[A(ii)] tail: Phi(1/(2d)) < 1 for every d >= 34
+perd OK for d in [28,200]; smallest (1-Phi)/s^2 = [0.00288247 +/- 2.34e-9] at d=28
+[B] f(2d-7/2+8/(5d)) > (2d-3)e+3e/(2d) for d in [2,40] (ball arithmetic); d >= 12 by hand
+ALL CHECKS PASSED (62s)
+
+real	1m2.541s
+user	1m1.218s
+sys	0m0.147s

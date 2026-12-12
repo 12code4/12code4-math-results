@@ -1,0 +1,18 @@
+IDENT [109 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --cert 14 0x1.918dd72e66079p-2
+IDENT [108 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --topskip 2 --cert 14 0x1.918dd72e66079p-2
+IDENT [89 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --sym 0 1 1 0 --cert 13 0x1.918dd72e66079p-2
+IDENT [42 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --series 9 40
+IDENT [44 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --struct 14
+IDENT [100 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --dual 13 0x1.918dd72e66079p-2
+IDENT [406 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --selftest --run 12 2.55
+IDENT [67 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/3-12-12.lat 1 1 1 -1 --cert 8 0.38
+IDENT [23 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/3-3-3-3-6.lat 1 1 1 -1 --cert 8 0.38
+IDENT [28 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/3-3-3-4-4.lat 1 1 1 -1 --cert 8 0.38
+IDENT [78 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/3-3-4-3-4.lat 1 1 1 -1 --cert 8 0.38
+IDENT [112 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/3-4-6-4.lat 1 1 1 -1 --cert 8 0.38
+IDENT [262 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/4-6-12.lat 1 1 1 -1 --cert 8 0.38
+IDENT [64 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/4-8-8.lat 1 1 1 -1 --cert 8 0.38
+IDENT [20 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/honeycomb.lat 1 1 1 -1 --cert 8 0.38
+IDENT [64 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --cert 8 0.38
+IDENT [20 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/square.lat 1 1 1 -1 --cert 8 0.38
+IDENT [13 lines] /home/user/math-lab/.claude/worktrees/agent-a4cc8c50da91d27a7/problems/saw-connective/src/lattices/tri.lat 1 1 1 -1 --cert 8 0.38

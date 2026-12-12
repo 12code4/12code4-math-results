@@ -1,0 +1,19 @@
+## 2026-11-26T17:39:07Z /tmp/claude-0/-home-user-math-lab/a6ecceac-fe07-57d3-b3fa-bd6b9ad64c75/scratchpad/b/bper_v2 problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --threads 1 --starts 2 --wmin 19 --lean --beamval 20 0x1.919ca3ab7fda7p-2 0
+# bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=2 threads=1
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 2 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=2 W=2): 64 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 13 strict dn<up, 0 order violations
+XC 0x1.919ca3ab7fda7p-2 0.39219909414529258
+CERT 2 19 0 0x1.3df70d45ae4f1p-1 0x1.3df70d45aeff7p-1 0x1.d88e17afff1cdp-47 0x1.a044b15768dd2p-1
+CERT 2 19 1 0x1.3df70d45ae515p-1 0x1.3df70d45aefd8p-1 0x1.cfd83a467a1e3p-47 0x1.a044b15768dd2p-1
+# i=2 W=19 states=62976446 maxstage=8197843 edges=97816883 rows=149 (99.4s)
+# lean i=2 W=19 K=0 cap=0 sweeps=8 closed=1 states=62976446 maxstage=8197843 moves=97825155 dropped_moves=0 pruned=0 rows=166 (build 242.6s, total 311.0s, rss=2670MB)
+BEAMLOW 2 19 0 0 0x1.3df70d45ae6dcp-1 166
+BEAMLOW 2 19 1 0 0x1.3df70d45ae6f6p-1 166
+CERT 2 20 2 0x1.29adf66de2cc6p-1 0x1.29adf66de35c5p-1 0x1.81c0975abbdcp-47 0x1.a47d399f63f85p-1
+# i=2 W=20 states=50920016 maxstage=5072534 edges=78082154 rows=157 (76.3s)
+# lean i=2 W=20 K=0 cap=0 sweeps=8 closed=1 states=50920016 maxstage=5072534 moves=78086154 dropped_moves=0 pruned=0 rows=174 (build 188.0s, total 235.7s, rss=2670MB)
+BEAMLOW 2 20 2 0 0x1.29adf66de2e6cp-1 174
+# total 722.5s
+## rtime wall=722.5s user=696.4s maxrss=2670MB rc=0
+## 2026-11-26T17:51:09Z lean validation done

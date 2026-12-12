@@ -1,0 +1,1 @@
+D4P-VVu(ref, half, k<=n+3, H=1/200) c=1/2 n in 54 values 1001..63735044: not certified none; 30 s

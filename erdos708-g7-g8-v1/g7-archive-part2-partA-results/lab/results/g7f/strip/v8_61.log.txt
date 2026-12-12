@@ -1,0 +1,82 @@
+# g7f_strip MLO=8 MHI=61 T=9 sched=[11]
+M 8 gpool 0 opool 2 Gsets 1 nodes 4 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 7 time 0.05
+M 8 residue 0
+M 9 gpool 1 opool 2 Gsets 2 nodes 8 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 15 time 0.05
+M 9 residue 0
+M 10 gpool 1 opool 3 Gsets 2 nodes 16 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 31 time 0.05
+M 10 residue 0
+M 12 gpool 1 opool 4 Gsets 2 nodes 32 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 63 time 0.05
+M 12 residue 0
+M 14 gpool 2 opool 4 Gsets 4 nodes 64 cutL3 0 cutUB 0 allS 0 residue 1 ubnew 127 time 0.05
+M 14 residue 1 distinctP 1 maximalP 1 cores 1 bad 0 nodes 33 cert_P0_11 1 q_11_OK 1 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 15 gpool 2 opool 5 Gsets 4 nodes 127 cutL3 0 cutUB 0 allS 0 residue 7 ubnew 253 time 0.05
+M 15 residue 7 distinctP 7 maximalP 5 cores 5 bad 0 nodes 268 cert_P0_11 5 q_11_OK 5 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 16 gpool 2 opool 6 Gsets 4 nodes 231 cutL3 0 cutUB 10 allS 0 residue 20 ubnew 477 time 0.05
+M 16 residue 20 distinctP 17 maximalP 14 cores 14 bad 0 nodes 1673 cert_P0_11 14 q_11_OK 14 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 18 gpool 3 opool 6 Gsets 8 nodes 373 cutL3 0 cutUB 45 allS 0 residue 38 ubnew 821 time 0.06
+M 18 residue 38 distinctP 29 maximalP 21 cores 21 bad 0 nodes 2533 cert_P0_11 21 q_11_OK 21 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 20 gpool 4 opool 6 Gsets 16 nodes 711 cutL3 3 cutUB 89 allS 0 residue 116 ubnew 1581 time 0.06
+M 20 residue 116 distinctP 61 maximalP 28 cores 28 bad 0 nodes 3362 cert_P0_11 28 q_11_OK 28 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 21 gpool 5 opool 6 Gsets 32 nodes 1177 cutL3 9 cutUB 170 allS 0 residue 252 ubnew 2653 time 0.07
+M 21 residue 252 distinctP 97 maximalP 37 cores 37 bad 0 nodes 8782 cert_P0_11 37 q_11_OK 37 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 22 gpool 5 opool 7 Gsets 32 nodes 1743 cutL3 66 cutUB 338 allS 0 residue 400 ubnew 4091 time 0.08
+M 22 residue 400 distinctP 134 maximalP 59 cores 59 bad 0 nodes 12224 cert_P0_11 59 q_11_OK 59 stage1 0.1 prep 0.0 stage2 0.0 wall 0.1
+M 24 gpool 5 opool 8 Gsets 32 nodes 2845 cutL3 351 cutUB 312 allS 0 residue 857 ubnew 6271 time 0.10
+M 24 residue 857 distinctP 272 maximalP 118 cores 118 bad 0 nodes 36880 cert_P0_11 118 q_11_OK 118 stage1 0.1 prep 0.0 stage2 0.2 wall 0.3
+M 25 gpool 6 opool 8 Gsets 64 nodes 2936 cutL3 335 cutUB 1258 allS 0 residue 547 ubnew 7903 time 0.11
+M 25 residue 547 distinctP 207 maximalP 111 cores 111 bad 0 nodes 39455 cert_P0_11 111 q_11_OK 111 stage1 0.1 prep 0.0 stage2 0.1 wall 0.2
+M 26 gpool 6 opool 9 Gsets 64 nodes 3724 cutL3 1049 cutUB 1398 allS 0 residue 760 ubnew 9483 time 0.12
+M 26 residue 760 distinctP 273 maximalP 154 cores 154 bad 0 nodes 42318 cert_P0_11 154 q_11_OK 154 stage1 0.1 prep 0.0 stage2 0.1 wall 0.2
+M 27 gpool 6 opool 10 Gsets 64 nodes 4375 cutL3 637 cutUB 3641 allS 0 residue 558 ubnew 13679 time 0.14
+M 27 residue 558 distinctP 260 maximalP 176 cores 131 bad 0 nodes 68862 cert_P0_11 176 q_11_OK 131 stage1 0.1 prep 0.0 stage2 0.9 wall 1.1
+M 28 gpool 7 opool 10 Gsets 127 nodes 4252 cutL3 0 cutUB 1807 allS 0 residue 882 ubnew 11219 time 0.13
+M 28 residue 882 distinctP 362 maximalP 205 cores 153 bad 0 nodes 60944 cert_P0_11 205 q_11_OK 153 stage1 0.1 prep 0.0 stage2 0.6 wall 0.7
+M 30 gpool 8 opool 10 Gsets 232 nodes 6250 cutL3 25 cutUB 2467 allS 0 residue 1686 ubnew 16483 time 0.19
+M 30 residue 1686 distinctP 595 maximalP 310 cores 225 bad 0 nodes 128418 cert_P0_11 310 q_11_OK 225 stage1 0.2 prep 0.0 stage2 1.0 wall 1.2
+M 32 gpool 9 opool 10 Gsets 373 nodes 4694 cutL3 0 cutUB 3986 allS 0 residue 598 ubnew 15677 time 0.17
+M 32 residue 598 distinctP 245 maximalP 171 cores 130 bad 0 nodes 77144 cert_P0_11 171 q_11_OK 130 stage1 0.2 prep 0.0 stage2 1.1 wall 1.3
+M 33 gpool 10 opool 9 Gsets 594 nodes 7674 cutL3 0 cutUB 5982 allS 0 residue 1473 ubnew 25177 time 0.25
+M 33 residue 1473 distinctP 451 maximalP 240 cores 179 bad 0 nodes 92903 cert_P0_11 240 q_11_OK 179 stage1 0.3 prep 0.0 stage2 0.7 wall 1.0
+M 34 gpool 9 opool 5 Gsets 369 nodes 2972 cutL3 0 cutUB 1858 allS 0 residue 438 ubnew 9417 time 0.12
+M 34 residue 438 distinctP 197 maximalP 126 cores 126 bad 0 nodes 58700 cert_P0_11 126 q_11_OK 126 stage1 0.1 prep 0.0 stage2 0.3 wall 0.4
+M 35 gpool 10 opool 11 Gsets 587 nodes 15958 cutL3 0 cutUB 8173 allS 6 residue 4870 ubnew 45439 time 0.45
+M 35 residue 4870 distinctP 1386 maximalP 652 cores 344 bad 0 nodes 253305 cert_P0_11 652 q_11_OK 344 stage1 0.5 prep 0.1 stage2 1.0 wall 1.5
+M 36 gpool 6 opool 16 Gsets 64 nodes 20603 cutL3 1289 cutUB 10071 allS 0 residue 6622 ubnew 54245 time 0.58
+M 36 residue 6622 distinctP 1468 maximalP 781 cores 423 bad 0 nodes 342243 cert_P0_11 781 q_11_OK 423 stage1 0.6 prep 0.1 stage2 4.4 wall 5.0
+M 38 gpool 7 opool 9 Gsets 125 nodes 6903 cutL3 662 cutUB 2963 allS 0 residue 1801 ubnew 18079 time 0.20
+M 38 residue 1801 distinctP 467 maximalP 240 cores 240 bad 0 nodes 163213 cert_P0_11 240 q_11_OK 240 stage1 0.2 prep 0.0 stage2 0.9 wall 1.1
+M 39 gpool 7 opool 17 Gsets 126 nodes 29139 cutL3 6181 cutUB 13353 allS 7 residue 10121 ubnew 77237 time 0.80
+M 39 residue 10121 distinctP 2043 maximalP 1001 cores 431 bad 0 nodes 312370 cert_P0_11 1001 q_11_OK 431 stage1 0.8 prep 0.1 stage2 2.2 wall 3.1
+M 40 gpool 6 opool 19 Gsets 63 nodes 46102 cutL3 5780 cutUB 18679 allS 0 residue 19620 ubnew 115749 time 1.28
+M 40 residue 19620 distinctP 3613 maximalP 1711 cores 560 bad 0 nodes 512752 cert_P0_11 1711 q_11_OK 560 stage1 1.3 prep 0.3 stage2 3.9 wall 5.5
+M 42 gpool 7 opool 19 Gsets 127 nodes 33201 cutL3 717 cutUB 5632 allS 0 residue 15872 ubnew 75959 time 0.92
+M 42 residue 15872 distinctP 2372 maximalP 860 cores 478 bad 0 nodes 531660 cert_P0_11 860 q_11_OK 478 stage1 0.9 prep 0.2 stage2 4.7 wall 5.8
+M 44 gpool 8 opool 18 Gsets 245 nodes 44225 cutL3 1353 cutUB 9305 allS 0 residue 21821 ubnew 103919 time 1.30
+M 44 residue 21821 distinctP 2683 maximalP 984 cores 527 bad 0 nodes 727284 cert_P0_11 984 q_11_OK 527 stage1 1.3 prep 0.2 stage2 4.0 wall 5.5
+M 45 gpool 8 opool 20 Gsets 246 nodes 67037 cutL3 3059 cutUB 8633 allS 0 residue 36891 ubnew 148805 time 1.93
+M 45 residue 36891 distinctP 3965 maximalP 1448 cores 653 bad 0 nodes 1129110 cert_P0_11 1448 q_11_OK 653 stage1 2.0 prep 0.4 stage2 8.8 wall 11.2
+M 46 gpool 9 opool 6 Gsets 448 nodes 8553 cutL3 0 cutUB 974 allS 0 residue 3774 ubnew 18881 time 0.29
+M 46 residue 3774 distinctP 780 maximalP 348 cores 348 bad 0 nodes 369716 cert_P0_11 348 q_11_OK 348 stage1 0.3 prep 0.0 stage2 1.9 wall 2.3
+M 48 gpool 9 opool 21 Gsets 459 nodes 64844 cutL3 3439 cutUB 9416 allS 0 residue 34104 ubnew 146657 time 1.92
+M 48 residue 34104 distinctP 4380 maximalP 1840 cores 716 bad 0 nodes 1270628 cert_P0_11 1840 q_11_OK 716 stage1 2.0 prep 0.4 stage2 16.2 wall 18.7
+M 49 gpool 10 opool 20 Gsets 706 nodes 60206 cutL3 2300 cutUB 30471 allS 1 residue 25068 ubnew 169141 time 1.97
+M 49 residue 25068 distinctP 3554 maximalP 1559 cores 637 bad 0 nodes 2051750 cert_P0_11 1559 q_11_OK 637 stage1 2.0 prep 0.3 stage2 9.7 wall 11.9
+M 50 gpool 10 opool 22 Gsets 783 nodes 75889 cutL3 4485 cutUB 50345 allS 0 residue 31324 ubnew 222567 time 2.85
+M 50 residue 31324 distinctP 4298 maximalP 1931 cores 765 bad 0 nodes 2558446 cert_P0_11 1931 q_11_OK 765 stage1 2.9 prep 0.4 stage2 13.9 wall 17.1
+M 51 gpool 11 opool 12 Gsets 1406 nodes 59757 cutL3 11071 cutUB 29212 allS 1 residue 28071 ubnew 166759 time 2.27
+M 51 residue 28071 distinctP 3052 maximalP 1214 cores 843 bad 0 nodes 2284780 cert_P0_11 1214 q_11_OK 843 stage1 2.3 prep 0.3 stage2 10.8 wall 13.4
+M 52 gpool 11 opool 21 Gsets 1418 nodes 123238 cutL3 17830 cutUB 59009 allS 0 residue 60745 ubnew 344527 time 4.75
+M 52 residue 60745 distinctP 6769 maximalP 2892 cores 970 bad 0 nodes 3089382 cert_P0_11 2892 q_11_OK 970 stage1 4.8 prep 0.8 stage2 14.3 wall 19.9
+M 54 gpool 7 opool 27 Gsets 125 nodes 138078 cutL3 16506 cutUB 93739 allS 0 residue 61181 ubnew 397065 time 5.43
+M 54 residue 61181 distinctP 7633 maximalP 3513 cores 930 bad 0 nodes 2704517 cert_P0_11 3513 q_11_OK 930 stage1 5.5 prep 0.8 stage2 39.9 wall 46.2
+M 55 gpool 8 opool 27 Gsets 240 nodes 214318 cutL3 23350 cutUB 111493 allS 7 residue 112682 ubnew 592237 time 8.86
+M 55 residue 112682 distinctP 10885 maximalP 4392 cores 1125 bad 0 nodes 6686945 cert_P0_11 4392 q_11_OK 1125 stage1 9.0 prep 1.5 stage2 30.0 wall 40.5
+M 56 gpool 8 opool 28 Gsets 244 nodes 161554 cutL3 13067 cutUB 72156 allS 0 residue 84923 ubnew 423369 time 5.64
+M 56 residue 84923 distinctP 9394 maximalP 3976 cores 1213 bad 0 nodes 7103274 cert_P0_11 3976 q_11_OK 1213 stage1 5.8 prep 1.2 stage2 47.2 wall 54.2
+M 57 gpool 9 opool 18 Gsets 453 nodes 138536 cutL3 38637 cutUB 58204 allS 25 residue 73724 ubnew 367847 time 4.97
+M 57 residue 73724 distinctP 7906 maximalP 3390 cores 1204 bad 0 nodes 6562968 cert_P0_11 3389 cert_P0_inf 1 q_11_FAIL 1 q_11_OK 1203 q_inf_OK 1 stage1 5.0 prep 1.0 stage2 29.0 wall 35.1
+M 58 gpool 9 opool 6 Gsets 439 nodes 6984 cutL3 0 cutUB 2365 allS 0 residue 2340 ubnew 17907 time 0.24
+M 58 residue 2340 distinctP 706 maximalP 411 cores 411 bad 0 nodes 1374309 cert_P0_11 411 q_11_OK 411 stage1 0.3 prep 0.0 stage2 7.3 wall 7.6
+M 60 gpool 8 opool 31 Gsets 245 nodes 236967 cutL3 67101 cutUB 85941 allS 0 residue 130483 ubnew 597833 time 9.31
+M 60 residue 130483 distinctP 14150 maximalP 6301 cores 1316 bad 0 nodes 7323502 cert_P0_11 6301 q_11_OK 1316 stage1 9.5 prep 2.0 stage2 74.2 wall 85.7
+# COMPLETED M in [8,61]

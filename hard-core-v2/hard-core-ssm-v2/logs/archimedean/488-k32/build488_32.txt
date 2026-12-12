@@ -1,0 +1,6 @@
+kill_rank 01 lattice 4-8-8.lat k 32 policy 0 dmax 3 classes 4 bits 2 states 26604008 transitions 40977840
+dumped
+
+real	0m51.948s
+user	0m49.237s
+sys	0m2.335s

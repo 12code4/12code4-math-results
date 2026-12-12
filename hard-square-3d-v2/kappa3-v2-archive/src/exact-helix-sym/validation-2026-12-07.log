@@ -1,0 +1,109 @@
+== small cases (seed 13) ==
+MATCH (4,4,1) apply: cmpw: 4096 full entries (2207 nonzero), 0 mismatches; orbit check (Y = M^T V): 512 stored tuples with a repeated maximum, 0 mismatches
+MATCH (4,4,1) f32n  seed 13: R (reduced) = 1525182293599 / 2408085; K = 1.5181041263 satisfies K^32 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,4,1) f32w  seed 13: R (reduced) = 41761516290885503376032 / 14379735; K = 3.0424226317 satisfies K^32 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,4,1) f32h  seed 13: R (reduced) = 799382334046181735016887 / 4816170; K = 3.4524440413 satisfies K^32 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,4,1) f32w --round 24 seed 13: R (reduced) = 373438481005 / 1; K = 2.2994916976 satisfies K^32 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,4,2) apply: cmpw: 32768 full entries (15127 nonzero), 0 mismatches; orbit check (Y = M^T V): 4096 stored tuples with a repeated maximum, 0 mismatches
+MATCH (5,4,2) f32n  seed 13: R (reduced) = 25655893527499 / 1605390; K = 1.5138755147 satisfies K^40 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,4,2) f32w  seed 13: R (reduced) = 266542847157221528341425 / 4251569; K = 2.6298467718 satisfies K^40 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,4,2) f32h  seed 13: R (reduced) = 13308707703246831397617757 / 3210780; K = 2.9203717149 satisfies K^40 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,4,2) f32w --round 24 seed 13: R (reduced) = 9705463902421 / 1; K = 2.1119100043 satisfies K^40 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,6,1) apply: cmpw: 9261 full entries (5778 nonzero), 0 mismatches; orbit check (Y = M^T V): 441 stored tuples with a repeated maximum, 0 mismatches
+MATCH (3,6,1) f32n  seed 13: R (reduced) = 3048241615801 / 963234; K = 1.5155294405 satisfies K^36 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,6,1) f32w  seed 13: R (reduced) = 15163515810603371748226 / 1201029; K = 2.8006371467 satisfies K^36 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,6,1) f32h  seed 13: R (reduced) = 1973296275739170464961724 / 2408085; K = 3.1448344711 satisfies K^36 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,6,1) f32w --round 24 seed 13: R (reduced) = 1639506899800 / 1; K = 2.1842260896 satisfies K^36 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (6,4,1) apply: cmpw: 262144 full entries (103682 nonzero), 0 mismatches; orbit check (Y = M^T V): 32768 stored tuples with a repeated maximum, 0 mismatches
+MATCH (6,4,1) f32n  seed 13: R (reduced) = 350521439865098 / 802695; K = 1.5135731581 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (6,4,1) f32w  seed 13: R (reduced) = 18803424269803406221583985 / 10268387; K = 2.4014505044 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (6,4,1) f32h  seed 13: R (reduced) = 362238060363883896153521227 / 3210780; K = 2.6167244372 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (6,4,1) f32w --round 24 seed 13: R (reduced) = 250840185776712 / 1; K = 1.9952046113 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,4,0) apply: cmpw: 512 full entries (343 nonzero), 0 mismatches; orbit check (Y = M^T V): 64 stored tuples with a repeated maximum, 0 mismatches
+MATCH (3,4,0) f32n  seed 13: R (reduced) = 80111033371 / 3210780; K = 1.5247959896 satisfies K^24 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,4,0) f32w  seed 13: R (reduced) = 519595281018095877032 / 4793245; K = 3.8440864745 satisfies K^24 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,4,0) f32h  seed 13: R (reduced) = 20862752343158974707097 / 3210780; K = 4.5589522546 satisfies K^24 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,4,0) f32w --round 24 seed 13: R (reduced) = 15109546597 / 1; K = 2.6554337843 satisfies K^24 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,4,2) apply: cmpw: 4096 full entries (2209 nonzero), 0 mismatches; orbit check (Y = M^T V): 512 stored tuples with a repeated maximum, 0 mismatches
+MATCH (4,4,2) f32n  seed 13: R (reduced) = 1492478451749 / 2408085; K = 1.5170761577 satisfies K^32 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,4,2) f32w  seed 13: R (reduced) = 43238465171124047388122 / 14379735; K = 3.0457288062 satisfies K^32 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,4,2) f32h  seed 13: R (reduced) = 780509953191694438347703 / 4816170; K = 3.4498673380 satisfies K^32 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,4,2) f32w --round 24 seed 13: R (reduced) = 415472931023 / 1; K = 2.3071692800 satisfies K^32 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,4,-1) apply: cmpw: 4096 full entries (2207 nonzero), 0 mismatches; orbit check (Y = M^T V): 512 stored tuples with a repeated maximum, 0 mismatches
+MATCH (4,4,-1) f32n  seed 13: R (reduced) = 506375109196 / 802695; K = 1.5179153612 satisfies K^32 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,4,-1) f32w  seed 13: R (reduced) = 40590775748761122106844 / 14379735; K = 3.0397204108 satisfies K^32 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,4,-1) f32h  seed 13: R (reduced) = 266617237080211352727521 / 1605390; K = 3.4525073729 satisfies K^32 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,4,-1) f32w --round 24 seed 13: R (reduced) = 383173705069 / 1; K = 2.3013417460 satisfies K^32 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,4,0) apply: cmpw: 32768 full entries (16807 nonzero), 0 mismatches; orbit check (Y = M^T V): 4096 stored tuples with a repeated maximum, 0 mismatches
+MATCH (5,4,0) f32n  seed 13: R (reduced) = 4644134428154 / 267565; K = 1.5170045626 satisfies K^40 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,4,0) f32w  seed 13: R (reduced) = 557145749963239244639185 / 8503138; K = 2.6327507179 satisfies K^40 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,4,0) f32h  seed 13: R (reduced) = 14433263686402320654236527 / 3210780; K = 2.9263000177 satisfies K^40 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,4,0) f32w --round 24 seed 13: R (reduced) = 9789225722113 / 1; K = 2.1123637625 satisfies K^40 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,4,4) apply: cmpw: 32768 full entries (15127 nonzero), 0 mismatches; orbit check (Y = M^T V): 4096 stored tuples with a repeated maximum, 0 mismatches
+MATCH (5,4,4) f32n  seed 13: R (reduced) = 79830779889697 / 4816170; K = 1.5152584484 satisfies K^40 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,4,4) f32w  seed 13: R (reduced) = 267306993767238136259477 / 4251569; K = 2.6300349953 satisfies K^40 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,4,4) f32h  seed 13: R (reduced) = 20744306916303416621833483 / 4816170; K = 2.9231757555 satisfies K^40 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,4,4) f32w --round 24 seed 13: R (reduced) = 9524465983309 / 1; K = 2.1109163120 satisfies K^40 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,6,3) apply: cmpw: 194481 full entries (103682 nonzero), 0 mismatches; orbit check (Y = M^T V): 9261 stored tuples with a repeated maximum, 0 mismatches
+MATCH (4,6,3) f32n  seed 13: R (reduced) = 66484801322339 / 160539; K = 1.5119025098 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,6,3) f32w  seed 13: R (reduced) = 15261002193444441671083885 / 8407203; K = 2.4010124206 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,6,3) f32h  seed 13: R (reduced) = 68685519792749052193954019 / 642156; K = 2.6138190174 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,6,3) f32w --round 24 seed 13: R (reduced) = 233869897663596 / 1; K = 1.9922949393 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,8,1) apply: cmpw: 166375 full entries (103682 nonzero), 0 mismatches; orbit check (Y = M^T V): 3025 stored tuples with a repeated maximum, 0 mismatches
+MATCH (3,8,1) f32n  seed 13: R (reduced) = 2000150424984253 / 4816170; K = 1.5119909246 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,8,1) f32w  seed 13: R (reduced) = 28176633611544516860751965 / 16136829; K = 2.3990712370 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,8,1) f32h  seed 13: R (reduced) = 514793561106761563336647397 / 4816170; K = 2.6137822360 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,8,1) f32w --round 24 seed 13: R (reduced) = 250425823430418 / 1; K = 1.9951358917 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,6,0) apply: cmpw: 194481 full entries (104976 nonzero), 0 mismatches; orbit check (Y = M^T V): 9261 stored tuples with a repeated maximum, 0 mismatches
+MATCH (4,6,0) f32n  seed 13: R (reduced) = 400100934229151 / 963234; K = 1.5119965030 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,6,0) f32w  seed 13: R (reduced) = 5141009081420277217183959 / 2802401; K = 2.4015407499 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,6,0) f32h  seed 13: R (reduced) = 1033451537085204927397089689 / 9632340; K = 2.6139862463 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,6,0) f32w --round 24 seed 13: R (reduced) = 239358988602520 / 1; K = 1.9932580939 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,6,2) apply: cmpw: 4084101 full entries (1860498 nonzero), 0 mismatches; orbit check (Y = M^T V): 194481 stored tuples with a repeated maximum, 0 mismatches
+MATCH (5,6,2) f32n  seed 13: R (reduced) = 526508893931576153 / 9632340; K = 1.5099453598 satisfies K^60 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,6,2) f32w  seed 13: R (reduced) = 2029095059593237987476397802 / 8407203; K = 2.1863055018 satisfies K^60 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,6,2) f32h  seed 13: R (reduced) = 135612678774383189606566800497 / 9632340; K = 2.3396064403 satisfies K^60 >= R (and K-1e-10 does not); Y [16 bytes per state 16 bytes per stored tuple ]
+MATCH (5,6,2) f32w --round 24 seed 13: R (reduced) = 32724972950950175 / 1; K = 1.8847249869 satisfies K^60 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,6,-1) apply: cmpw: 4084101 full entries (1860498 nonzero), 0 mismatches; orbit check (Y = M^T V): 194481 stored tuples with a repeated maximum, 0 mismatches
+MATCH (5,6,-1) f32n  seed 13: R (reduced) = 132464585461749722 / 2408085; K = 1.5101049560 satisfies K^60 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (5,6,-1) f32w  seed 13: R (reduced) = 102181130231894230879425113 / 400343; K = 2.1883442442 satisfies K^60 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (5,6,-1) f32h  seed 13: R (reduced) = 2313949276838687069559524773 / 163260; K = 2.3398673319 satisfies K^60 >= R (and K-1e-10 does not); Y [16 bytes per state 16 bytes per stored tuple ]
+MATCH (5,6,-1) f32w --round 24 seed 13: R (reduced) = 32836871783761975 / 1; K = 1.8848322163 satisfies K^60 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,8,1) apply: cmpw: 9150625 full entries (4870847 nonzero), 0 mismatches; orbit check (Y = M^T V): 166375 stored tuples with a repeated maximum, 0 mismatches
+MATCH (4,8,1) f32n  seed 13: R (reduced) = 1341158869781802989 / 4816170; K = 1.5094706143 satisfies K^64 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (4,8,1) f32w  seed 13: R (reduced) = 15034288051386701024753287515 / 8936281; K = 2.1461253998 satisfies K^64 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (4,8,1) f32h  seed 13: R (reduced) = 172847089647447976271646475768 / 2408085; K = 2.2757515532 satisfies K^64 >= R (and K-1e-10 does not); Y [16 bytes per state 16 bytes per stored tuple ]
+MATCH (4,8,1) f32w --round 24 seed 13: R (reduced) = 168740636791235767 / 1; K = 1.8585545289 satisfies K^64 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,10,2) apply: cmpw: 2985984 full entries (1860498 nonzero), 0 mismatches; orbit check (Y = M^T V): 20736 stored tuples with a repeated maximum, 0 mismatches
+MATCH (3,10,2) f32n  seed 13: R (reduced) = 177545282956858439 / 3210780; K = 1.5102365495 satisfies K^60 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (3,10,2) f32w  seed 13: R (reduced) = 2631845398759997129379622672 / 8528581; K = 2.1952790184 satisfies K^60 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (3,10,2) f32h  seed 13: R (reduced) = 3051374440996328833093391241 / 214052; K = 2.3400920270 satisfies K^60 >= R (and K-1e-10 does not); Y [16 bytes per state 16 bytes per stored tuple ]
+MATCH (3,10,2) f32w --round 24 seed 13: R (reduced) = 33912067678171894 / 1; K = 1.8858446086 satisfies K^60 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (7,4,3) apply: cmpw: 2097152 full entries (710647 nonzero), 0 mismatches; orbit check (Y = M^T V): 262144 stored tuples with a repeated maximum, 0 mismatches
+MATCH (7,4,3) f32n  seed 13: R (reduced) = 8599334940739498 / 802695; K = 1.5104474233 satisfies K^56 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (7,4,3) f32w  seed 13: R (reduced) = 396109790518892651627824296 / 8541593; K = 2.2448302838 satisfies K^56 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (7,4,3) f32h  seed 13: R (reduced) = 1770151539532081898175142675 / 642156; K = 2.4147031479 satisfies K^56 >= R (and K-1e-10 does not); Y [16 bytes per state 16 bytes per stored tuple ]
+MATCH (7,4,3) f32w --round 24 seed 13: R (reduced) = 6367053359134601 / 1; K = 1.9151958294 satisfies K^56 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (7,4,1) apply: cmpw: 2097152 full entries (710647 nonzero), 0 mismatches; orbit check (Y = M^T V): 262144 stored tuples with a repeated maximum, 0 mismatches
+MATCH (7,4,1) f32n  seed 13: R (reduced) = 22198233247036627 / 1926468; K = 1.5124138779 satisfies K^56 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (7,4,1) f32w  seed 13: R (reduced) = 414574811833728884636598178 / 8541593; K = 2.2466574379 satisfies K^56 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (7,4,1) f32h  seed 13: R (reduced) = 5715739210552429204848337105 / 1926468; K = 2.4178765207 satisfies K^56 >= R (and K-1e-10 does not); Y [16 bytes per state 16 bytes per stored tuple ]
+MATCH (7,4,1) f32w --round 24 seed 13: R (reduced) = 6812812201348839 / 1; K = 1.9175114757 satisfies K^56 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (6,4,3) apply: cmpw: 262144 full entries (103823 nonzero), 0 mismatches; orbit check (Y = M^T V): 32768 stored tuples with a repeated maximum, 0 mismatches
+MATCH (6,4,3) f32n  seed 13: R (reduced) = 660773276280289 / 1605390; K = 1.5117088826 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+MATCH (6,4,3) f32w  seed 13: R (reduced) = 17972628746980703170418930 / 10268387; K = 2.3991907517 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (6,4,3) f32h  seed 13: R (reduced) = 341727418120512396409262041 / 3210780; K = 2.6135487778 satisfies K^48 >= R (and K-1e-10 does not); Y [10 bytes per state 10 bytes per stored tuple ]
+MATCH (6,4,3) f32w --round 24 seed 13: R (reduced) = 242249317852112 / 1; K = 1.9937565939 satisfies K^48 >= R (and K-1e-10 does not); Y [8 bytes per state 8 bytes per stored tuple ]
+== sanity: non-invariant input (5,4,2) ==
+orbit check (input): 4096 stored tuples with a repeated maximum, 1699 mismatches
+ERROR: input is not rotation-invariant (use --force to read it through canon() anyway)
+-- with --force (read through canon), the Y orbit check must also fail:
+orbit check (Y = M^T V): 4096 stored tuples with a repeated maximum, 1380 mismatches
+== sanity: invariant (5,4,2) vector read with c = 1 instead of 2 ==
+ERROR: vector fails sign/support checks
+valid stored tuples 3960; zero-check failures 1290; positivity failures 1290
+validate.sh: ALL PASSED
+
+real	4m6.613s
+user	15m14.705s
+sys	0m11.379s

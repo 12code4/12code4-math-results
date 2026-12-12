@@ -1,0 +1,5 @@
+# val invocation Sat Nov 28 04:12:17 2026 cap 5400 tlim 600 ledger_before 0.0 M=448,450,476
+M 448 G=- DONE |C|=236 |Z|=42 leaves=3574 kills=nf2:10,nf2p:3512,prune_p:2847,prune_sum:18092 surv=52 | zv H7@s0:10,H8@s0:35,H9@s0:7 | search 0.19 dp 0.64 | SETTLED
+M 450 G=- DONE |C|=237 |Z|=49 leaves=4715 kills=nf0:12,nf2:55,nf2p:4545,prune_p:4842,prune_sum:22849 surv=103 | zv H7@s0:3,H8@s0:73,H9@s0:26,H9@s1:1 | search 0.26 dp 1.69 | SETTLED
+M 476 G=- DONE |C|=247 |Z|=64 leaves=1176 kills=nf2:9,nf2p:962,prune_p:3223,prune_sum:15653 surv=205 | zv H7@s0:141,H8@s0:60,H9@s0:4 | search 0.16 dp 0.79 | SETTLED
+# end Sat Nov 28 04:12:21 2026 cpu 3.7

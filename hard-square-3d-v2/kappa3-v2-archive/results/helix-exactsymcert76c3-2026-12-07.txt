@@ -1,0 +1,14 @@
+valid stored tuples 97871042; zero-check failures 0; positivity failures 0
+orbit check: 0 mismatches
+EXACT mode: V = v * 2^36
+valid stored tuples scanned 97871042
+R = max (M M^T V)_s / V_s = 5345302721565678131932776 / 310823518208
+R (reduced) = 668162840195709766491597 / 38852939776
+R ~ 17197227392518.782423973083496094
+R^(1/2N) ~ 1.437358102116271   (2N = 84)
+argmax (7 exact ties among stored tuples; smallest stored index shown) stored 118087998 = full index 438038577, lines 000101 010001 000100 010100 000100 010000 000100 (bit z left to right, line 0 first)
+min ratio (reduced) = 154574021749049600950945 / 8988315648
+min ratio (lower bound on lambda) ~ 17197217788345.476778030395507812, ^(1/2N) ~ 1.437358092560024
+CERTIFIED: K = 1.4373581022 satisfies K^84 >= R (and K-1e-10 does not)
+K = 1.4373581270 : K^84 >= R is TRUE (kappa_3 <= K certified)
+total time 553.3 s, peak RSS 5.34 GB

@@ -1,0 +1,12 @@
+a=4 c=3 b=1 n=12: tw==brute, symmetric, complement OK for all 13 sectors; max entry 522; total sum 257614848
+a=4 c=3 b=1: tr(T^2) = 35799643584
+a=4 c=3 b=1: tr(T^3) = 1853055317794752
+time 342.9s
+a=4 c=3 b=2 n=12: tw==brute, symmetric, complement OK for all 13 sectors; max entry 508; total sum 255683584
+a=4 c=3 b=2: tr(T^2) = 34718272096
+a=4 c=3 b=2: tr(T^3) = 1789804564669984
+time 351.9s
+a=4 c=3 b=3 n=12: tw==brute, symmetric, complement OK for all 13 sectors; max entry 522; total sum 257614848
+a=4 c=3 b=3: tr(T^2) = 35799643584
+a=4 c=3 b=3: tr(T^3) = 1853055317794752
+time 350.2s

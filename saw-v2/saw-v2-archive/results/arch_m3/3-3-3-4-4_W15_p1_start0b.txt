@@ -1,0 +1,25 @@
+## 2026-11-27T20:15:30Z start (ulimit -v 10000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/3-3-3-4-4.lat 0 1 1 0 --threads 1 --starts 0 --lean --dbtoo --lean2 9 --certfrom 15 --leansave /home/user/wt-sawarch/build/ltab/3-3-3-4-4_h01 --cert 15 0x1.333b10aad1fe0p-2
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0 threads=1
+# LEAN2: spans 9 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=0 W=2): 19 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=0 W=2): 154 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.333b10aad1fep-2 0.30003000300030003
+#   lean i=0 W=15 sweep 0: |S0| 1 -> 390369, states 985935, maxstage 234247 (0.5s, rss=18MB)
+#   lean i=0 W=15 sweep 1: |S0| 390369 -> 8111645, states 67055007, maxstage 7451572 (51.7s, rss=255MB)
+#   lean i=0 W=15 sweep 2: |S0| 8111645 -> 17435743, states 215856276, maxstage 16226532 (241.3s, rss=670MB)
+#   lean i=0 W=15 sweep 3: |S0| 17435743 -> 20900814, states 303593296, maxstage 20781507 (514.1s, rss=910MB)
+#   lean i=0 W=15 sweep 4: |S0| 20900814 -> 21563348, states 328467614, maxstage 21554071 (802.4s, rss=990MB)
+#   lean i=0 W=15 sweep 5: |S0| 21563348 -> 21622675, states 332264833, maxstage 21622432 (1112.3s, rss=1022MB)
+#   lean i=0 W=15 sweep 6: |S0| 21622675 -> 21625039, states 332561078, maxstage 21625038 (1409.8s, rss=1022MB)
+#   lean i=0 W=15 sweep 7: |S0| 21625039 -> 21625062, states 332571494, maxstage 21625062 (1695.9s, rss=1022MB)
+#   lean i=0 W=15 sweep 8: |S0| 21625062 -> 21625062, states 332571589, maxstage 21625062 (1990.7s, rss=1022MB)
+#   lean i=0 W=15 sweep 9 (final): |S0| 21625062 -> 21625062, states 332571589, maxstage 21625062 (2287.8s, rss=3716MB)
+# leansave /home/user/wt-sawarch/build/ltab/3-3-3-4-4_h01/lean_i0_W15.bin (checksum 887cd1c1e7e3810c)
+# lean i=0 W=15 K=0 cap=0 sweeps=10 closed=1 states=332571589 maxstage=21625062 moves=653020974 dropped_moves=0 pruned=0 rows=301 (build 2287.8s, total 4428.6s, rss=3732MB)
+LOW 0 15 1 0x1.a2174c34bc0f4p-2
+DB 0 15 1 0.40829199859446391 68.560642355970799
+# total 4428.7s
+## rtime wall=4428.7s user=3940.0s maxrss=3733MB rc=0
+## 2026-11-27T21:29:18Z done

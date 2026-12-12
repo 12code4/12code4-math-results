@@ -1,0 +1,8 @@
+# SUMMARY file types/types_c0.txt sigma1 26 types 2 root_fail 1 base 1 zk 1 zv 1 9:0=1
+# SUMMARY file types/types_c1.txt sigma1 26 types 55 root_fail 1 base 1 zk 1 zv 1 7:0=6 8:0=25 9:0=23
+# SUMMARY file types/types_c2.txt sigma1 26 types 1030 root_fail 0 base 1 zk 1 zv 1 7:0=405 8:0=523 9:0=102
+# SUMMARY file types/types_c3.txt sigma1 26 types 12815 root_fail 0 base 1 zk 1 zv 1 7:0=6474 8:0=5668 8:1=13 9:0=652 9:1=8
+# SUMMARY file types/types_c4.txt sigma1 26 types 86790 root_fail 0 base 1 zk 1 zv 1 7:0=42888 7:1=1 8:0=40391 8:1=45 9:0=3444 9:1=21
+# SUMMARY file types/types_c5.txt sigma1 26 types 303002 root_fail 0 base 1 zk 1 zv 1 7:0=125061 7:1=17 8:0=160093 8:1=163 9:0=17643 9:1=25
+# SUMMARY file types/types_c6.txt sigma1 26 types 500385 root_fail 0 base 1 zk 1 zv 1 7:0=144025 7:1=12 8:0=303850 8:1=988 9:0=51321 9:1=189
+# SUMMARY file types/types_c7.txt sigma1 26 types 316075 root_fail 0 base 1 zk 1 zv 1 7:0=50591 8:0=203074 8:1=1144 9:0=60287 9:1=979

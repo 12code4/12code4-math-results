@@ -1,0 +1,2 @@
+  ... n=1473331 blocks=1000 last_fail=None 87s
+D2P(k<=n+3) checker A  c=1/2  n in [200001, 2483346] (n-blocks of width <= n/500 above 3000): last failing n = None (row holds on [200001, 2483346]); blocks 1262; 110 s

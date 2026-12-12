@@ -1,0 +1,11 @@
+# R50 CPU ledger (core-s, child CPU)
+2.00 manual: compile + 3 timing samples (3335 1805 575) + openlist script
+5.37 mid_w0 rc 0 wall 5.5 tlim 2700 Sat Nov 28 04:12:17 2026
+15.80 mid_w1 rc 0 wall 16.1 tlim 2700 Sat Nov 28 04:12:27 2026
+0.67 zvdp_base rc 0 wall 0.7 tlim 1800 Sat Nov 28 04:15:32 2026
+1.02 zvdp_nobase rc 0 wall 1.1 tlim 1800 Sat Nov 28 04:15:33 2026
+4.19 zvdp_zkctrl rc 0 wall 4.3 tlim 1800 Sat Nov 28 04:15:50 2026
+0.01 zvdp_21 rc 0 wall 0.0 tlim 600 Sat Nov 28 04:17:09 2026
+0.01 zvdp_21nb rc 0 wall 0.0 tlim 600 Sat Nov 28 04:17:09 2026
+0.02 zvdp_21zk rc 0 wall 0.2 tlim 600 Sat Nov 28 04:17:28 2026
+3.00 manual: r50_cmp_claude.py, zvdp_compare and recount scripts (python)

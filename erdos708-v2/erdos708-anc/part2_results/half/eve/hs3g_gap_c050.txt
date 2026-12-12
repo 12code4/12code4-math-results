@@ -1,0 +1,7 @@
+HS checker A  c=1/2  n in [1501, 4607]:  (H1) fails at 0 n, last None;  (H2) fails at 0 n, last None
+  (H1) failing n: []
+  (H2) failing n: []
+  closed forms: (H1) every n >= 512, (H2) every n >= 4608
+HS checker B  c=1/2  n in [1501, 4607]:  (H1) fails at 0 n, last None;  (H2) fails at 0 n, last None
+  (H1) failing n: []
+  (H2) failing n: []

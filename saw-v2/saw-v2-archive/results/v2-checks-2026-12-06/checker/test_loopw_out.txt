@@ -1,0 +1,6 @@
+d=3: max |resolvent residual| at z_c = 4.36e-35;  w(empty) = [1.177590706101318678770675 +/- 2.27e-25]  HSS closed form = 1.177590706101318678770675  diff = 1.44e-34
+d=4: max |resolvent residual| at z_c = 2.41e-35;  w(empty) = [1.054600341386361284509023 +/- 2.49e-25]  HSS closed form = 1.054600341386361284509023  diff = 4.81e-35
+d=5: max |resolvent residual| at z_c = 4.81e-35;  w(empty) = [1.025046499872184942965708 +/- 9.76e-26]  HSS closed form = 1.025046499872184942965708  diff = 4.81e-35
+d=6: max |resolvent residual| at z_c = 2.41e-35;  w(empty) = [1.014136144355559869738037 +/- 5.68e-26]  HSS closed form = 1.014136144355559869738037  diff = -4.81e-35
+d=3 z=0.12: subcritical pipeline vs brute force, 13 taboo sets: max rel diff 2.22e-16 (20s)
+d=4 z=0.06: subcritical pipeline vs brute force, 7 taboo sets: max rel diff 0.00e+00 (65s)

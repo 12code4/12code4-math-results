@@ -1,0 +1,2 @@
+M 60 gpool 8 opool 31 Gsets 245 nodes 236967 cutL3 67101 cutUB 85941 allS 0 residue 130483 ubnew 597833 time 9.70
+M 60 residue 130483 distinctP 14150 maximalP 6301 groups 6301 certs 6301 nodes 36169777 single_OK 6301 bad 0 uncovered 0 stage1 9.9 prep 2.2 stage2 206.4 wall 218.5

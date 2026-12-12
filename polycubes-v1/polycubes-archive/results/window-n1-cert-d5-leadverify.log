@@ -1,0 +1,5 @@
+d=5 mode=N1: types=16244 slots=435824 transitions=44994490 build=67.6s
+file types 16244, my reachable types 16244, missing from file 0, extra in file 0
+root types equal: True 1024
+x = 10000/196531 (1/x = 19.6531000): failures 0 of 16244, max x*Phi/U = 0.9999995000 (24s)
+VERDICT: VALID

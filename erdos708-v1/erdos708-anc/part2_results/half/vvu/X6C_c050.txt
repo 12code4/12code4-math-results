@@ -1,0 +1,9 @@
+X6C checker A  c=1/2  n in [60, 700] (M0 = c n^2): last failing n = 145 (row holds on [146, 700]); 2 s
+  T used: 67/25: 555
+X6C checker A  c=1/2 n=145: 341 grid points T in 1.10..4.50, not certified failing: none -> certified FAIL at every grid point; 0 s
+X6C checker B  c=1/2 n=145: grid points not certified failing: none -> certified FAIL at every grid point; 1 s
+X6C checker B c=1/2 n=146 T=67/25: certified PASS; 6.3 s
+X6C checker B  c=1/2: every n in [146, 230] (85 values; at checker A's least T, B's own T-search for 0 n): not certified none; 593 s
+X6C checker B  c=1/2: every n in [231, 360] (130 values; at checker A's least T, B's own T-search for 0 n): not certified none; 947 s
+X6C checker B  c=1/2: every n in [361, 490] (130 values; at checker A's least T, B's own T-search for 0 n): not certified none; 991 s
+X6C checker B  c=1/2: every n in [491, 622] (132 values; at checker A's least T, B's own T-search for 0 n): not certified none; 1136 s

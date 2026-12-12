@@ -1,0 +1,15 @@
+   = 822834.3341351512505731856742196
+out44/p5.cand: # m=4 k=4 p=5 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 588; exact max Tw/w = 11886035052239757812734/7787243745378845
+   = 1526346.8617241168602850926875752
+out44/p6.cand: # m=4 k=4 p=6 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 52; exact max Tw/w = 21171372091527218149633/9076043349525586
+   = 2332665.3780949456639953725598103
+out44/p7.cand: # m=4 k=4 p=7 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 633; exact max Tw/w = 100356493053179544787/33564998417658
+   = 2989915.0241098663449144684029391
+out44/p8.cand: # m=4 k=4 p=8 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 5682; exact max Tw/w = 17345830781842457959029/5345997160598510
+   = 3244638.9814207288284939679221337
+OVERALL max = 3244638.9814207288284939679221337 (from out44/p8.cand)
+D = 2.5523950803  (D^16 >= max: True; (D-1e-10)^16 < max: True)

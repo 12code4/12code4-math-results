@@ -1,0 +1,11 @@
+== problems/saw-connective/src/../results/arch_m3/4-6-12_W30_p3_cert.txt
+   None
+   x_c = 0x1.1f36c1537a15ap-1 = 2526360071033005/4503599627370496;  1/x_c = 4503599627370496/2526360071033005 = 1.782643606114712;  floor9 = 1.782643606
+   Wmax = 30, classes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 688 CERT + 32 LOW lines, max theta = 0.717080, max relative B width = 1.463e-13, A^lo entries < 0: 4
+   float rho(At^lo) ~ 1.000001423114214 (Collatz-Wielandt min ratio 1.000001423114214)
+   file vector v: nonneg & nonzero = True;  At v >= v exactly: True;  min_a (At v)_a / v_a = 1.0000014231142134
+   own vector (2^-60 rounding of my Perron vector): At v >= v: True; min ratio 1.0000014231142134
+   file says: # result: CERTIFIED mu >= 1.782643606  ->  consistent with floor9: True
+   robustness: certificate survives a uniform extra relative error of 9.022e-13 on every B endpoint (the brackets are 1.5e-13 wide, so the margin is ~6x the widths)
+   >>> CERTIFICATE HOLDS: mu >= 1/x_c = 1.782643606114712 >= 1.782643606
+fable rc=0 wall=130s

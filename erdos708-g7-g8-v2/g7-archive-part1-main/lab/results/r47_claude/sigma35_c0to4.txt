@@ -1,0 +1,5 @@
+c0 # SUMMARY types 2 sigma1 35 root_fail 1 stage0_H9=1
+c1 # SUMMARY types 55 sigma1 35 root_fail 1 stage0_H7=6 stage0_H8=25 stage0_H9=23
+c2 # SUMMARY types 1030 sigma1 35 root_fail 0 stage0_H7=405 stage0_H8=523 stage0_H9=102
+c3 # SUMMARY types 12815 sigma1 35 root_fail 0 stage0_H7=6474 stage0_H8=5668 stage0_H9=652 stage1_H8=13 stage1_H9=8
+c4 # SUMMARY types 86790 sigma1 35 root_fail 0 stage0_H7=42888 stage0_H8=40391 stage0_H9=3444 stage1_H7=1 stage1_H8=45 stage1_H9=21

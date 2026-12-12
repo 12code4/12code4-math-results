@@ -1,0 +1,17 @@
+Starting exhaustive search for n=5, 24 <= max(A) <= 24 using 4 threads...
+Total 5-element sets A to test: 7315
+Done M = 24 (7315 sets) in 4256.23 s (total elapsed: 4256.23 s)
+
+=== EXHAUSTIVE SEARCH RESULTS (n=5, max(A) <= 24) ===
+Total sets evaluated: 7315
+Runtime: 4256.23 seconds
+Distribution of max_I h(A, I):
+  h = 3 : 35 sets (0.48%)
+  h = 4 : 2351 sets (32.14%)
+  h = 5 : 4929 sets (67.38%)
+
+Sets attaining max_I h(A, I) = 6:
+  None
+
+Sets attaining max_I h(A, I) >= 7:
+  None

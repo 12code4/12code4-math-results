@@ -1,0 +1,49 @@
+# lean_harness problems/saw-connective/src/lattices/3-3-3-3-6.lat h=1x+1y s=1x+-1y start=2 Wmax=8 NMAX=15 x=0x1.39434c6fff2c8p-2 mut=0
+STRUCT i=2 W=1 P=3 closed=1 dropped=0 lean_states=4 tm_states=4 stage_mismatch=0
+LSER 2 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+LSER 2 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+RES i=2 W=1 certified=1/1 rows=2/2 theta=0x0p+0/0x0p+0 bit_identical=1
+LCERT 2 1 0 0x1.7f55a29af76d1p-4 0x1.7f55a29af76d2p-4 0x0p+0 0x0p+0
+LCERT 2 1 1 0x1.39434c6fff2c8p-2 0x1.39434c6fff2c8p-2 0x0p+0 0x0p+0
+STRUCT i=2 W=2 P=5 closed=1 dropped=0 lean_states=32 tm_states=32 stage_mismatch=0
+LSER 2 2 3 0 0 1 2 2 3 6 8 10 18 28 36 56 92 128 184
+LSER 2 2 4 0 0 1 2 2 4 6 8 14 20 28 44 68 96 144 224
+RES i=2 W=2 certified=1/1 rows=12/12 theta=0x1.324a67fd361dap-4/0x1.324a67fd361dap-4 bit_identical=1
+LCERT 2 2 3 0x1.7a9ca70ffafcp-3 0x1.7a9ca70ffafdp-3 0x1.3ae816d029fd9p-44 0x1.324a67fd361dap-4
+LCERT 2 2 4 0x1.80e1eef01c66dp-3 0x1.80e1eef01c67cp-3 0x1.a65c9c56bb4c5p-43 0x1.324a67fd361dap-4
+STRUCT i=2 W=3 P=7 closed=1 dropped=0 lean_states=89 tm_states=89 stage_mismatch=0
+LSER 2 3 2 0 0 0 3 7 8 16 45 91 161 328 714 1427 2748 5586 11569
+LSER 2 3 5 0 0 0 1 5 10 16 31 71 152 296 575 1187 2443 4851 9666
+RES i=2 W=3 certified=1/1 rows=18/18 theta=0x1.51c04bb908a03p-3/0x1.51c04bb908a03p-3 bit_identical=1
+LCERT 2 3 2 0x1.ae6d8991d5436p-3 0x1.ae6d8991d5453p-3 0x1.b783cf9d4def3p-46 0x1.51c04bb908a03p-3
+LCERT 2 3 5 0x1.13aa24d7dfc16p-3 0x1.13aa24d7dfc2fp-3 0x1.edee855f470b7p-47 0x1.51c04bb908a03p-3
+STRUCT i=2 W=4 P=9 closed=1 dropped=0 lean_states=254 tm_states=254 stage_mismatch=0
+LSER 2 4 0 0 0 0 0 1 9 25 41 79 197 440 892 1878 4233 9556 21004
+LSER 2 4 1 0 0 0 0 4 13 23 49 115 243 508 1097 2407 5312 11767 25919
+RES i=2 W=4 certified=1/1 rows=20/20 theta=0x1.8c0f2bf76d0eep-3/0x1.8c0f2bf76d0eep-3 bit_identical=1
+LCERT 2 4 0 0x1.55911feafd85fp-4 0x1.55911feafd884p-4 0x1.fd82508c4043p-48 0x1.8c0f2bf76d0eep-3
+LCERT 2 4 1 0x1.032190de89fd9p-3 0x1.032190de89ff6p-3 0x1.dfae7cbecd0cep-48 0x1.8c0f2bf76d0eep-3
+STRUCT i=2 W=5 P=11 closed=1 dropped=0 lean_states=1108 tm_states=1108 stage_mismatch=0
+LSER 2 5 3 0 0 0 0 1 10 40 106 256 644 1592 3796 9012 21635 52548 129578
+LSER 2 5 4 0 0 0 0 0 6 34 100 240 580 1444 3542 8418 19822 47700 117786
+RES i=2 W=5 certified=1/1 rows=25/25 theta=0x1.1e2062cbd8e0cp-2/0x1.1e2062cbd8e0cp-2 bit_identical=1
+LCERT 2 5 3 0x1.63d7c16ed18e6p-3 0x1.63d7c16ed1925p-3 0x1.3d0d5bac3150bp-46 0x1.1e2062cbd8e0cp-2
+LCERT 2 5 4 0x1.21c7689a41b95p-3 0x1.21c7689a41bcfp-3 0x1.dc5d166c3ff3bp-47 0x1.1e2062cbd8e0cp-2
+STRUCT i=2 W=6 P=13 closed=1 dropped=0 lean_states=1688 tm_states=1688 stage_mismatch=0
+LSER 2 6 2 0 0 0 0 0 2 26 120 348 889 2388 6486 17037 43973 113844 297271
+LSER 2 6 5 0 0 0 0 0 0 8 62 236 655 1686 4492 12113 31842 82023 211907
+RES i=2 W=6 certified=1/1 rows=32/32 theta=0x1.7eeef34b3946fp-2/0x1.7eeef34b3946fp-2 bit_identical=1
+LCERT 2 6 2 0x1.8dd957f86f518p-3 0x1.8dd957f86f574p-3 0x1.40b658b29c0c8p-46 0x1.7eeef34b3946fp-2
+LCERT 2 6 5 0x1.e84b9472871a1p-4 0x1.e84b947287202p-4 0x1.8f8abc2e35494p-47 0x1.7eeef34b3946fp-2
+STRUCT i=2 W=7 P=15 closed=1 dropped=0 lean_states=5984 tm_states=5984 stage_mismatch=0
+LSER 2 7 0 0 0 0 0 0 0 0 10 98 444 1363 3652 9916 27257 73124 192247
+LSER 2 7 1 0 0 0 0 0 0 2 34 190 650 1842 5071 13892 37424 99284 261703
+RES i=2 W=7 certified=1/1 rows=34/34 theta=0x1.95e1e7e4a21f5p-2/0x1.95e1e7e4a21f5p-2 bit_identical=1
+LCERT 2 7 0 0x1.36fcab58ff4d3p-4 0x1.36fcab58ff522p-4 0x1.08825eea97d48p-47 0x1.95e1e7e4a21f5p-2
+LCERT 2 7 1 0x1.dc202f8d9a20ap-4 0x1.dc202f8d9a27fp-4 0x1.7522961bcbbe9p-47 0x1.95e1e7e4a21f5p-2
+STRUCT i=2 W=8 P=17 closed=1 dropped=0 lean_states=24724 tm_states=24724 stage_mismatch=0
+LSER 2 8 3 0 0 0 0 0 0 0 10 110 598 2275 7291 21912 63991 182131 507544
+LSER 2 8 4 0 0 0 0 0 0 0 2 54 414 1840 6212 18760 54944 158250 445322
+RES i=2 W=8 certified=1/1 rows=39/39 theta=0x1.ce0c0753c9d4ap-2/0x1.ce0c0753c9d4ap-2 bit_identical=1
+LCERT 2 8 3 0x1.4c40660ae49a4p-3 0x1.4c40660ae4a2dp-3 0x1.2dd3d8ec1db17p-46 0x1.ce0c0753c9d4ap-2
+LCERT 2 8 4 0x1.0f0c1734ef475p-3 0x1.0f0c1734ef501p-3 0x1.0b4cc6ae80d46p-46 0x1.ce0c0753c9d4ap-2

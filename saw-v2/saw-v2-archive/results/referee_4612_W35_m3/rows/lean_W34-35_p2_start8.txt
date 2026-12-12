@@ -1,0 +1,27 @@
+## 2026-11-28T10:03:48Z start (ulimit -v 5000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/4-6-12.lat 1 1 1 -1 --threads 1 --starts 8 --lean --lean2 22 --certfrom 34 --cert 35 0x1.1f11d8daab5b6p-1
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=8 threads=1
+# LEAN2: spans 22 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=8 W=4): 67 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 2 3 4 5 6 7 8 9 10 11 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=8 W=4): 398 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 67 strict dn<up, 0 order violations
+XC 0x1.1f11d8daab5b6p-1 0.56068303746513126
+CERT 8 34 2 0x1.909a5e63e0ff1p-3 0x1.909a5e63e11b2p-3 0x1.a8473bf59faf4p-48 0x1.7af03dbba0677p-1
+CERT 8 34 5 0x1.909a5e5fbf555p-3 0x1.909a5e5fbf711p-3 0x1.a8e7340be4555p-48 0x1.7af03dbba0677p-1
+CERT 8 34 9 0x1.2a04bc7b177c9p-3 0x1.2a04bc7b1792cp-3 0x1.3bf4fbeac104ep-48 0x1.7af03dbba0677p-1
+CERT 8 34 10 0x1.2a04bc7c53c06p-3 0x1.2a04bc7c53d69p-3 0x1.3bc5264acce2cp-48 0x1.7af03dbba0677p-1
+# lean2 i=8 W=34 sweeps=6 states=83332852 maxstage=4195565 moves=119884398 rows=103 theta=0.740114 (build 206.7s, total 270.8s, rss=723MB)
+#   lean i=8 W=35 sweep 0: |S0| 1 -> 1550548, states 15255537, maxstage 2821284 (8.0s, rss=723MB)
+#   lean i=8 W=35 sweep 1: |S0| 1550548 -> 4431020, states 146264099, maxstage 9660524 (83.8s, rss=723MB)
+#   lean i=8 W=35 sweep 2: |S0| 4431020 -> 4515935, states 192264607, maxstage 9844096 (185.8s, rss=723MB)
+#   lean i=8 W=35 sweep 3: |S0| 4515935 -> 4515981, states 193258836, maxstage 9844194 (289.2s, rss=723MB)
+#   lean i=8 W=35 sweep 4: |S0| 4515981 -> 4515981, states 193259345, maxstage 9844194 (392.5s, rss=723MB)
+#   lean i=8 W=35 sweep 5 (final): |S0| 4515981 -> 4515981, states 193259345, maxstage 9844194 (493.1s, rss=1592MB)
+# lean i=8 W=35 K=0 cap=0 sweeps=6 closed=1 states=193259345 maxstage=9844194 moves=279119755 dropped_moves=0 pruned=0 rows=124 (build 493.1s, total 593.9s, rss=1592MB)
+LOW 8 35 0 0x1.5d1fde5a2cd35p-2
+LOW 8 35 1 0x1.5d1fde6803358p-2
+LOW 8 35 8 0x1.33481aeb4e365p-2
+LOW 8 35 11 0x1.33481b073276bp-2
+# total 864.9s
+## rtime wall=864.9s user=845.8s maxrss=1592MB rc=0
+## 2026-11-28T10:18:13Z done

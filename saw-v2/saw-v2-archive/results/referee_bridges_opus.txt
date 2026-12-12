@@ -1,0 +1,155 @@
+# referee_bridges.py (Opus referee, 2026-10-15), owner's PC, Python 3.13, uncommitted working tree on top of b28233f
+## python src/referee_bridges.py series 6 16
+l=2: row-TM b == DFS: True  [0, 1, 4, 8, 12, 18, 28, 48, 80, 134, 216]
+l=3: row-TM b == DFS: True  [0, 0, 1, 6, 18, 38, 70, 126, 236, 452, 880]
+l=4: row-TM b == DFS: True  [0, 0, 0, 1, 8, 32, 88, 198, 408, 828, 1696]
+l=5: row-TM b == DFS: True  [0, 0, 0, 0, 1, 10, 50, 170, 458, 1082, 2408]
+l=6: row-TM b == DFS: True  [0, 0, 0, 0, 0, 1, 12, 72, 292, 922, 2484]
+l=1: (R) a == DFS irreducible (definition): True  [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+l=2: (R) a == DFS irreducible (definition): True  [0, 0, 0, 0, 0, 2, 8, 24, 52, 102, 180, 312, 524]
+l=3: (R) a == DFS irreducible (definition): True  [0, 0, 0, 0, 0, 0, 0, 0, 2, 14, 74, 270, 840]
+l=4: (R) a == DFS irreducible (definition): True  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 20]
+l=5: (R) a == DFS irreducible (definition): True  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+l=6: (R) a == DFS irreducible (definition): True  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+SERIES ALL OK 5.6s
+## python src/referee_bridges.py states 8
+L=2: states (incl. empty) 7  row transitions 20  completions 7  0.0s
+L=3: states (incl. empty) 17  row transitions 84  completions 15  0.0s
+L=4: states (incl. empty) 42  row transitions 346  completions 31  0.0s
+L=5: states (incl. empty) 106  row transitions 1440  completions 63  0.0s
+L=6: states (incl. empty) 272  row transitions 6089  completions 127  0.1s
+L=7: states (incl. empty) 708  row transitions 26137  completions 255  0.5s
+L=8: states (incl. empty) 1865  row transitions 113663  completions 511  2.4s
+## python src/referee_bridges.py cert 6 0x1.89b25be722891p-2 600   (C's x_c for L=6)
+l=1: B in [0.86476000729381219, 0.86476000729381219] relw 0.0e+00  Blo.hex=0x1.bac1d2dc6e690p-1  A_lo=8.647600072938122e-01  
+l=2: B in [0.80630402162814685, 0.80630402162814696] relw 6.4e-17  Blo.hex=0x1.9cd3e1770d65dp-1  A_lo=5.849415141335274e-02  {'rows': 60, 'theta': 0.5322862045741539, 'nstates': 6, 'ntrans': 20, 'secs': 0.0}
+l=3: B in [0.77802820691244945, 0.77802820691244956] relw 7.1e-17  Blo.hex=0x1.8e59b6901be65p-1  A_lo=3.018533248540671e-02  {'rows': 81, 'theta': 0.627083780025352, 'nstates': 16, 'ntrans': 84, 'secs': 0.0}
+l=4: B in [0.76578926449436291, 0.76578926449436302] relw 9.8e-17  Blo.hex=0x1.881587cd432a6p-1  A_lo=1.971444874340276e-02  {'rows': 102, 'theta': 0.6922831804474079, 'nstates': 41, 'ntrans': 346, 'secs': 0.0}
+l=5: B in [0.76389375427234507, 0.76389375427234518] relw 8.5e-17  Blo.hex=0x1.871d15086fcfdp-1  A_lo=1.477290276737550e-02  {'rows': 125, 'theta': 0.739777408696626, 'nstates': 105, 'ntrans': 1440, 'secs': 0.2}
+l=6: B in [0.76960801392212086, 0.76960801392212097] relw 9.8e-17  Blo.hex=0x1.8a0a0fc511ee6p-1  A_lo=1.207315729828476e-02  {'rows': 148, 'theta': 0.7759228300553579, 'nstates': 271, 'ntrans': 6089, 'secs': 0.9}
+L=6 x=0x1.89b25be722891p-2: sum A_lo - 1 = 1.634674e-12  ok=True  1/x=2.600986905495  1.2s
+## python src/referee_bridges.py cert 7 0x1.88c881e12b9fbp-2 400   (C's x_c for L=7)
+l=1: B in [0.86094986716524013, 0.86094986716524013] relw 0.0e+00  Blo.hex=0x1.b8ce6bc5f0c4bp-1  A_lo=8.609498671652401e-01  
+l=2: B in [0.79849937145985683, 0.79849937145985683] relw 5.4e-17  Blo.hex=0x1.98d4e8dc97e15p-1  A_lo=5.726469768801225e-02  {'rows': 60, 'theta': 0.5307089772753565, 'nstates': 6, 'ntrans': 20, 'secs': 0.0}
+l=3: B in [0.76586083531848015, 0.76586083531848026] relw 8.7e-17  Blo.hex=0x1.881ee951f5d18p-1  A_lo=2.909087366083690e-02  {'rows': 80, 'theta': 0.6249715987182226, 'nstates': 16, 'ntrans': 84, 'secs': 0.0}
+l=4: B in [0.74880604375862736, 0.74880604375862747] relw 9.9e-17  Blo.hex=0x1.7f638179fb1c3p-1  A_lo=1.866665039938698e-02  {'rows': 101, 'theta': 0.6897353984467777, 'nstates': 41, 'ntrans': 346, 'secs': 0.0}
+l=5: B in [0.74156206657639512, 0.74156206657639523] relw 9.7e-17  Blo.hex=0x1.7bae05efccb18p-1  A_lo=1.372071894910562e-02  {'rows': 123, 'theta': 0.7368608615179536, 'nstates': 105, 'ntrans': 1440, 'secs': 0.2}
+l=6: B in [0.74130906189229573, 0.74130906189229584] relw 8.9e-17  Blo.hex=0x1.7b8cdc821c986p-1  A_lo=1.098342688592389e-02  {'rows': 146, 'theta': 0.7726848284803435, 'nstates': 271, 'ntrans': 6089, 'secs': 0.7}
+l=7: B in [0.74651067503543156, 0.74651067503543167] relw 8.1e-17  Blo.hex=0x1.7e36a5aec8bc6p-1  A_lo=9.323765253254833e-03  {'rows': 170, 'theta': 0.8008545775931882, 'nstates': 707, 'ntrans': 26137, 'secs': 3.6}
+L=7 x=0x1.88c881e12b9fbp-2: sum A_lo - 1 = 1.760572e-12  ok=True  1/x=2.607035935048  4.5s
+## python src/referee_bridges.py post results/bridges_cert_L16.txt results/bridges_cert_L15.txt
+results/bridges_cert_L16.txt: L=16 x_c=6858477758565173/18014398509481984  sum A_lo - 1 = 6.575725e-09  ok=True
+   1/x_c = 18014398509481984/6858477758565173  = 2.626588456452; floor9 = 2626588456e-9
+   1/x_c >= 2.626588456: True;  > Jensen 2.625622: True
+results/bridges_cert_L15.txt: L=15 x_c=3430483842923967/9007199254740992  sum A_lo - 1 = 6.418817e-09  ok=True
+   1/x_c = 9007199254740992/3430483842923967  = 2.625635236067; floor9 = 2625635236e-9
+   1/x_c >= 2.626588456: False;  > Jensen 2.625622: True
+## python src/referee_bridges.py cert 8 0x1.881b9d8324ec4p-2 300   (C's x_c for L=8; output cut at 140 chars; run 18.6 s)
+l=1: B in [0.85814168170765059, 0.85814168170765059] relw 0.0e+00  Blo.hex=0x1.b75e58b489a04p-1  A_lo=8.581416817076506e-01
+l=2: B in [0.79277898885965492, 0.79277898885965503] relw 8.9e-17  Blo.hex=0x1.95e720ac37619p-1  A_lo=5.637184297562030e-02  rows 59
+l=3: B in [0.75699920647818586, 0.75699920647818586] relw 7.1e-17  Blo.hex=0x1.83956665d7f0ep-1  A_lo=2.830748362361223e-02  rows 80
+l=4: B in [0.73652359678942148, 0.73652359678942148] relw 7.5e-17  Blo.hex=0x1.79199ef1e2be0p-1  A_lo=1.792878041482793e-02  rows 101
+l=5: B in [0.72553487449741605, 0.72553487449741616] relw 9.2e-17  Blo.hex=0x1.73794e9c25d1dp-1  A_lo=1.299282411048026e-02  rows 122
+l=6: B in [0.72116675761696114, 0.72116675761696125] relw 9.6e-17  Blo.hex=0x1.713cc4eddabaep-1  A_lo=1.024386075062403e-02  rows 144
+l=7: B in [0.72183188070090132, 0.72183188070090143] relw 9.2e-17  Blo.hex=0x1.7193f2c1a41e7p-1  A_lo=8.556564455197811e-03  rows 167
+l=8: B in [0.72658694133439539, 0.7265869413343955] relw 8.5e-17  Blo.hex=0x1.7403341d76bb7p-1  A_lo=7.456961963865436e-03  rows 191
+L=8 x=0x1.881b9d8324ec4p-2: sum A_lo - 1 = 1.878554e-12  ok=True  1/x=2.611526247263  18.6s
+## containment (exact): referee B_l intervals (width ~1e-16 rel) lie inside the C CERT intervals of results/bridges_cloud.txt
+## for L=6 (l=2..6) and L=7 (l=2..7): all True; C relative widths 2.4e-14 .. 6.1e-14.
+## L=9, float (numpy, round-to-nearest, 400 rows) with the referee row TM at C's accepted x_c = 0x1.8797154c35bcdp-2:
+L=9 states incl. empty 4963 build 11.6 s
+B_9(x_c) float (referee) = 0.7091254987791679  rows 400 12.5 s
+C interval 0.7091254987791364 0.709125498779193  referee float inside (to 1e-15 rel): True  rel dev from C mid 4.5e-15
+## raw L=16 CERT/LOW lines in bridges_cloud.txt == lines of bridges_cert_L16.txt: True; exact recheck from the RAW lines:
+## sumAlo-1 = 6.5757248722940896e-09; RECHECK line alone (B_16^lo 0x1.40b5cf848f1e9p-1) also passes.
+## Robustness of the L=16 certificate (exact, bisection): the check survives an extra uniform relative error of
+## 7.5e-13 on every B_l endpoint (l = 2..16; B_1 exact), i.e. ~5x the C widths (<= 1.5e-13); the Lemma-4 tails
+## are <= 1.0e-14 relative; B_16^lo alone may drop by 1.05e-8 relative.
+
+==================================================================================================
+## Addendum (2026-10-15): C port src/referee_bridges.c vs bridges_tm.c, L <= 13 (Actions run 38682091499,
+## branch wip/referee-bridges @ 242e0e9; bridges_tm.c there byte-identical to the L=16 production commit 53f328b)
+## Build: gcc -O2 -Wall -o rb referee_bridges.c -lm; gcc -O2 -fopenmp -frounding-math -o bts referee_bt_sizes.c -lm
+## Run: ./bts 13 && ./rb 13 0x1.85dbfca7fcb35p-2   (6 min 12 s, peak RSS 1.3 GB). Raw: results/referee_bridges_c_l13_run38682091499.txt
+## Exact comparison: python src/referee_bridges.py cmp RAW RAW results/bridges_cloud.txt 16
+## (KINK = referee kink-position counts |V_0|,...,|V_{l-1}|; bt.c = bridges_tm.c tm->size[c])
+KINK l=2: referee [7, 14]
+            bt.c    [7, 14]  identical=True
+KINK l=3: referee [17, 34, 34]
+            bt.c    [17, 34, 34]  identical=True
+KINK l=4: referee [42, 84, 84, 84]
+            bt.c    [42, 84, 84, 84]  identical=True
+KINK l=5: referee [106, 212, 212, 212, 212]
+            bt.c    [106, 212, 212, 212, 212]  identical=True
+KINK l=6: referee [272, 544, 544, 544, 544, 544]
+            bt.c    [272, 544, 544, 544, 544, 544]  identical=True
+KINK l=7: referee [708, 1416, 1416, 1416, 1416, 1416, 1416]
+            bt.c    [708, 1416, 1416, 1416, 1416, 1416, 1416]  identical=True
+KINK l=8: referee [1865, 3730, 3730, 3730, 3730, 3730, 3730, 3730]
+            bt.c    [1865, 3730, 3730, 3730, 3730, 3730, 3730, 3730]  identical=True
+KINK l=9: referee [4963, 9926, 9926, 9926, 9926, 9926, 9926, 9926, 9926]
+            bt.c    [4963, 9926, 9926, 9926, 9926, 9926, 9926, 9926, 9926]  identical=True
+KINK l=10: referee [13323, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646]
+            bt.c    [13323, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646]  identical=True
+KINK l=11: referee [36037, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074]
+            bt.c    [36037, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074]  identical=True
+KINK l=12: referee [98123, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246]
+            bt.c    [98123, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246]  identical=True
+KINK l=13: referee [268737, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474]
+            bt.c    [268737, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474]  identical=True
+production block: span 16 at x_c = 0x1.85dbfca7fcb35p-2 (exact match)
+B_2(x_c): referee [0.7740334677430191, 0.7740334677430192] relw 1.0e-16 (M=4, rows=59); C [0.7740334677430056, 0.7740334677430252] relw 2.5e-14; overlap=True; |P^-C_lo|/P=1.7e-14
+B_3(x_c): referee [0.7282927414076945, 0.7282927414076946] relw 2.0e-16 (M=8, rows=78); C [0.7282927414076804, 0.728292741407702] relw 3.0e-14; overlap=True; |P^-C_lo|/P=1.9e-14
+B_4(x_c): referee [0.6972368015300553, 0.6972368015300555] relw 3.3e-16 (M=17, rows=98); C [0.6972368015300388, 0.6972368015300664] relw 4.0e-14; overlap=True; |P^-C_lo|/P=2.4e-14
+B_5(x_c): referee [0.6749681001219769, 0.6749681001219774] relw 6.3e-16 (M=37, rows=119); C [0.6749681001219588, 0.6749681001219903] relw 4.6e-14; overlap=True; |P^-C_lo|/P=2.7e-14
+B_6(x_c): referee [0.6585425072251353, 0.6585425072251363] relw 1.4e-15 (M=81, rows=139); C [0.658542507225115, 0.6585425072251516] relw 5.6e-14; overlap=True; |P^-C_lo|/P=3.2e-14
+B_7(x_c): referee [0.6462913691971123, 0.6462913691971145] relw 3.4e-15 (M=181, rows=160); C [0.6462913691970894, 0.646291369197131] relw 6.4e-14; overlap=True; |P^-C_lo|/P=3.7e-14
+B_8(x_c): referee [0.6371839548427745, 0.6371839548427797] relw 8.3e-15 (M=411, rows=181); C [0.6371839548427511, 0.6371839548427976] relw 7.3e-14; overlap=True; |P^-C_lo|/P=4.1e-14
+B_9(x_c): referee [0.6305430318771229, 0.630543031877136] relw 2.1e-14 (M=937, rows=202); C [0.6305430318771005, 0.6305430318771533] relw 8.4e-14; overlap=True; |P^-C_lo|/P=4.6e-14
+B_10(x_c): referee [0.6259026139902396, 0.6259026139902724] relw 5.2e-14 (M=2155, rows=223); C [0.6259026139902246, 0.6259026139902831] relw 9.3e-14; overlap=True; |P^-C_lo|/P=5.0e-14
+B_11(x_c): referee [0.6229305148720032, 0.6229305148720856] relw 1.3e-13 (M=4969, rows=245); C [0.6229305148720091, 0.6229305148720743] relw 1.0e-13; overlap=True; |P^-C_lo|/P=5.7e-14
+B_12(x_c): referee [0.6213833285072393, 0.6213833285074466] relw 3.3e-13 (M=11521, rows=267); C [0.6213833285073046, 0.6213833285073762] relw 1.2e-13; overlap=True; |P^-C_lo|/P=6.2e-14
+B_13(x_c): referee [0.6210788549877816, 0.6210788549883038] relw 8.4e-13 (M=26761, rows=290); C [0.6210788549880008, 0.6210788549880786] relw 1.3e-13; overlap=True; |P^-C_lo|/P=6.7e-14
+CMP ALL OK
+
+## Addendum, part 2: same comparison against bridges_tm.c v2 (staged generation, 5a8028c; the span-17 generator),
+## Actions run 38777683896 @ 2d71978: ./bts 13 && ./rb 13 0x1.85bc62e1d9dd8p-2 (x_c of span 17; 7 min 7 s, 1.3 GB).
+## Raw: results/referee_bridges_c_l13_v2_run38777683896.txt;  cmp RAW RAW results/bridges_L17_run38682551040.txt 17
+KINK l=2: referee [7, 14]
+            bt.c    [7, 14]  identical=True
+KINK l=3: referee [17, 34, 34]
+            bt.c    [17, 34, 34]  identical=True
+KINK l=4: referee [42, 84, 84, 84]
+            bt.c    [42, 84, 84, 84]  identical=True
+KINK l=5: referee [106, 212, 212, 212, 212]
+            bt.c    [106, 212, 212, 212, 212]  identical=True
+KINK l=6: referee [272, 544, 544, 544, 544, 544]
+            bt.c    [272, 544, 544, 544, 544, 544]  identical=True
+KINK l=7: referee [708, 1416, 1416, 1416, 1416, 1416, 1416]
+            bt.c    [708, 1416, 1416, 1416, 1416, 1416, 1416]  identical=True
+KINK l=8: referee [1865, 3730, 3730, 3730, 3730, 3730, 3730, 3730]
+            bt.c    [1865, 3730, 3730, 3730, 3730, 3730, 3730, 3730]  identical=True
+KINK l=9: referee [4963, 9926, 9926, 9926, 9926, 9926, 9926, 9926, 9926]
+            bt.c    [4963, 9926, 9926, 9926, 9926, 9926, 9926, 9926, 9926]  identical=True
+KINK l=10: referee [13323, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646]
+            bt.c    [13323, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646, 26646]  identical=True
+KINK l=11: referee [36037, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074]
+            bt.c    [36037, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074, 72074]  identical=True
+KINK l=12: referee [98123, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246]
+            bt.c    [98123, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246, 196246]  identical=True
+KINK l=13: referee [268737, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474]
+            bt.c    [268737, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474, 537474]  identical=True
+production block: span 17 at x_c = 0x1.85bc62e1d9dd8p-2 (exact match)
+B_2(x_c): referee [0.7730175657458995, 0.7730175657458995] relw 1.0e-16 (M=4, rows=59); C [0.7730175657458862, 0.7730175657459057] relw 2.5e-14; overlap=True; |P^-C_lo|/P=1.7e-14
+B_3(x_c): referee [0.7267515325701218, 0.7267515325701219] relw 2.0e-16 (M=8, rows=78); C [0.7267515325701084, 0.72675153257013] relw 3.0e-14; overlap=True; |P^-C_lo|/P=1.9e-14
+B_4(x_c): referee [0.6951492108478694, 0.6951492108478696] relw 3.3e-16 (M=17, rows=98); C [0.6951492108478523, 0.6951492108478795] relw 3.9e-14; overlap=True; |P^-C_lo|/P=2.5e-14
+B_5(x_c): referee [0.6723109921978393, 0.6723109921978396] relw 6.5e-16 (M=37, rows=118); C [0.6723109921978211, 0.672310992197852] relw 4.6e-14; overlap=True; |P^-C_lo|/P=2.7e-14
+B_6(x_c): referee [0.6552910144127232, 0.6552910144127241] relw 1.4e-15 (M=81, rows=139); C [0.655291014412703, 0.6552910144127388] relw 5.5e-14; overlap=True; |P^-C_lo|/P=3.1e-14
+B_7(x_c): referee [0.6424189577508564, 0.6424189577508586] relw 3.4e-15 (M=181, rows=159); C [0.6424189577508334, 0.6424189577508747] relw 6.4e-14; overlap=True; |P^-C_lo|/P=3.8e-14
+B_8(x_c): referee [0.6326623994570263, 0.6326623994570315] relw 8.3e-15 (M=411, rows=180); C [0.6326623994570029, 0.6326623994570494] relw 7.4e-14; overlap=True; |P^-C_lo|/P=4.1e-14
+B_9(x_c): referee [0.6253423484034794, 0.6253423484034923] relw 2.1e-14 (M=937, rows=201); C [0.6253423484034573, 0.625342348403509] relw 8.3e-14; overlap=True; |P^-C_lo|/P=4.6e-14
+B_10(x_c): referee [0.6199909690587504, 0.6199909690587829] relw 5.2e-14 (M=2155, rows=223); C [0.6199909690587352, 0.6199909690587934] relw 9.4e-14; overlap=True; |P^-C_lo|/P=5.1e-14
+B_11(x_c): referee [0.616274120045143, 0.6162741200452242] relw 1.3e-13 (M=4969, rows=244); C [0.6162741200451477, 0.6162741200452125] relw 1.1e-13; overlap=True; |P^-C_lo|/P=5.8e-14
+B_12(x_c): referee [0.6139463220485946, 0.6139463220487986] relw 3.3e-13 (M=11521, rows=266); C [0.6139463220486581, 0.6139463220487296] relw 1.2e-13; overlap=True; |P^-C_lo|/P=6.3e-14
+B_13(x_c): referee [0.6128231722975686, 0.6128231722980803] relw 8.4e-13 (M=26761, rows=288); C [0.6128231722977828, 0.6128231722978608] relw 1.3e-13; overlap=True; |P^-C_lo|/P=6.8e-14
+CMP ALL OK

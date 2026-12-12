@@ -1,0 +1,6 @@
+D3 c=13/20 n0=309861 T*=59/20 lam*=0 | n0-1 fails for all 301 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D3 c=3/5 n0=501650 T*=149/50 lam*=0 | n0-1 fails for all 301 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D3 c=11/20 n0=826450 T*=301/100 lam*=0 | n0-1 fails for all 301 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D3 c=1/2 n0=1391812 T*=76/25 lam*=0 | n0-1 fails for all 301 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D3 c=49/100 n0=1523400 T*=76/25 lam*=0 | n0-1 fails for all 301 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D3 c=2021/4200 n0=1698628 T*=61/20 lam*=0 | n0-1 fails for all 301 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True

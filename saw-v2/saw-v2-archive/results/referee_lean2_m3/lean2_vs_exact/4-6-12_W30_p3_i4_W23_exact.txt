@@ -1,0 +1,7 @@
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=4 threads=1
+# rounding self-test (1 threads): 70 strict dn<up, 0 order violations
+XC 0x1.1f36c1537a15ap-1 0.56096462387089763
+CERT 4 23 6 0x1.57ab8ea669208p-2 0x1.57ab8ea6692fep-2 0x1.d9f087f0bc616p-47 0x1.55c7493cba998p-1
+CERT 4 23 7 0x1.57ab90a947b9fp-2 0x1.57ab90a947c9p-2 0x1.c22b073f70806p-47 0x1.55c7493cba998p-1
+# i=4 W=23 states=1008146 edges=1420406 rows=77 theta=0.667536 (1.4s)
+# total 1.4s

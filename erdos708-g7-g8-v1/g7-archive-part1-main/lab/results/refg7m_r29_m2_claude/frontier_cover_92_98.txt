@@ -1,0 +1,25 @@
+# R29 (referee of Entry 161), machine 2 = cloud container 2, 4 cores, shared (1 core used); code commit 7bfab96; 2026-11-27 ~03:15-03:25 UTC.
+# Range: every composite M in [92, 98]. Method (own code, no g7f_* program used):
+#   src/refg7m_pool_m2_claude.py M   pool of A(M) (own factorisation, own exhaustive W'-packability at (6,3)), fine vector at P_F = 23
+#   src/refg7m_enum_m2_claude.c      every 6-subset of the pool with <= 1 element in (M/9, M/7], plus M; distinct fine vectors (hash set)
+#   src/refg7m_fcheck_m2_claude.c    exact Pareto maxima; each maximum checked DIRECTLY against the K lines of
+#                                    results/g7f/strip/main.cert.txt.gz + results/g7f/front2/prod.cert.txt.gz with M0 <= M and T <= 9,
+#                                    at P0 = 11, else 17, else 23 (core_{P0} <= K-core pointwise, T + kappa_{P0} <= 9; empty core: kappa <= 9).
+# "frontier SAME" = my maxima, as a set, equal the fine vectors of the F lines of prod.cert for that M (sorted-file cmp).
+# Pool sizes agree with prod.log.txt (34, 27, 14, 47, 63, 65). Level counts below are first-success in MY order, not the authors'.
+M   pool  sets        distinct  maxima  frontier  klines  cert_11  cert_17  cert_23  uncovered  wall_s
+92  34    1344904     50255     14930   SAME      25749   11919    3009     2        0          1.5
+93  27    296010      20032     6560    SAME      25751   6047     513      0        0          0.4
+94  14    3003        1092      1001    SAME      25751   1000     1        0        0          <0.1
+95  47    10737573    179516    38835   SAME      27799   26596    12179    60       0          10.3
+96  63    67945521    282770    48307   SAME      29485   42419    5888     0        0          17.3
+98  65    82598880    296345    47778   SAME      31951   40368    7395     15       0          18.4
+# Total: 157,411 maxima (= the 157,411 F lines of prod.cert), 0 uncovered. Valid given that every K line used is true:
+# the 25,375 strip K lines were re-decided in results/refg7m_m2_claude/klines_redecided.txt.gz (all OK), the prod K lines in prod_klines_*.txt.gz here.
+#
+# Cross-check by residue sets (stage 1 = authors' refereed g7f_enum --keepS; coverage = src/refg7m_cover_m2_claude.py with the combined K lines
+# of strip main.cert + front2 prod.cert, P0 in {11, 17, 23, inf}):
+M 94 gpool 2 opool 12 Gsets 4 nodes 6084 cutL3 0 cutUB 345 allS 0 residue 2633 ubnew 12601 time 0.24
+M 94 residue 2633 distinct 969 uncovered 0 P0used {11: 968, 17: 1}
+verdict ALL COVERED   (wall 1 s)
+# M = 92 was attempted too: g7f_enum 92 92 --keepS had not finished after 10 min of CPU and was stopped (1-core budget); no verdict for M = 92.

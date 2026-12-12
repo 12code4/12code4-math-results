@@ -1,0 +1,14 @@
+## 2026-11-28T09:32:13Z start (ulimit -v 5000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/4-6-12.lat 1 1 1 -1 --threads 1 --starts 9 --topskip 9 --certfrom 32 --cert 35 0x1.1f11d8daab5b6p-1
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=9 threads=1
+# rounding self-test (1 threads): 23 strict dn<up, 0 order violations
+XC 0x1.1f11d8daab5b6p-1 0.56068303746513126
+CERT 9 32 6 0x1.b3b1ecb592707p-3 0x1.b3b1ecb5928d7p-3 0x1.be8a1bd1c06d8p-48 0x1.787ddc65199a2p-1
+CERT 9 32 7 0x1.b3b1ecc0ea9fcp-3 0x1.b3b1ecc0eabbfp-3 0x1.b040f34bdd541p-48 0x1.787ddc65199a2p-1
+# i=9 W=32 states=37303596 edges=52931655 rows=101 theta=0.735335 (34.1s)
+CERT 9 34 3 0x1.909a5e63e0ffep-3 0x1.909a5e63e11b7p-3 0x1.a035e2582bd38p-48 0x1.7af03dbba0662p-1
+CERT 9 34 4 0x1.909a5e5fbf557p-3 0x1.909a5e5fbf71p-3 0x1.a8e7340be4529p-48 0x1.7af03dbba0662p-1
+# i=9 W=34 states=44085036 edges=61228098 rows=103 theta=0.740114 (40.2s)
+# i=9 W=35 top span skipped (--topskip): no LOW line, lower bound 0
+# total 74.4s
+## rtime wall=74.4s user=72.9s maxrss=1808MB rc=0
+## 2026-11-28T09:33:28Z done

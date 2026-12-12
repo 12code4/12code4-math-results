@@ -1,0 +1,8 @@
+Z(a=3,b=1,c=4,N=2) = 37552099344   [V=24 E=72 peak_states=7476 max_open=13]
+  time .015888201s
+Z(a=3,b=1,c=4,N=3) = 1963848759191792   [V=36 E=108 peak_states=861432 max_open=19]
+  time .944728978s
+Z(a=4,b=3,c=3,N=2) = 35799643584   [V=24 E=72 peak_states=80636 max_open=17]
+  time .078179843s
+Z(a=4,b=3,c=3,N=3) = 1853055317794752   [V=36 E=108 peak_states=27588838 max_open=25]
+  time 57.135820059s

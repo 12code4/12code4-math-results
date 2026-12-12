@@ -1,0 +1,21 @@
+XB 6 0x1.f675042a4d521p-3 0.24534037832351266
+BEAMPASS 6 0 0x1.5678b4f13aa16p-10 1   # lo=1.306425136415106e-03 maxD=434 maxE=612 maxkept=434 pruned=0 0.0s rss=3MB
+BEAMPASS 6 1000 0x1.5678b4f13aa16p-10 1   # lo=1.306425136415106e-03 maxD=434 maxE=612 maxkept=434 pruned=0 0.0s rss=3MB
+BEAMPASS 6 100 0x0p+0 1   # lo=0.000000000000000e+00 maxD=270 maxE=334 maxkept=100 pruned=253 0.0s rss=3MB
+BEAMPASS 6 10 0x0p+0 1   # lo=0.000000000000000e+00 maxD=34 maxE=37 maxkept=10 pruned=83 0.0s rss=3MB
+BEAMPASS 6 3 0x0p+0 1   # lo=0.000000000000000e+00 maxD=12 maxE=12 maxkept=3 pruned=35 0.0s rss=3MB
+BEAMPASS 6 1 0x0p+0 1   # lo=0.000000000000000e+00 maxD=7 maxE=7 maxkept=1 pruned=19 0.0s rss=3MB
+XB 6 0x1.f675042a4d521p-3 0.24534037832351266
+BEAMPASS 6 0 0x1.027bd72e553a2p-5 2   # lo=3.155319240128242e-02 maxD=3297 maxE=5847 maxkept=3297 pruned=0 0.0s rss=3MB
+BEAMPASS 6 1000 0x1.020269f991bf1p-5 2   # lo=3.149529169291288e-02 maxD=1492 maxE=2460 maxkept=1000 pruned=1820 0.0s rss=3MB
+BEAMPASS 6 100 0x0p+0 2   # lo=0.000000000000000e+00 maxD=355 maxE=481 maxkept=100 pruned=942 0.0s rss=3MB
+BEAMPASS 6 10 0x0p+0 2   # lo=0.000000000000000e+00 maxD=52 maxE=59 maxkept=10 pruned=209 0.0s rss=3MB
+BEAMPASS 6 3 0x0p+0 2   # lo=0.000000000000000e+00 maxD=21 maxE=21 maxkept=3 pruned=76 0.0s rss=3MB
+BEAMPASS 6 1 0x0p+0 2   # lo=0.000000000000000e+00 maxD=7 maxE=7 maxkept=1 pruned=38 0.0s rss=3MB
+XB 6 0x1.f675042a4d521p-3 0.24534037832351266
+BEAMPASS 6 0 0x1.2f4040c28ed31p-3 3   # lo=1.480717715620386e-01 maxD=3598 maxE=7771 maxkept=3598 pruned=0 0.0s rss=3MB
+BEAMPASS 6 1000 0x1.2aa9b929793fbp-3 3   # lo=1.458315339833972e-01 maxD=1576 maxE=2535 maxkept=1000 pruned=4509 0.0s rss=3MB
+BEAMPASS 6 100 0x0p+0 3   # lo=0.000000000000000e+00 maxD=400 maxE=496 maxkept=100 pruned=1710 0.0s rss=3MB
+BEAMPASS 6 10 0x0p+0 3   # lo=0.000000000000000e+00 maxD=59 maxE=61 maxkept=10 pruned=342 0.0s rss=3MB
+BEAMPASS 6 3 0x0p+0 3   # lo=0.000000000000000e+00 maxD=21 maxE=21 maxkept=3 pruned=117 0.0s rss=3MB
+BEAMPASS 6 1 0x0p+0 3   # lo=0.000000000000000e+00 maxD=7 maxE=7 maxkept=1 pruned=57 0.0s rss=3MB

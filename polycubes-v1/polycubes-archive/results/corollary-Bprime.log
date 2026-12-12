@@ -1,0 +1,24 @@
+# python3 src/percolation/corB_prime.py  (python-flint arb, 256 bits; cloud container; 2026-12-08T06:05:29Z)
+[lemma] f(r)/e >= r + 1/2 - 1/(24r) - 1/(3r^2) - 1/(8r^3): spot-checked at 399 points in [1.25, 1e11]
+[i] p_c > 1/(2d - 5/2 + 29/(20d)) for every d >= 2: balls on [2,40], hand bound for d >= 35
+[ii] C = 6/5: holds for d in [51, 1500] in balls (fails at d = 50); hand bound for d >= 1500
+[ii] C = 23/20: holds for d in [152, 1500] in balls (fails at d = 151); hand bound for d >= 1500
+[ii] C = 57/50: holds for d in [253, 1500] in balls (fails at d = 252); hand bound for d >= 1500
+d= 2 (window cert       4.61004): C_d <= 1.4414, p_c > 0.450308
+d= 3 (window, Theorem W 9.26200): C_d <= 1.2587, p_c > 0.255130
+d= 4 (window            14.39440): C_d <= 1.2132, p_c > 0.172316
+d= 5 (window            19.65310): C_d <= 1.1788, p_c > 0.129270
+d= 6 (Theorem 1 cert    25.04011): C_d <= 1.2977, p_c > 0.102920
+d= 7 (Theorem 1 cert    30.38556): C_d <= 1.2737, p_c > 0.085602
+d= 8 (Theorem 1 cert    35.75561): C_d <= 1.2555, p_c > 0.073223
+d= 9 (Theorem 1 cert    41.14157): C_d <= 1.2411, p_c > 0.063947
+d=10 (Theorem 1 cert    46.53838): C_d <= 1.2296, p_c > 0.056744
+d=11 (Theorem 1 cert    51.94291): C_d <= 1.2201, p_c > 0.050992
+d=12 (Theorem 1 cert    57.35311): C_d <= 1.2122, p_c > 0.046294
+d=  13 (Theorem 2): C_d <= 1.4161
+d=  20 (Theorem 2): C_d <= 1.3142
+d=  40 (Theorem 2): C_d <= 1.2196
+d= 100 (Theorem 2): C_d <= 1.1629
+d=1000 (Theorem 2): C_d <= 1.1288
+asymptotic: C_d -> 53/48 + 1/48 = 9/8 from Theorem 2
+# inputs sha256: window-check-cert-d2.json.gz 3fd83add29f0872b770168b2bc252713615491e96fa92d181cfe0d209f605785, certs-d2-12.json 4f8610e45c43d3a47b7ffd89b646a7dfcf0f342f9183a5aa7cf69eda45dcebac

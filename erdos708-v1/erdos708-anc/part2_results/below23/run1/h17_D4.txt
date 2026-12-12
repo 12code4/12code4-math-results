@@ -1,0 +1,8 @@
+D4 c=11/20 n0=33043156 T*=369/100 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4k3 c=11/20 n0=33043177 T*=369/100 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4 c=1/2 n0=63735021 T*=373/100 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4k3 c=1/2 n0=63735044 T*=373/100 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4 c=49/100 n0=73528365 T*=187/50 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4k3 c=49/100 n0=73528389 T*=187/50 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4 c=2021/4200 n0=83856507 T*=15/4 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+D4k3 c=2021/4200 n0=83856531 T*=15/4 lam*=0 | n0-1 fails for all 401 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True

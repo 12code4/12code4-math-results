@@ -1,0 +1,4 @@
+offsets 0..3 wall 4562 s
+offsets 4..7 wall 4397 s
+offsets 8..11 wall 3306 s
+offsets 12..15 wall 3339 s

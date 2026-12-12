@@ -1,0 +1,13 @@
+results/referee_2026_12_07 -- fresh referee re-check of the five bond certificates of paper/bond-488-4612 (Claude, referee thread)
+Code: src/referee_2026_12_07/ (gadgets.py, glue.cpp, flow.cpp, make_jobs.py, run_all.sh, run_4612.sh, tests), written from the
+draft's statement only, before reading any of the lab's checkers. Parent commit 131ea50f; code and logs in the commit that adds this file.
+Machine: cloud container, 4 cores (Intel Xeon @ 2.30GHz), 15 GB; g++ 13.3 -O2; one job at a time; Python 3 Fractions.
+Method (different from the lab's CRT approach): laws computed by gluing independent random partitions with floor-truncated
+126-bit fixed point; every computed value <= true value and the L1 error is bounded by err_bound_ulps (x 2^-126), carried
+into W_x = floor(2^96 (lower bound of w_x)); Dinic max-flow in int128 on all merge arcs of NC(n); a saturated flow is
+re-checked (f >= 0, net inflow <= W_x at every x != 0-hat). A failed run reports the min-cut up-set U and a rigorous upper
+bound on w(U). Parameters typed from main.tex; the (4,6,12) upper core/piece laws read from results/m3_4612/cert_F_core_7079776.json.
+glue.log      gluing runs (states, error bounds, wall time, peak memory). (The first (4,6,12) reference order exceeded 16 active
+              vertices and was rejected by the program; the piece order was changed and the runs repeated.)
+flow.log      certificate and control results; flow.time.log  wall time and peak memory (max 2.1 GB, max 132 s).
+tests.log     tests of the programs and small checks.

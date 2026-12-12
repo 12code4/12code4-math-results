@@ -1,0 +1,13 @@
+$ python3 -I src/lw.py ../exact/src
+(77, 91, 143) window 5935 .. 6077 h = 4
+(10, 12, 15, 20) window 51 .. 70 h = 5
+(6, 9, 10, 12, 15) window 55 .. 69 h = 6
+(13, 77, 91, 143) window 5935 .. 6077 h = 5
+(13, 26, 77, 91, 143) window 5935 .. 6077 h = 6
+[exit 0, 0 s]
+$ python3 -I -c import sys; sys.path.insert(0,'../exact/src'); import hdp; print('(323,391,437) x=11893507', hdp.h_window([323,391,437],11893507)[0])
+(323,391,437) x=11893507 4
+[exit 0, 0 s]
+$ hdp.h_window(K23 hub, x=63326587913256889)
+(851,943,1073,1147,1189,1271) x=63326587913256889 8
+[exit 0, 0 s]

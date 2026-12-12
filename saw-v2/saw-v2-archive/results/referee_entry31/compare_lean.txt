@@ -1,0 +1,11 @@
+x = 0x1.918dd72e66079p-2;  83 keys
+  STRUCT      : 55 spans checked, 0 BAD
+  FINGERPRINT : 55 spans checked, 0 BAD
+  SERIES      : 42 spans checked, 0 BAD
+  LEANLOW <= certified upper end: 83/83 (violations 0); TMLOW <= upper end: violations 0
+  max |LEANLOW - TMLOW| / TMLOW = 0.000e+00;  rows differ in 0 keys
+  (LEANLOW - Plo)/Plo in [0.000e+00, 9.872e-14]
+  SER (lean tables) vs independent DFS indep_dfs_kagome_W14_n26.txt (n <= 26): 63 keys, 0 mismatches
+  CERT lines vs kagome_W21L_s1439e-7_start0.txt: 27/27 byte-identical
+  CERT lines vs kagome_W21L_s1439e-7_start1.txt: 27/27 byte-identical
+  CERT lines vs kagome_W21L_s1439e-7_start2.txt: 29/29 byte-identical

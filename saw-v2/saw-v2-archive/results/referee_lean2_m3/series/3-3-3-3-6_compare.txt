@@ -1,0 +1,1 @@
+3-3-3-3-6: classes ['0', '1', '2', '3', '4', '5'], W <= 10: 120 nonzero (i,W,j) keys, series BR == LSER == SER: 120/120; STRUCT mismatches 0; lean_cert == eval_cert bit for bit: 60/60

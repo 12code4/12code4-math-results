@@ -1,0 +1,7 @@
+# bridges_per: /home/user/math-lab/problems/saw/src/lattices/square.lat N=1 C=1 h=0x+1y off=0 s=1x+0y starts=0 threads=1
+# LEAN2: spans 16 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=0 W=2): 14 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 14 strict dn<up, 0 order violations
+XC 0x1.85a1d92218969p-2 0.38050021429639586
+CERT 0 16 0 0x1.36791800b92c8p-1 0x1.36791800b94dp-1 0x1.d45325defcadfp-48 0x1.cc8360004f974p-1
+# lean2 i=0 W=16 sweeps=10 states=145503033 maxstage=8893158 moves=237679817 rows=290 theta=0.899440 (build 1327.9s, total 2200.5s, rss=1484MB)

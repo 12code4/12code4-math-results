@@ -1,0 +1,20 @@
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0 threads=1
+# LEAN2: spans 9 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=0 W=2): 19 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=0 W=2): 154 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.3338a68324442p-2 0.30002079177308272
+#   lean i=0 W=10 sweep 0: |S0| 1 -> 6843, states 17460, maxstage 4984 (0.0s, rss=3MB)
+#   lean i=0 W=10 sweep 1: |S0| 6843 -> 48679, states 305769, maxstage 43367 (0.2s, rss=5MB)
+#   lean i=0 W=10 sweep 2: |S0| 48679 -> 70173, states 659122, maxstage 71695 (0.5s, rss=7MB)
+#   lean i=0 W=10 sweep 3: |S0| 70173 -> 73160, states 756904, maxstage 75373 (1.0s, rss=7MB)
+#   lean i=0 W=10 sweep 4: |S0| 73160 -> 73311, states 768169, maxstage 75539 (1.4s, rss=7MB)
+#   lean i=0 W=10 sweep 5: |S0| 73311 -> 73312, states 768612, maxstage 75540 (1.8s, rss=7MB)
+#   lean i=0 W=10 sweep 6: |S0| 73312 -> 73312, states 768615, maxstage 75540 (2.3s, rss=7MB)
+#   lean i=0 W=10 sweep 7 (final): |S0| 73312 -> 73312, states 768615, maxstage 75540 (2.7s, rss=14MB)
+# leansave SCRATCH/split/tab_W10_i0/lean_i0_W10.bin (checksum ae52bf977dc29009)
+# lean i=0 W=10 K=0 cap=0 sweeps=8 closed=1 states=768615 maxstage=75540 moves=1498381 dropped_moves=0 pruned=0 rows=210 (build 2.7s, total 4.1s, rss=16MB)
+LOW 0 10 0 0x1.56d8948b08325p-1
+DB 0 10 0 0.66962112614786429 67.88233739904814
+# total 4.1s

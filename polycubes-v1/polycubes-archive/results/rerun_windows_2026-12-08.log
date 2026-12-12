@@ -1,0 +1,44 @@
+../../results/window-check-cert-d3.json.gz: d=3, 894 types, closure OK, x*Phi(U) <= U OK (max ratio 0.999999625815), x = 100000/926197 (1/x = 9.26197000), total GF(x) <= 0.940460, 156.2s
+
+real	2m36.247s
+user	2m33.532s
+sys	0m0.883s
+file ../../results/window-n-cert-d4.json.gz: d=4 x=1250/17993 = 0.069471461124 (1/x = 14.394400000) U_den=1152921504606846976 ntypes=4786
+U>0 check: 0 nonpositive entries
+root types: 256 expected, 0 missing; file root_types set equals expected: True
+closure: 0 child types missing from the file (56.9s)
+compare with my reachable set (4786 types): file has 0 extra, lacks 0
+DAG: nodes=432166 edges=6199300 (175.8s)
+inequality x*Phi(T) <= U(T): 0 failures out of 4786; max ratio 0.9999992597 (type #253 (253, (253, 246, 250, 210, 226, 66, 130))), min ratio 0.9999992597
+total GF at x <= sum of root-type U = 0.415070
+VERDICT: VALID  -> growth(a_N) <= 1/x = 14.394400000  (176.7s)
+
+real	2m56.850s
+user	2m54.671s
+sys	0m0.410s
+file ../../results/window-n1-cert-d5.json.gz: d=5 x=10000/196531 = 0.0508825579680 (1/x = 19.6531000000) U_den=1152921504606846976 ntypes=16244 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 9.637e-12, max U = 0.050883
+root types: 1024 expected (1024 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=3962 entries=225980 (3.8s)
+compare with my own closure from root types (16244 types): file has 0 extra, lacks 0
+inequality x*Phi(T) <= U(T): 0 failures out of 16244; max ratio 0.999999500000 (type #124), min ratio 0.999999416767; slack 1-max = 5.000e-07
+sum over root types of U = 0.249197 (bounds the tree GF at x)
+VERDICT: VALID  -> growth(a_N1) <= 1/x = 19.6531000000  (8.4s)
+file ../../results/window-n1-cert-d5.json.gz: d=5 x=10000/196531 = 0.0508825579680 (1/x = 19.6531000000) U_den=1152921504606846976 ntypes=16244 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 9.637e-12, max U = 0.050883
+root types: 1024 expected (1024 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=3962 entries=225980 (3.8s)
+compare with my own closure from root types (16244 types): file has 0 extra, lacks 0
+CORRUPTED: U of type #124 lowered by 1e-6 relative (4336590146306 -> 4336585809716)
+inequality x*Phi(T) <= U(T): 1 failures out of 16244; max ratio 1.000000500001 (type #124), min ratio 0.999999416767; slack 1-max = -5.000e-07
+  first failing types: [124]
+sum over root types of U = 0.249197 (bounds the tree GF at x)
+VERDICT: INVALID  -> growth(a_N1) <= 1/x = 19.6531000000  (8.2s)
+file ../../results/window-n-cert-d4.json.gz: x=1250/17993 1/x=14.3944000 U_den=2^60 types=4786
+own closure types: 4786 slots 436951 transitions 6199300
+types reachable but missing a U in file: 0 ; file types not reachable: 0
+U>0: ok; min U = 2.169547028401525e-08
+file root_types == own root types: True
+x*Phi(U) <= U: failures 0 of 4786; max ratio 0.999999259671 at (253, (253, 246, 250, 210, 226, 66, 130)) (1s)
+GF of N-trees at x <= sum over root types of U = 0.4150695959417522
+VERDICT: VALID growth(a_N) <= 17993/1250 = 14.3944000

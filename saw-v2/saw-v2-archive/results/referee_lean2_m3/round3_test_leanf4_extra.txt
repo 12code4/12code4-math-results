@@ -1,0 +1,2 @@
+T7 weight patched (valid checksum): rc=1 FATAL: leanload: bad weight index
+T7 count patched (valid checksum): rc=1 FATAL: leanload: move count does not match the per-state counts

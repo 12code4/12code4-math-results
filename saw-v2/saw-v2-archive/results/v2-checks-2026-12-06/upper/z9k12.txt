@@ -1,0 +1,18 @@
+lean lattice Z^9 k 12 policy 3 states 203276 transitions 1447223 build 2.9s
+a_n(plain): 18 306 5202 88146 1493874 25300530 428518386 7256300850 122876680626 2080586127186 35229409431570 596495353475538
+round 0 iters 51 lam 16.931813153106 switched 680087  [4s]
+round 1 iters 51 lam 16.931733620968 switched 88256  [4s]
+round 2 iters 51 lam 16.931728153212 switched 15073  [5s]
+round 3 iters 51 lam 16.931728080439 switched 1836  [6s]
+round 4 iters 51 lam 16.931728080385 switched 407  [7s]
+round 5 iters 51 lam 16.931728080385 switched 140  [8s]
+round 6 iters 51 lam 16.931728080385 switched 5  [8s]
+round 7 iters 51 lam 16.931728080385 switched 0  [9s]
+reachable 203276
+a_n(final): 18 306 5202 88146 1493874 25300530 428518386 7256300850 122876680626 2080586127186 35229409431570 596495353475538
+refine passes 1
+float_lam 16.931728080385
+certified mu <= 15101642344604/891913824324 = 16.9317280805 (rounded up)
+claim 15101642344604/891913824324: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+wall 9.2s
+rc=0

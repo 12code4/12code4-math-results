@@ -1,0 +1,16 @@
+layer 2x2: states=16  T symmetric: True
+  N=2: tr(T^N)=9600  brute=9600  OK  (0.0s / 0.0s)
+  N=3: tr(T^N)=443520  brute=443520  OK  (0.0s / 0.0s)
+  N=4: tr(T^N)=23063296  brute=23063296  OK  (0.0s / 0.9s)
+  N=5: tr(T^N)=1255940608  brute=1255940608  OK  (0.0s / 43.1s)
+layer 3x2: states=64  T symmetric: True
+  N=2: tr(T^N)=443520  brute=443520  OK  (0.0s / 0.0s)
+  N=3: tr(T^N)=120083840  brute=120083840  OK  (0.0s / 6.8s)
+layer 2x3: states=64  T symmetric: True
+  N=2: tr(T^N)=443520  brute=443520  OK  (0.0s / 0.0s)
+  N=3: tr(T^N)=120083840  brute=120083840  OK  (0.0s / 6.7s)
+layer 4x2: states=256  T symmetric: True
+  N=2: tr(T^N)=23063296  brute=23063296  OK  (0.2s / 0.9s)
+layer 3x3: states=512  T symmetric: True
+  N=2: tr(T^N)=120083840  brute=120083840  OK  (2.0s / 6.9s)
+ALL OK

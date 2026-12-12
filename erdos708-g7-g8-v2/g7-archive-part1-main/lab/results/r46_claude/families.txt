@@ -1,0 +1,14 @@
+K23+2*41 (S)               M= 1591 S=  1080 windows=  621 hub-window h=9 max h found=9  (*)-bound=9  prime element=False
+G1 K23+41 (prime)          M= 1271 S=   540 windows=  621 hub-window h=9 max h found=9  (*)-bound=9  prime element=True
+fan K1,5+2 edges           M=  667 S=   972 windows=  621 hub-window h=5 max h found=7  (*)-bound=8  prime element=False
+bowtie+pendant             M= 1763 S=   972 windows=  621 hub-window h=8 max h found=8  (*)-bound=8  prime element=False
+K4 + 1 loop                M=  323 S=   384 windows=  621 hub-window h=7 max h found=7  (*)-bound=9  prime element=False
+K4-e + 2 loops             M=  247 S=   324 windows=  621 hub-window h=8 max h found=8  (*)-bound=9  prime element=False
+triangle + 3 loops + 1     M=  529 S=   300 windows=  621 hub-window h=8 max h found=8  (*)-bound=8  prime element=False
+K23 + edge on small side   M= 1271 S=   768 windows=  621 hub-window h=8 max h found=8  (*)-bound=9  prime element=False
+K5 minus 3                 M=  143 S=   640 windows=  621 hub-window h=6 max h found=7  (*)-bound=8  prime element=False
+two triangles              M=  437 S=  1944 windows=  621 hub-window h=6 max h found=6  (*)-bound=9  prime element=False
+theta(1,2,3)               M=  437 S=  1152 windows=  621 hub-window h=6 max h found=7  (*)-bound=8  prime element=False
+small smooth S             M=   35 S=   384 windows=  621 hub-window h=6 max h found=6  (*)-bound=9  prime element=False
+small smooth S2            M=   25 S=   300 windows=  621 hub-window h=4 max h found=6  (*)-bound=8  prime element=False
+families: done, 13.5s

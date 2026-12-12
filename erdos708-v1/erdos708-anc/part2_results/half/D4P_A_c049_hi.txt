@@ -1,0 +1,7 @@
+  ... n=298129 blocks=3000 last_fail=None 252s
+  ... n=444458 blocks=6000 last_fail=None 499s
+  ... n=662671 blocks=9000 last_fail=None 747s
+  ... n=988078 blocks=12000 last_fail=None 992s
+  ... n=1473331 blocks=15000 last_fail=None 1236s
+  ... n=2196962 blocks=18000 last_fail=None 1482s
+  ... n=3276046 blocks=21000 last_fail=None 1726s

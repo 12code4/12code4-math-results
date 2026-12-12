@@ -1,0 +1,13 @@
+OK  4-6-12_W35_p2_start0.txt class 0 W 35 checksum cc00153c7e369897 lattice 4-6-12.lat <- 4-6-12_W35_p1_start0.txt@2026-11-28T02:08:44Z
+OK  4-6-12_W35_p2_start1.txt class 1 W 35 checksum d80c4aad81080dc9 lattice 4-6-12.lat <- 4-6-12_W35_p1_start1.txt@2026-11-28T02:17:29Z
+OK  4-6-12_W35_p2_start10.txt class 10 W 35 checksum 0cd881019e25dda3 lattice 4-6-12.lat <- 4-6-12_W35_p1_start10.txt@2026-11-28T05:04:31Z
+OK  4-6-12_W35_p2_start11.txt class 11 W 35 checksum 5b8b5f220fe8c315 lattice 4-6-12.lat <- 4-6-12_W35_p1_start11.txt@2026-11-28T05:23:15Z
+OK  4-6-12_W35_p2_start2.txt class 2 W 35 checksum 66234b8d7efbbdee lattice 4-6-12.lat <- 4-6-12_W35_p1_start2.txt@2026-11-28T02:25:39Z
+OK  4-6-12_W35_p2_start3.txt class 3 W 35 checksum 974aea5d6199fd52 lattice 4-6-12.lat <- 4-6-12_W35_p1_start3.txt@2026-11-28T02:45:08Z
+OK  4-6-12_W35_p2_start4.txt class 4 W 35 checksum 4f9c5746662657f0 lattice 4-6-12.lat <- 4-6-12_W35_p1_start4.txt@2026-11-28T03:03:41Z
+OK  4-6-12_W35_p2_start5.txt class 5 W 35 checksum 070cbb01c0fd3d7b lattice 4-6-12.lat <- 4-6-12_W35_p1_start5.txt@2026-11-28T03:23:26Z
+OK  4-6-12_W35_p2_start6.txt class 6 W 35 checksum edddd44baec24114 lattice 4-6-12.lat <- 4-6-12_W35_p1_start6.txt@2026-11-28T03:43:07Z
+OK  4-6-12_W35_p2_start7.txt class 7 W 35 checksum 20c497efafc99cca lattice 4-6-12.lat <- 4-6-12_W35_p1_start7.txt@2026-11-28T04:04:07Z
+OK  4-6-12_W35_p2_start8.txt class 8 W 35 checksum 3eeb9e994113f6a7 lattice 4-6-12.lat <- 4-6-12_W35_p1_start8.txt@2026-11-28T04:25:34Z
+OK  4-6-12_W35_p2_start9.txt class 9 W 35 checksum 912656884d07b425 lattice 4-6-12.lat <- 4-6-12_W35_p1_start9.txt@2026-11-28T04:45:16Z
+PROVENANCE OK: 76 loads in 176 runs, 0 without a matching earlier save of a self-built table (same lattice file, height, sweep, offsets, class, span, checksum)

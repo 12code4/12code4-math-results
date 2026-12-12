@@ -1,0 +1,18 @@
+K=26 states=93605397 edges=188496309 build=85.2s  deg0..4: 5610535 19524368 36439542 32030951 1  deg(root)=4  anomalies=0
+a_n: 1 4 12 36 92 244 612 1564 3876 9720 23976 59560 146352 361412 885584 2178032 5325240
+power: iters=180 rho bracket (v>1e-60 max) = [0.999750845978, 0.999750845978] time=119.3s
+  refine 0: max ratio 1.2342737153, exact failures 383804, raised 458395
+  refine 1: max ratio 2.4682308487, exact failures 227183, raised 267436
+  refine 2: max ratio 2.4682308487, exact failures 120520, raised 152175
+  refine 3: max ratio 2.4682308487, exact failures 66061, raised 80778
+  refine 4: max ratio 2.8796026568, exact failures 24327, raised 31470
+  refine 5: max ratio 2.8796026568, exact failures 5653, raised 8260
+  refine 6: max ratio 2.8796026568, exact failures 2791, raised 3915
+  refine 7: max ratio 2.8796026568, exact failures 338, raised 614
+  refine 8: max ratio 2.4682308487, exact failures 50, raised 104
+  refine 9: max ratio 0.9997508476, exact failures 0, raised 2
+CERT K=26: PASS  failures=0  max ratio=0.999750849 (state 44790401, deg 1)  max ratio excl. root=0.999750849  xmax=2^40.00  time=10.7s total=215.1s
+
+real	3m35.233s
+user	5m13.061s
+sys	0m3.742s

@@ -1,0 +1,5 @@
+structures with cyc>=3 checked (labelled, 6 vertices): 825
+max 14 - minDelta over cyc>=3 structures: 9 example (((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)), (0,))
+random cyc-any sample: max 9 (cheap bound 7+cyc never violated)
+K4: 12 - minDelta = 7
+runtime 7 s

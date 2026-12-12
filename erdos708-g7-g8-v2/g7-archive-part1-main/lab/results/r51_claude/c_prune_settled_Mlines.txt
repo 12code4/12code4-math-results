@@ -1,0 +1,219 @@
+# M 126 G 125
+M 126 C 72 Z 61 prune 1 leaves 517579 pruned 381589 kill_sm 0 kill_nf2p 436235 kill_nf0 11008 kill_nf2 33664 surv 36672 cpu 0.14
+# M 150 G 125 147
+M 150 C 86 Z 73 prune 1 leaves 702426 pruned 725325 kill_sm 0 kill_nf2p 623923 kill_nf0 3974 kill_nf2 18970 surv 55559 cpu 0.19
+# M 200 G
+M 200 C 112 Z 77 prune 1 leaves 609575 pruned 1130884 kill_sm 0 kill_nf2p 557028 kill_nf0 5115 kill_nf2 20412 surv 27020 cpu 0.15
+# M 220 G
+M 220 C 120 Z 84 prune 1 leaves 1120670 pruned 1600497 kill_sm 0 kill_nf2p 1051143 kill_nf0 3924 kill_nf2 21248 surv 44355 cpu 0.27
+# M 222 G
+M 222 C 122 Z 51 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 225 G
+M 225 C 123 Z 84 prune 1 leaves 842776 pruned 1634883 kill_sm 0 kill_nf2p 794545 kill_nf0 4786 kill_nf2 18579 surv 24866 cpu 0.20
+# M 230 G
+M 230 C 125 Z 87 prune 1 leaves 441256 pruned 1493811 kill_sm 0 kill_nf2p 428844 kill_nf0 533 kill_nf2 4420 surv 7459 cpu 0.11
+# M 232 G
+M 232 C 126 Z 70 prune 1 leaves 63791 pruned 349299 kill_sm 0 kill_nf2p 62109 kill_nf0 335 kill_nf2 726 surv 621 cpu 0.02
+# M 238 G
+M 238 C 127 Z 85 prune 1 leaves 664056 pruned 1642376 kill_sm 0 kill_nf2p 638625 kill_nf0 5099 kill_nf2 13513 surv 6819 cpu 0.15
+# M 242 G
+M 242 C 133 Z 98 prune 1 leaves 868946 pruned 1620918 kill_sm 0 kill_nf2p 809032 kill_nf0 8909 kill_nf2 27253 surv 23752 cpu 0.21
+# M 245 G 245
+M 245 C 134 Z 87 prune 1 leaves 640005 pruned 1117751 kill_sm 0 kill_nf2p 582673 kill_nf0 1990 kill_nf2 11316 surv 44026 cpu 0.17
+# M 247 G 245
+M 247 C 136 Z 116 prune 1 leaves 633519 pruned 1213964 kill_sm 0 kill_nf2p 614220 kill_nf0 2896 kill_nf2 6559 surv 9844 cpu 0.12
+# M 250 G 245
+M 250 C 138 Z 90 prune 1 leaves 787418 pruned 1715469 kill_sm 0 kill_nf2p 742337 kill_nf0 5286 kill_nf2 15599 surv 24196 cpu 0.18
+# M 252 G 245
+M 252 C 138 Z 80 prune 1 leaves 795844 pruned 1338973 kill_sm 0 kill_nf2p 734538 kill_nf0 5350 kill_nf2 19672 surv 36284 cpu 0.21
+# M 255 G 245
+M 255 C 140 Z 101 prune 1 leaves 679688 pruned 1855249 kill_sm 0 kill_nf2p 651692 kill_nf0 289 kill_nf2 7576 surv 20131 cpu 0.15
+# M 259 G 245
+M 259 C 142 Z 70 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 261 G 245
+M 261 C 144 Z 87 prune 1 leaves 176554 pruned 849709 kill_sm 0 kill_nf2p 172480 kill_nf0 590 kill_nf2 1382 surv 2102 cpu 0.06
+# M 266 G 245
+M 266 C 150 Z 94 prune 1 leaves 551857 pruned 1371665 kill_sm 0 kill_nf2p 536133 kill_nf0 1926 kill_nf2 6677 surv 7121 cpu 0.12
+# M 270 G 245
+M 270 C 151 Z 84 prune 1 leaves 720883 pruned 1524792 kill_sm 0 kill_nf2p 685809 kill_nf0 564 kill_nf2 6008 surv 28502 cpu 0.17
+# M 272 G 245
+M 272 C 152 Z 84 prune 1 leaves 473927 pruned 1188108 kill_sm 0 kill_nf2p 459488 kill_nf0 1340 kill_nf2 4450 surv 8649 cpu 0.11
+# M 273 G 245
+M 273 C 152 Z 95 prune 1 leaves 720139 pruned 1156502 kill_sm 0 kill_nf2p 673958 kill_nf0 2977 kill_nf2 15091 surv 28113 cpu 0.18
+# M 275 G 245
+M 275 C 153 Z 109 prune 1 leaves 726618 pruned 1317562 kill_sm 0 kill_nf2p 684572 kill_nf0 6454 kill_nf2 15215 surv 20377 cpu 0.15
+# M 276 G 245
+M 276 C 154 Z 105 prune 1 leaves 588757 pruned 1178725 kill_sm 0 kill_nf2p 560488 kill_nf0 2263 kill_nf2 7201 surv 18805 cpu 0.11
+# M 279 G 245
+M 279 C 155 Z 88 prune 1 leaves 147200 pruned 515683 kill_sm 0 kill_nf2p 142818 kill_nf0 596 kill_nf2 1346 surv 2440 cpu 0.03
+# M 280 G
+M 280 C 155 Z 75 prune 1 leaves 635992 pruned 1366767 kill_sm 0 kill_nf2p 596578 kill_nf0 1168 kill_nf2 9861 surv 28385 cpu 0.14
+# M 285 G
+M 285 C 156 Z 105 prune 1 leaves 380128 pruned 1458016 kill_sm 0 kill_nf2p 367540 kill_nf0 123 kill_nf2 2689 surv 9776 cpu 0.09
+# M 286 G
+M 286 C 157 Z 111 prune 1 leaves 789028 pruned 1826819 kill_sm 0 kill_nf2p 755385 kill_nf0 4217 kill_nf2 9501 surv 19925 cpu 0.16
+# M 287 G
+M 287 C 158 Z 74 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 288 G
+M 288 C 159 Z 73 prune 1 leaves 552434 pruned 1436816 kill_sm 0 kill_nf2p 528704 kill_nf0 1741 kill_nf2 5707 surv 16282 cpu 0.11
+# M 289 G
+M 289 C 160 Z 123 prune 1 leaves 616950 pruned 1696290 kill_sm 0 kill_nf2p 594464 kill_nf0 2454 kill_nf2 7404 surv 12628 cpu 0.13
+# M 290 G
+M 290 C 161 Z 91 prune 1 leaves 239023 pruned 826970 kill_sm 0 kill_nf2p 232237 kill_nf0 262 kill_nf2 2011 surv 4513 cpu 0.06
+# M 294 G
+M 294 C 161 Z 89 prune 1 leaves 721918 pruned 1707142 kill_sm 0 kill_nf2p 688299 kill_nf0 2547 kill_nf2 6914 surv 24158 cpu 0.16
+# M 296 G
+M 296 C 162 Z 69 prune 1 leaves 0 pruned 205 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 297 G
+M 297 C 163 Z 89 prune 1 leaves 518318 pruned 1384438 kill_sm 0 kill_nf2p 498063 kill_nf0 2304 kill_nf2 7264 surv 10687 cpu 0.10
+# M 299 G
+M 299 C 164 Z 124 prune 1 leaves 628673 pruned 1550262 kill_sm 0 kill_nf2p 614662 kill_nf0 1821 kill_nf2 4960 surv 7230 cpu 0.11
+# M 300 G
+M 300 C 165 Z 93 prune 1 leaves 658485 pruned 2023930 kill_sm 0 kill_nf2p 634948 kill_nf0 2024 kill_nf2 6961 surv 14552 cpu 0.14
+# M 301 G
+M 301 C 166 Z 69 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 304 G
+M 304 C 167 Z 81 prune 1 leaves 384949 pruned 1742765 kill_sm 0 kill_nf2p 377285 kill_nf0 803 kill_nf2 2500 surv 4361 cpu 0.09
+# M 306 G
+M 306 C 168 Z 94 prune 1 leaves 569840 pruned 1822952 kill_sm 0 kill_nf2p 555242 kill_nf0 1687 kill_nf2 4840 surv 8071 cpu 0.12
+# M 308 G
+M 308 C 168 Z 88 prune 1 leaves 886642 pruned 1722887 kill_sm 0 kill_nf2p 849452 kill_nf0 5354 kill_nf2 11258 surv 20578 cpu 0.17
+# M 310 G
+M 310 C 169 Z 97 prune 1 leaves 171714 pruned 717608 kill_sm 0 kill_nf2p 168521 kill_nf0 200 kill_nf2 1100 surv 1893 cpu 0.04
+# M 312 G
+M 312 C 170 Z 78 prune 1 leaves 420027 pruned 1430721 kill_sm 0 kill_nf2p 408578 kill_nf0 933 kill_nf2 2888 surv 7628 cpu 0.09
+# M 315 G
+M 315 C 170 Z 78 prune 1 leaves 397431 pruned 1130980 kill_sm 0 kill_nf2p 379778 kill_nf0 243 kill_nf2 3694 surv 13716 cpu 0.10
+# M 319 G
+M 319 C 176 Z 113 prune 1 leaves 240742 pruned 891307 kill_sm 0 kill_nf2p 235315 kill_nf0 772 kill_nf2 2326 surv 2329 cpu 0.06
+# M 320 G
+M 320 C 177 Z 78 prune 1 leaves 328827 pruned 1285387 kill_sm 0 kill_nf2p 317675 kill_nf0 431 kill_nf2 2609 surv 8112 cpu 0.08
+# M 322 G
+M 322 C 177 Z 93 prune 1 leaves 188288 pruned 836342 kill_sm 0 kill_nf2p 183567 kill_nf0 516 kill_nf2 681 surv 3524 cpu 0.05
+# M 323 G
+M 323 C 178 Z 130 prune 1 leaves 282076 pruned 1172957 kill_sm 0 kill_nf2p 276395 kill_nf0 608 kill_nf2 1494 surv 3579 cpu 0.08
+# M 324 G
+M 324 C 179 Z 79 prune 1 leaves 273602 pruned 1158319 kill_sm 0 kill_nf2p 264512 kill_nf0 453 kill_nf2 1887 surv 6750 cpu 0.08
+# M 325 G
+M 325 C 180 Z 123 prune 1 leaves 465416 pruned 1429719 kill_sm 0 kill_nf2p 448951 kill_nf0 4739 kill_nf2 6134 surv 5592 cpu 0.13
+# M 328 G
+M 328 C 181 Z 69 prune 1 leaves 0 pruned 194 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 329 G
+M 329 C 182 Z 75 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 330 G
+M 330 C 183 Z 94 prune 1 leaves 522979 pruned 1498648 kill_sm 0 kill_nf2p 502679 kill_nf0 32 kill_nf2 2259 surv 18009 cpu 0.18
+# M 333 G
+M 333 C 184 Z 86 prune 1 leaves 56474 pruned 297581 kill_sm 0 kill_nf2p 55518 kill_nf0 83 kill_nf2 321 surv 552 cpu 0.04
+# M 336 G
+M 336 C 184 Z 68 prune 1 leaves 312388 pruned 953423 kill_sm 0 kill_nf2p 300945 kill_nf0 821 kill_nf2 2610 surv 8012 cpu 0.14
+# M 338 G
+M 338 C 185 Z 135 prune 1 leaves 631529 pruned 1497078 kill_sm 0 kill_nf2p 603099 kill_nf0 3449 kill_nf2 5592 surv 19389 cpu 0.28
+# M 340 G
+M 340 C 186 Z 99 prune 1 leaves 394500 pruned 1269104 kill_sm 0 kill_nf2p 381865 kill_nf0 371 kill_nf2 2673 surv 9591 cpu 0.18
+# M 341 G
+M 341 C 187 Z 123 prune 1 leaves 194390 pruned 871019 kill_sm 0 kill_nf2p 191009 kill_nf0 348 kill_nf2 1192 surv 1841 cpu 0.07
+# M 342 G
+M 342 C 188 Z 86 prune 1 leaves 309234 pruned 1423854 kill_sm 0 kill_nf2p 302159 kill_nf0 598 kill_nf2 1697 surv 4780 cpu 0.11
+# M 343 G 343
+M 343 C 188 Z 89 prune 1 leaves 344329 pruned 1298323 kill_sm 0 kill_nf2p 333360 kill_nf0 1163 kill_nf2 3544 surv 6262 cpu 0.13
+# M 344 G 343
+M 344 C 189 Z 63 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 345 G 343
+M 345 C 190 Z 116 prune 1 leaves 209926 pruned 1242697 kill_sm 0 kill_nf2p 204771 kill_nf0 46 kill_nf2 1154 surv 3955 cpu 0.09
+# M 348 G 343
+M 348 C 191 Z 109 prune 1 leaves 169077 pruned 1270638 kill_sm 0 kill_nf2p 164802 kill_nf0 261 kill_nf2 1070 surv 2944 cpu 0.08
+# M 350 G 343
+M 350 C 191 Z 79 prune 1 leaves 451199 pruned 1772687 kill_sm 0 kill_nf2p 437706 kill_nf0 1299 kill_nf2 4901 surv 7293 cpu 0.15
+# M 351 G 343
+M 351 C 192 Z 91 prune 1 leaves 312543 pruned 1604036 kill_sm 0 kill_nf2p 305556 kill_nf0 930 kill_nf2 2912 surv 3145 cpu 0.11
+# M 352 G 343
+M 352 C 193 Z 74 prune 1 leaves 169994 pruned 950632 kill_sm 0 kill_nf2p 165050 kill_nf0 467 kill_nf2 1661 surv 2816 cpu 0.07
+# M 357 G 343
+M 357 C 193 Z 86 prune 1 leaves 191151 pruned 877053 kill_sm 0 kill_nf2p 185386 kill_nf0 512 kill_nf2 1573 surv 3680 cpu 0.07
+# M 360 G 343
+M 360 C 194 Z 64 prune 1 leaves 68780 pruned 418847 kill_sm 0 kill_nf2p 66328 kill_nf0 15 kill_nf2 453 surv 1984 cpu 0.03
+# M 361 G 343
+M 361 C 195 Z 143 prune 1 leaves 104248 pruned 678122 kill_sm 0 kill_nf2p 100973 kill_nf0 764 kill_nf2 1357 surv 1154 cpu 0.06
+# M 363 G 343
+M 363 C 196 Z 122 prune 1 leaves 174934 pruned 839602 kill_sm 0 kill_nf2p 167297 kill_nf0 934 kill_nf2 2663 surv 4040 cpu 0.08
+# M 364 G 343
+M 364 C 196 Z 83 prune 1 leaves 165878 pruned 561855 kill_sm 0 kill_nf2p 160118 kill_nf0 1276 kill_nf2 2155 surv 2329 cpu 0.06
+# M 368 G 343
+M 368 C 197 Z 68 prune 1 leaves 36473 pruned 201591 kill_sm 0 kill_nf2p 35207 kill_nf0 210 kill_nf2 468 surv 588 cpu 0.02
+# M 369 G 343
+M 369 C 198 Z 85 prune 1 leaves 832 pruned 15968 kill_sm 0 kill_nf2p 785 kill_nf0 15 kill_nf2 20 surv 12 cpu 0.00
+# M 370 G 343
+M 370 C 199 Z 89 prune 1 leaves 12807 pruned 128800 kill_sm 0 kill_nf2p 12493 kill_nf0 17 kill_nf2 107 surv 190 cpu 0.01
+# M 372 G 343
+M 372 C 200 Z 109 prune 1 leaves 81608 pruned 552051 kill_sm 0 kill_nf2p 79399 kill_nf0 132 kill_nf2 415 surv 1662 cpu 0.04
+# M 374 G 343
+M 374 C 201 Z 112 prune 1 leaves 254057 pruned 1069377 kill_sm 0 kill_nf2p 245554 kill_nf0 2021 kill_nf2 3410 surv 3072 cpu 0.09
+# M 375 G 343
+M 375 C 202 Z 105 prune 1 leaves 288806 pruned 1281009 kill_sm 0 kill_nf2p 280023 kill_nf0 723 kill_nf2 3077 surv 4983 cpu 0.11
+# M 376 G 343
+M 376 C 203 Z 63 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 377 G 343
+M 377 C 204 Z 136 prune 1 leaves 151332 pruned 1126005 kill_sm 0 kill_nf2p 148314 kill_nf0 554 kill_nf2 1198 surv 1266 cpu 0.08
+# M 378 G 343
+M 378 C 204 Z 75 prune 1 leaves 303364 pruned 1130065 kill_sm 0 kill_nf2p 296674 kill_nf0 959 kill_nf2 2280 surv 3451 cpu 0.09
+# M 380 G 343
+M 380 C 205 Z 95 prune 1 leaves 266049 pruned 1362915 kill_sm 0 kill_nf2p 260601 kill_nf0 320 kill_nf2 1930 surv 3198 cpu 0.10
+# M 384 G 343
+M 384 C 206 Z 73 prune 1 leaves 160531 pruned 899177 kill_sm 0 kill_nf2p 156993 kill_nf0 312 kill_nf2 1137 surv 2089 cpu 0.06
+# M 385 G 343
+M 385 C 206 Z 93 prune 1 leaves 246232 pruned 843426 kill_sm 0 kill_nf2p 239692 kill_nf0 312 kill_nf2 2204 surv 4024 cpu 0.08
+# M 387 G 343
+M 387 C 207 Z 77 prune 1 leaves 1780 pruned 33533 kill_sm 0 kill_nf2p 1743 kill_nf0 8 kill_nf2 19 surv 10 cpu 0.00
+# M 390 G 343
+M 390 C 208 Z 80 prune 1 leaves 154686 pruned 780434 kill_sm 0 kill_nf2p 150477 kill_nf0 13 kill_nf2 916 surv 3280 cpu 0.06
+# M 391 G 343
+M 391 C 209 Z 123 prune 1 leaves 79761 pruned 762525 kill_sm 0 kill_nf2p 78952 kill_nf0 90 kill_nf2 217 surv 502 cpu 0.05
+# M 392 G
+M 392 C 209 Z 63 prune 1 leaves 102118 pruned 473819 kill_sm 0 kill_nf2p 99149 kill_nf0 323 kill_nf2 1096 surv 1550 cpu 0.04
+# M 396 G
+M 396 C 210 Z 74 prune 1 leaves 90290 pruned 450231 kill_sm 0 kill_nf2p 88579 kill_nf0 167 kill_nf2 465 surv 1079 cpu 0.04
+# M 399 G
+M 399 C 210 Z 78 prune 1 leaves 68257 pruned 418377 kill_sm 0 kill_nf2p 67085 kill_nf0 91 kill_nf2 371 surv 710 cpu 0.03
+# M 400 G
+M 400 C 211 Z 62 prune 1 leaves 50610 pruned 262926 kill_sm 0 kill_nf2p 49277 kill_nf0 114 kill_nf2 536 surv 683 cpu 0.02
+# M 403 G
+M 403 C 218 Z 143 prune 1 leaves 54005 pruned 324341 kill_sm 0 kill_nf2p 52860 kill_nf0 85 kill_nf2 313 surv 747 cpu 0.03
+# M 405 G
+M 405 C 219 Z 76 prune 1 leaves 68804 pruned 390469 kill_sm 0 kill_nf2p 67265 kill_nf0 17 kill_nf2 268 surv 1254 cpu 0.03
+# M 406 G
+M 406 C 219 Z 79 prune 1 leaves 17490 pruned 126941 kill_sm 0 kill_nf2p 17304 kill_nf0 23 kill_nf2 50 surv 113 cpu 0.01
+# M 407 G
+M 407 C 220 Z 115 prune 1 leaves 13110 pruned 109394 kill_sm 0 kill_nf2p 12837 kill_nf0 18 kill_nf2 97 surv 158 cpu 0.01
+# M 408 G
+M 408 C 221 Z 62 prune 1 leaves 32473 pruned 192626 kill_sm 0 kill_nf2p 31951 kill_nf0 40 kill_nf2 146 surv 336 cpu 0.02
+# M 410 G
+M 410 C 222 Z 87 prune 1 leaves 2819 pruned 20532 kill_sm 0 kill_nf2p 2763 kill_nf0 0 kill_nf2 10 surv 46 cpu 0.00
+# M 414 G
+M 414 C 223 Z 76 prune 1 leaves 22127 pruned 143254 kill_sm 0 kill_nf2p 21959 kill_nf0 16 kill_nf2 28 surv 124 cpu 0.01
+# M 416 G
+M 416 C 224 Z 62 prune 1 leaves 32259 pruned 158976 kill_sm 0 kill_nf2p 31295 kill_nf0 116 kill_nf2 392 surv 456 cpu 0.01
+# M 418 G
+M 418 C 225 Z 99 prune 1 leaves 96559 pruned 343729 kill_sm 0 kill_nf2p 95279 kill_nf0 267 kill_nf2 202 surv 811 cpu 0.03
+# M 420 G
+M 420 C 225 Z 61 prune 1 leaves 59263 pruned 228692 kill_sm 0 kill_nf2p 57742 kill_nf0 1 kill_nf2 177 surv 1343 cpu 0.02
+# M 423 G
+M 423 C 226 Z 77 prune 1 leaves 0 pruned 231 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 424 G
+M 424 C 227 Z 45 prune 1 leaves 0 pruned 1 kill_sm 0 kill_nf2p 0 kill_nf0 0 kill_nf2 0 surv 0 cpu 0.00
+# M 425 G
+M 425 C 228 Z 125 prune 1 leaves 101868 pruned 374601 kill_sm 0 kill_nf2p 99575 kill_nf0 461 kill_nf2 861 surv 971 cpu 0.04
+# M 429 G
+M 429 C 229 Z 116 prune 1 leaves 145355 pruned 495638 kill_sm 0 kill_nf2p 141687 kill_nf0 822 kill_nf2 892 surv 1954 cpu 0.05
+# M 430 G
+M 430 C 230 Z 83 prune 1 leaves 3304 pruned 16805 kill_sm 0 kill_nf2p 3279 kill_nf0 0 kill_nf2 6 surv 19 cpu 0.00
+# M 432 G
+M 432 C 231 Z 51 prune 1 leaves 33340 pruned 138571 kill_sm 0 kill_nf2p 32638 kill_nf0 48 kill_nf2 175 surv 479 cpu 0.01
+# M 434 G
+M 434 C 231 Z 85 prune 1 leaves 21507 pruned 141109 kill_sm 0 kill_nf2p 21367 kill_nf0 16 kill_nf2 43 surv 81 cpu 0.01
+# M 435 G
+M 435 C 232 Z 112 prune 1 leaves 42695 pruned 330952 kill_sm 0 kill_nf2p 42082 kill_nf0 13 kill_nf2 199 surv 401 cpu 0.03
+# M 437 G
+M 437 C 233 Z 134 prune 1 leaves 67624 pruned 432528 kill_sm 0 kill_nf2p 66973 kill_nf0 161 kill_nf2 168 surv 322 cpu 0.04
+# M 440 G
+M 440 C 234 Z 58 prune 1 leaves 60079 pruned 245014 kill_sm 0 kill_nf2p 58727 kill_nf0 15 kill_nf2 243 surv 1094 cpu 0.02
+# run cpu 8.8

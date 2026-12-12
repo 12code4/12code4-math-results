@@ -1,0 +1,48 @@
+Commit: b66d7722a34231ab589ebbb4ce617ebb6a4251a4
+
+System environment:
+free -g:
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           7           0           0           7
+Swap:              0           0           0
+
+nproc:
+4
+
+Note: Machine total RAM is < 15 GB (7 GB total available). Per task instructions ("With < 15 GB total RAM, run only step 3"), zd 3 18 was skipped, and step 3 (tri 18) was executed.
+
+Run command:
+/usr/bin/time -v ./pt_auto tri 18
+
+Run stdout + /usr/bin/time output:
+(pt_auto produces stdout only after BFS state construction completes; process was killed during BFS before stdout was emitted)
+
+Command terminated by signal 9 (Out of memory: Killed process pt_auto)
+	Command being timed: "./pt_auto tri 18"
+	User time (seconds): 873.84
+	System time (seconds): 10.13
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:44.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7906996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 19
+	Minor (reclaiming a frame) page faults: 2500114
+	Voluntary context switches: 40
+	Involuntary context switches: 1391
+	Swaps: 0
+	File system inputs: 2044
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+Last progress / OOM memory report:
+Killed by Linux OOM killer (signal 9) during BFS state building for tri 18.
+Last progress RAM state (from dmesg / proc): total-vm: 10,046,272 kB (~10.0 GB), anon-rss: 7,917,188 kB (~7.55 GB).
+Peak Resident Set Size: 7,906,996 kbytes (~7.54 GB).

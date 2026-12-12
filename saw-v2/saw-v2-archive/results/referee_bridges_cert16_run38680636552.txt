@@ -1,0 +1,42 @@
+# commit b28233f6a9555265bd1327981f4f140aeca71497 ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           4           0           2           6
+# bridges_tm.c threads=2 seed=123456789abcdef sortkeys=1 rtol=1e-14
+# rounding self-test (2 threads): scalar ok; kernel: 2936 strict dn<up, 0 order violations
+STRUCT 2 S=7 mid=14 nnz=39 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 3 S=17 mid=34 nnz=144 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 4 S=42 mid=84 nnz=484 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 5 S=106 mid=212 nnz=1553 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 6 S=272 mid=544 nnz=4849 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 7 S=708 mid=1416 nnz=14886 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 8 S=1865 mid=3730 nnz=45199 invalid=0 build=0.0s mem=0MB rss=2MB
+STRUCT 9 S=4963 mid=9926 nnz=136238 invalid=0 build=0.0s mem=1MB rss=4MB
+STRUCT 10 S=13323 mid=26646 nnz=408601 invalid=0 build=0.1s mem=2MB rss=8MB
+STRUCT 11 S=36037 mid=72074 nnz=1221234 invalid=0 build=0.3s mem=6MB rss=23MB
+STRUCT 12 S=98123 mid=196246 nnz=3641208 invalid=0 build=0.9s mem=17MB rss=56MB
+STRUCT 13 S=268737 mid=537474 nnz=10837987 invalid=0 build=2.1s mem=50MB rss=203MB
+STRUCT 14 S=739833 mid=1479666 nnz=32220013 invalid=0 build=7.5s mem=149MB rss=507MB
+STRUCT 15 S=2046207 mid=4092414 nnz=95704466 invalid=0 build=30.6s mem=444MB rss=1252MB
+STRUCT 16 S=5682915 mid=11365830 nnz=284106330 invalid=0 build=104.8s mem=1318MB rss=4274MB
+XC 16 0x1.85dbfca7fcb35p-2 0.38072199607192952
+CERT 16 2 0x1.8c4e1d5bee6dap-1 0x1.8c4e1d5bee744p-1 0x1.f620a469648d9p-48 0x1.0d24c7b017371p-1 51   # lo=7.740334677430056e-01 relwidth=2.54e-14 theta=0.525671 minlo=1.67e-43 zerolo=0 0.0s
+CERT 16 3 0x1.74e2c94485355p-1 0x1.74e2c944853e8p-1 0x1.dccb902b99398p-49 0x1.3c894f621be9ep-1 69   # lo=7.282927414076804e-01 relwidth=2.99e-14 theta=0.618235 minlo=4.44e-46 zerolo=0 0.0s
+CERT 16 4 0x1.64fc38d8473fcp-1 0x1.64fc38d8474bbp-1 0x1.c185b690b4027p-49 0x1.5cfd555b68436p-1 86   # lo=6.972368015300385e-01 relwidth=4.01e-14 theta=0.681620 minlo=1.08e-47 zerolo=0 0.0s
+CERT 16 5 0x1.59956b37bbf03p-1 0x1.59956b37bbfeap-1 0x1.40a9cc159c20bp-49 0x1.7485c113efc8fp-1 104   # lo=6.749681001219588e-01 relwidth=4.70e-14 theta=0.727583 minlo=6.43e-49 zerolo=0 0.0s
+CERT 16 6 0x1.512c7bc71d8c6p-1 0x1.512c7bc71d9dep-1 0x1.0389bf2cee019p-49 0x1.8658f209fa07fp-1 122   # lo=6.585425072251148e-01 relwidth=5.61e-14 theta=0.762397 minlo=5.93e-52 zerolo=0 0.0s
+CERT 16 7 0x1.4ae6b3ccc6f16p-1 0x1.4ae6b3ccc705ap-1 0x1.c9e8a171c9f76p-50 0x1.944fc7c8b1c24p-1 140   # lo=6.462913691970893e-01 relwidth=6.51e-14 theta=0.789671 minlo=4.25e-53 zerolo=0 0.0s
+CERT 16 8 0x1.463cf9af2bcdfp-1 0x1.463cf9af2be57p-1 0x1.5cff8da1032bep-50 0x1.9f8bfd8fa59cep-1 159   # lo=6.371839548427508e-01 relwidth=7.39e-14 theta=0.811615 minlo=2.00e-57 zerolo=0 0.0s
+CERT 16 9 0x1.42d6894944026p-1 0x1.42d68949441d3p-1 0x1.5f58babafd8f1p-50 0x1.a8c889548dbdfp-1 177   # lo=6.305430318771001e-01 relwidth=8.50e-14 theta=0.829655 minlo=1.12e-58 zerolo=0 0.1s
+CERT 16 10 0x1.40764eb3234a3p-1 0x1.40764eb323682p-1 0x1.350819d17619bp-50 0x1.b0834af8dab51p-1 196   # lo=6.259026139902243e-01 relwidth=9.45e-14 theta=0.844752 minlo=5.22e-64 zerolo=0 0.2s
+CERT 16 11 0x1.3ef0bf9a1c873p-1 0x1.3ef0bf9a1ca9p-1 0x1.1ffe45984c23fp-50 0x1.b7140adc3d829p-1 215   # lo=6.229305148720087e-01 relwidth=1.06e-13 theta=0.857575 minlo=1.11e-65 zerolo=0 0.7s
+CERT 16 12 0x1.3e25f4a46fdeap-1 0x1.3e25f4a470044p-1 0x1.e87bec2581e7ap-51 0x1.bcb9d73233d6ap-1 235   # lo=6.213833285073040e-01 relwidth=1.17e-13 theta=0.868605 minlo=2.94e-72 zerolo=0 2.2s
+CERT 16 13 0x1.3dfe0c34d2389p-1 0x1.3dfe0c34d261fp-1 0x1.b80db21a6415ep-51 0x1.c1a32293949ebp-1 255   # lo=6.210788549880003e-01 relwidth=1.27e-13 theta=0.878198 minlo=2.71e-74 zerolo=0 7.2s
+CERT 16 14 0x1.3e66db04adb4ap-1 0x1.3e66db04ade2bp-1 0x1.a0b5f156a0eacp-51 0x1.c5f2e37e4b331p-1 275   # lo=6.218784754954438e-01 relwidth=1.41e-13 theta=0.886619 minlo=6.75e-82 zerolo=0 23.8s
+CERT 16 15 0x1.3f52647e119e1p-1 0x1.3f52647e11cfap-1 0x1.9b839012ebce1p-51 0x1.c9c3eb48248bdp-1 295   # lo=6.236754802601433e-01 relwidth=1.51e-13 theta=0.894073 minlo=4.09e-84 zerolo=0 76.6s
+CERT 16 16 0x1.40b5cf848f1e9p-1 0x1.40b5cf848f553p-1 0x1.7b5fbc28c7773p-51 0x1.cd2b237dc3de6p-1 316   # lo=6.263871049227961e-01 relwidth=1.65e-13 theta=0.900720 minlo=6.21e-93 zerolo=0 242.0s
+CSUM 16 sumAlo=1.0000000065654566 ok=1 A_L>=2.335917e-03 1/x=2.626588456452
+# finished in 499.1s, peak rss 4274 MB
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:19.16
+	Maximum resident set size (kbytes): 4377584

@@ -1,0 +1,15 @@
+c=11/20 range [16,640]: failing n: 92, last failing n: 177
+closed form (M^3>=4n(2n-1)^4, M>=16n) last failing n in range: 382; c^3 n >= 64 for n >= 385
+SUMMARY c=11/20 [16,640] fails=92 last_fail=177
+c=14/25 range [16,640]: failing n: 83, last failing n: 174
+closed form (M^3>=4n(2n-1)^4, M>=16n) last failing n in range: 362; c^3 n >= 64 for n >= 365
+SUMMARY c=14/25 [16,640] fails=83 last_fail=174
+c=57/100 range [16,640]: failing n: 75, last failing n: 90
+closed form (M^3>=4n(2n-1)^4, M>=16n) last failing n in range: 343; c^3 n >= 64 for n >= 346
+SUMMARY c=57/100 [16,640] fails=75 last_fail=90
+c=29/50 range [16,640]: failing n: 74, last failing n: 89
+closed form (M^3>=4n(2n-1)^4, M>=16n) last failing n in range: 325; c^3 n >= 64 for n >= 329
+SUMMARY c=29/50 [16,640] fails=74 last_fail=89
+c=59/100 range [16,640]: failing n: 72, last failing n: 87
+closed form (M^3>=4n(2n-1)^4, M>=16n) last failing n in range: 309; c^3 n >= 64 for n >= 312
+SUMMARY c=59/100 [16,640] fails=72 last_fail=87

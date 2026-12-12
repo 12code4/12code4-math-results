@@ -1,0 +1,8 @@
+B fail c=11/20 n=186: {'C1': 535, 'C2': 920, 'undecided': 0, 'TRUE': 0} (of 1455)
+B range c=11/20 n=187..241 step 1 (55 values): no certified pass at []
+B range c=11/20 n=242..296 step 1 (55 values): no certified pass at []
+B range c=11/20 n=297..351 step 1 (55 values): no certified pass at []
+B range c=11/20 n=352..406 step 1 (55 values): no certified pass at []
+B range c=11/20 n=407..461 step 1 (55 values): no certified pass at []
+B range c=11/20 n=462..516 step 1 (55 values): no certified pass at []
+B range c=11/20 n=517..517 step 1 (1 values): no certified pass at []

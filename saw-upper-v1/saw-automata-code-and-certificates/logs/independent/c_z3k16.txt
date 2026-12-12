@@ -1,0 +1,23 @@
+mine lattice Z^3 k 16 policy 3 states 12994574 transitions 53163331 build 50.7s
+a_n(plain): 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678 21175146054 100121875974
+round 0 iters 74 lam 4.731908554500 switched 25959643
+round 1 iters 79 lam 4.728806127841 switched 4796974
+round 2 iters 67 lam 4.728434069067 switched 968691
+round 3 iters 63 lam 4.728425377885 switched 134982
+round 4 iters 51 lam 4.728425293380 switched 26314
+round 5 iters 51 lam 4.728425291723 switched 7757
+round 6 iters 51 lam 4.728425291619 switched 2713
+round 7 iters 51 lam 4.728425291611 switched 1105
+round 8 iters 51 lam 4.728425291611 switched 484
+round 9 iters 51 lam 4.728425291610 switched 136
+round 10 iters 51 lam 4.728425291610 switched 12
+round 11 iters 51 lam 4.728425291610 switched 1
+round 12 iters 51 lam 4.728425291610 switched 0
+reachable 12994574
+a_n(final): 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678 21175146342 100122052470
+refine passes 1
+float_lam 4.728425291610
+certified mu <= 98827533296/20900728509 = 4.7284252917 (rounded up)
+claim 98827533296/20900728509: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+claim 83460744299/17637860778: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+cpu 260.6s

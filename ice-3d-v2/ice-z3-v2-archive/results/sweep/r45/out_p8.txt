@@ -1,0 +1,24 @@
+m=4 k=5 p=8 sector size 125970, buffer 10400600 doubles
+start vector ones
+it 0  rayleigh 95102651.2048901  cw_approx 156048608  gap 5.640e+00  drq 1.000e+00  (9.2 s)
+it 1  rayleigh 99081168.5244948  cw_approx 101405081.91557515  gap 2.267e-01  drq 4.015e-02  (11.6 s)
+it 2  rayleigh 99106259.7005931  cw_approx 99298945.573306978  gap 2.026e-02  drq 2.532e-04  (9.5 s)
+it 3  rayleigh 99106463.9013995  cw_approx 99123791.964621231  gap 1.914e-03  drq 2.060e-06  (8.0 s)
+it 4  rayleigh 99106465.6769438  cw_approx 99108066.809607983  gap 1.821e-04  drq 1.792e-08  (8.2 s)
+it 5  rayleigh 99106465.6927592  cw_approx 99106614.212152317  gap 1.734e-05  drq 1.596e-10  (8.8 s)
+it 6  rayleigh 99106465.6929217  cw_approx 99106479.662780568  gap 1.653e-06  drq 1.640e-12  (10.1 s)
+it 7  rayleigh 99106465.6929132  cw_approx 99106467.013112426  gap 1.576e-07  drq 8.555e-14  (9.4 s)
+it 8  rayleigh 99106465.6929039  cw_approx 99106465.818045378  gap 1.503e-08  drq 9.427e-14  (8.5 s)
+it 9  rayleigh 99106465.6929098  cw_approx 99106465.70479691  gap 1.433e-09  drq 5.984e-14  (9.5 s)
+it 10  rayleigh 99106465.6929173  cw_approx 99106465.694042906  gap 1.366e-10  drq 7.563e-14  (10.3 s)
+it 11  rayleigh 99106465.6929227  cw_approx 99106465.693020269  gap 1.302e-11  drq 5.443e-14  (11.0 s)
+it 12  rayleigh 99106465.6929117  cw_approx 99106465.692922965  gap 1.243e-12  drq 1.117e-13  (10.4 s)
+it 13  rayleigh 99106465.6929124  cw_approx 99106465.692913696  gap 1.188e-13  drq 7.969e-15  (9.4 s)
+it 14  rayleigh 99106465.6929122  cw_approx 99106465.692912832  gap 1.199e-14  drq 2.857e-15  (10.2 s)
+it 15  rayleigh 99106465.6929125  cw_approx 99106465.692912742  gap 1.776e-15  drq 3.759e-15  (9.7 s)
+stop: gap <= 1e-14
+m=4 k=5 p=8 rayleigh=99106465.6929125
+CW_LOWER_approx 99106465.692912802
+CW_UPPER_HEX 0x1.7a0fa86c58affp+26
+CW_UPPER 99106465.692913041
+W_le_approx 2.5107594123

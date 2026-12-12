@@ -1,0 +1,11 @@
+lattice src/lattices/3-3-3-3-6.lat k 10 policy 3 dmax 5 classes 6 bits 3 states 67452 transitions 197868
+policy round 0: lam 3.405313737442 switched 74604
+policy round 1: lam 3.389557293004 switched 26760
+policy round 2: lam 3.387526965673 switched 5064
+policy round 3: lam 3.387456755160 switched 546
+policy round 4: lam 3.387456314052 switched 48
+policy round 5: lam 3.387456295506 switched 0
+reachable states 67452
+refine_passes 1
+float_lam 3.387456295506
+certified mu <= 109004821086/32178960133 = 3.3874562956 (rounded up)

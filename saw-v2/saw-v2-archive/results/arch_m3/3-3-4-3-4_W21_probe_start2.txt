@@ -1,0 +1,11 @@
+## 2026-11-28T10:35:05Z start (ulimit -v 10000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/3-3-4-3-4.lat 0 1 1 0 --threads 1 --starts 2 --lean --certfrom 21 --cert 21 0x1.316874d62704fp-2
+# bridges_per: problems/saw-connective/src/lattices/3-3-4-3-4.lat N=3 C=4 h=0x+1y off=0,0,0,0 s=1x+0y starts=2 threads=1
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 2 3 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=2 W=3): 330 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 45 strict dn<up, 0 order violations
+XC 0x1.316874d62704fp-2 0.29825003201563488
+#   lean i=2 W=21 sweep 0: |S0| 1 -> 3133990, states 9443927, maxstage 2382872 (5.2s, rss=131MB)
+#   lean i=2 W=21 sweep 1: |S0| 3133990 -> 9998056, states 259959343, maxstage 18615349 (180.8s, rss=546MB)
+#   lean i=2 W=21 sweep 2: |S0| 9998056 -> 10271302, states 354113917, maxstage 19571977 (424.7s, rss=707MB)
+## rtime wall=425.4s user=420.0s maxrss=707MB rc=-15
+## 2026-11-28T10:42:10Z done

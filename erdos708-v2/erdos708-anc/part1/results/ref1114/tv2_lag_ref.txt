@@ -1,0 +1,7 @@
+# ref1114 scan n=2 r=2 M in [3,15] (Mtop=r^2(r+2)-1=15); machine vm 4 cpus; python 3.13.18
+# feasible M (M in GS, |GS|>=n): 0; GS enumeration 0.0s
+# SUMMARY n=2: feasible M = 0; max TV = -1 (2n = 4) attained at 0 M, first []; re-evaluation failures 0; B&B 0.0s; total 0.0s
+
+real	0m0.090s
+user	0m0.258s
+sys	0m0.013s

@@ -1,0 +1,3 @@
+# g7f_run M in [56,56] step 1 offset 0 part 0/1 T=9 enum flags ['--keepS']
+M 56 residue 84923 OK 84923 FAIL 0 CAP 0 nodes 243331904 maxnodes 308630 wall 1006.9
+# COMPLETED M in [56,56]; residue sets 84923; OK 84923 FAIL 0 CAP 0; nodes 243331904; wall 1006.9s

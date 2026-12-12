@@ -1,0 +1,2 @@
+counts {'K': 65494, 'peel': 284028, 'zk': 70395, 'peelmax': 152014} violations {'K': 0, 'peel': 0, 'zk': 0, 'ctrl_peel_k_minus_1': 33659, 'ctrl_tight': 33659}
+runtime 207 s

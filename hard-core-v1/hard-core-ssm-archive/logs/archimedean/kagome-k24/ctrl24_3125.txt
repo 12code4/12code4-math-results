@@ -1,0 +1,4 @@
+dump kag24.bin: states 37960467 transitions 72916314, states by degree: 0:2979504 1:6624018 2:18778542 3:9578400 4:3
+weighted float rho 1.000515570124
+refine_passes 6
+max_i (A M x)_i / x_i ~ 1.000515612204 ; exact check A M x <= (1 - 2^-20) x on ALL states: FAIL

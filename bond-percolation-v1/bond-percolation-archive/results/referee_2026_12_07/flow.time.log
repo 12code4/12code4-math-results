@@ -1,0 +1,27 @@
+./flow peak VmHWM:	  146820 kB
+488_B3x3_lower_0.6542313 wall 6.967588983 s
+./flow peak VmHWM:	  146776 kB
+CONTROL_488_B3x3_lower_0.6542314 wall 6.703807419 s
+4612_F_lower_0.6830313 wall .006812225 s
+CONTROL_4612_F_lower_0.6830314 wall .006635978 s
+4612_F_upper_0.7079776 wall .007272982 s
+CONTROL_4612_F_upper_0.7079775 wall .006791974 s
+ORIENT_B_4612_F_upper_0.7079776 wall .007314966 s
+./flow peak VmHWM:	 2117252 kB
+488_B4x3_lower_0.6542656 wall 107.089476147 s
+./flow peak VmHWM:	 2117252 kB
+CONTROL_488_B4x3_lower_0.6542657 wall 113.919835955 s
+./flow peak VmHWM:	 2117092 kB
+488_B4x3_upper_0.6849781 wall 110.334723968 s
+./flow peak VmHWM:	 2117252 kB
+CONTROL_488_B4x3_upper_0.6849780 wall 132.195943857 s
+./flow peak VmHWM:	  145360 kB
+4612_F_lower_0.6830313 wall 7.741803419 s
+./flow peak VmHWM:	  145408 kB
+CONTROL_4612_F_lower_0.6830314 wall 7.050544970 s
+./flow peak VmHWM:	  145412 kB
+4612_F_upper_0.7079776 wall 11.506718219 s
+./flow peak VmHWM:	  145408 kB
+CONTROL_4612_F_upper_0.7079775 wall 13.070633640 s
+./flow peak VmHWM:	  145392 kB
+ORIENT_B_4612_F_upper_0.7079776 wall 11.228102660 s

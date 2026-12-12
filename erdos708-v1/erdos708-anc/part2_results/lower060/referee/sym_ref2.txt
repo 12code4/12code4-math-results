@@ -1,0 +1,22 @@
+D1   OK (difference 0)
+D2   OK (difference 0)
+D3   OK (difference 0)
+D4   dPhi_tau/dM (w as W >= 0) = -A*W*(32*A*W*n**4 + M**3*xi + 40*M*n**3*xi)/(4*M**3*n**2);  terms: -8*A**2*W**2*n**2/M**3, -A*W*xi/(4*n**2), -10*A*W*n*xi/M**2
+D4   all terms are monomials with negative coefficient in positive symbols: True
+D5   OK (difference 0)
+X1a  OK (difference 0)
+X1b  OK (difference 0)
+X1c  OK (difference 0)
+X1d  OK (difference 0)
+X2   s^2 coefficient of H(Y s): Y**2
+X3   OK (difference 0)
+X4a  OK (difference 0)
+X4b  OK (difference 0)
+X5   OK (difference 0)
+X6a  d/dtau (1/tau + tau/(2n)) = -1/tau**2 + 1/(2*n)  (>= 0 iff tau^2 >= 2n)
+X6b  OK (difference 0)
+X6c  d/ds [2nA^2 s^2 + (1 - 2As)/T] = 4*A**2*n*s - 2*A/T  (>= 0 iff s >= 1/(2nAT), i.e. M^(1/3) <= 2nAT)
+X7   OK (difference 0)
+X8   OK (difference 0)
+X8b  dG/dY = -1/2 - u**3/(2*sqrtM) (< 0)
+X9   Y^2/4 - tau (Y - tau) = (Y - 2*tau)**2/4

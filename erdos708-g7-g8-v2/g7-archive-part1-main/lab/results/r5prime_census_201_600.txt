@@ -1,0 +1,28 @@
+Git commit: b810ad3166277e49dfe11dbd45add4bdb891f133
+Python version: 3.12.13 (main, Mar  6 2026, 16:37:31) [GCC 13.3.0]
+Wall-clock runtime: 149.32s
+========================================
+
+Scanned range: 201 <= M <= 600
+Total self-covering 5-sets: 235235
+Plain GT failures: 11
+Non-K4-e plain GT failures: 0
+
+Plain GT failures (M, X, is_k4e):
+  M=247: (143, 187, 209, 221, 247) (is_k4e=True)
+  M=323: (187, 209, 221, 247, 323) (is_k4e=True)
+  M=391: (221, 247, 299, 323, 391) (is_k4e=True)
+  M=437: (221, 247, 299, 323, 437) (is_k4e=True)
+  M=437: (221, 247, 299, 391, 437) (is_k4e=True)
+  M=437: (221, 247, 323, 391, 437) (is_k4e=True)
+  M=437: (221, 299, 323, 391, 437) (is_k4e=True)
+  M=437: (247, 299, 323, 391, 437) (is_k4e=True)
+  M=551: (323, 391, 437, 493, 551) (is_k4e=True)
+  M=589: (323, 391, 437, 527, 589) (is_k4e=True)
+  M=589: (323, 493, 527, 551, 589) (is_k4e=True)
+
+First Plain GT failure:
+  M=247: (143, 187, 209, 221, 247) (is_k4e=True)
+
+First non-K4-e Plain GT failure:
+  None (Expected)

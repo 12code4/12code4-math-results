@@ -1,0 +1,2 @@
+110 benchmarks and profiling before the driver (lane fast DP, 7500 types at sigma1 8/26; estimate from process times 14.4+6.5+29.1+45.1 s + overhead)
+40 estimate: partial chunk of worker 1 lost to an OOM kill (not in its ledger file)

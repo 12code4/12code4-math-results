@@ -1,0 +1,6 @@
+diagtube_helix_sym (line-rotation compressed) validation, 2026-12-07, cloud 4-core VM
+./dths 6 6 3 12  (from uniform; build gcc -O2 -fopenmp -frounding-math)
+[sym] a=6 B=6 c=3 N=36 stored valid=6306019 stored=16417401 (full 85766121)
+it 11 CW [1.4375621419, 1.4375622316]
+Uncompressed diagtube_helix (6,6,3) converged lam = 1.4375621807 (results/helix-run66c3 log): inside bracket.
+Small checks (CW bracket contains uncompressed value): (4,4,2), (3,6,1), (5,4,2), (4,4,1), (2,8,1).

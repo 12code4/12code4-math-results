@@ -1,0 +1,21 @@
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           7           0           0           7
+Swap:              0           0           0
+4
+7350cc7c69c3592b7ac905cb1c62223fcef669f2
+CERTRUN kagome36 W=9 time=0.3s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7117694822840959 = 2.530931566730 >= 2.530931566
+CERTRUN kagome36 W=10 time=0.7s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/3553917813062409 = 2.534442192680 >= 2.534442192
+CERTRUN kagome36 W=11 time=1.5s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7099840052912093 = 2.537296386289 >= 2.537296386
+CERTRUN kagome36 W=12 time=2.4s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7093329442876611 = 2.539625242921 >= 2.539625242
+CERTRUN kagome36 W=13 time=5.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7087861261906363 = 2.541584526534 >= 2.541584526
+CERTRUN kagome36 W=14 time=10.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7083275827151321 = 2.543229848601 >= 2.543229848
+CERTRUN kagome36 W=15 time=29.3s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/3539663114878217 = 2.544648731367 >= 2.544648731
+CERTRUN kagome36 W=16 time=58.8s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7075941538179379 = 2.545865933499 >= 2.545865933
+CERTRUN kagome36 W=17 time=151.7s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/3536485077317419 = 2.546935462138 >= 2.546935462
+CERTRUN kagome36 W=18 time=311.9s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7070380866698163 = 2.547868191137 >= 2.547868191
+CERTRUN kagome36 W=19 time=830.0s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/7068073661514095 = 2.548699882341 >= 2.548699882
+CERTRUN kagome36 W=20 time=1611.7s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 2251799813685248/883254538141241 = 2.549434751192 >= 2.549434751
+CERTRUN kagome36 W=21 FAILED rc=-9 (781s)
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           7           0           0           7
+Swap:              0           0           0

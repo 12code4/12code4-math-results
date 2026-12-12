@@ -1,0 +1,22 @@
+[    5.5s] R3_best: cells 37, order [5, 1, 0, 2, 4, 3]; types 33432, Y-vars 317952, exit regions 1, Q-vars 1274157, Q-terms 10002751, Y-terms 471423, build 5.5s
+[  102.3s]    x=0.182195824072 1/x=5.488600000 rho=0.9826984436 y_root=7.387478 res=6.9e-16
+[  177.9s]    x=0.182295464489 1/x=5.485600000 rho=0.9965789104 y_root=8.367833 res=8.3e-16
+[  177.9s]   secant estimate 1/x* = 5.485478002 (gap 2.22e-05)
+[  210.4s]    x=0.182298707923 1/x=5.485502401 rho=0.9983973538 y_root=8.508945 res=7.4e-16
+[  210.4s]   secant estimate 1/x* = 5.485474961 (gap 5.00e-06)
+[  228.8s]    x=0.182299437455 1/x=5.485480449 rho=0.9992778521 y_root=8.578420 res=8.2e-16
+[  228.8s]   secant estimate 1/x* = 5.485474856 (gap 1.02e-06)
+[  289.8s]    x=0.182299586142 1/x=5.485475975 rho=0.9996758720 y_root=8.610075 res=8.5e-16
+[  289.8s]   secant estimate 1/x* = 5.485474846 (gap 2.06e-07)
+[  289.8s] feasible x_f = 0.182299586142 (1/x_f = 5.485475975, rho 0.99967587); estimate 1/x* = 5.485474846
+[  289.8s] bound B = 5.4855, x0 = 2000/10971, x1 = 0.182299586142 (1/x1 = 5.485475975), expected slack 1-x0/x1 = 4.38e-06
+[  290.0s] y range [3.582e-13, 8.610e+00], y_root 8.610075
+[  290.3s] wrote ../results/cert_R3_best_5.4855.txt sha256 1accb00cbf905df90285471cc983a3bfc4fdb62a40c62062f6ac865266f2d577; spec sha256 b2bbdcf893f4d7460e8a9d6706a19bdde1b0c982e9e8293141cb10733d8c55f8
+[  290.3s] driver max RSS 0.44 GB
+spec /home/user/math-lab/problems/polyhex/src/../results/R3_best.spec: types 33432, Y-vars 317952, Q-vars 1274157, Q-terms 10002751, Y-terms 471423
+x0 = 2000/10971, K = 100
+Q-dependency DAG: OK (levels strictly decrease along every x-free edge)
+closure coverage: all 317952 Y-variables have certificate values
+CERTIFICATE VALID: 0 failures; worst ratio x0*F_v(y)/y_v = 0.9999956202 (var 5691); root y = 8.610075; time 5.9s
+[  296.3s] checker exit 0, 6.0s, checker max RSS 0.44 GB
+[  296.3s] points (x, rho): 5.488600000:0.98269844; 5.485600000:0.99657891; 5.485502401:0.99839735; 5.485480449:0.99927785; 5.485475975:0.99967587

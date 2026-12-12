@@ -1,0 +1,24 @@
+# tests of the referee programs (src/referee_2026_12_07), 2026-12-07
+test_small.py: glue.cpp vs exact Fraction enumeration, (4,8^2) lattice at p=2/3 and a reference (3/5,7/10,4/5,1/3):
+B1x1 lat: states 14 match support, all computed<=exact True, max err ulps 0.94 <= bound 28
+B1x1 ref: states 13 match support, all computed<=exact True, max err ulps 0.97 <= bound 26
+B2x1 lat: states 106 match support, all computed<=exact True, max err ulps 4.22 <= bound 238
+B2x1 ref: states 89 match support, all computed<=exact True, max err ulps 5.71 <= bound 208
+B1x2 lat: states 106 match support, all computed<=exact True, max err ulps 4.22 <= bound 238
+B1x2 ref: states 89 match support, all computed<=exact True, max err ulps 5.71 <= bound 208
+B2x2 lat: states 1330 match support, all computed<=exact True, max err ulps 60.15 <= bound 13034
+B2x2 ref: states 923 match support, all computed<=exact True, max err ulps 61.17 <= bound 9321
+F lattice at p=7/10: 196634 states
+test_flow.py: flow.cpp verdict vs brute force min over all nonempty up-sets (exact rationals), random laws with strict slack or a strict violation:
+n 4 |NC| 14 upsets 234: agree 19 / 19
+n 5 |NC| 42 upsets 2342196: agree 3 / 3
+(an earlier version without strict slack disagreed only on exactly tight cases min w(U) = 0, where the
+ conservative rounding W = floor(... - err) is expected to fail; those cases are excluded)
+NC counts and merge (cover) arcs from flow.cpp: n=4: 14/28, n=5: 42/120, n=6: 132/495, n=12: 208012/1961256, n=14: 2674440/30421755
+wierman2002_check.py (floats, one unit, r1=r2, y=0, brute force over the 234 up-sets of NC(4)):
+lower (max p with lattice <=st subcritical star): {'b=p': 0.6281449103960768, 'b free': 0.6281894995598123}
+upper (min p with lattice >=st supercritical star): {'b=p': 0.721754815732129, 'b free (grid 0.005)': 0.7200099731096998}
+checks_small.py: crit(4,8^2) by enumeration of the 2^7 generator states equals the draft's closed formula exactly (both certificates);
+y=0 at the upper parameters: crit = -0.05354; (4,6,12) upper crit equals the archive json exactly under piece orientation A
+(5.405e-7 under B); all five mu equal the json exactly; (4,6,12) lower crit = -2.2361e-12; core law: 132 entries, sum 1, min 0,
+all 132 parts non-crossing in the tips' geometric cyclic order; F translates by <(2,-1),(1,1)> cover every A- and B-unit exactly once (window).

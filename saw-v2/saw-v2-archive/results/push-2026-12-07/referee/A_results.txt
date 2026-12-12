@@ -1,0 +1,42 @@
+#### d4_window_k8_p31
+meta 4 8 31 60 lambda = 19.828250608139523
+states 23986 all x>0; min x 77201365139 max x 1099511631077
+weight lines 163500 distinct values 136459
+transitions 150333
+rows violating 0
+max_s (Tx)_s/x_s = 1432389950782676579877326133461/72239855098194020254896619520 
+  float 19.828250608139523
+equals stored lambda: True  <= stored: True
+states with zero row: 0
+exact check claimed 6.761221462 <= (2d-1)((2d-1)/lam)^(1/(p-1)): True
+bound (50 dps) = 6.761221462047313124242928232132039307722
+margin over claim = 4.7313e-11
+runtime 2 s
+#### d5_window_k8_p52
+meta 5 8 52 60 lambda = 23.079944937763848
+states 29350 all x>0; min x 202622677048 max x 1099511627777
+weight lines 259269 distinct values 194514
+transitions 211305
+rows violating 0
+max_s (Tx)_s/x_s = 431122939228500878362095054653/18679547996801729449309503488 
+  float 23.079944937763848
+equals stored lambda: True  <= stored: True
+states with zero row: 0
+exact check claimed 8.835335662 <= (2d-1)((2d-1)/lam)^(1/(p-1)): True
+bound (50 dps) = 8.835335662093500733058006430265227459465
+margin over claim = 9.3501e-11
+runtime 4 s
+#### d6_window_k8_p75
+meta 6 8 75 60 lambda = 25.25849083179245
+states 30173 all x>0; min x 335775030203 max x 1099511627777
+weight lines 326983 distinct values 208550
+transitions 225683
+rows violating 0
+max_s (Tx)_s/x_s = 17461422555129790405519441250023/691309020456257124431529246720 
+  float 25.25849083179245
+equals stored lambda: True  <= stored: True
+states with zero row: 0
+exact check claimed 10.877124711 <= (2d-1)((2d-1)/lam)^(1/(p-1)): True
+bound (50 dps) = 10.87712471137733421513951088797539870155
+margin over claim = 3.7733e-10
+runtime 6 s

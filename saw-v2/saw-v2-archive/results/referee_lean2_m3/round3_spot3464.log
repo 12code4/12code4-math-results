@@ -1,0 +1,4 @@
+3-4-6-4: classes ['0', '1', '2', '3', '4', '5'], W <= 10: 88 nonzero (i,W,j) keys, series BR == LSER == SER: 88/88; STRUCT mismatches 0; lean_cert == eval_cert bit for bit: 44/44
+(a) x=0x1.9157f646a4315p-2 wall=17s
+(b) x=0x1.9157f646a4315p-2: SUMMARY x=0.3919371109596324: 88 keys, 0 failures; two-sided test has teeth (brute width < bracket width) on 10 keys wall=17s
+(b) x=0x1p-5: SUMMARY x=0.03125: 88 keys, 0 failures; two-sided test has teeth (brute width < bracket width) on 72 keys wall=17s

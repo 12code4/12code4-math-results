@@ -1,0 +1,10 @@
+D3 c=7/10: certified pass at (n0=188716, T=291/100, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True
+D3 c=2/3: certified pass at (n0=258744, T=293/100, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True
+D3 c=13/20: certified pass at (n0=309861, T=59/20, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True
+D3 c=3/5: certified pass at (n0=501650, T=149/50, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True
+D3 c=11/20: certified pass at (n0=826450, T=301/100, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True
+D3 c=1/2: certified pass at (n0=1391812, T=76/25, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True
+D4 c=11/20: certified pass at (n0=33043156, T=369/100, lam=0): True | certified failure at n0-1 for all 2005 (T, lam): True
+D4k3 c=1/2: certified pass at (n0=63735044, T=373/100, lam=0): True | certified failure at n0-1 for all 2005 (T, lam): True
+D4k3 c=11/20: certified pass at (n0=33043177, T=369/100, lam=0): True | certified failure at n0-1 for all 2005 (T, lam): True
+D3k3 c=1/2: certified pass at (n0=1391829, T=76/25, lam=0): True | certified failure at n0-1 for all 1505 (T, lam): True

@@ -1,0 +1,75 @@
+# (3,4,6,4) bond: substitution certificates, region R3 (3 B-units around an up triangle), K = 58
+# Claude, 2026-12-07, cloud container: 4 cores, 15 GB; python 3.13.18; gcc 13
+# parent commit e7b3ccc6; checker sources sha256: claude_indep_check.c 24aca502..., closure_flow.c ba36c1ef...
+# Programs: (1) src/claude_indep_check.c (lab checker, Nov 26) on the .in files written by src/archimedean_bond_2026_12/cert3464.py;
+#           (2) src/archimedean_bond_2026_12/x3464_exact.py (own exact-integer gluing, NC poset, weights; closure_flow.c max-flow, flow re-verified exactly).
+
+=== lower p = 0.5044672, side law from (q_aa, q_1, q_2) = ('0.153544', '0.101961', '0.101714') ===
+--- program 1: cert3464.py (exact laws) -> claude_indep_check
+side law: ['18412062213/125000000000', '19193/125000', '101961/1000000', '50857/500000', '61935562787/125000000000'] crit -1.6884258740606597e-13
+q-string: q:18412062213/125000000000,19193/125000,101961/1000000,50857/500000,61935562787/125000000000
+network: 208014 nodes, 4231710 arcs (0.6s)
+max-flow: 56000830445046014 of 56000830445046014 (38 phases, 4.5s)
+flow re-check: 0 violations of in(x) - out(x) <= W_x over 208011 nodes
+RESULT: VERIFIED -- sum_U (Q-P) >= 2^-58 sum_U W >= 0 for every up-set U of NC(12) (total 4.5s)
+peak RSS 0.10 GB
+runtime 5.0s
+--- program 2: x3464_exact.py
+generator crit = -1.688426e-13 (subcritical)
+n = 12, realised: lattice 154600, reference 28657  (12s)
+poset: 208012 partitions, 1961256 covers (20s)
+max-flow 56000830444758648 of 56000830444758648; violations 0 (27s)
+RESULT: VERIFIED R3 lower ['0.5044672', 'q:18412062213/125000000000,19193/125000,101961/1000000,50857/500000,61935562787/125000000000'] 
+runtime 27.6s
+
+=== lower p = 0.5044673, side law from (q_aa, q_1, q_2) = ('0.153544', '0.101961', '0.101714') ===
+--- program 1: cert3464.py (exact laws) -> claude_indep_check
+side law: ['18412062213/125000000000', '19193/125000', '101961/1000000', '50857/500000', '61935562787/125000000000'] crit -1.6884258740606597e-13
+q-string: q:18412062213/125000000000,19193/125000,101961/1000000,50857/500000,61935562787/125000000000
+network: 208014 nodes, 4231710 arcs (0.6s)
+max-flow: 56000741643420523 of 56000760301194159 (38 phases, 5.2s)
+RESULT: NOT VERIFIED -- an up-set U with sum_U W = -18657773636 < 0 exists (residual cut)
+peak RSS 0.09 GB
+runtime 5.8s
+--- program 2: x3464_exact.py
+generator crit = -1.688426e-13 (subcritical)
+n = 12, realised: lattice 154600, reference 28657  (12s)
+poset: 208012 partitions, 1961256 covers (21s)
+max-flow 56000741643207332 of 56000760300906790; violations 2 (27s)
+RESULT: NOT VERIFIED R3 lower ['0.5044673', 'q:18412062213/125000000000,19193/125000,101961/1000000,50857/500000,61935562787/125000000000'] 
+runtime 27.4s
+
+=== upper p = 0.5418416, side law from (q_aa, q_1, q_2) = ('0.143435', '0.149096', '0.148602') ===
+--- program 1: cert3464.py (exact laws) -> claude_indep_check
+side law: ['125691556147/1000000000000', '28687/200000', '18637/125000', '74301/500000', '433175443853/1000000000000'] crit 4.941186614944885e-13
+q-string: q:125691556147/1000000000000,28687/200000,18637/125000,74301/500000,433175443853/1000000000000
+network: 208014 nodes, 4231710 arcs (0.6s)
+max-flow: 62481159686291400 of 62481159686291400 (52 phases, 6.4s)
+flow re-check: 0 violations of in(x) - out(x) <= W_x over 208011 nodes
+RESULT: VERIFIED -- sum_U (P-Q) >= 2^-58 sum_U W >= 0 for every up-set U of NC(12) (total 6.4s)
+peak RSS 0.10 GB
+runtime 6.9s
+--- program 2: x3464_exact.py
+generator crit = 4.941187e-13 (supercritical)
+n = 12, realised: lattice 154600, reference 28657  (12s)
+poset: 208012 partitions, 1961256 covers (21s)
+max-flow 62481159686243961 of 62481159686243961; violations 0 (28s)
+RESULT: VERIFIED R3 upper ['0.5418416', 'q:125691556147/1000000000000,28687/200000,18637/125000,74301/500000,433175443853/1000000000000'] 
+runtime 27.8s
+
+=== upper p = 0.5418415, side law from (q_aa, q_1, q_2) = ('0.143435', '0.149096', '0.148602') ===
+--- program 1: cert3464.py (exact laws) -> claude_indep_check
+side law: ['125691556147/1000000000000', '28687/200000', '18637/125000', '74301/500000', '433175443853/1000000000000'] crit 4.941186614944885e-13
+q-string: q:125691556147/1000000000000,28687/200000,18637/125000,74301/500000,433175443853/1000000000000
+network: 208014 nodes, 4231710 arcs (0.7s)
+max-flow: 62481031158839992 of 62481102270735785 (52 phases, 6.0s)
+RESULT: NOT VERIFIED -- an up-set U with sum_U W = -71111895793 < 0 exists (residual cut)
+peak RSS 0.09 GB
+runtime 6.6s
+--- program 2: x3464_exact.py
+generator crit = 4.941187e-13 (supercritical)
+n = 12, realised: lattice 154600, reference 28657  (13s)
+poset: 208012 partitions, 1961256 covers (22s)
+max-flow 62481031158842879 of 62481102270688347; violations 1 (30s)
+RESULT: NOT VERIFIED R3 upper ['0.5418415', 'q:125691556147/1000000000000,28687/200000,18637/125000,74301/500000,433175443853/1000000000000'] 
+runtime 30.0s

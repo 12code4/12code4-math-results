@@ -1,0 +1,54 @@
+# GitHub Actions c-run run 38679746010 (ubuntu-latest, 2 cores, 7 GB), branch wip/z3-lower commit fba0fd6, 2026-10-15.
+# build: pip install -q numpy && python3 problems/saw-connective/tests/test_z3_lower.py   (all 4 tests ok)
+# run: z3_lower.py hss --d 0 --k 4; auto --d 4,5,6 --mode window --k 2..6; auto --mode pt --k 10,12; auto --mode window --k 9,10
+# float64 numerics, float Collatz-Wielandt (margin 1e-12); NOT interval-certified.
+# commit fba0fd667ae83a51a263fa3db6f9cae5ee55a010 ref wip/z3-lower
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           1           4           0           2           6
+d=3: C(0)=1.5163860592  C2(0,0)=1.213109
+  k=0: (0,k) 3.956776   (2,k) 4.121642   (2e,k) 4.245957
+  k=1: (0,k) 4.475817   (2,k) 4.441266   (2e,k) 4.539420
+  k=2: (0,k) 4.492417   (2,k) 4.457137   (2e,k) 4.552468   opt: (0) 4.519098 (2) 4.476324 (2e) 4.562330  [Hoelder-NRW (2e) 4.562330 at p=261.858]
+  k=3: (0,k) 4.499126   (2,k) 4.463834   (2e,k) 4.557994   opt: (0) 4.526764 (2) 4.484030 (2e) 4.568750  [Hoelder-NRW (2e) 4.568750 at p=239.335]
+  k=4: (0,k) 4.502565   (2,k) 4.467350   (2e,k) 4.560904   opt: (0) 4.530780 (2) 4.488140 (2e) 4.572221  [Hoelder-NRW (2e) 4.572221 at p=227.052]
+d=4: C(0)=1.2394671218  C2(0,0)=1.062400
+  k=0: (0,k) 6.454387   (2,k) 6.588853   (2e,k) 6.637586
+  k=1: (0,k) 6.704650   (2,k) 6.696516   (2e,k) 6.737460
+  k=2: (0,k) 6.706478   (2,k) 6.698206   (2e,k) 6.738907   opt: (0) 6.715959 (2) 6.704502 (2e) 6.742089  [Hoelder-NRW (2e) 6.742089 at p=1078.481]
+  k=3: (0,k) 6.706931   (2,k) 6.698632   (2e,k) 6.739274   opt: (0) 6.716749 (2) 6.705249 (2e) 6.742726  [Hoelder-NRW (2e) 6.742726 at p=992.976]
+  k=4: (0,k) 6.707091   (2,k) 6.698784   (2e,k) 6.739404   opt: (0) 6.717020 (2) 6.705505 (2e) 6.742950  [Hoelder-NRW (2e) 6.742950 at p=966.558]
+d=5: C(0)=1.1563081248  C2(0,0)=1.027829
+  k=0: (0,k) 8.648214   (2,k) 8.756317   (2e,k) 8.780089
+  k=1: (0,k) 8.809186   (2,k) 8.806308   (2e,k) 8.827160
+  k=2: (0,k) 8.809464   (2,k) 8.806565   (2e,k) 8.827387   opt: (0) 8.813107 (2) 8.808709 (2e) 8.828431  [Hoelder-NRW (2e) 8.828431 at p=3793.707]
+  k=3: (0,k) 8.809501   (2,k) 8.806600   (2e,k) 8.827418   opt: (0) 8.813208 (2) 8.808803 (2e) 8.828513  [Hoelder-NRW (2e) 8.828513 at p=3616.723]
+  k=4: (0,k) 8.809509   (2,k) 8.806607   (2e,k) 8.827424   opt: (0) 8.813229 (2) 8.808822 (2e) 8.828530  [Hoelder-NRW (2e) 8.828530 at p=3582.409]
+d=6: C(0)=1.1169633732  C2(0,0)=1.015421
+  k=0: (0,k) 10.743414   (2,k) 10.832943   (2e,k) 10.846670
+  k=1: (0,k) 10.862525   (2,k) 10.861210   (2e,k) 10.873578
+  k=2: (0,k) 10.862584   (2,k) 10.861265   (2e,k) 10.873627   opt: (0) 10.864241 (2) 10.862113 (2e) 10.874023  [Hoelder-NRW (2e) 10.874023 at p=11056.646]
+  k=3: (0,k) 10.862588   (2,k) 10.861269   (2e,k) 10.873631   opt: (0) 10.864258 (2) 10.862129 (2e) 10.874036  [Hoelder-NRW (2e) 10.874036 at p=10781.457]
+  k=4: (0,k) 10.862589   (2,k) 10.861269   (2e,k) 10.873631   opt: (0) 10.864260 (2) 10.862131 (2e) 10.874038  [Hoelder-NRW (2e) 10.874038 at p=10748.972]
+d=4 mode=window k=2: states=4 transitions=9 weights 0.0s; worst-case 6.637586; Hoelder bound 6.745489 (p=556.892, lam_1=7.263563, rho_count=7.000000) [7.0s]
+d=4 mode=window k=3: states=10 transitions=32 weights 0.0s; worst-case 6.637586; Hoelder bound 6.751865 (p=92.389, lam_1=7.141485, rho_count=6.891671) [0.2s]
+d=4 mode=window k=4: states=33 transitions=140 weights 0.0s; worst-case 6.637586; Hoelder bound 6.754771 (p=77.593, lam_1=7.137936, rho_count=6.891671) [0.2s]
+d=4 mode=window k=5: states=141 transitions=709 weights 0.2s; worst-case 6.637586; Hoelder bound 6.757390 (p=48.221, lam_1=7.092882, rho_count=6.851216) [0.4s]
+d=4 mode=window k=6: states=710 transitions=3996 weights 1.1s; worst-case 6.637586; Hoelder bound 6.758831 (p=43.172, lam_1=7.090980, rho_count=6.851216) [1.6s]
+d=5 mode=window k=2: states=4 transitions=9 weights 0.0s; worst-case 8.780089; Hoelder bound 8.829606 (p=1572.595, lam_1=9.173559, rho_count=9.000000) [6.7s]
+d=5 mode=window k=3: states=10 transitions=32 weights 0.0s; worst-case 8.780089; Hoelder bound 8.832198 (p=146.835, lam_1=9.078549, rho_count=8.910420) [0.2s]
+d=5 mode=window k=4: states=33 transitions=141 weights 0.0s; worst-case 8.780089; Hoelder bound 8.833088 (p=133.380, lam_1=9.077542, rho_count=8.910420) [0.2s]
+d=5 mode=window k=5: states=142 transitions=735 weights 0.3s; worst-case 8.780089; Hoelder bound 8.834100 (p=79.050, lam_1=9.047060, rho_count=8.881554) [0.5s]
+d=5 mode=window k=6: states=736 transitions=4413 weights 1.9s; worst-case 8.780089; Hoelder bound 8.834528 (p=73.675, lam_1=9.046545, rho_count=8.881554) [2.5s]
+d=6 mode=window k=2: states=4 transitions=9 weights 0.0s; worst-case 10.846670; Hoelder bound 10.874509 (p=3475.620, lam_1=11.126898, rho_count=11.000000) [6.5s]
+d=6 mode=window k=3: states=10 transitions=32 weights 0.0s; worst-case 10.846670; Hoelder bound 10.875841 (p=212.311, lam_1=11.048038, rho_count=10.923812) [0.0s]
+d=6 mode=window k=4: states=33 transitions=141 weights 0.1s; worst-case 10.846670; Hoelder bound 10.876175 (p=200.355, lam_1=11.047675, rho_count=10.923812) [0.1s]
+d=6 mode=window k=5: states=142 transitions=736 weights 0.4s; worst-case 10.846670; Hoelder bound 10.876650 (p=113.583, lam_1=11.025602, rho_count=10.902436) [0.4s]
+d=6 mode=window k=6: states=737 transitions=4450 weights 3.1s; worst-case 10.846670; Hoelder bound 10.876800 (p=108.565, lam_1=11.025431, rho_count=10.902436) [3.1s]
+d=3 mode=pt k=10: states=3084 transitions=12525 weights 4.5s; worst-case 4.245957; Hoelder bound 4.625564 (p=15.047, lam_1=5.124511, rho_count=4.759838) [7.0s]
+d=3 mode=pt k=12: states=46562 transitions=190653 weights 90.0s; worst-case 4.245957; Hoelder bound 4.631667 (p=12.719, lam_1=5.104348, rho_count=4.747525) [122.0s]
+d=3 mode=window k=9: states=50451 transitions=236746 weights 79.9s; worst-case 4.245957; Hoelder bound 4.634081 (p=14.309, lam_1=5.115730, rho_count=4.759838) [117.3s]
+d=3 mode=window k=10: states=236747 transitions=1117893 weights 429.9s; worst-case 4.245957; Hoelder bound 4.636538 (p=13.404, lam_1=5.112149, rho_count=4.759838) [611.9s]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:49.53
+	Maximum resident set size (kbytes): 565000

@@ -1,0 +1,9 @@
+k=10 DMAX=3: certified mu <= 3284025991996/481857663982 = 6.8153445249 (rounded up)
+k=10 DMAX=5: certified mu <= 4781940291344/701641244130 = 6.8153637366 (rounded up)
+k=10 DMAX=7: certified mu <= 4957111957485/727316558862 = 6.8156181749 (rounded up)
+k=12 DMAX=3: certified mu <= 3585239203514/526660158858 = 6.8075003268 (rounded up)
+k=12 DMAX=5: certified mu <= 3633158749462/533701337225 = 6.8074754476 (rounded up)
+k=12 DMAX=7: certified mu <= 2882634250546/423442673422 = 6.8076139499 (rounded up)
+d8.bin states 289 bisimulation classes 288 ratio 1.003
+d10.bin states 5727 bisimulation classes 5716 ratio 1.002
+d12.bin states 149407 bisimulation classes 149083 ratio 1.002

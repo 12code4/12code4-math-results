@@ -1,0 +1,45 @@
+k 1 c 0 labelled 0 orbits 0
+k 1 c 1 labelled 0 orbits 0
+k 1 c 2 labelled 0 orbits 0
+k 1 c 3 labelled 0 orbits 0
+k 1 c 4 labelled 0 orbits 0
+k 1 c 5 labelled 0 orbits 0
+k 1 c 6 labelled 0 orbits 0
+k 1 c 7 labelled 0 orbits 0
+k 2 c 0 labelled 0 orbits 0
+k 2 c 1 labelled 0 orbits 0
+k 2 c 2 labelled 0 orbits 0
+k 2 c 3 labelled 0 orbits 0
+k 2 c 4 labelled 1355 orbits 710
+k 2 c 5 labelled 8803 orbits 4452
+k 2 c 6 labelled 14505 orbits 7320
+k 2 c 7 labelled 6345 orbits 3250
+k 3 c 0 labelled 0 orbits 0
+k 3 c 1 labelled 30 orbits 10
+k 3 c 2 labelled 1695 orbits 325
+k 3 c 3 labelled 31815 orbits 5545
+k 3 c 4 labelled 253440 orbits 43105
+k 3 c 5 labelled 934800 orbits 157725
+k 3 c 6 labelled 1546725 orbits 260560
+k 3 c 7 labelled 927975 orbits 157750
+k 4 c 0 labelled 10 orbits 2
+k 4 c 1 labelled 560 orbits 45
+k 4 c 2 labelled 13320 orbits 705
+k 4 c 3 labelled 156550 orbits 7270
+k 4 c 4 labelled 973850 orbits 42975
+k 4 c 5 labelled 3235800 orbits 140825
+k 4 c 6 labelled 5368300 orbits 232505
+k 4 c 7 labelled 3501050 orbits 155075
+TOTAL c 0 orbits 2
+TOTAL c 1 orbits 55
+TOTAL c 2 orbits 1030
+TOTAL c 3 orbits 12815
+TOTAL c 4 orbits 86790
+TOTAL c 5 orbits 303002
+TOTAL c 6 orbits 500385
+TOTAL c 7 orbits 316075
+TOTAL all 1220154
+
+real	0m1.917s
+user	0m1.905s
+sys	0m0.000s

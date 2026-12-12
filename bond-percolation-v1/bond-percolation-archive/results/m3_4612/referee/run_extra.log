@@ -1,0 +1,7 @@
+(1) Q: 12 cells (cores + pieces) vs 6 cells (cores + brute-force B composites, ring rotated): 74451 partitions, residues mod 3 primes identical [final 74451 states, peak 240077, max active 16 | final 74451 states, peak 346136, max active 16]
+(2) generator law by celldp == brute-force mu (5 partitions, mod 3 primes)
+    B-tile partitions: lattice 58, reference 89, union 105
+    B-tile partitions: lattice 58, reference 89, union 105
+    B-tile partitions: lattice 58, reference 89, union 105
+(3) tile gluing with union-of-support tiles: 197726 final structural states [final 197726 states, peak 789542, max active 16]
+total 29.0s

@@ -1,0 +1,4 @@
+dump g488_32.bin: states 26604008 transitions 40977840, states by degree: 0:1692768 1:8844644 2:16066592 3:4
+weighted float rho 1.000169100685
+refine_passes 8
+max_i (A M x)_i / x_i ~ 1.000169123080 ; exact check A M x <= (1 - 2^-20) x on ALL states: FAIL

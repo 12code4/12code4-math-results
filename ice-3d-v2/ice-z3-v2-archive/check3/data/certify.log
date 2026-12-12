@@ -1,0 +1,13 @@
+Python recomputation of (Tv)(a) over all b for 32 states: match
+argmax state a = 5965  popcount 8
+R = max_a (Tv)(a)/v(a) = 17843550252718492965977/5499394649109770
+R ~ 3244638.981420794728090160630822831327149
+exact lower bound on rho (max_k min ratio) ~ 3244638.981420654396267080870063555523040
+relative gap (R-L)/L ~ 4.325036587531749e-14
+rho^(1/16) ~ 2.552395080243985078671127832953847041904
+D = 2.5523950803   (exact: D^16 >= R and (D-1e-10)^16 < R)
+rho^(1/16) lower bound ~ 2.552395080243978179169810401069242547743
+
+real	0m0.713s
+user	0m0.772s
+sys	0m0.077s

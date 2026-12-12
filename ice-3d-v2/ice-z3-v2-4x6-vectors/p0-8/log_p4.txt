@@ -1,0 +1,4 @@
+m=4 k=6 p=4 sector size 10626, buffer 14307150 doubles
+start vector ones
+it 0  rayleigh 104061073.990966  cw_approx 137918226  gap 1.726e+00  drq 1.000e+00  (3.8 s)
+stop: cw_approx <= target 5199965809.376194

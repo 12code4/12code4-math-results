@@ -1,0 +1,22 @@
+# commit 2b01d6fa7169201e8fabbd8beaf3347a563509fb ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           1           4           0           2           6
+--- kagome k=12
+lattice kagome k 12 policy 1 states 26775 transitions 62172
+certified mu <= 234196063673/89233594124 = 2.6245279704 (rounded up)
+--- kagome k=14
+lattice kagome k 14 policy 1 states 146355 transitions 322836
+certified mu <= 423177565261/161696265938 = 2.6171140243 (rounded up)
+--- kagome k=16
+lattice kagome k 16 policy 1 states 730059 transitions 1625172
+certified mu <= 170386047384/65301760100 = 2.6092106419 (rounded up)
+--- kagome k=18
+lattice kagome k 18 policy 1 states 4139787 transitions 9107868
+certified mu <= 54539837576/20945302789 = 2.6039173616 (rounded up)
+--- kagome k=20
+lattice kagome k 20 policy 1 states 22639335 transitions 49412112
+certified mu <= 11485459133/4418601375 = 2.5993426785 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:57.31
+	Maximum resident set size (kbytes): 1173544

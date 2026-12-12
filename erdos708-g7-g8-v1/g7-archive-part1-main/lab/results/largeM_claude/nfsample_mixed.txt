@@ -1,0 +1,1 @@
+# mixed M in [10000, 1000000] seed 7: {'H7': 50, 'M_tried': 3, 'leaves': 40603749, 'sets': 50, 'stage0': 50}  (150.0 s)

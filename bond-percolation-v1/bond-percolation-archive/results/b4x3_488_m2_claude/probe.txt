@@ -1,0 +1,8 @@
+archimedean_regions.py --lattice 488t --region B4x3 --kinds upper --start 0.84765625,0.689296875,0.32867 --refine 0 --flow c --cbin /tmp/claude-0/-home-user-math-lab/7c3550f0-7e1f-5289-9a98-28f1b5bdbb8a/scratchpad/perc/closure_flow  (python 3.13.18, numpy 2.5.3)
+488t:B4x3: n=14 boundary vertices, 12 units, unit tables [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14] (frontier DP 0.01s); gluing 201.38s; realised partitions 2521038 of NC(14)=2674440; poset 30421755 covers (38.09s)
+  all 30421755 arcs verified finer->coarser; region digest sha256 4e278ed592fdca7e57261efa0750a461
+  max-flow backend: c
+  488t:B4x3 upper free=0.84765625,0.689296875,0.32867  p=0.685270101  flows=6 cuts=6 947.9s
+  488t:B4x3 best upper: free=0.84765625,0.689296875,0.32867 p=0.685270101
+total runtime 1196.4s
+rc 0

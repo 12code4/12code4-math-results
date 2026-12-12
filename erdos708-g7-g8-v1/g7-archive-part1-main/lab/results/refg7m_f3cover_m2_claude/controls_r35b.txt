@@ -1,0 +1,238 @@
+# Controls of referee R35b (extension of R35 to M = 119, 121, 123).  Method A only (--noaudit; "B: lines 0 ... DIFF" is therefore expected), stage-1 vectors reused (--reuse) from the main run.
+# machine: cloud container 2, 4 cores, shared (1 core used); code commit bd69db4 (driver options --files, --drop, --dropid, --ref, --bin, --reuse, --noaudit; C source as f94c503); gcc -O2 (nopieces = same source with -DNOPIECES); 2026-11-27 09:58-10:24 UTC (~26 core-min).
+# In every run "uncovered N" = maxima with NO Theorem F3 certificate from the K lines given (the search is exhaustive over the certificate space, R35 note s.1).
+# C0 unit test of the absorption search; C1 the 4 K lines left undecided by the re-decide removed (all 21 M); C2 R35's five files only; C3 Theorem F2 only;
+# C4-C9 dependence on K lines of other M's chunks; C10 only the K lines listed in close119/klines_119_121_123.ref.txt.gz.
+# The second part (after the ##### line) removes the 4 undecided ids one at a time and lists the uncovered points (9 coords: e_2..e_19, k_23),
+# then counts the authors' F/G lines naming each id and compares the authors' K lines at 119/121/123 with the close119 ref list.
+### C0 unit test of absorb (seed 35, 30000 cases)
+cases 30000 absorbable 5710 mismatches 0
+### C1 the 4 undecided K lines removed, all 21 M
+09:58:18
+# dropid 1017193: cheap/prod0 M0 119 t 9 core (2, 4, 3, 2, 0, 0, 3, 3); other ids with the same (M0, t, core): []
+# dropid 1017281: cheap/prod0 M0 119 t 5 core (1, 5, 3, 3, 2, 0, 0, 0); other ids with the same (M0, t, core): []
+# dropid 2003887: cheap/prod1 M0 108 t 9 core (7, 6, 3, 3, 2, 2, 0, 0); other ids with the same (M0, t, core): []
+# dropid 2010610: cheap/prod1 M0 124 t 8 core (10, 1, 1, 2, 2, 2, 2, 0); other ids with the same (M0, t, core): []
+# options: {'dropid': {1017193, 2010610, 1017281, 2003887}, 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 70608
+M 99 pool 64 sets 74974368 maxima 49375 | A: covered 49375 (plain 49201: 27944/20552/695/8/2; pieces 174: 174/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 49375 notmax 0 dupvec 0 invalid 0  | 17.4 s
+  USE M0>=110 by (file, M0): {}
+M 100 pool 66 sets 90858768 maxima 52039 | A: covered 52039 (plain 52039: 45122/6458/459/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 52039 notmax 0 dupvec 0 invalid 0  | 17.9 s
+  USE M0>=110 by (file, M0): {}
+M 102 pool 49 sets 13983816 maxima 47576 | A: covered 47576 (plain 47463: 30615/13640/3156/51/1; pieces 113: 113/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 47576 notmax 0 dupvec 0 invalid 0  | 14.2 s
+  USE M0>=110 by (file, M0): {}
+M 104 pool 65 sets 82598880 maxima 52818 | A: covered 52818 (plain 52147: 29957/16491/5686/13/0; pieces 671: 398/273/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 52818 notmax 0 dupvec 0 invalid 0  | 18.7 s
+  USE M0>=110 by (file, M0): {}
+M 105 pool 69 sets 119110992 maxima 53390 | A: covered 53390 (plain 53376: 44775/7406/1165/30/0; pieces 14: 14/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 53390 notmax 0 dupvec 0 invalid 0  | 19.5 s
+  USE M0>=110 by (file, M0): {}
+M 106 pool 10 sets 210 maxima 210 | A: covered 210 (plain 210: 210/0/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 210 notmax 0 dupvec 0 invalid 0  | 0.7 s
+  USE M0>=110 by (file, M0): {}
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55009 (plain 54919: 46614/7574/727/3/1; pieces 90: 90/0/0/0/0) uncovered 1 | B: lines 0 (with pieces 0) frontier DIFF missing 55010 notmax 0 dupvec 0 invalid 0  | 22.1 s
+  USE M0>=110 by (file, M0): {}
+M 110 pool 70 sets 131115985 maxima 55051 | A: covered 55051 (plain 54548: 29280/24215/1033/20/0; pieces 503: 419/84/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 55051 notmax 0 dupvec 0 invalid 0  | 21.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 35245}
+M 111 pool 25 sets 177100 maxima 7443 | A: covered 7443 (plain 7443: 6195/1245/3/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 7443 notmax 0 dupvec 0 invalid 0  | 1.2 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 4385, 'cheap/prod1:111': 89}
+M 112 pool 56 sets 32468436 maxima 52294 | A: covered 52294 (plain 52170: 43395/7990/767/18/0; pieces 124: 124/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 52294 notmax 0 dupvec 0 invalid 0  | 19.7 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 18435, 'cheap/prod0:112': 24919, 'cheap/prod1:111': 71}
+M 114 pool 52 sets 20358520 maxima 52236 | A: covered 52236 (plain 51361: 32222/14861/4111/158/9; pieces 875: 652/223/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 52236 notmax 0 dupvec 0 invalid 0  | 17.2 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 19685, 'cheap/prod0:112': 10463, 'cheap/prod1:111': 990, 'cheap/prod1:114': 6883}
+M 115 pool 44 sets 7059052 maxima 40341 | A: covered 40341 (plain 39858: 25323/11450/2849/221/15; pieces 483: 359/124/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 40341 notmax 0 dupvec 0 invalid 0  | 9.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21755, 'cheap/prod0:112': 6875, 'cheap/prod0:115': 3697, 'cheap/prod1:111': 87, 'cheap/prod1:114': 548}
+M 116 pool 33 sets 1107568 maxima 30087 | A: covered 30087 (plain 30035: 20833/7881/1277/41/3; pieces 52: 38/14/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 30087 notmax 0 dupvec 0 invalid 0  | 6.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 15288, 'cheap/prod0:112': 6504, 'cheap/prod0:115': 1902, 'cheap/prod1:111': 61, 'cheap/prod1:114': 485, 'cheap/prod1:116': 11}
+M 117 pool 75 sets 201359550 maxima 60116 | A: covered 60116 (plain 59358: 29678/17962/11590/107/21; pieces 758: 642/116/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 60116 notmax 0 dupvec 0 invalid 0  | 24.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16371, 'cheap/prod0:112': 8057, 'cheap/prod0:115': 4256, 'cheap/prod0:117': 22914, 'cheap/prod1:111': 332, 'cheap/prod1:114': 1268, 'cheap/prod1:116': 13}
+M 118 pool 6 sets 1 maxima 1 | A: covered 1 (plain 1: 1/0/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 1 notmax 0 dupvec 0 invalid 0  | 0.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1}
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61787 (plain 61121: 31019/18325/9946/1796/35; pieces 666: 512/154/0/0/0) uncovered 5 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 24.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16471, 'cheap/prod0:112': 12863, 'cheap/prod0:115': 2614, 'cheap/prod0:117': 10236, 'cheap/prod0:119': 12681, 'cheap/prod1:111': 146, 'cheap/prod1:114': 879, 'cheap/prod1:116': 121, 'close119/parta:119': 469}
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 67491 notmax 0 dupvec 0 invalid 0  | 29.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21604, 'cheap/prod0:112': 12315, 'cheap/prod0:115': 3081, 'cheap/prod0:117': 9200, 'cheap/prod0:119': 1678, 'cheap/prod1:111': 96, 'cheap/prod1:114': 318, 'cheap/prod1:116': 13, 'cheap/prod1:120': 15284, 'close119/parta:119': 6}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68396 (plain 68087: 11534/51417/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 4 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 32.2 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5432, 'cheap/prod0:112': 2928, 'cheap/prod0:115': 475, 'cheap/prod0:117': 7273, 'cheap/prod0:119': 3351, 'cheap/prod1:111': 59, 'cheap/prod1:114': 365, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2155, 'close119/parta:119': 85, 'close119/partb:121': 45556}
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 7 notmax 0 dupvec 0 invalid 0  | 1.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod1:120': 1, 'close119/partb:121': 6}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1235, 'cheap/prod0:112': 2207, 'cheap/prod0:115': 299, 'cheap/prod0:117': 2695, 'cheap/prod0:119': 706, 'cheap/prod1:111': 28, 'cheap/prod1:114': 86, 'cheap/prod1:120': 1325, 'close119/parta:119': 16, 'close119/partb:121': 5449, 'close119/partc:123': 215}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3522/254/15; pieces 154: 127/27/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 12.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5164, 'cheap/prod0:112': 5733, 'cheap/prod0:115': 1720, 'cheap/prod0:117': 4891, 'cheap/prod0:119': 2459, 'cheap/prod1:111': 44, 'cheap/prod1:114': 228, 'cheap/prod1:116': 24, 'cheap/prod1:120': 4950, 'cheap/prod1:124': 3031, 'close119/parta:119': 33, 'close119/partb:121': 12224, 'close119/partc:123': 10}
+### C2 without close119/parta,b,c (the five R35 files only)
+10:03:38
+# options: {'files': [0, 1, 2, 3, 4], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 63100
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61399 (plain 60733: 31019/18329/9647/1685/53; pieces 666: 512/154/0/0/0) uncovered 393 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 25.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16471, 'cheap/prod0:112': 12863, 'cheap/prod0:115': 2619, 'cheap/prod0:117': 10253, 'cheap/prod0:119': 12734, 'cheap/prod1:111': 146, 'cheap/prod1:114': 880, 'cheap/prod1:116': 121}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 37700 (plain 37617: 10705/25933/940/37/2; pieces 83: 83/0/0/0/0) uncovered 30700 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 37.0 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 11049, 'cheap/prod0:112': 4061, 'cheap/prod0:115': 625, 'cheap/prod0:117': 11501, 'cheap/prod0:119': 5185, 'cheap/prod1:111': 59, 'cheap/prod1:114': 453, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2445}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 13381 (plain 13379: 8230/4599/544/6/0; pieces 2: 2/0/0/0/0) uncovered 1094 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.7 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 3030, 'cheap/prod0:112': 2817, 'cheap/prod0:115': 308, 'cheap/prod0:117': 4093, 'cheap/prod0:119': 1073, 'cheap/prod1:111': 28, 'cheap/prod1:114': 106, 'cheap/prod1:120': 1413, 'cheap/prod1:122': 3}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42308: 22642/15803/3584/261/18; pieces 190: 160/30/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 10.6 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 10478, 'cheap/prod0:112': 6854, 'cheap/prod0:115': 1756, 'cheap/prod0:117': 6585, 'cheap/prod0:119': 2894, 'cheap/prod1:111': 44, 'cheap/prod1:114': 251, 'cheap/prod1:116': 24, 'cheap/prod1:120': 5408, 'cheap/prod1:124': 5909}
+### C3 Theorem F2 only (-DNOPIECES), all eight files
+10:04:57
+# options: {'reuse': True, 'noaudit': True, 'bin': 'nopieces'}; K lines given to Method A: 70612
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61126 (plain 61126: 31019/18329/9946/1796/36; pieces 0: 0/0/0/0/0) uncovered 666 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 24.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16242, 'cheap/prod0:112': 12681, 'cheap/prod0:115': 2510, 'cheap/prod0:117': 10233, 'cheap/prod0:119': 12652, 'cheap/prod1:111': 143, 'cheap/prod1:114': 856, 'cheap/prod1:116': 109, 'close119/parta:119': 469}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68091 (plain 68091: 11534/51421/4361/667/108; pieces 0: 0/0/0/0/0) uncovered 309 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 32.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5424, 'cheap/prod0:112': 2927, 'cheap/prod0:115': 475, 'cheap/prod0:117': 7267, 'cheap/prod0:119': 3361, 'cheap/prod1:111': 59, 'cheap/prod1:114': 365, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2155, 'close119/parta:119': 85, 'close119/partb:121': 45266}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.6 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1235, 'cheap/prod0:112': 2207, 'cheap/prod0:115': 299, 'cheap/prod0:117': 2695, 'cheap/prod0:119': 706, 'cheap/prod1:111': 28, 'cheap/prod1:114': 86, 'cheap/prod1:120': 1325, 'close119/parta:119': 16, 'close119/partb:121': 5449, 'close119/partc:123': 215}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42344 (plain 42344: 22644/15909/3522/254/15; pieces 0: 0/0/0/0/0) uncovered 154 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 11.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5153, 'cheap/prod0:112': 5688, 'cheap/prod0:115': 1695, 'cheap/prod0:117': 4891, 'cheap/prod0:119': 2459, 'cheap/prod1:111': 40, 'cheap/prod1:114': 227, 'cheap/prod1:116': 21, 'cheap/prod1:120': 4950, 'cheap/prod1:124': 3021, 'close119/parta:119': 33, 'close119/partb:121': 12224, 'close119/partc:123': 10}
+### C4 without every K line with M0 = 119 (prod0 aborted chunks + parta)
+10:06:12
+# options: {'drop': ['*:119'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 67847
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 52648 (plain 51769: 30815/16122/4639/182/11; pieces 879: 701/178/0/0/0) uncovered 9144 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 26.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 17429, 'cheap/prod0:112': 13062, 'cheap/prod0:115': 3284, 'cheap/prod0:117': 11245, 'cheap/prod1:111': 151, 'cheap/prod1:114': 1096, 'cheap/prod1:116': 121}
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66823: 50124/12997/3502/197/3; pieces 668: 668/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 67491 notmax 0 dupvec 0 invalid 0  | 30.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21902, 'cheap/prod0:112': 12385, 'cheap/prod0:115': 3157, 'cheap/prod0:117': 9291, 'cheap/prod1:111': 96, 'cheap/prod1:114': 335, 'cheap/prod1:116': 13, 'cheap/prod1:120': 16304}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 67098 (plain 66771: 11413/50238/4344/669/107; pieces 327: 37/290/0/0/0) uncovered 1302 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 33.5 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5968, 'cheap/prod0:112': 2960, 'cheap/prod0:115': 527, 'cheap/prod0:117': 7631, 'cheap/prod1:111': 59, 'cheap/prod1:114': 365, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2406, 'close119/partb:121': 46246}
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 7 notmax 0 dupvec 0 invalid 0  | 1.7 s
+  USE M0>=110 by (file, M0): {'cheap/prod1:120': 1, 'close119/partb:121': 6}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14322 (plain 14316: 8275/5598/417/25/1; pieces 6: 6/0/0/0/0) uncovered 153 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1307, 'cheap/prod0:112': 2236, 'cheap/prod0:115': 317, 'cheap/prod0:117': 2914, 'cheap/prod1:111': 28, 'cheap/prod1:114': 88, 'cheap/prod1:120': 1398, 'close119/partb:121': 5563, 'close119/partc:123': 215}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 41893 (plain 41699: 22610/15705/3074/287/23; pieces 194: 152/42/0/0/0) uncovered 605 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 11.0 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5383, 'cheap/prod0:112': 5767, 'cheap/prod0:115': 1923, 'cheap/prod0:117': 5134, 'cheap/prod1:111': 44, 'cheap/prod1:114': 238, 'cheap/prod1:116': 24, 'cheap/prod1:120': 5369, 'cheap/prod1:124': 3444, 'close119/partb:121': 12330, 'close119/partc:123': 10}
+### C5 without partb (all M0 = 121 lines)
+10:08:01
+# options: {'drop': ['close119/partb:*'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 63700
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 37827 (plain 37744: 10705/25933/1070/34/2; pieces 83: 83/0/0/0/0) uncovered 30573 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 36.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 11049, 'cheap/prod0:112': 4061, 'cheap/prod0:115': 625, 'cheap/prod0:117': 11492, 'cheap/prod0:119': 5182, 'cheap/prod1:111': 59, 'cheap/prod1:114': 452, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2445, 'close119/parta:119': 140}
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 7 notmax 0 dupvec 0 invalid 0  | 1.0 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:117': 5, 'cheap/prod1:120': 1, 'cheap/prod1:122': 1}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14103 (plain 14101: 8277/5250/550/24/0; pieces 2: 2/0/0/0/0) uncovered 372 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 3012, 'cheap/prod0:112': 2817, 'cheap/prod0:115': 304, 'cheap/prod0:117': 3966, 'cheap/prod0:119': 1029, 'cheap/prod1:111': 28, 'cheap/prod1:114': 101, 'cheap/prod1:120': 1407, 'cheap/prod1:122': 3, 'close119/parta:119': 23, 'close119/partc:123': 923}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42308: 22642/15813/3582/255/16; pieces 190: 160/30/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 10.5 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 10478, 'cheap/prod0:112': 6854, 'cheap/prod0:115': 1751, 'cheap/prod0:117': 6575, 'cheap/prod0:119': 2887, 'cheap/prod1:111': 44, 'cheap/prod1:114': 249, 'cheap/prod1:116': 24, 'cheap/prod1:120': 5408, 'cheap/prod1:124': 5898, 'close119/parta:119': 33, 'close119/partc:123': 10}
+### C6 without every K line with M0 in {119, 121}
+10:08:55
+# options: {'drop': ['*:119', '*:121'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 60935
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 13660 (plain 13650: 8275/4922/431/22/0; pieces 10: 10/0/0/0/0) uncovered 815 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 3129, 'cheap/prod0:112': 2846, 'cheap/prod0:115': 322, 'cheap/prod0:117': 4222, 'cheap/prod1:111': 28, 'cheap/prod1:114': 110, 'cheap/prod1:120': 1490, 'cheap/prod1:122': 3, 'close119/partc:123': 924}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 41652 (plain 41420: 22608/15389/3110/289/24; pieces 232: 187/45/0/0/0) uncovered 846 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 11.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 10748, 'cheap/prod0:112': 6888, 'cheap/prod0:115': 1954, 'cheap/prod0:117': 6828, 'cheap/prod1:111': 44, 'cheap/prod1:114': 261, 'cheap/prod1:116': 24, 'cheap/prod1:120': 5852, 'cheap/prod1:124': 6487, 'close119/partc:123': 10}
+### C7a M = 119 without prod0 M0 = 119 lines (Entry 169 aborted chunks)
+10:09:13
+# options: {'drop': ['cheap/prod0:119'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 67995
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 53089 (plain 52210: 30815/16122/4939/323/11; pieces 879: 701/178/0/0/0) uncovered 8703 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 28.2 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 17429, 'cheap/prod0:112': 13062, 'cheap/prod0:115': 3278, 'cheap/prod0:117': 11225, 'cheap/prod1:111': 151, 'cheap/prod1:114': 1095, 'cheap/prod1:116': 121, 'close119/parta:119': 473}
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66823: 50124/12997/3502/197/3; pieces 668: 668/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 67491 notmax 0 dupvec 0 invalid 0  | 31.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21902, 'cheap/prod0:112': 12385, 'cheap/prod0:115': 3157, 'cheap/prod0:117': 9291, 'cheap/prod1:111': 96, 'cheap/prod1:114': 335, 'cheap/prod1:116': 13, 'cheap/prod1:120': 16304, 'close119/parta:119': 6}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 67141 (plain 66814: 11413/50238/4392/664/107; pieces 327: 37/290/0/0/0) uncovered 1259 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 33.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5968, 'cheap/prod0:112': 2960, 'cheap/prod0:115': 527, 'cheap/prod0:117': 7623, 'cheap/prod1:111': 59, 'cheap/prod1:114': 365, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2406, 'close119/parta:119': 85, 'close119/partb:121': 46212}
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 7 notmax 0 dupvec 0 invalid 0  | 2.0 s
+  USE M0>=110 by (file, M0): {'cheap/prod1:120': 1, 'close119/partb:121': 6}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14322 (plain 14316: 8275/5598/419/23/1; pieces 6: 6/0/0/0/0) uncovered 153 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.8 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1307, 'cheap/prod0:112': 2236, 'cheap/prod0:115': 313, 'cheap/prod0:117': 2908, 'cheap/prod1:111': 28, 'cheap/prod1:114': 88, 'cheap/prod1:120': 1398, 'close119/parta:119': 18, 'close119/partb:121': 5555, 'close119/partc:123': 215}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 41893 (plain 41699: 22610/15705/3082/281/21; pieces 194: 152/42/0/0/0) uncovered 605 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 11.2 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5383, 'cheap/prod0:112': 5767, 'cheap/prod0:115': 1918, 'cheap/prod0:117': 5125, 'cheap/prod1:111': 44, 'cheap/prod1:114': 238, 'cheap/prod1:116': 24, 'cheap/prod1:120': 5369, 'cheap/prod1:124': 3439, 'close119/parta:119': 34, 'close119/partb:121': 12324, 'close119/partc:123': 10}
+### C7b without parta
+10:11:07
+# options: {'drop': ['close119/parta:*'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 70464
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61399 (plain 60733: 31019/18329/9647/1685/53; pieces 666: 512/154/0/0/0) uncovered 393 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 24.3 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16471, 'cheap/prod0:112': 12863, 'cheap/prod0:115': 2619, 'cheap/prod0:117': 10253, 'cheap/prod0:119': 12734, 'cheap/prod1:111': 146, 'cheap/prod1:114': 880, 'cheap/prod1:116': 121}
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 67491 notmax 0 dupvec 0 invalid 0  | 28.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 21604, 'cheap/prod0:112': 12315, 'cheap/prod0:115': 3081, 'cheap/prod0:117': 9200, 'cheap/prod0:119': 1678, 'cheap/prod1:111': 96, 'cheap/prod1:114': 318, 'cheap/prod1:116': 13, 'cheap/prod1:120': 15284}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68359 (plain 68050: 11534/51421/4313/674/108; pieces 309: 19/290/0/0/0) uncovered 41 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 31.0 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5432, 'cheap/prod0:112': 2928, 'cheap/prod0:115': 475, 'cheap/prod0:117': 7275, 'cheap/prod0:119': 3363, 'cheap/prod1:111': 59, 'cheap/prod1:114': 365, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2155, 'close119/partb:121': 45590}
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 7 notmax 0 dupvec 0 invalid 0  | 1.5 s
+  USE M0>=110 by (file, M0): {'cheap/prod1:120': 1, 'close119/partb:121': 6}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/485/20/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.7 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1235, 'cheap/prod0:112': 2207, 'cheap/prod0:115': 301, 'cheap/prod0:117': 2701, 'cheap/prod0:119': 706, 'cheap/prod1:111': 28, 'cheap/prod1:114': 86, 'cheap/prod1:120': 1325, 'close119/partb:121': 5457, 'close119/partc:123': 215}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3514/260/17; pieces 154: 127/27/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 12.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5164, 'cheap/prod0:112': 5733, 'cheap/prod0:115': 1725, 'cheap/prod0:117': 4900, 'cheap/prod0:119': 2460, 'cheap/prod1:111': 44, 'cheap/prod1:114': 228, 'cheap/prod1:116': 24, 'cheap/prod1:120': 4950, 'cheap/prod1:124': 3035, 'close119/partb:121': 12230, 'close119/partc:123': 10}
+### C8 without partc
+10:12:51
+# options: {'drop': ['close119/partc:*'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 70160
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8230/5581/644/20/0; pieces 0: 0/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 2.7 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1235, 'cheap/prod0:112': 2207, 'cheap/prod0:115': 301, 'cheap/prod0:117': 2759, 'cheap/prod0:119': 739, 'cheap/prod1:111': 28, 'cheap/prod1:114': 88, 'cheap/prod1:120': 1331, 'close119/parta:119': 19, 'close119/partb:121': 5541}
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15899/3532/254/15; pieces 154: 127/27/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 11.4 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5164, 'cheap/prod0:112': 5733, 'cheap/prod0:115': 1720, 'cheap/prod0:117': 4892, 'cheap/prod0:119': 2465, 'cheap/prod1:111': 44, 'cheap/prod1:114': 228, 'cheap/prod1:116': 24, 'cheap/prod1:120': 4950, 'cheap/prod1:124': 3032, 'close119/parta:119': 33, 'close119/partb:121': 12226}
+### C9 without every K line with M0 in {119, 121, 123}
+10:13:09
+# options: {'drop': ['*:119', '*:121', '*:123'], 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 60483
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 41648 (plain 41416: 22608/15379/3116/289/24; pieces 232: 187/45/0/0/0) uncovered 850 | B: lines 0 (with pieces 0) frontier DIFF missing 42498 notmax 0 dupvec 0 invalid 0  | 10.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 10748, 'cheap/prod0:112': 6888, 'cheap/prod0:115': 1954, 'cheap/prod0:117': 6831, 'cheap/prod1:111': 44, 'cheap/prod1:114': 261, 'cheap/prod1:116': 24, 'cheap/prod1:120': 5852, 'cheap/prod1:124': 6490}
+### C10 only K lines listed in close119/klines_119_121_123.ref.txt.gz
+10:13:24
+# options: {'ref': '../results/g7f/close119/klines_119_121_123.ref.txt.gz', 'reuse': True, 'noaudit': True, 'bin': 'refg7m_f3cover_m2_claude'}; K lines given to Method A: 21670
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61792 (plain 60290: 31019/17714/9734/1788/35; pieces 1502: 1258/244/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 24.2 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 16215, 'cheap/prod0:112': 13172, 'cheap/prod0:115': 2711, 'cheap/prod0:117': 10088, 'cheap/prod0:119': 12724, 'cheap/prod1:111': 147, 'cheap/prod1:114': 895, 'cheap/prod1:116': 122, 'close119/parta:119': 469}
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68400 (plain 67838: 11534/51290/4288/631/95; pieces 562: 139/423/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 31.1 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 5347, 'cheap/prod0:112': 2973, 'cheap/prod0:115': 478, 'cheap/prod0:117': 7234, 'cheap/prod0:119': 3368, 'cheap/prod1:111': 59, 'cheap/prod1:114': 376, 'cheap/prod1:116': 7, 'cheap/prod1:120': 2149, 'close119/parta:119': 85, 'close119/partb:121': 45565}
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14395: 8277/5596/503/19/0; pieces 80: 80/0/0/0/0) uncovered 0 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 1.9 s
+  USE M0>=110 by (file, M0): {'cheap/prod0:110': 1363, 'cheap/prod0:112': 2192, 'cheap/prod0:115': 339, 'cheap/prod0:117': 2571, 'cheap/prod0:119': 713, 'cheap/prod1:111': 38, 'cheap/prod1:114': 92, 'cheap/prod1:120': 1130, 'close119/parta:119': 16, 'close119/partb:121': 5452, 'close119/partc:123': 219}
+10:14:25
+########## per-id removal of the 4 undecided K lines
+### C1-1017193 only this K line removed
+10:14:44
+# dropid 1017193: cheap/prod0 M0 119 t 9 core (2, 4, 3, 2, 0, 0, 3, 3); other ids with the same (M0, t, core): []
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55010 (plain 54920: 46614/7574/728/3/1; pieces 90: 90/0/0/0/0) uncovered 0 
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61791 (plain 61125: 31019/18329/9946/1796/35; pieces 666: 512/154/0/0/0) uncovered 1 
+  UNCOVERED 2 4 3 2 0 0 3 3 0
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68400 (plain 68091: 11534/51421/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 0 
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3522/254/15; pieces 154: 127/27/0/0/0) uncovered 0 
+### C1-1017281 only this K line removed
+10:16:54
+# dropid 1017281: cheap/prod0 M0 119 t 5 core (1, 5, 3, 3, 2, 0, 0, 0); other ids with the same (M0, t, core): []
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55010 (plain 54920: 46614/7574/728/3/1; pieces 90: 90/0/0/0/0) uncovered 0 
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61788 (plain 61122: 31019/18325/9946/1796/36; pieces 666: 512/154/0/0/0) uncovered 4 
+  UNCOVERED 1 5 3 3 2 2 2 0 0
+  UNCOVERED 1 5 3 3 2 2 1 1 0
+  UNCOVERED 1 5 3 3 2 2 1 0 1
+  UNCOVERED 1 5 3 3 2 3 1 0 0
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68396 (plain 68087: 11534/51417/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 4 
+  UNCOVERED 1 5 3 3 2 3 1 0 0
+  UNCOVERED 1 5 3 3 2 2 2 0 0
+  UNCOVERED 1 5 3 3 2 2 1 0 1
+  UNCOVERED 1 5 3 3 2 2 1 1 0
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3522/254/15; pieces 154: 127/27/0/0/0) uncovered 0 
+### C1-2003887 only this K line removed
+10:19:01
+# dropid 2003887: cheap/prod1 M0 108 t 9 core (7, 6, 3, 3, 2, 2, 0, 0); other ids with the same (M0, t, core): []
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55009 (plain 54919: 46614/7574/727/3/1; pieces 90: 90/0/0/0/0) uncovered 1 
+  UNCOVERED 7 6 3 3 2 2 0 0 0
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61792 (plain 61126: 31019/18329/9946/1796/36; pieces 666: 512/154/0/0/0) uncovered 0 
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68400 (plain 68091: 11534/51421/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 0 
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3522/254/15; pieces 154: 127/27/0/0/0) uncovered 0 
+### C1-2010610 only this K line removed
+10:21:05
+# dropid 2010610: cheap/prod1 M0 124 t 8 core (10, 1, 1, 2, 2, 2, 2, 0); other ids with the same (M0, t, core): []
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55010 (plain 54920: 46614/7574/728/3/1; pieces 90: 90/0/0/0/0) uncovered 0 
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61792 (plain 61126: 31019/18329/9946/1796/36; pieces 666: 512/154/0/0/0) uncovered 0 
+M 120 pool 62 sets 61474519 maxima 67491 | A: covered 67491 (plain 66876: 50201/13085/3402/184/4; pieces 615: 615/0/0/0/0) uncovered 0 
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68400 (plain 68091: 11534/51421/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 0 
+M 122 pool 7 sets 7 maxima 7 | A: covered 7 (plain 7: 1/6/0/0/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 14475 (plain 14475: 8277/5693/487/18/0; pieces 0: 0/0/0/0/0) uncovered 0 
+M 124 pool 36 sets 1947792 maxima 42498 | A: covered 42498 (plain 42344: 22644/15909/3522/254/15; pieces 154: 127/27/0/0/0) uncovered 0 
+### C1-all4 uncovered points (all 21 M were run in C1; only 108, 119, 121 had any)
+M 108 pool 68 sets 109453344 maxima 55010 | A: covered 55009 (plain 54919: 46614/7574/727/3/1; pieces 90: 90/0/0/0/0) uncovered 1 
+  UNCOVERED 7 6 3 3 2 2 0 0 0
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61787 (plain 61121: 31019/18325/9946/1796/35; pieces 666: 512/154/0/0/0) uncovered 5 
+  UNCOVERED 1 5 3 3 2 2 2 0 0
+  UNCOVERED 1 5 3 3 2 2 1 1 0
+  UNCOVERED 1 5 3 3 2 2 1 0 1
+  UNCOVERED 1 5 3 3 2 3 1 0 0
+  UNCOVERED 2 4 3 2 0 0 3 3 0
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 68396 (plain 68087: 11534/51417/4361/667/108; pieces 309: 19/290/0/0/0) uncovered 4 
+  UNCOVERED 1 5 3 3 2 3 1 0 0
+  UNCOVERED 1 5 3 3 2 2 2 0 0
+  UNCOVERED 1 5 3 3 2 2 1 0 1
+  UNCOVERED 1 5 3 3 2 2 1 1 0
+10:24:25
+# authors F/G lines naming the 4 ids: (id, M, file of the F/G line) -> count
+(1017193, 119, 'close119/parta') 1
+(1017281, 119, 'close119/parta') 4
+(1017281, 121, 'close119/partb') 4
+(2003887, 108, 'cheap/prod1') 1
+(2010610, 124, 'cheap/prod1') 1
+# authors K ids used at 119/121/123: 21670; distinct contents 21670; contents not in close119 ref: 0; ref lines not used: 0

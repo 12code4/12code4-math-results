@@ -1,0 +1,1 @@
+selftest: DP == DFS on 450 (set, window) pairs, M <= 40; witness checked on all; 3.1s

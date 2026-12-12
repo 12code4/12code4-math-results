@@ -1,0 +1,2 @@
+D4 c=11/20: certified pass at (n0=33043156, T=369/100, lam=0): True | certified failure at n0-1 for all 2130 (T, lam): True
+# ref17.py D4 11/20 33043156 369/100 0 3/2 23/4 ; second checker for S22 D4 at c=11/20 (first: h17, results/hall_dec3/below23/run1/h17_D4.txt); 1 s, cloud container, 2026-12-06, commit b1228df7

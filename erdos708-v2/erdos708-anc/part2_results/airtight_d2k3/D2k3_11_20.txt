@@ -1,0 +1,26 @@
+# Row D2k3 = D_2^{3} (Proposition D', q=2, e_x=3) at c = 11/20. Here b* = 1100000/2004997 = 0.5486 >= 1/2,
+# so (C1) as released (with the b* >= 1/2 test) applies; no change to Lemma C1's proof is needed at this c.
+# 2026-12-06, cloud container. Programs unmodified (ref17/h17 call this row 'D2n': q=2, e=3).
+#
+# 1) Lab checker B, exact fractions, outward-rounded integer roots (certified):
+#    python3 -B src/hall_dec3/thm14/ref17.py D2n 11/20 26071 247/100 0 3/2 6        (1.5 s)
+D2n c=11/20: certified pass at (n0=26071, T=247/100, lam=0): True | certified failure at n0-1 for all 2255 (T, lam): True
+#
+# 2) Lab checker A, 60-digit Decimal (not certified), grid T in [3/2, 4] x 5 lam, bisection:
+#    python3 -B src/hall_dec3/thm14/h17.py D2n 11/20                                  (21 s)
+D2n c=11/20 n0=26071 T*=247/100 lam*=0 | n0-1 fails for all 251 T x 5 lam: True | spot n0+1,+7,2n0,10n0,1000n0: True
+#
+# 3) Airtight checker's own evaluators (written from the paper's text), src/hall_dec3/airtight_checker/,
+#    driver src/hall_dec3/airtight_checker/run_d2k3_055.py (arg: that folder); rowD = mpmath intervals 60 digits, fracD = exact rationals:
+bstar 1100000/2004997 0.5486292498193264 >=1/2: True
+rowD (intervals, released (C1) with b*>=1/2) n=26071 at (247/100,0): T T
+rowD grid T in [1.50,6.00] x 5 lam, n=26070: {'T': 0, 'F': 2255, '?': 0} []
+rowD grid T in [1.50,6.00] x 5 lam, n=26071: {'T': 1, 'F': 2254, '?': 0} [(2.47, 0.0, 'T')]
+rowD n=52142 at (247/100,0): T T
+rowD n=260710 at (247/100,0): T T
+rowD n=26071000 at (247/100,0): T T
+rowD n=1000000000 at (247/100,0): T T
+rowD n=1000000000000 at (247/100,0): T T
+fracD exact n=26071 at (247/100,0): (True, False, True, False)
+fracD exact n=26070: grid points not certified false: 0 []
+2 s

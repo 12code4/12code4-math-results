@@ -1,0 +1,102 @@
+# window-n-check.log — independent checker of the N-grammar (relaxed window grammar)
+# Code: src/window_n_check/ (ngram.py, series_check.py, brute.py, phicheck.py, growth.py, verify_cert.py, mkcert.py)
+# Written from the spec only; nothing under src/window/, src/window_n/, src/window_check/, src/referee_window/ was read.
+# Machine: cloud container, Linux x86_64, 4 cores (<=2 used), 15 GB; Python 3.13.18, numpy 2.5.4, python-flint 0.9.0 (exact checks use Python ints/Fraction).
+# Directory is not a git repo at run time from here; lead commits.
+# Date: 2026-12-07
+
+## 1. Type system (own closure from the 2^(2d) root types)
+d=2: types=46,   DAG nodes=156,     edges=612
+d=3: types=488,  DAG nodes=5661,    edges=43500      (closure 1.5 s)
+d=4: types=4786, DAG nodes=432166,  edges=6199300    (closure 90 s, DAG 90 s)
+
+## 2. Series of the type recursion (exact integer polynomials, python series_check.py d N)
+d=2 n=1..9: [1, 4, 18, 76, 315, 1300, 5372, 22280, 92838]
+d=3 n=1..8: [1, 6, 45, 344, 2670, 21042, 168158, 1360620]
+d=4 n=1..6: [1, 8, 84, 936, 10810, 128232]   (223 s)
+
+## 3. Brute force (python brute.py d N): direct type-free BFS simulation of N-grammar trees; Redelmeier fixed polycubes + canonical BFS + N-rule check
+d=2 direct N-grammar tree counts n=1..9: [1, 4, 18, 76, 315, 1300, 5372, 22280, 92838]  (3.2s)
+d=2 fixed polycube counts n=1..9: [1, 2, 6, 19, 63, 216, 760, 2725, 9910]
+d=2 soundness: polycubes=13702 nodes=118020 N-rule violations=0 BFS trees not among enumerated N-trees=0 distinct BFS trees=13702 (4.9s)
+d=3 direct N-grammar tree counts n=1..8: [1, 6, 45, 344, 2670, 21042, 168158, 1360620]  (76.6s)
+d=3 fixed polycube counts n=1..8: [1, 3, 15, 86, 534, 3481, 23502, 162913]
+d=3 soundness: polycubes=190535 nodes=1491770 N-rule violations=0 BFS trees not among enumerated N-trees=0 distinct BFS trees=190535 (107.9s)
+d=4 direct N-grammar tree counts n=1..6: [1, 8, 84, 936, 10810, 128232]  (10.4s)
+d=4 fixed polycube counts n=1..6: [1, 4, 28, 234, 2162, 21272]
+d=4 soundness: polycubes=23701 nodes=139471 N-rule violations=0 BFS trees not among enumerated N-trees=0 distinct BFS trees=23701 (14.3s)
+(d=3 n<=7 run separately: same numbers truncated; 27622 polycubes, 188466 nodes, 0 violations.)
+
+## 4. Merged-state DP vs raw DP (python phicheck.py d [sample]); raw state = literal cousin sets, random U in [0.01,0.2]
+d=3: raw-M DP vs merged DAG Phi on 488 types, random U: max rel diff 6.40e-16 (2.3s)
+d=4: raw-M DP vs merged DAG Phi on 170 types, random U: max rel diff 7.84e-16 (443.9s)   (150 random + 20 with most children)
+
+## 5. Growth estimates (python growth.py d lo hi) [floats, heuristic]
+d=4: types=4786 nodes=432166 edges=6199300 (164.9s)
+d=4 bisection (Newton existence test, residual<=1e-12): x_c in [0.0694715199096, 0.0694715199097]  growth 1/x_c in [14.394387820, 14.394387820] (2120.2s)
+  x=0.069402048390 rho=0.964125649776 (CW bounds 0.9641256498, 0.9641256498)
+  x=0.069436784150 rho=0.974604119851 (CW bounds 0.9746041199, 0.9746041199)
+  x=0.069454152030 rho=0.982027920261 (CW bounds 0.9820279203, 0.9820279203)
+  x=0.069462835970 rho=0.987284565850 (CW bounds 0.9872845658, 0.9872845658)
+  x=0.069467177940 rho=0.991005197691 (CW bounds 0.9910051977, 0.9910051977)
+d=4 sqrt-fit: quadratic fit root(s) [np.float64(0.06947153041039791)] -> growth [np.float64(14.394385643911601)]; linear fit (last 3) x_c=0.069471533350 growth 14.394385035
+  plain iteration at x=0.0694020484: converged after 853 steps
+  plain iteration at x=0.0695409914: diverged after 174 steps
+total 2258.1s
+
+d=2: types=46 nodes=156 edges=612 (0.0s)
+d=2 bisection (Newton existence test, residual<=1e-12): x_c in [0.2169181596693, 0.2169181596695]  growth 1/x_c in [4.610033579, 4.610033579] (0.1s)
+  x=0.216701241510 rho=0.972451765542 (CW bounds 0.9724517655, 0.9724517655)
+  x=0.216809700589 rho=0.980559087857 (CW bounds 0.9805590879, 0.9805590879)
+  x=0.216863930129 rho=0.986272538305 (CW bounds 0.9862725383, 0.9862725383)
+  x=0.216891044899 rho=0.990302896119 (CW bounds 0.9903028961, 0.9903028961)
+  x=0.216904602284 rho=0.993147953418 (CW bounds 0.9931479534, 0.9931479534)
+d=2 sqrt-fit: quadratic fit root(s) [np.float64(0.21691810280421914)] -> growth [np.float64(4.610034787656964)]; linear fit (last 3) x_c=0.216918086623 growth 4.610035132
+  plain iteration at x=0.2167012415: converged after 1078 steps
+  plain iteration at x=0.2171350778: diverged after 229 steps
+total 0.2s
+d=3: types=488 nodes=5661 edges=43500 (0.0s)
+d=3 bisection (Newton existence test, residual<=1e-12): x_c in [0.1074236010238, 0.1074236010238]  growth 1/x_c in [9.308941336, 9.308941336] (20.2s)
+  x=0.107316177423 rho=0.966786799383 (CW bounds 0.9667867994, 0.9667867994)
+  x=0.107369889223 rho=0.976509582455 (CW bounds 0.9765095825, 0.9765095825)
+  x=0.107396745124 rho=0.983387186923 (CW bounds 0.9833871869, 0.9833871869)
+  x=0.107410173074 rho=0.988251672920 (CW bounds 0.9882516729, 0.9882516729)
+  x=0.107416887049 rho=0.991692029292 (CW bounds 0.9916920293, 0.9916920293)
+d=3 sqrt-fit: quadratic fit root(s) [np.float64(0.10742360416165703)] -> growth [np.float64(9.308941063782818)]; linear fit (last 3) x_c=0.107423605033 growth 9.308940988
+  plain iteration at x=0.1073161774: converged after 903 steps
+  plain iteration at x=0.1075310246: diverged after 189 steps
+total 21.0s
+
+## 6. Verifier self-tests (own certificates in the lead's JSON format, built by mkcert.py from my own float fixed point; U rounded up to 2^-60)
+file results/window-n-check-mycert-d3.json.gz: d=3 x=20000/186179 = 0.107423501039 (1/x = 9.308950000) U_den=1152921504606846976 ntypes=488
+U>0 check: 0 nonpositive entries
+root types: 64 expected, 0 missing; file root_types set equals expected: True
+closure: 0 child types missing from the file (0.9s)
+compare with my reachable set (488 types): file has 0 extra, lacks 0
+DAG: nodes=5661 edges=43500 (2.6s)
+inequality x*Phi(T) <= U(T): 0 failures out of 488; max ratio 0.9999995500 (type #62 (62, (62, 53, 57, 17, 33))), min ratio 0.9999995500
+total GF at x <= sum of root-type U = 0.909823
+VERDICT: VALID  -> growth(a_N) <= 1/x = 9.308950000  (2.6s)
+-- negative tests (corrupted copies of the d=3 file):
+[bad_drop]
+closure: 1 child types missing from the file (0.9s)
+inequality x*Phi(T) <= U(T): 0 failures out of 487; max ratio 0.9999995500 (type #62 (62, (62, 53, 57, 17, 33))), min ratio 0.9996042515
+VERDICT: INVALID  -> growth(a_N) <= 1/x = 9.308950000  (2.9s)
+[bad_u]
+closure: 0 child types missing from the file (1.0s)
+inequality x*Phi(T) <= U(T): 1 failures out of 488; max ratio 1.0000995600 (type #100 (24, (58, 22))), min ratio 0.9999955485
+VERDICT: INVALID  -> growth(a_N) <= 1/x = 9.308950000  (2.9s)
+[bad_x]
+closure: 0 child types missing from the file (1.0s)
+inequality x*Phi(T) <= U(T): 488 failures out of 488; max ratio 1.0000049212 (type #62 (62, (62, 53, 57, 17, 33))), min ratio 1.0000049212
+VERDICT: INVALID  -> growth(a_N) <= 1/x = 9.308900000  (2.7s)
+-- own d=4 certificate:
+file /tmp/wnc/mycert4.json.gz: d=4 x=1250/17993 = 0.069471461124 (1/x = 14.394400000) U_den=1152921504606846976 ntypes=4786
+U>0 check: 0 nonpositive entries
+root types: 256 expected, 0 missing; file root_types set equals expected: True
+closure: 0 child types missing from the file (68.9s)
+compare with my reachable set (4786 types): file has 0 extra, lacks 0
+DAG: nodes=432166 edges=6199300 (212.5s)
+inequality x*Phi(T) <= U(T): 0 failures out of 4786; max ratio 0.9999996000 (type #3 (3, (253, 254))), min ratio 0.9999996000
+total GF at x <= sum of root-type U = 0.414672
+VERDICT: VALID  -> growth(a_N) <= 1/x = 14.394400000  (213.4s)

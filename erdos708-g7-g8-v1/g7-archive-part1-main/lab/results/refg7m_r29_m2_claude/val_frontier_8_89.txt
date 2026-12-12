@@ -1,0 +1,69 @@
+# R29 (referee of Entry 161), machine 2 = cloud container 2, 4 cores, shared (1 core used); code commit 7de166f (sources unchanged since 7bfab96); 2026-11-27 ~03:56 UTC.
+# Range: every composite M in [8, 89]. Validation run of Entry 161 (results/g7f/front2/val.cert.txt.gz, fresh cache).
+# Method: src/refg7m_pool_m2_claude.py -> src/refg7m_enum_m2_claude.c (every 6-subset, <= 1 low) -> src/refg7m_fcheck_m2_claude.c (own maxima;
+# each maximum checked directly against the K lines of val.cert ONLY, M0 <= M, levels 11, 17, 23). 'frontier SAME' = my maxima = the F-line vectors of val.cert at M.
+# Coverage here assumes the val K lines are true; all 30,228 were re-decided afterwards (val_klines_sample + val_klines_rest_part1,2: all OK).
+M 8 pool 2 (fewer than 6: A(M) empty) Flines 0
+M 9 pool 3 (fewer than 6: A(M) empty) Flines 0
+M 10 pool 4 (fewer than 6: A(M) empty) Flines 0
+M 12 pool 5 (fewer than 6: A(M) empty) Flines 0
+M 14 pool 6 sets 1 distinct 1 | distinct 1 maxima 1 klines 1 cert_11 1 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 1 frontier SAME | wall .111652695
+M 15 pool 7 sets 7 distinct 7 | distinct 7 maxima 5 klines 6 cert_11 5 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 5 frontier SAME | wall .112964563
+M 16 pool 8 sets 28 distinct 23 | distinct 23 maxima 14 klines 20 cert_11 14 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 14 frontier SAME | wall .119863543
+M 18 pool 9 sets 84 distinct 57 | distinct 57 maxima 21 klines 41 cert_11 21 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 21 frontier SAME | wall .135225330
+M 20 pool 10 sets 210 distinct 103 | distinct 103 maxima 28 klines 68 cert_11 28 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 28 frontier SAME | wall .191743884
+M 21 pool 11 sets 462 distinct 163 | distinct 163 maxima 37 klines 98 cert_11 37 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 37 frontier SAME | wall .131518748
+M 22 pool 12 sets 924 distinct 260 | distinct 260 maxima 59 klines 157 cert_11 59 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 59 frontier SAME | wall .126003877
+M 24 pool 13 sets 1716 distinct 497 | distinct 497 maxima 118 klines 272 cert_11 118 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 118 frontier SAME | wall .147558642
+M 25 pool 14 sets 3003 distinct 642 | distinct 642 maxima 121 klines 366 cert_11 121 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 121 frontier SAME | wall .170382498
+M 26 pool 15 sets 5005 distinct 914 | distinct 914 maxima 175 klines 448 cert_11 175 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 175 frontier SAME | wall .113377161
+M 27 pool 16 sets 8008 distinct 1596 | distinct 1596 maxima 321 klines 637 cert_11 321 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 321 frontier SAME | wall .135896611
+M 28 pool 17 sets 12376 distinct 2025 | distinct 2025 maxima 411 klines 905 cert_11 411 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 411 frontier SAME | wall .170546469
+M 30 pool 18 sets 18564 distinct 2522 | distinct 2522 maxima 494 klines 1170 cert_11 494 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 494 frontier SAME | wall .171563069
+M 32 pool 19 sets 27132 distinct 2795 | distinct 2795 maxima 504 klines 1508 cert_11 504 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 504 frontier SAME | wall .246624323
+M 33 pool 19 sets 27132 distinct 2902 | distinct 2902 maxima 548 klines 1796 cert_11 548 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 548 frontier SAME | wall .121478051
+M 34 pool 14 sets 3003 distinct 761 | distinct 761 maxima 231 klines 1796 cert_11 231 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 231 frontier SAME | wall .126937415
+M 35 pool 21 sets 54264 distinct 6110 | distinct 6110 maxima 1254 klines 2193 cert_11 1254 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 1254 frontier SAME | wall .143884467
+M 36 pool 22 sets 74613 distinct 7219 | distinct 7219 maxima 1514 klines 2660 cert_11 1514 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 1514 frontier SAME | wall .195482200
+M 38 pool 16 sets 8008 distinct 1251 | distinct 1251 maxima 317 klines 2660 cert_11 317 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 317 frontier SAME | wall .130396049
+M 39 pool 24 sets 134596 distinct 12252 | distinct 12252 maxima 2481 klines 2930 cert_11 2481 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 2481 frontier SAME | wall .197772024
+M 40 pool 25 sets 177100 distinct 15132 | distinct 15132 maxima 3201 klines 3477 cert_11 3201 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 3201 frontier SAME | wall .267840148
+M 42 pool 26 sets 230230 distinct 16515 | distinct 16515 maxima 3252 klines 4011 cert_11 3252 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 3252 frontier SAME | wall .246851939
+M 44 pool 26 sets 230230 distinct 16789 | distinct 16789 maxima 3337 klines 4614 cert_11 3337 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 3337 frontier SAME | wall .252166227
+M 45 pool 28 sets 376740 distinct 20431 | distinct 20431 maxima 3699 klines 5083 cert_11 3699 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 3699 frontier SAME | wall .331000170
+M 46 pool 15 sets 5005 distinct 955 | distinct 955 maxima 360 klines 5083 cert_11 360 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 360 frontier SAME | wall .130338195
+M 48 pool 30 sets 593775 distinct 32716 | distinct 32716 maxima 6264 klines 5673 cert_11 6264 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 6264 frontier SAME | wall .651612267
+M 49 pool 30 sets 593775 distinct 32911 | distinct 32911 maxima 6123 klines 6317 cert_11 6123 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 6123 frontier SAME | wall .478306562
+M 50 pool 32 sets 906192 distinct 40734 | distinct 40734 maxima 7426 klines 7093 cert_11 7426 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 7426 frontier SAME | wall .614935315
+M 51 pool 23 sets 100947 distinct 6675 | distinct 6675 maxima 1378 klines 7192 cert_11 1378 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 1378 frontier SAME | wall .169852830
+M 52 pool 32 sets 906192 distinct 46988 | distinct 46988 maxima 9783 klines 7684 cert_11 9783 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 9783 frontier SAME | wall .727761314
+M 54 pool 34 sets 1344904 distinct 56330 | distinct 56330 maxima 10560 klines 8490 cert_11 10560 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 10560 frontier SAME | wall 1.037545480
+M 55 pool 35 sets 1623160 distinct 60089 | distinct 60089 maxima 10972 klines 9249 cert_11 10920 cert_17 52 cert_23 0 (empty-core 0) uncovered 0 | Flines 10972 frontier SAME | wall 1.038368227
+M 56 pool 36 sets 1947792 distinct 66742 | distinct 66742 maxima 12506 klines 10106 cert_11 12506 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 12506 frontier SAME | wall 1.412898076
+M 57 pool 27 sets 296010 distinct 16820 | distinct 16820 maxima 3734 klines 10143 cert_11 3733 cert_17 1 cert_23 0 (empty-core 0) uncovered 0 | Flines 3734 frontier SAME | wall .281378392
+M 58 pool 15 sets 5005 distinct 1163 | distinct 1163 maxima 517 klines 10143 cert_11 517 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 517 frontier SAME | wall .173197492
+M 60 pool 39 sets 3262623 distinct 90371 | distinct 90371 maxima 17293 klines 10798 cert_11 17293 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 17293 frontier SAME | wall 2.390201536
+M 62 pool 16 sets 8008 distinct 1395 | distinct 1395 maxima 521 klines 10798 cert_11 521 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 521 frontier SAME | wall .167161850
+M 63 pool 41 sets 4414137 distinct 94277 | distinct 94277 maxima 17787 klines 11579 cert_11 17787 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 17787 frontier SAME | wall 2.359355677
+M 64 pool 42 sets 5154396 distinct 99314 | distinct 99314 maxima 18936 klines 12613 cert_11 18936 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 18936 frontier SAME | wall 3.755978717
+M 65 pool 41 sets 4496388 distinct 98105 | distinct 98105 maxima 19381 klines 13284 cert_11 18994 cert_17 387 cert_23 0 (empty-core 0) uncovered 0 | Flines 19381 frontier SAME | wall 2.766982118
+M 66 pool 41 sets 4496388 distinct 105814 | distinct 105814 maxima 21752 klines 14493 cert_11 20959 cert_17 793 cert_23 0 (empty-core 0) uncovered 0 | Flines 21752 frontier SAME | wall 3.359357608
+M 68 pool 31 sets 736281 distinct 34721 | distinct 34721 maxima 8091 klines 14735 cert_11 7755 cert_17 336 cert_23 0 (empty-core 0) uncovered 0 | Flines 8091 frontier SAME | wall .675023747
+M 69 pool 25 sets 177100 distinct 14221 | distinct 14221 maxima 4221 klines 14735 cert_11 4165 cert_17 56 cert_23 0 (empty-core 0) uncovered 0 | Flines 4221 frontier SAME | wall .308900571
+M 70 pool 46 sets 9231068 distinct 140126 | distinct 140126 maxima 25355 klines 15683 cert_11 25211 cert_17 144 cert_23 0 (empty-core 0) uncovered 0 | Flines 25355 frontier SAME | wall 4.730408781
+M 72 pool 45 sets 8145060 distinct 135388 | distinct 135388 maxima 25639 klines 16586 cert_11 25480 cert_17 159 cert_23 0 (empty-core 0) uncovered 0 | Flines 25639 frontier SAME | wall 5.382863907
+M 74 pool 12 sets 924 distinct 418 | distinct 418 maxima 284 klines 16586 cert_11 284 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 284 frontier SAME | wall .164564549
+M 75 pool 49 sets 13805451 distinct 149610 | distinct 149610 maxima 25693 klines 17504 cert_11 25489 cert_17 204 cert_23 0 (empty-core 0) uncovered 0 | Flines 25693 frontier SAME | wall 5.077992701
+M 76 pool 34 sets 1344904 distinct 64369 | distinct 64369 maxima 15917 klines 17722 cert_11 15198 cert_17 719 cert_23 0 (empty-core 0) uncovered 0 | Flines 15917 frontier SAME | wall 2.067657700
+M 77 pool 49 sets 13983816 distinct 159358 | distinct 159358 maxima 28378 klines 19752 cert_11 23725 cert_17 4653 cert_23 0 (empty-core 0) uncovered 0 | Flines 28378 frontier SAME | wall 6.554701404
+M 78 pool 48 sets 12271512 distinct 165226 | distinct 165226 maxima 31701 klines 21391 cert_11 26104 cert_17 5597 cert_23 0 (empty-core 0) uncovered 0 | Flines 31701 frontier SAME | wall 7.388708650
+M 80 pool 51 sets 18009460 distinct 182187 | distinct 182187 maxima 31968 klines 22593 cert_11 30784 cert_17 1184 cert_23 0 (empty-core 0) uncovered 0 | Flines 31968 frontier SAME | wall 8.817460799
+M 81 pool 52 sets 20358520 distinct 187917 | distinct 187917 maxima 32069 klines 24024 cert_11 30889 cert_17 1180 cert_23 0 (empty-core 0) uncovered 0 | Flines 32069 frontier SAME | wall 8.229438420
+M 82 pool 16 sets 8008 distinct 2042 | distinct 2042 maxima 1291 klines 24024 cert_11 1291 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 1291 frontier SAME | wall .191224298
+M 84 pool 54 sets 25827165 distinct 199772 | distinct 199772 maxima 34480 klines 24978 cert_11 33466 cert_17 1014 cert_23 0 (empty-core 0) uncovered 0 | Flines 34480 frontier SAME | wall 9.394588236
+M 85 pool 40 sets 3838380 distinct 112255 | distinct 112255 maxima 24139 klines 26153 cert_11 19980 cert_17 4155 cert_23 4 (empty-core 0) uncovered 0 | Flines 24139 frontier SAME | wall 4.431710197
+M 86 pool 11 sets 462 distinct 272 | distinct 272 maxima 261 klines 26153 cert_11 261 cert_17 0 cert_23 0 (empty-core 0) uncovered 0 | Flines 261 frontier SAME | wall .177309401
+M 87 pool 24 sets 134596 distinct 13945 | distinct 13945 maxima 4841 klines 26161 cert_11 4750 cert_17 91 cert_23 0 (empty-core 0) uncovered 0 | Flines 4841 frontier SAME | wall .403458055
+M 88 pool 56 sets 32468436 distinct 216886 | distinct 216886 maxima 39055 klines 29643 cert_11 27657 cert_17 11393 cert_23 5 (empty-core 0) uncovered 0 | Flines 39055 frontier SAME | wall 11.673105610
+total wall 104 s
+# Summary: 62 composite M; 4 with pool < 6 (A(M) empty, 0 F lines, as in val.cert); 58 frontiers identical; 520,819 maxima = 520,819 F lines; 0 uncovered.

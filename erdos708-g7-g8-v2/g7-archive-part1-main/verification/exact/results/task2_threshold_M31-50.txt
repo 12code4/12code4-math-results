@@ -1,0 +1,22 @@
+# n=7, alarm at H>=10
+# M sets distinctP searched maxH time_s example_P
+M=31 sets=475020 dominated=462943 undominated_distinctP=7510 searched=5255 maxH=<=8 time=0.86s nodes=2259242 P=
+M=32 sets=593775 dominated=576458 undominated_distinctP=11087 searched=7224 maxH=<=8 time=1.30s nodes=3401156 P=
+M=33 sets=736281 dominated=717510 undominated_distinctP=12789 searched=10141 maxH=<=8 time=3.49s nodes=7704948 P=
+M=34 sets=906192 dominated=881735 undominated_distinctP=15064 searched=10631 maxH=<=8 time=4.52s nodes=10633579 P=
+M=35 sets=1107568 dominated=1080711 undominated_distinctP=16879 searched=15754 maxH=<=8 time=12.35s nodes=22711768 P=
+M=36 sets=1344904 dominated=1308006 undominated_distinctP=20759 searched=16796 maxH=<=8 time=10.34s nodes=20481886 P=
+M=37 sets=1623160 dominated=1586055 undominated_distinctP=20619 searched=14772 maxH=<=8 time=3.42s nodes=7622663 P=
+M=38 sets=1947792 dominated=1897358 undominated_distinctP=29129 searched=23387 maxH=<=8 time=16.68s nodes=33385287 P=
+M=39 sets=2324784 dominated=2270407 undominated_distinctP=32030 searched=29440 maxH=<=8 time=34.39s nodes=54388929 P=
+M=40 sets=2760681 dominated=2692054 undominated_distinctP=36594 searched=34040 maxH=<=8 time=43.84s nodes=69182141 P=
+M=41 sets=3262623 dominated=3190161 undominated_distinctP=37887 searched=29624 maxH=<=8 time=9.39s nodes=18524375 P=
+M=42 sets=3838380 dominated=3742717 undominated_distinctP=52096 searched=50626 maxH=<=8 time=83.53s nodes=106335022 P=
+M=43 sets=4496388 dominated=4399486 undominated_distinctP=51113 searched=39401 maxH=<=8 time=14.05s nodes=26681968 P=
+M=44 sets=5245786 dominated=5119368 undominated_distinctP=69282 searched=63481 maxH=<=8 time=149.09s nodes=176732837 P=
+M=45 sets=6096454 dominated=5963718 undominated_distinctP=72052 searched=67976 maxH=<=8 time=150.67s nodes=194584449 P=
+M=46 sets=7059052 dominated=6895702 undominated_distinctP=80127 searched=70679 maxH=<=8 time=197.84s nodes=262627337 P=
+M=47 sets=8145060 dominated=7972820 undominated_distinctP=86156 searched=70081 maxH=<=8 time=45.63s nodes=85184603 P=
+M=48 sets=9366819 dominated=9147066 undominated_distinctP=114396 searched=105822 maxH=<=8 time=257.26s nodes=364791294 P=
+M=49 sets=10737573 dominated=10517581 undominated_distinctP=114589 searched=93085 maxH=<=8 time=259.25s nodes=336393786 P=
+M=50 sets=12271512 dominated=11993167 undominated_distinctP=140231 searched=117266 maxH=<=8 time=331.13s nodes=433698957 P=

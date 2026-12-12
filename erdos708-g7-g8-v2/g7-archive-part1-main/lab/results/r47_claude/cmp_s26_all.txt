@@ -1,0 +1,8 @@
+# cmp c 0: {'impl_unattributed': 2, 'types': 2}, mismatches 0, my histogram {'H9_stage0': 1, 'HR_stage4': 1}
+# cmp c 1: {'impl_unattributed': 55, 'types': 55}, mismatches 0, my histogram {'H7_stage0': 6, 'H8_stage0': 25, 'H9_stage0': 23, 'HR_stage4': 1}
+# cmp c 2: {'impl_unattributed': 1030, 'types': 1030}, mismatches 0, my histogram {'H7_stage0': 405, 'H8_stage0': 523, 'H9_stage0': 102}
+# cmp c 3: {'impl_unattributed': 12815, 'types': 12815}, mismatches 0, my histogram {'H7_stage0': 6474, 'H8_stage0': 5668, 'H8_stage1': 13, 'H9_stage0': 652, 'H9_stage1': 8}
+# cmp c 4: {'impl_unattributed': 86790, 'types': 86790}, mismatches 0, my histogram {'H7_stage0': 42888, 'H7_stage1': 1, 'H8_stage0': 40391, 'H8_stage1': 45, 'H9_stage0': 3444, 'H9_stage1': 21}
+# cmp c 5: {'impl_fast': 87001, 'impl_unattributed': 216001, 'types': 303002}, mismatches 0, my histogram {'H7_stage0': 125061, 'H7_stage1': 17, 'H8_stage0': 160093, 'H8_stage1': 163, 'H9_stage0': 17643, 'H9_stage1': 25}
+# cmp c 6: {'impl_fast': 473885, 'impl_original': 26500, 'types': 500385}, mismatches 0, my histogram {'H7_stage0': 144025, 'H7_stage1': 12, 'H8_stage0': 303850, 'H8_stage1': 988, 'H9_stage0': 51321, 'H9_stage1': 189}
+# cmp c 7: {'impl_fast': 316075, 'types': 316075}, mismatches 0, my histogram {'H7_stage0': 50591, 'H8_stage0': 203074, 'H8_stage1': 1144, 'H9_stage0': 60287, 'H9_stage1': 979}

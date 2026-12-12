@@ -1,0 +1,133 @@
+# pt_auto.c on GitHub Actions run 38674739854 (ubuntu-latest, 2 cores, 7 GB), workflow saw-pt-auto.yml, 2026-10-15
+# Earlier run 38674270699 (before the certificate refinement) gave the same values for Z^3..Z^6 and tri; its Z^2 k>=16 lines were the trivial 3.
+# commit f496bc4dad3cc006757e7b5e1dd98025784f021b
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           4           0           2           6
+=== zd 2 10
+lattice Z^2 k 10 states 364 transitions 846 build_cpu 0.0s
+a_n: 4 12 36 100 284 780 2172 5916 16268 44100
+refine_passes 1
+power_iter 63 float_lam 2.724799017564
+certified mu <= 621393012124/228050952792 = 2.7247990176 (rounded up)
+total_cpu 0.0s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.00
+	Maximum resident set size (kbytes): 6328
+=== zd 2 14
+lattice Z^2 k 14 states 10397 transitions 23518 build_cpu 0.0s
+a_n: 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444
+refine_passes 1
+power_iter 81 float_lam 2.701374267980
+certified mu <= 29430452553/10894622378 = 2.7013742682 (rounded up)
+total_cpu 0.0s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.01
+	Maximum resident set size (kbytes): 6588
+=== zd 2 16
+lattice Z^2 k 16 states 58411 transitions 131146 build_cpu 0.0s
+a_n: 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444 6416596 17245332
+refine_passes 2
+power_iter 90 float_lam 2.693848921596
+certified mu <= 2523962894/936935577 = 2.6938489220 (rounded up)
+total_cpu 0.1s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.06
+	Maximum resident set size (kbytes): 7856
+=== zd 2 18
+lattice Z^2 k 18 states 336168 transitions 751498 build_cpu 0.3s
+a_n: 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444 6416596 17245332
+refine_passes 3
+power_iter 99 float_lam 2.687924410048
+certified mu <= 3919520130/1458195816 = 2.6879244112 (rounded up)
+total_cpu 0.7s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.54
+	Maximum resident set size (kbytes): 18996
+=== zd 2 20
+lattice Z^2 k 20 states 1973511 transitions 4401687 build_cpu 2.1s
+a_n: 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444 6416596 17245332
+refine_passes 5
+power_iter 108 float_lam 2.683138865522
+certified mu <= 1416069346/527765955 = 2.6831388660 (rounded up)
+total_cpu 4.6s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.42
+	Maximum resident set size (kbytes): 103208
+=== zd 2 22
+lattice Z^2 k 22 states 11778632 transitions 26245658 build_cpu 15.6s
+a_n: 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444 6416596 17245332
+refine_passes 5
+power_iter 118 float_lam 2.679192649413
+certified mu <= 6737513780/2514755249 = 2.6791926502 (rounded up)
+total_cpu 36.4s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.61
+	Maximum resident set size (kbytes): 593428
+=== zd 3 12
+lattice Z^3 k 12 states 46562 transitions 190647 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742
+refine_passes 1
+power_iter 58 float_lam 4.747525092340
+certified mu <= 890328970132/187535390085 = 4.7475250924 (rounded up)
+total_cpu 0.1s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.06
+	Maximum resident set size (kbytes): 7952
+=== zd 3 14
+lattice Z^3 k 14 states 759774 transitions 3112374 build_cpu 0.9s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678
+refine_passes 1
+power_iter 66 float_lam 4.738630774932
+certified mu <= 644474096102/136004286198 = 4.7386307750 (rounded up)
+total_cpu 1.7s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.33
+	Maximum resident set size (kbytes): 47128
+=== zd 3 16
+lattice Z^3 k 16 states 12994574 transitions 53163324 build_cpu 23.6s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678 21175146054 100121875974
+refine_passes 1
+power_iter 74 float_lam 4.731908554500
+certified mu <= 83460744299/17637860778 = 4.7319085546 (rounded up)
+total_cpu 51.1s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.01
+	Maximum resident set size (kbytes): 774284
+=== zd 4 14
+lattice Z^4 k 14 states 4512528 transitions 26748824 build_cpu 9.1s
+a_n: 8 56 392 2696 18584 127160 871256 5946200 40613816 276750536 1886784200 12843449288 87456597656 594876193016
+refine_passes 1
+power_iter 56 float_lam 6.803959696917
+certified mu <= 3639500513646/534909181677 = 6.8039596970 (rounded up)
+total_cpu 16.7s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.23
+	Maximum resident set size (kbytes): 313272
+=== zd 5 14
+lattice Z^5 k 14 states 8159687 transitions 59678613 build_cpu 20.8s
+a_n: 10 90 810 7210 64250 570330 5065530 44906970 398227610 3527691690 31255491850 276741169130 2450591960890 21690684337690
+refine_passes 1
+power_iter 51 float_lam 8.852027983619
+certified mu <= 3512936555256/396851044953 = 8.8520279837 (rounded up)
+total_cpu 36.6s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.02
+	Maximum resident set size (kbytes): 617740
+=== zd 6 14
+lattice Z^6 k 14 states 9140101 transitions 72109595 build_cpu 25.3s
+a_n: 12 132 1452 15852 173172 1887492 20578452 224138292 2441606532 26583605772 289455960492 3150796704012 34298615880372 373292253262692
+refine_passes 1
+power_iter 51 float_lam 10.883942378787
+certified mu <= 5606437128678/515110879271 = 10.8839423788 (rounded up)
+total_cpu 43.8s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.17
+	Maximum resident set size (kbytes): 716148
+=== tri 11
+lattice tri k 11 states 24484 transitions 85227 build_cpu 0.0s
+a_n: 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938
+refine_passes 1
+power_iter 60 float_lam 4.280714655516
+certified mu <= 7155301317/1671520270 = 4.2807146557 (rounded up)
+total_cpu 0.1s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.04
+	Maximum resident set size (kbytes): 7092
+=== tri 16
+lattice tri k 16 states 16333113 transitions 55613811 build_cpu 46.7s
+a_n: 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320734686 1362791250 5781765582 24497330322
+refine_passes 3
+power_iter 84 float_lam 4.240790616369
+certified mu <= 3428729578/808511876 = 4.2407906177 (rounded up)
+total_cpu 81.0s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.31
+	Maximum resident set size (kbytes): 917752

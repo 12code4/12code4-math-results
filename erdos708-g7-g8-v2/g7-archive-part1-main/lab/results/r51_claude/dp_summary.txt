@@ -1,0 +1,23 @@
+# R51 item 5: R50's independent ZV DP (src/r50_zvdp_claude.c, sha256 1d9ef5934ff2...13e7092, gcc -O2) on EVERY survivor
+# of the 109 settled M of Entry 202 (input: all 856816 lane survivor sets with their logged (H, stage), written by
+# r51_tables_claude.py dump, M ascending; file kept outside the repo, md5 3d3c7aa6e5c549ceb1f9047f4e630f1a)
+#
+# base run (g(1..6) base bounds, stages (), (2), (2,3), (2,3,4)):
+# r50_zvdp allsurv.txt base 1 zk_only 0: 856816 sets; histogram H:stage0/1/2/3/none: H7:119170/0/0/0/0 H8:560459/1889/0/0/0 H9:173001/2297/0/0/0 cpu 238.2
+# base output == input line by line ("M a1..a7 H h stage s"): cmp identical (md5 of the output 3d3c7aa6e5c549ceb1f9047f4e630f1a,
+# the same as the input), i.e. (H, stage) equal to the lane's on all 856816 sets; max H = 9; 4186 at the pair stage
+#
+# nobase run (no g(n) base bounds in the DP):
+# r50_zvdp allsurv.txt base 0 zk_only 0: 856816 sets; histogram H:stage0/1/2/3/none: H7:119170/0/0/0/0 H8:558520/2581/0/0/0 H9:173409/3136/0/0/0 cpu 266.2
+# max H = 9 without base bounds as well (1247 sets move from H 8 to H 9)
+#
+# zk-only control (Theorem ZI: ZK steps and W' peels up to |T| = 4, no Lemmas ZV / PV) on the 175298 H = 9 sets, killed by
+# hand after 55349 sets (M 126, 150, 200, 220, 225, 230, 232, 238, 242 complete; 245 partial, 5219 of its H = 9 sets):
+#   H9@s0 3204   H9@s1 38491   H9@s2 1952   H9@s3 11046   H10@none 656
+# the 656 ZK-only H = 10 sets are in zk_only_fail_sets.txt: M 126 (248), 150 (333), 238 (51), 242 (24).  So below 441 the
+# settlement needs Theorem ZV (Lemmas ZV / PV), unlike [448, 3499] where Corollary ZI4 alone sufficed (Entry 201).
+#
+# survivor-set fingerprints (md5 of the sorted "M a1 .. a7" lines, all 109 settled M):
+#   lane (surv_*.txt.gz, settled runs)  6c9e6a0327b1cf2b3c059b9e283b0192
+#   R51 C checker, NF2' prune           6c9e6a0327b1cf2b3c059b9e283b0192
+#   R51 C checker, no prune             6c9e6a0327b1cf2b3c059b9e283b0192

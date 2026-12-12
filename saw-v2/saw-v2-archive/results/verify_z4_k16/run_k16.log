@@ -1,0 +1,24 @@
+Tue Dec  8 04:56:41 UTC 2026
+x: 148698246 entries from 3 file(s)
+choices: 893277927 transitions
+  phase1 q=16777216 NS=46400266 [111s]
+  phase1 q=33554432 NS=80323037 [182s]
+  phase1 q=50331648 NS=103673963 [264s]
+  phase1 q=67108864 NS=124271860 [346s]
+  phase1 q=83886080 NS=145812921 [429s]
+  phase1 q=100663296 NS=148698246 [516s]
+  phase1 q=117440512 NS=148698246 [610s]
+  phase1 q=134217728 NS=148698246 [705s]
+phase 1: states 148698246 (x has 148698246) [785s]
+merged transitions 893277927 (= choice file)
+phase 2 [1011s]: rows 148698246, allowed steps 906414549
+  zero x entries: 0
+  unsound children: 0
+  bad relabelling: 0
+  merged-list/choice mismatches: 0
+  min-x rule:          rows violating Q*(Mx) <= P*x: 0; max (Mx)_s/x_s = 539725495624/79395317564
+  producer's choices:  rows violating Q*(Mx) <= P*x: 0; max (Mx)_s/x_s = 539725495624/79395317564
+RESULT: CERTIFIED mu(Z^4) <= 539725495624/79395317564  [wall 1011s]
+rc=0
+peak RSS kB 3740788
+Tue Dec  8 05:13:42 UTC 2026

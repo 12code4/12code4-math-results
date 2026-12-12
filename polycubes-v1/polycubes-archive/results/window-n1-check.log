@@ -1,0 +1,137 @@
+# N1-grammar independent check (checker session, 2026-12-07). Code: src/window_n_check/{n1gram,series1,brute1,phicheck1,childcheck1,stats1,growth1,mkcert1,verify_cert1}.py
+# machine: cloud container x86_64, <=2 of 4 cores, Python 3 + numpy 2.5.4; exact parts in Python ints
+## sizes (stats1.py 2 3 4 5)
+d=2: types=44 (leaf incl.), max children=4, keys=22, key entries=92, W1 pairs=19; undeduplicated DP: 109 (T,i,b) slots, 474 transitions (0.0s)
+d=3: types=400 (leaf incl.), max children=6, keys=154, key entries=1468, W1 pairs=189; undeduplicated DP: 1461 (T,i,b) slots, 15910 transitions (0.0s)
+d=4: types=2728 (leaf incl.), max children=8, keys=846, key entries=19420, W1 pairs=1303; undeduplicated DP: 13801 (T,i,b) slots, 416618 transitions (0.4s)
+d=5: types=16244 (leaf incl.), max children=10, keys=3962, key entries=225980, W1 pairs=7069; undeduplicated DP: 107737 (T,i,b) slots, 9620070 transitions (4.9s)
+## series from types (series1.py)
+d=2 N1 series from types, n=1..9: [1, 4, 18, 76, 315, 1300, 5376, 22331, 93238] (0.0s)
+d=3 N1 series from types, n=1..8: [1, 6, 45, 344, 2670, 21042, 168210, 1361995] (0.1s)
+d=4 N1 series from types, n=1..7: [1, 8, 84, 936, 10810, 128232, 1553756] (0.4s)
+d=5 N1 series from types, n=1..6: [1, 10, 135, 1980, 30475, 485182] (5.9s)
+## direct type-free N1 enumeration + soundness brute force (brute1.py)
+d=3 direct N1-grammar tree counts n=1..8: [1, 6, 45, 344, 2670, 21042, 168210, 1361995]  (66.0s)
+d=4 direct N1-grammar tree counts n=1..6: [1, 8, 84, 936, 10810, 128232]  (9.7s)
+d=4 fixed polycube counts n=1..6: [1, 4, 28, 234, 2162, 21272]
+d=4 soundness: polycubes=23701 nodes=139471 N1-rule violations=0 BFS trees not among enumerated N1-trees=0 distinct BFS trees=23701 (13.3s)
+d=4 direct N1-grammar tree counts n=1..7: [1, 8, 84, 936, 10810, 128232, 1553756]  (121.7s)
+d=4 fixed polycube counts n=1..7: [1, 4, 28, 234, 2162, 21272, 218740]
+d=4 soundness: polycubes=242441 nodes=1670651 N1-rule violations=0 BFS trees not among enumerated N1-trees=0 distinct BFS trees=242441 (167.6s)
+d=5 direct N1-grammar tree counts n=1..5: [1, 10, 135, 1980, 30475]  (4.3s)
+d=5 fixed polycube counts n=1..5: [1, 5, 45, 495, 6095]
+d=5 soundness: polycubes=6641 nodes=32601 N1-rule violations=0 BFS trees not among enumerated N1-trees=0 distinct BFS trees=6641 (5.4s)
+d=5 direct N1-grammar tree counts n=1..6: [1, 10, 135, 1980, 30475, 485182]  (64.8s)
+d=5 fixed polycube counts n=1..6: [1, 5, 45, 495, 6095, 80617]
+d=5 soundness: polycubes=87258 nodes=516303 N1-rule violations=0 BFS trees not among enumerated N1-trees=0 distinct BFS trees=87258 (82.1s)
+## raw explicit-geometry Phi vs n1gram Phi (phicheck1.py)
+d=3: raw explicit-geometry Phi vs n1gram Phi on 378 types (of 378 with <= 30000 child-set sequences, 400 total), random U: max rel diff 7.22e-15
+d=4: raw explicit-geometry Phi vs n1gram Phi on 150 types (of 609 with <= 3000 child-set sequences, 2728 total), random U: max rel diff 2.22e-14
+d=5: raw explicit-geometry Phi vs n1gram Phi on 80 types (of 331 with <= 1000 child-set sequences, 16244 total), random U: max rel diff 1.63e-15
+## child-type transitions vs explicit geometry (childcheck1.py)
+d=3: checked 15910 child-type transitions (T,i,b,S) (all) against explicit-geometry brute1.allowed_mask: 0 mismatches (1.0s)
+d=4: checked 416618 child-type transitions (T,i,b,S) (all) against explicit-geometry brute1.allowed_mask: 0 mismatches (57.8s)
+d=5: checked 288160 child-type transitions (T,i,b,S) (random fraction 0.03) against explicit-geometry brute1.allowed_mask: 0 mismatches (87.4s)
+d=2 direct (brute1.py 2 9 count):
+d=2 direct N1-grammar tree counts n=1..9: [1, 4, 18, 76, 315, 1300, 5376, 22331, 93238]  (3.9s)
+## float growth (growth1.py d lo hi): bisection with matrix-free Newton-GMRES existence test; Perron/sqrt fit; plain iteration
+d=2: types=44 keys=22 entries=92 (0.0s)
+d=2 bisection (matrix-free Newton existence test, rel. residual<1e-12): x_c in [0.2165256073668, 0.2165256073673]  growth 1/x_c in [4.618391386, 4.618391386] (2.7s)
+  x=0.216309081759 rho=0.972169309426 (CW bounds 0.9721693094, 0.9721693094)
+  x=0.216417344563 rho=0.980354924024 (CW bounds 0.9803549240, 0.9803549240)
+  x=0.216471475965 rho=0.986125925192 (CW bounds 0.9861259252, 0.9861259252)
+  x=0.216498541666 rho=0.990198090956 (CW bounds 0.9901980910, 0.9901980910)
+  x=0.216512074516 rho=0.993073274287 (CW bounds 0.9930732743, 0.9930732743)
+d=2 sqrt-fit: quadratic root(s) [np.float64(0.2165255578984816)] -> growth [np.float64(4.618392441546562)]; linear fit (last 3) x_c=0.216525543675 growth 4.618392745
+  plain iteration at x=x_c*0.999: ('converged', 1063)
+  plain iteration at x=x_c*1.001: ('diverged', 226)
+total 3.1s
+d=3: types=400 keys=154 entries=1468 (0.1s)
+d=3 bisection (matrix-free Newton existence test, rel. residual<1e-12): x_c in [0.1072681343136, 0.1072681343138]  growth 1/x_c in [9.322433045, 9.322433045] (11.5s)
+  x=0.107160866179 rho=0.966505021391 (CW bounds 0.9665050214, 0.9665050214)
+  x=0.107214500246 rho=0.976305000623 (CW bounds 0.9763050006, 0.9763050006)
+  x=0.107241317280 rho=0.983239811182 (CW bounds 0.9832398112, 0.9832398112)
+  x=0.107254725797 rho=0.988146088376 (CW bounds 0.9881460884, 0.9881460884)
+  x=0.107261430055 rho=0.991616676628 (CW bounds 0.9916166766, 0.9916166766)
+d=3 sqrt-fit: quadratic root(s) [np.float64(0.10726814079154913)] -> growth [np.float64(9.322432482010377)]; linear fit (last 3) x_c=0.107268142503 growth 9.322432333
+  plain iteration at x=x_c*0.999: ('converged', 905)
+  plain iteration at x=x_c*1.001: ('diverged', 187)
+total 12.1s
+d=4: types=2728 keys=846 entries=19420 (0.3s)
+d=4 bisection (matrix-free Newton existence test, rel. residual<1e-12): x_c in [0.0693933690777, 0.0693933690778]  growth 1/x_c in [14.410598783, 14.410598783] (38.2s)
+  x=0.069323975709 rho=0.963873106119 (CW bounds 0.9638731061, 0.9638731061)
+  x=0.069358672393 rho=0.974420174014 (CW bounds 0.9744201740, 0.9744201740)
+  x=0.069376020735 rho=0.981895108278 (CW bounds 0.9818951083, 0.9818951083)
+  x=0.069384694907 rho=0.987189261676 (CW bounds 0.9871892617, 0.9871892617)
+  x=0.069389031992 rho=0.990937104135 (CW bounds 0.9909371041, 0.9909371041)
+d=4 sqrt-fit: quadratic root(s) [np.float64(0.06939338155186975)] -> growth [np.float64(14.410596192844789)]; linear fit (last 3) x_c=0.069393384971 growth 14.410595483
+  plain iteration at x=x_c*0.999: ('converged', 867)
+  plain iteration at x=x_c*1.001: ('diverged', 173)
+total 40.1s
+d=5: types=16244 keys=3962 entries=225980 (4.9s)
+d=5 bisection (matrix-free Newton existence test, rel. residual<1e-12): x_c in [0.0508826509601, 0.0508826509601]  growth 1/x_c in [19.653064082, 19.653064082] (332.6s)
+  x=0.050831768309 rho=0.962288165280 (CW bounds 0.9622881653, 0.9622881653)
+  x=0.050857209635 rho=0.973283237790 (CW bounds 0.9732832378, 0.9732832378)
+  x=0.050869930297 rho=0.981083017276 (CW bounds 0.9810830173, 0.9810830173)
+  x=0.050876290629 rho=0.986610931488 (CW bounds 0.9866109315, 0.9866109315)
+  x=0.050879470794 rho=0.990526109253 (CW bounds 0.9905261093, 0.9905261093)
+d=5 sqrt-fit: quadratic root(s) [np.float64(0.05088266387259403)] -> growth [np.float64(19.65305909501745)]; linear fit (last 3) x_c=0.050882667405 growth 19.653057731
+  plain iteration at x=x_c*0.999: ('converged', 822)
+  plain iteration at x=x_c*1.001: ('diverged', 165)
+total 346.7s
+## own certificates (mkcert1.py: U = Newton fixed point at x(1+5e-7), ceil to /2^60) checked by verify_cert1.py
+file ../../results/window-n1-check-mycert-d3.json.gz: d=3 x=20000/186449 = 0.1072679392220 (1/x = 9.3224500000) U_den=1152921504606846976 ntypes=400 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 5.514e-05, max U = 0.107268
+root types: 64 expected (64 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=154 entries=1468 (0.0s)
+compare with my own closure from root types (400 types): file has 0 extra, lacks 0
+inequality x*Phi(T) <= U(T): 0 failures out of 400; max ratio 0.999999500001 (type #63), min ratio 0.999999500000; slack 1-max = 5.000e-07
+sum over root types of U = 0.902501 (bounds the tree GF at x)
+VERDICT: VALID  -> growth(a_N1) <= 1/x = 9.3224500000  (0.1s)
+file ../../results/window-n1-check-mycert-d4.json.gz: d=4 x=10000/144107 = 0.0693928816782 (1/x = 14.4107000000) U_den=1152921504606846976 ntypes=2728 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 2.583e-08, max U = 0.069393
+root types: 256 expected (256 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=846 entries=19420 (0.3s)
+compare with my own closure from root types (2728 types): file has 0 extra, lacks 0
+inequality x*Phi(T) <= U(T): 0 failures out of 2728; max ratio 0.999999500000 (type #2633), min ratio 0.999999499991; slack 1-max = 5.000e-07
+sum over root types of U = 0.409769 (bounds the tree GF at x)
+VERDICT: VALID  -> growth(a_N1) <= 1/x = 14.4107000000  (0.8s)
+file ../../results/window-n1-check-mycert-d5.json.gz: d=5 x=10000/196531 = 0.0508825579680 (1/x = 19.6531000000) U_den=1152921504606846976 ntypes=16244 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 9.637e-12, max U = 0.050883
+root types: 1024 expected (1024 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=3962 entries=225980 (5.2s)
+compare with my own closure from root types (16244 types): file has 0 extra, lacks 0
+inequality x*Phi(T) <= U(T): 0 failures out of 16244; max ratio 0.999999500000 (type #124), min ratio 0.999999416767; slack 1-max = 5.000e-07
+sum over root types of U = 0.249197 (bounds the tree GF at x)
+VERDICT: VALID  -> growth(a_N1) <= 1/x = 19.6531000000  (11.0s)
+## tamper tests on own certs
+file ../../results/window-n1-check-mycert-d3.json.gz: d=3 x=20000/186449 = 0.1072679392220 (1/x = 9.3224500000) U_den=1152921504606846976 ntypes=400 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 5.514e-05, max U = 0.107268
+root types: 64 expected (64 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=154 entries=1468 (0.0s)
+compare with my own closure from root types (400 types): file has 0 extra, lacks 0
+CORRUPTED: U of type #63 lowered by 1e-6 relative (63573556595703 -> 63573493022147)
+inequality x*Phi(T) <= U(T): 1 failures out of 400; max ratio 1.000000500001 (type #63), min ratio 0.999999500000; slack 1-max = -5.000e-07
+  first failing types: [63]
+sum over root types of U = 0.902501 (bounds the tree GF at x)
+VERDICT: INVALID  -> growth(a_N1) <= 1/x = 9.3224500000  (0.1s)
+-- d=4 with one non-root type dropped:
+file /tmp/n1c/drop4.json.gz: d=4 x=10000/144107 = 0.0693928816782 (1/x = 14.4107000000) U_den=1152921504606846976 ntypes=2727 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 2.583e-08, max U = 0.069393
+root types: 256 expected (256 distinct), 0 missing; file root_types set equals mine: True
+closure: 1 child types missing from the file; keys=846 entries=19420 (0.4s)
+compare with my own closure from root types (2728 types): file has 0 extra, lacks 1
+VERDICT: INVALID (structural)
+-- d=4 with x raised (x_den - 1):
+file /tmp/n1c/xup4.json.gz: d=4 x=10000/144106 = 0.0693933632187 (1/x = 14.4106000000) U_den=1152921504606846976 ntypes=2728 other keys=['grammar']
+U>0 check: 0 nonpositive entries; min U = 2.583e-08, max U = 0.069393
+root types: 256 expected (256 distinct), 0 missing; file root_types set equals mine: True
+closure: 0 child types missing from the file; keys=846 entries=19420 (0.4s)
+compare with my own closure from root types (2728 types): file has 0 extra, lacks 0
+inequality x*Phi(T) <= U(T): 2728 failures out of 2728; max ratio 1.000006439333 (type #2633), min ratio 1.000006439324; slack 1-max = -6.439e-06
+  first failing types: [0, 1, 2, 3, 4]
+sum over root types of U = 0.409769 (bounds the tree GF at x)
+VERDICT: INVALID  -> growth(a_N1) <= 1/x = 14.4106000000  (0.8s)
+## full d=5 child-type transition check (childcheck1.py 5)
+d=5: checked 9620070 child-type transitions (T,i,b,S) (all) against explicit-geometry brute1.allowed_mask: 0 mismatches (2841.5s)
+## lead's certificates: none appeared in results/ by 16:00 UTC (polled every 30 s from 14:00); not checked

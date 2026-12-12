@@ -1,0 +1,70 @@
+# g7f_front2 (Theorem F2, notes/g7-frontier-2026-11-claude.md). machine: cloud container, 4 cores (1 core per run, 2 runs in parallel); code commit 50a75c1; PF=23, sched 11c,17c,23c,11,17,23, cap 300000.
+# VALIDATION run, fresh core cache (no seed): range = every composite M in [8,89], all closed, BAD 0; method: fine Pareto frontier + stage-2 demand queries (Lemmas LCM, PD, WL); runtime: 2 chunks 2026-11-27 01:07-01:51 and 01:53-02:38 UTC (sum of per-M walls of the completed M: 4518 s; M 81 and M 90 aborted once at the hard limit; M 90, 91 not done).
+# g7f_front2 MLO=8 MHI=91 PF=23 T=9 sched=[(11, True), (17, True), (23, True), (11, False), (17, False), (23, False)] cap=300000 cached_cores=0 seed=None start 2026-11-27 01:07:15 UTC
+M 8 PF 23 pool 2 fine 0 bad 0 nodes 0  front 0.0 query 0.0 wall 0.0
+M 9 PF 23 pool 3 fine 0 bad 0 nodes 0  front 0.0 query 0.0 wall 0.0
+M 10 PF 23 pool 4 fine 0 bad 0 nodes 0  front 0.0 query 0.0 wall 0.0
+M 12 PF 23 pool 5 fine 0 bad 0 nodes 0  front 0.0 query 0.0 wall 0.0
+M 14 PF 23 pool 6 fine 1 bad 0 nodes 33 cert_11c 1 q11c_OK 1 front 0.0 query 0.0 wall 0.0
+M 15 PF 23 pool 7 fine 5 bad 0 nodes 268 cert_11c 5 q11c_OK 5 front 0.0 query 0.0 wall 0.0
+M 16 PF 23 pool 8 fine 14 bad 0 nodes 1673 cert_11c 14 q11c_OK 14 front 0.0 query 0.0 wall 0.0
+M 18 PF 23 pool 9 fine 21 bad 0 nodes 2533 cert_11c 21 q11c_OK 21 front 0.0 query 0.0 wall 0.0
+M 20 PF 23 pool 10 fine 28 bad 0 nodes 3208 cert_11c 28 q11c_OK 27 front 0.0 query 0.0 wall 0.0
+M 21 PF 23 pool 11 fine 37 bad 0 nodes 7713 cert_11c 37 q11c_OK 30 front 0.0 query 0.0 wall 0.0
+M 22 PF 23 pool 12 fine 59 bad 0 nodes 12224 cert_11c 59 q11c_OK 59 front 0.0 query 0.0 wall 0.0
+M 24 PF 23 pool 13 fine 118 bad 0 nodes 36539 cert_11c 118 q11c_OK 115 front 0.0 query 0.2 wall 0.2
+M 25 PF 23 pool 14 fine 121 bad 0 nodes 37407 cert_11c 121 q11c_OK 94 front 0.0 query 0.1 wall 0.1
+M 26 PF 23 pool 15 fine 175 bad 0 nodes 20085 cert_11c 175 q11c_OK 82 front 0.0 query 0.1 wall 0.1
+M 27 PF 23 pool 16 fine 321 bad 0 nodes 60910 cert_11c 321 q11c_OK 189 front 0.0 query 1.1 wall 1.1
+M 28 PF 23 pool 17 fine 411 bad 0 nodes 95730 cert_11c 411 q11c_OK 268 front 0.0 query 0.6 wall 0.6
+M 30 PF 23 pool 18 fine 494 bad 0 nodes 162188 cert_11c 494 q11c_OK 265 front 0.0 query 1.4 wall 1.4
+M 32 PF 23 pool 19 fine 504 bad 0 nodes 106492 cert_11c 504 q11c_OK 338 front 0.0 query 1.4 wall 1.4
+M 33 PF 23 pool 19 fine 548 bad 0 nodes 92077 cert_11c 548 q11c_OK 288 front 0.0 query 0.8 wall 0.8
+M 34 PF 23 pool 14 fine 231 bad 0 nodes 0 cert_11c 231 front 0.0 query 0.0 wall 0.0
+M 35 PF 23 pool 21 fine 1254 bad 0 nodes 281933 cert_11c 1254 q11c_OK 397 front 0.0 query 1.3 wall 1.3
+M 36 PF 23 pool 22 fine 1514 bad 0 nodes 314921 cert_11c 1514 q11c_OK 467 front 0.0 query 5.4 wall 5.4
+M 38 PF 23 pool 16 fine 317 bad 0 nodes 0 cert_11c 317 front 0.0 query 0.0 wall 0.0
+M 39 PF 23 pool 24 fine 2481 bad 0 nodes 136528 cert_11c 2481 q11c_OK 270 front 0.0 query 1.0 wall 1.0
+M 40 PF 23 pool 25 fine 3201 bad 0 nodes 472004 cert_11c 3201 q11c_OK 547 front 0.0 query 3.6 wall 3.6
+M 42 PF 23 pool 26 fine 3252 bad 0 nodes 588053 cert_11c 3252 q11c_OK 534 front 0.0 query 5.8 wall 5.9
+M 44 PF 23 pool 26 fine 3337 bad 0 nodes 741250 cert_11c 3337 q11c_OK 603 front 0.0 query 3.6 wall 3.6
+M 45 PF 23 pool 28 fine 3699 bad 0 nodes 927907 cert_11c 3699 q11c_OK 469 front 0.0 query 8.8 wall 8.9
+M 46 PF 23 pool 15 fine 360 bad 0 nodes 0 cert_11c 360 front 0.0 query 0.1 wall 0.1
+M 48 PF 23 pool 30 fine 6264 bad 0 nodes 874161 cert_11c 6264 q11c_OK 590 front 0.0 query 18.4 wall 18.4
+M 49 PF 23 pool 30 fine 6123 bad 0 nodes 2257636 cert_11c 6123 q11c_OK 644 front 0.0 query 11.8 wall 11.8
+M 50 PF 23 pool 32 fine 7426 bad 0 nodes 2400177 cert_11c 7426 q11c_OK 776 front 0.0 query 15.2 wall 15.2
+M 51 PF 23 pool 23 fine 1378 bad 0 nodes 368517 cert_11c 1378 q11c_OK 99 front 0.0 query 1.1 wall 1.2
+M 52 PF 23 pool 32 fine 9783 bad 0 nodes 1410033 cert_11c 9783 q11c_OK 492 front 0.1 query 5.6 wall 5.7
+M 54 PF 23 pool 34 fine 10560 bad 0 nodes 1878973 cert_11c 10560 q11c_OK 806 front 0.1 query 44.1 wall 44.2
+M 55 PF 23 pool 35 fine 10972 bad 0 nodes 5299171 cert_11c 10920 cert_17c 52 q11c_FAIL 2 q11c_OK 738 q17c_OK 21 front 0.1 query 24.8 wall 24.9
+M 56 PF 23 pool 36 fine 12506 bad 0 nodes 4822436 cert_11c 12506 q11c_OK 857 front 0.1 query 34.1 wall 34.2
+M 57 PF 23 pool 27 fine 3734 bad 0 nodes 176718 cert_11c 3733 cert_17c 1 q11c_FAIL 1 q11c_OK 36 q17c_OK 1 front 0.0 query 0.6 wall 0.6
+M 58 PF 23 pool 15 fine 517 bad 0 nodes 0 cert_11c 517 front 0.0 query 0.2 wall 0.2
+M 60 PF 23 pool 39 fine 17293 bad 0 nodes 3152204 cert_11c 17293 q11c_OK 655 front 0.2 query 53.4 wall 53.6
+M 62 PF 23 pool 16 fine 521 bad 0 nodes 0 cert_11c 521 front 0.0 query 0.2 wall 0.2
+M 63 PF 23 pool 41 fine 17787 bad 0 nodes 7521605 cert_11c 17787 q11c_OK 781 front 0.3 query 79.0 wall 79.3
+M 64 PF 23 pool 42 fine 18936 bad 0 nodes 2798628 cert_11c 18936 q11c_OK 1034 front 0.4 query 67.5 wall 67.9
+M 65 PF 23 pool 41 fine 19381 bad 0 nodes 7509416 cert_11c 18994 cert_17c 387 q11c_FAIL 15 q11c_OK 562 q17c_OK 109 front 0.2 query 43.8 wall 44.0
+M 66 PF 23 pool 41 fine 21752 bad 0 nodes 14659519 cert_11c 20959 cert_17c 793 q11c_FAIL 47 q11c_OK 924 q17c_OK 285 front 0.2 query 107.8 wall 108.0
+M 68 PF 23 pool 31 fine 8091 bad 0 nodes 6767471 cert_11c 7755 cert_17 4 cert_17c 332 infFAIL_11 1 q11c_FAIL 49 q11c_OK 67 q17_OK 3 q17c_CAP 3 q17c_OK 172 q23c_CAP 4 front 0.1 query 27.3 wall 27.4
+M 69 PF 23 pool 25 fine 4221 bad 0 nodes 8640 cert_11c 4165 cert_17c 56 q11c_FAIL 24 front 0.0 query 0.6 wall 0.6
+M 70 PF 23 pool 46 fine 25355 bad 0 nodes 13049884 cert_11c 25211 cert_17c 144 q11c_FAIL 6 q11c_OK 908 q17c_OK 40 front 0.5 query 128.7 wall 129.3
+M 72 PF 23 pool 45 fine 25639 bad 0 nodes 7489352 cert_11c 25480 cert_17c 159 q11c_FAIL 6 q11c_OK 880 q17c_OK 23 front 0.4 query 204.6 wall 205.0
+M 74 PF 23 pool 12 fine 284 bad 0 nodes 0 cert_11c 284 front 0.0 query 0.2 wall 0.2
+M 75 PF 23 pool 49 fine 25693 bad 0 nodes 10977412 cert_11c 25489 cert_17c 204 q11c_FAIL 5 q11c_OK 886 q17c_OK 32 front 0.6 query 181.0 wall 181.5
+M 76 PF 23 pool 34 fine 15917 bad 0 nodes 4380455 cert_11c 15198 cert_17c 719 q11c_FAIL 55 q11c_OK 30 q17c_OK 188 front 0.1 query 11.0 wall 11.1
+M 77 PF 23 pool 49 fine 28378 bad 0 nodes 74913179 cert_11 2 cert_11c 23706 cert_17 19 cert_17c 4646 cert_23c 5 infFAIL_11 2 q11_OK 1 q11c_CAP 2 q11c_FAIL 90 q11c_OK 988 q17_OK 9 q17c_CAP 10 q17c_OK 1027 q23c_CAP 17 q23c_OK 5 front 0.6 query 486.2 wall 486.8
+M 78 PF 23 pool 48 fine 31701 bad 0 nodes 86778012 cert_11 8 cert_11c 26096 cert_17 48 cert_17c 5549 infFAIL_11 9 q11_OK 1 q11c_CAP 4 q11c_FAIL 169 q11c_OK 354 q17_OK 28 q17c_CAP 34 q17c_OK 1256 q23c_CAP 35 front 0.5 query 442.6 wall 443.1
+M 80 PF 23 pool 51 fine 31968 bad 0 nodes 23711824 cert_11 2 cert_11c 30782 cert_17c 1184 q11_OK 1 q11c_CAP 4 q11c_FAIL 35 q11c_OK 1085 q17c_CAP 2 q17c_OK 116 front 0.7 query 329.9 wall 330.6
+# ABORTED M 81 at the wall-clock limit (its K lines are valid; M not done)
+# COMPLETED M in [8,80] ONLY (deadline; requested [8,91])
+# g7f_front2 MLO=81 MHI=91 PF=23 T=9 sched=[(11, True), (17, True), (23, True), (11, False), (17, False), (23, False)] cap=300000 cached_cores=23139 seed=None start 2026-11-27 01:53:48 UTC
+M 81 PF 23 pool 52 fine 32069 bad 0 nodes 10270328 cert_11c 30889 cert_17c 1180 q11c_CAP 2 q11c_FAIL 34 q11c_OK 612 q17c_OK 273 front 0.8 query 433.7 wall 434.4
+M 82 PF 23 pool 16 fine 1291 bad 0 nodes 0 cert_11c 1291 front 0.0 query 0.5 wall 0.5
+M 84 PF 23 pool 54 fine 34480 bad 0 nodes 26284353 cert_11 5 cert_11c 33455 cert_17c 1020 q11_OK 3 q11c_CAP 7 q11c_FAIL 30 q11c_OK 885 q17c_CAP 3 q17c_OK 66 q23c_CAP 4 front 0.9 query 544.3 wall 545.2
+M 85 PF 23 pool 40 fine 24139 bad 0 nodes 45278916 cert_11 6 cert_11c 19936 cert_17 1 cert_17c 4189 cert_23c 7 infFAIL_11 1 q11_OK 3 q11c_CAP 5 q11c_FAIL 177 q11c_OK 96 q17_OK 1 q17c_CAP 6 q17c_OK 1068 q23c_CAP 7 q23c_OK 7 front 0.4 query 104.0 wall 104.3
+M 86 PF 23 pool 11 fine 261 bad 0 nodes 0 cert_11c 261 front 0.0 query 0.2 wall 0.2
+M 87 PF 23 pool 24 fine 4841 bad 0 nodes 1212144 cert_11c 4750 cert_17c 91 q11c_CAP 2 q11c_FAIL 43 q11c_OK 8 front 0.0 query 4.0 wall 4.0
+M 88 PF 23 pool 56 fine 39055 bad 0 nodes 129328144 cert_11c 27657 cert_17 42 cert_17c 11351 cert_23c 5 infFAIL_11 8 q11c_CAP 16 q11c_FAIL 321 q11c_OK 934 q17_OK 30 q17c_CAP 33 q17c_OK 2516 q23c_CAP 28 q23c_OK 2 front 1.2 query 1067.5 wall 1068.8
+# ABORTED M 90 at the wall-clock limit (its K lines are valid; M not done)
+# COMPLETED M in [81,89] ONLY (deadline; requested [81,91])

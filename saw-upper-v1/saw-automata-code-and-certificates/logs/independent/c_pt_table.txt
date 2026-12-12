@@ -1,0 +1,128 @@
+mine lattice Z^2 k 4 policy 0 states 5 transitions 10 build 0.0s
+a_n(plain): 4 12 36 100
+round 0 iters 51 lam 2.831177207208 switched 0
+reachable 5
+refine passes 1
+float_lam 2.831177207208
+certified mu <= 2017317798062/712536747232 = 2.8311772073 (rounded up)
+cpu 0.0s
+mine lattice Z^2 k 6 policy 0 states 17 transitions 39 build 0.0s
+a_n(plain): 4 12 36 100 284 780
+round 0 iters 51 lam 2.775591142351 switched 0
+reachable 17
+refine passes 1
+float_lam 2.775591142351
+certified mu <= 1837901722189/662165869513 = 2.7755911424 (rounded up)
+cpu 0.0s
+mine lattice Z^2 k 8 policy 0 states 74 transitions 174 build 0.0s
+a_n(plain): 4 12 36 100 284 780 2172 5916
+round 0 iters 54 lam 2.744458210180 switched 0
+reachable 74
+refine passes 1
+float_lam 2.744458210180
+certified mu <= 1750470509818/637820063473 = 2.7444582102 (rounded up)
+cpu 0.0s
+mine lattice Z^2 k 20 policy 0 states 1973511 transitions 4401687 build 1.6s
+a_n(plain): 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444 6416596 17245332
+round 0 iters 108 lam 2.683138865522 switched 0
+reachable 1973511
+refine passes 5
+float_lam 2.683138865522
+certified mu <= 1416069346/527765955 = 2.6831388660 (rounded up)
+cpu 3.5s
+mine lattice Z^2 k 22 policy 0 states 11778632 transitions 26245658 build 12.3s
+a_n(plain): 4 12 36 100 284 780 2172 5916 16268 44100 120292 324932 881500 2374444 6416596 17245332
+round 0 iters 118 lam 2.679192649413 switched 0
+reachable 11778632
+refine passes 5
+float_lam 2.679192649413
+certified mu <= 6737513780/2514755249 = 2.6791926502 (rounded up)
+cpu 28.2s
+mine lattice Z^3 k 14 policy 0 states 759774 transitions 3112374 build 0.9s
+a_n(plain): 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678
+round 0 iters 66 lam 4.738630774932 switched 0
+reachable 759774
+refine passes 1
+float_lam 4.738630774932
+certified mu <= 644474096102/136004286198 = 4.7386307750 (rounded up)
+cpu 1.5s
+mine lattice Z^4 k 4 policy 0 states 5 transitions 10 build 0.0s
+a_n(plain): 8 56 392 2696
+round 0 iters 51 lam 6.891670938196 switched 0
+reachable 5
+refine passes 1
+float_lam 6.891670938196
+certified mu <= 6409824476477/930082781659 = 6.8916709382 (rounded up)
+cpu 0.0s
+mine lattice Z^4 k 6 policy 0 states 25 transitions 83 build 0.0s
+a_n(plain): 8 56 392 2696 18584 127160
+round 0 iters 51 lam 6.851215528184 switched 0
+reachable 25
+refine passes 1
+float_lam 6.851215528184
+certified mu <= 6017929925561/878374049218 = 6.8512155282 (rounded up)
+cpu 0.0s
+mine lattice Z^4 k 12 policy 0 states 149407 transitions 861603 build 0.2s
+a_n(plain): 8 56 392 2696 18584 127160 871256 5946200 40613816 276750536 1886784200 12843449288
+round 0 iters 51 lam 6.809695214067 switched 0
+reachable 149407
+refine passes 1
+float_lam 6.809695214067
+certified mu <= 4175427947107/613159299476 = 6.8096952141 (rounded up)
+cpu 0.4s
+mine lattice Z^4 k 14 policy 0 states 4512528 transitions 26748824 build 10.3s
+a_n(plain): 8 56 392 2696 18584 127160 871256 5946200 40613816 276750536 1886784200 12843449288 87456597656 594876193016
+round 0 iters 56 lam 6.803959696917 switched 0
+reachable 4512528
+refine passes 1
+float_lam 6.803959696917
+certified mu <= 3639500513646/534909181677 = 6.8039596970 (rounded up)
+cpu 16.0s
+mine lattice Z^5 k 4 policy 0 states 5 transitions 10 build 0.0s
+a_n(plain): 10 90 810 7210
+round 0 iters 51 lam 8.910420363957 switched 0
+reachable 5
+refine passes 1
+float_lam 8.910420363957
+certified mu <= 7760896747125/870991090220 = 8.9104203640 (rounded up)
+cpu 0.0s
+mine lattice Z^5 k 6 policy 0 states 25 transitions 83 build 0.0s
+a_n(plain): 10 90 810 7210 64250 570330
+round 0 iters 51 lam 8.881554011529 switched 0
+reachable 25
+refine passes 1
+float_lam 8.881554011529
+certified mu <= 8437373880005/949988467001 = 8.8815540116 (rounded up)
+cpu 0.0s
+mine lattice Z^5 k 10 policy 0 states 6192 transitions 36172 build 0.0s
+a_n(plain): 10 90 810 7210 64250 570330 5065530 44906970 398227610 3527691690
+round 0 iters 51 lam 8.860158834334 switched 0
+reachable 6192
+refine passes 1
+float_lam 8.860158834334
+certified mu <= 8456450770072/954435572565 = 8.8601588344 (rounded up)
+cpu 0.0s
+mine lattice Z^6 k 8 policy 0 states 289 transitions 1345 build 0.0s
+a_n(plain): 12 132 1452 15852 173172 1887492 20578452 224138292
+round 0 iters 51 lam 10.893332488413 switched 0
+reachable 289
+refine passes 1
+float_lam 10.893332488413
+certified mu <= 10754561001037/987260878383 = 10.8933324885 (rounded up)
+cpu 0.0s
+mine lattice Z^6 k 10 policy 0 states 6192 transitions 36172 build 0.0s
+a_n(plain): 12 132 1452 15852 173172 1887492 20578452 224138292 2441606532 26583605772
+round 0 iters 51 lam 10.888568923142 switched 0
+reachable 6192
+refine passes 1
+float_lam 10.888568923142
+certified mu <= 10863260387244/997675678403 = 10.8885689232 (rounded up)
+cpu 0.0s
+mine lattice Z^6 k 12 policy 0 states 203276 transitions 1409384 build 0.7s
+a_n(plain): 12 132 1452 15852 173172 1887492 20578452 224138292 2441606532 26583605772 289455960492 3150796704012
+round 0 iters 51 lam 10.885751102579 switched 0
+reachable 203276
+refine passes 1
+float_lam 10.885751102579
+certified mu <= 7675722711832/705116499495 = 10.8857511026 (rounded up)
+cpu 0.9s

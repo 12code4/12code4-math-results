@@ -1,0 +1,7 @@
+certificate hex values == run-log CERT/LOW/XC lines: True
+x_c = 6854482493278569/18014398509481984 ; 1/x_c = 2.628119413412567
+sum_l A_l^lo - 1 = 7.121965434410e-08   (>= 0: True)  exact numerator sign check: True
+A_18^lo = 1.831569262609e-03;  B_18^lo = 0.61053868414988788
+slack in B_18^lo: absolute 7.1220e-08, relative 1.1665e-07
+tolerated extra uniform relative widening of the exact spans 2..17: 2.620e-12 (their own max relative width 1.77e-13)
+KESTEN OK

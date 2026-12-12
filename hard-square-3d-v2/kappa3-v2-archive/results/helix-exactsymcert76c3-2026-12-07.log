@@ -1,0 +1,20 @@
+a=7 B=6 c=3 (c mod a = 3) P=21 stored=302221931 (full 1801088541) N=42 threads=4
+orbit check (input): 85766121 stored tuples with a repeated maximum, 0 mismatches
+pass 1 bound: a * sum_stored = 2^64.57
+Y storage: 10 bytes per stored tuple
+  pass 1 block m=17 done, 175.7 s
+  pass 1 block m=18 done, 197.7 s
+  pass 1 block m=19 done, 213.2 s
+  pass 1 block m=20 done, 235.6 s
+pass 1: 235.62 s (step 1 94.5 s, steps 2..a-2 122.1 s, final 12.4 s)
+orbit check (Y = M^T V): 85766121 stored tuples with a repeated maximum, 0 mismatches
+pass 2 bound: a * sum_stored = 2^86.55
+  pass 2 block m=17 done, 240.6 s
+  pass 2 block m=18 done, 263.2 s
+  pass 2 block m=19 done, 278.1 s
+  pass 2 block m=20 done, 300.1 s
+pass 2: 300.07 s (step 1 154.8 s, steps 2..a-2 126.4 s, final 12.9 s)
+
+real	9m13.508s
+user	34m27.927s
+sys	0m9.815s

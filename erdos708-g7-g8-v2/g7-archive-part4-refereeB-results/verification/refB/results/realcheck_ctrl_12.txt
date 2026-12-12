@@ -1,0 +1,33 @@
+VIOL v0 H=3 exact=5 A=2 3 4 5 6 7 12 
+VIOL v1 H=3 exact=5 A=2 3 4 5 6 7 12 
+VIOL v3 H=3 exact=5 A=2 3 4 5 6 7 12 
+VIOL v0 H=4 exact=6 A=2 3 4 5 6 8 12 
+VIOL v1 H=4 exact=6 A=2 3 4 5 6 8 12 
+VIOL v3 H=4 exact=6 A=2 3 4 5 6 8 12 
+VIOL v0 H=4 exact=6 A=2 3 4 5 6 9 12 
+VIOL v1 H=4 exact=6 A=2 3 4 5 6 9 12 
+VIOL v3 H=4 exact=6 A=2 3 4 5 6 9 12 
+VIOL v0 H=4 exact=6 A=2 3 4 5 6 10 12 
+VIOL v1 H=4 exact=6 A=2 3 4 5 6 10 12 
+VIOL v3 H=4 exact=6 A=2 3 4 5 6 10 12 
+VIOL v0 H=3 exact=5 A=2 3 4 5 6 11 12 
+VIOL v1 H=3 exact=5 A=2 3 4 5 6 11 12 
+VIOL v3 H=3 exact=5 A=2 3 4 5 6 11 12 
+VIOL v4 H=6 exact=7 A=2 4 5 7 8 10 12 
+VIOL v5 H=6 exact=7 A=2 4 5 7 8 10 12 
+VIOL v4 H=6 exact=7 A=2 4 5 8 10 11 12 
+VIOL v5 H=6 exact=7 A=2 4 5 8 10 11 12 
+VIOL v4 H=6 exact=7 A=2 4 7 8 10 11 12 
+VIOL v5 H=6 exact=7 A=2 4 7 8 10 11 12 
+VIOL v4 H=6 exact=7 A=2 5 6 7 10 11 12 
+VIOL v5 H=6 exact=7 A=2 5 6 7 10 11 12 
+VIOL v4 H=6 exact=7 A=3 4 5 7 10 11 12 
+VIOL v5 H=6 exact=7 A=3 4 5 7 10 11 12 
+# realcheck M=12..12 ctrl=1 sets 210 windows 2737332
+# exact max h histogram: 5:2 6:94 7:114
+# variant 0 ZV+base(all,T<=4)            violations(H < exact) 210  tight(H = exact) 0
+# variant 1 nobase(all,T<=4)             violations(H < exact) 210  tight(H = exact) 0
+# variant 2 nobase ZV-chain only         violations(H < exact) 0  tight(H = exact) 114
+# variant 3 nobase ZV+PV(T<=4)           violations(H < exact) 210  tight(H = exact) 0
+# variant 4 nobase ZK+W'(T<=4) [ZI]      violations(H < exact) 5  tight(H = exact) 138
+# variant 5 base ZK+W'(T<=3) [ZI]        violations(H < exact) 5  tight(H = exact) 138

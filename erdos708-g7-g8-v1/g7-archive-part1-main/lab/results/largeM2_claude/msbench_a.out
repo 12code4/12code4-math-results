@@ -1,0 +1,2 @@
+# bench medband M in [10000, 1000000] seed 5 sigma1 35: {'H7': 258, 'H8': 3, 'M_tried': 13, 'leaves': 840266, 'pat_H7': 31, 'pat_H8': 147, 'pat_H9': 83, 'pat_stage0': 261, 'sets': 261, 'stage0': 261} (240.5 s, cpu 196.3 s)
+# bench mixed M in [10000, 1000000] seed 5 sigma1 35: {'H7': 171, 'M_tried': 10, 'leaves': 640738, 'pat_H7': 13, 'pat_H8': 56, 'pat_H9': 102, 'pat_stage0': 171, 'sets': 171, 'stage0': 171} (241.0 s, cpu 186.4 s)

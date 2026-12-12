@@ -1,0 +1,16 @@
+[    0.0s] self-tests: celldp vs brute force
+[    2.0s]   test1 (A+B unit, 18 edges, 10 terms): 3862 final states (structural), 3862 with positive mass; peak final 3862 states, peak 3862, max active 10; 0.1s
+[    2.0s]   test1 OK: 3862 partitions identical to brute force over 2^18
+[    2.0s] certificate results/m3_4612/cert_F_core_7079776.json: p = 221243/312500 = 0.7079776000; core law: 132 entries >= 0 summing to 1000000000000; piece law ['571929889957/1000000000000', '6988703469/125000000000', '166024040909/1000000000000', '33330981389/200000000000', '39481534437/1000000000000']
+[    2.1s] geometry: F = [('B', 1, 0), ('A', 0, 1), ('B', 0, 0), ('A', 0, 0), ('B', 1, -1), ('A', 1, 0)]; 54 edges; translates tile units/edges disjointly; lattice boundary == reference boundary (12); B-corner core/piece ownership OK (294 corners, 9 centres in 3 generators)
+[    2.2s] crit = mu_ABC - mu_none = 624334979872529465206316272096056750664459/1000000000000000000000000000000000000000000000000 ~ 6.243350e-07  (json 624334979872529465206316272096056750664459/1000000000000000000000000000000000000000000000000: EQUAL)
+[    2.2s] mu = ABC 0.284805, AB|C 0.143451, AC|B 0.143480, none 0.284805, BC|A 0.143459; all > 0: True; json mu equal: True
+[    2.3s] unit laws by brute force: A-units [129, 129, 129] partitions, B-units [58, 58, 58] partitions
+[   26.0s]   P (lattice, unit cells): 196634 final states (structural), 196634 with positive mass; peak final 196634 states, peak 482846, max active 16; 23.7s
+[   36.2s]   Q (reference: 3 cores + 9 pieces): 74451 final states (structural), 74451 with positive mass; peak final 74451 states, peak 240077, max active 16; 10.2s
+[   36.3s] support: structural |P u Q| = 196634, positive mass 196634 (P 196634, Q 74451)
+[   41.6s] NC(12): 208012 partitions (= Catalan 12), 1961256 covers (C(24,10) = 1961256); every realised partition (structural, 196634) is non-crossing in the cyclic boundary order; 5.3s
+[   42.9s] W = floor(2^58 (P - Q)) exactly (W <= 2^58 w asserted for all 196634); sum|w|/2 = 0.340043; W_bottom = -85118622868010 (bottom excluded)
+[   61.8s] max-flow (own Dinic): 97925650748398591 of demand 97925650748398591; dinic: 132 phases, maxflow 97925650748398591, demand 97925650748398591; 18.9s
+[   62.1s] RESULT: VERIFIED. Flow f >= 0 on all 1961256 arcs (each arc finer -> coarser by construction), in(x) - out(x) <= W_x for all 208011 nodes x != bottom (Python ints). Hence for every up-set U of NC(12) without bottom, sum_U (P - Q) >= 2^-58 sum_U W >= 0; U = NC(12) gives 0.
+[   62.1s] peak RSS: python 299 MB, largest child 299 MB

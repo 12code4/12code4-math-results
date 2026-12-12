@@ -1,0 +1,2 @@
+# manual CPU: timing sample (9 M) 30.8 s + open-list reconstruction and queue ~4 s
+35.0 manual

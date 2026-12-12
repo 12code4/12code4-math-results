@@ -1,0 +1,14 @@
+3-3-3-3-6_W16_p1: post rc=0; XC/CERT/LOW/V lines identical (199); _cert.txt regenerated with header: 1 line
+3-3-3-3-6_W16_p2: post rc=0; XC/CERT/LOW/V lines identical (199); _cert.txt regenerated with header: 1 line
+3-3-4-3-4_W18_p1: post rc=0; XC/CERT/LOW/V lines identical (101); _cert.txt regenerated with header: 1 line
+3-3-4-3-4_W18_p2: post rc=0; XC/CERT/LOW/V lines identical (101); _cert.txt regenerated with header: 1 line
+3-3-4-3-4_W19_p2: post rc=0; XC/CERT/LOW/V lines identical (105); _cert.txt regenerated with header: 1 line
+3-4-6-4_W24_p1: post rc=0; XC/CERT/LOW/V lines identical (223); _cert.txt regenerated with header: 1 line
+3-4-6-4_W24_p2: post rc=0; XC/CERT/LOW/V lines identical (223); _cert.txt regenerated with header: 1 line
+3-4-6-4_W24_p3: post rc=0; XC/CERT/LOW/V lines identical (223); _cert.txt regenerated with header: 1 line
+4-6-12_W30_p1: post rc=0; XC/CERT/LOW/V lines identical (733); _cert.txt regenerated with header: 1 line
+4-6-12_W30_p2: post rc=0; XC/CERT/LOW/V lines identical (733); _cert.txt regenerated with header: 1 line
+4-6-12_W30_p3: post rc=0; XC/CERT/LOW/V lines identical (733); _cert.txt regenerated with header: 1 line
+4-6-12_W20_run: post rc=0; CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5062018162768035 = 1.779369209101 >= 1.779369209
+4-6-12_W20_e8: post rc=0; CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5062018208326197 = 1.779369193087 >= 1.779369193
+4-6-12_W25_run_e8: post rc=0; CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 1125899906842624/632046531248163 = 1.781356041333 >= 1.781356041

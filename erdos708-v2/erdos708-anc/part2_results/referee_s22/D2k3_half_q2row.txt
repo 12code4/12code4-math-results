@@ -1,0 +1,3 @@
+pass at n0 (certified): True  a1>0 True a2>0 True b* 1000000/2004997 0.4987538634721149 t* 0.24925224327018944
+pass at n0+1, 2n0, 10n0, 63n0, 10^4 n0: True
+grid points (T in [1.5,6], 5 lam) not certified-failing at n0-1: 0 of 2255

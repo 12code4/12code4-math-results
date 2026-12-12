@@ -1,0 +1,2 @@
+Lemma OV brute force: 20000 random (n, M, window, beta, V), every Hamiltonian path: 0 violations; max of count - bound = -3.9423 at (57, 2813, 623491, 179, [41, 66, 83, 109], (83, 41, 66, 109))
+Lemma OV step 3 (exact, no slack): 20000 random (beta, V), every Hamiltonian path: 0 violations; max (lhs-rhs)/rhs = 0.0000

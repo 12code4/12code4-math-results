@@ -1,0 +1,11 @@
+== problems/saw-connective/results/arch_m3/3-3-4-3-4_W20_p2_cert.txt
+   # bridges_per: problems/saw-connective/src/lattices/3-3-4-3-4.lat N=3 C=4 h=0x+1y off=0,0,0,0 s=1x+0y starts=0 threads=1
+   x_c = 0x1.316874d62704fp-2 = 5372794932195407/18014398509481984;  1/x_c = 18014398509481984/5372794932195407 = 3.3528915093212057;  floor9 = 3.352891509
+   Wmax = 20, classes [0, 1, 2, 3], 100 CERT + 4 LOW lines, max theta = 0.771521, max relative B width = 3.473e-13, A^lo entries < 0: 0
+   float rho(At^lo) ~ 1.000003023618011 (Collatz-Wielandt min ratio 1.000003023618011)
+   file vector v: nonneg & nonzero = True;  At v >= v exactly: True;  min_a (At v)_a / v_a = 1.0000030236180109
+   own vector (2^-60 rounding of my Perron vector): At v >= v: True; min ratio 1.0000030236180109
+   file says: # result: CERTIFIED mu >= 3.352891509  ->  consistent with floor9: True
+   robustness: certificate survives a uniform extra relative error of 1.568e-09 on every B endpoint (the brackets are 3.5e-13 wide, so the margin is ~4516x the widths)
+   >>> CERTIFICATE HOLDS: mu >= 1/x_c = 3.3528915093212057 >= 3.352891509
+fable rc=0

@@ -1,0 +1,22 @@
+fcore_m3.py --region F --engine /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/bin/fcore_engine_m3 --p0 0.708979 --rho 0.02 --dpmax 2e-4 --budget 3000 --save /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/F_inc1.json (python 3.13.18, numpy 2.5.3)
+    fcore_engine_m3: stage 1: 132 states x 105 parts -> 1064 states, 8 live tips, 11 bits
+    fcore_engine_m3: stage 2: 1064 states x 132 parts -> 12168 states, 10 live tips, 14 bits
+    fcore_engine_m3: stage 3: 12168 states x 105 parts -> 98016 states, 12 live tips, 17 bits
+    fcore_engine_m3: stage 4: 98016 states x 132 parts -> 1134864 states, 14 live tips, 21 bits
+    fcore_engine_m3: stage 5: 1134864 states x 105 parts -> 197726 states, 12 live tips, 18 bits
+    fcore_engine_m3: built, 197726 final states
+F: n=12, 6 units (3 cores on 132 cyclic-NC(6) partitions); engine build 33.2s; realised 197726 of NC(12)=208012; 1961256 covers verified finer->coarser (4.2s)
+  start: crit(x0) = 2.548e-12, p0 = 0.708979000
+  start point true-feasible at p0 (float check)
+  it 10: p^=0.708779000 violated -7.378e-04; inc p=0.708979000; cuts=10 flows=11 rho=0.02 (62s)
+  it 20: p^=0.708779000 violated -6.196e-04; inc p=0.708979000; cuts=20 flows=21 rho=0.02 (148s)
+  it 25: p^=0.708817487 violated -1.136e-02; inc p=0.708979000; cuts=25 flows=26 rho=0.02 (165s)
+  it 30: p^=0.708817487 violated -5.784e-03; inc p=0.708979000; cuts=30 flows=31 rho=0.02 (180s)
+  it 40: p^=0.708817487 violated -5.152e-03; inc p=0.708979000; cuts=40 flows=41 rho=0.02 (267s)
+  it 50: p^=0.708818438 violated -3.202e-03; inc p=0.708979000; cuts=50 flows=51 rho=0.02 (339s)
+  it 60: p^=0.708820789 violated -1.998e-03; inc p=0.708979000; cuts=60 flows=61 rho=0.02 (432s)
+  it 70: p^=0.708823718 violated -7.364e-04; inc p=0.708979000; cuts=70 flows=71 rho=0.01 (516s)
+  it 75: p^=0.708828738 violated -1.302e-03; inc p=0.708979000; cuts=75 flows=76 rho=0.01 (549s)
+  it 80: p^=0.708829844 violated -7.220e-03; inc p=0.708979000; cuts=80 flows=81 rho=0.01 (575s)
+  it 90: p^=0.708831568 violated -9.006e-04; inc p=0.708979000; cuts=90 flows=91 rho=0.01 (656s)
+  it 100: p^=0.708835756 violated -7.256e-04; inc p=0.708979000; cuts=100 flows=101 rho=0.01 (782s)

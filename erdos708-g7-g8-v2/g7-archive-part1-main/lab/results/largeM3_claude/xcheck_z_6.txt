@@ -1,0 +1,7 @@
+M 23383 beta 2 |Z| 814 seeds 0 match True
+M 8595 beta 1 |Z| 0 seeds -1 match True
+M 19460 beta 1 |Z| 0 seeds -1 match True
+M 7807 beta 2 |Z| 289 seeds 0 match True
+M 18912 beta 1 |Z| 0 seeds -1 match True
+M 28375 beta 1 |Z| 0 seeds -1 match True
+# xcheck 6 M in [4732, 30624] seed 1: mismatches 0 cpu 13.8

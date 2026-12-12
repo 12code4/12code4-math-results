@@ -1,0 +1,2 @@
+D4P(H=1/200) checker B  c=59/100 n=306: piece 124: every grid point certified FAILING; 18.0 s
+D4P(H=1/200) checker B  c=59/100 n=307: certified PASS; 0.0 s

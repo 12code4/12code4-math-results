@@ -1,0 +1,23 @@
+lattice tri policy_alt 3 k 18 states 232777442 transitions 791522253 build_cpu 1272.3s
+a_n: 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320734686 1362791250 5781765582 24497330322
+policy round 0: lam 4.230957360838, switched 513344196
+policy round 1: lam 4.218962574106, switched 169637778
+policy round 2: lam 4.217047638906, switched 52258435
+policy round 3: lam 4.216912782240, switched 10552370
+policy round 4: lam 4.216907808451, switched 1562264
+policy round 5: lam 4.216907702620, switched 194939
+policy round 6: lam 4.216907700884, switched 22161
+policy round 7: lam 4.216907700843, switched 3931
+policy round 8: lam 4.216907700843, switched 783
+policy round 9: lam 4.216907700843, switched 312
+policy round 10: lam 4.216907700843, switched 114
+policy round 11: lam 4.216907700843, switched 43
+policy round 12: lam 4.216907700843, switched 10
+policy round 13: lam 4.216907700843, switched 0
+reachable states 232777442
+a_n_final: 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320734686
+refine_passes 5
+power_iter 51 float_lam 4.216907700843
+certified mu <= 6760995068/1603306391 = 4.2169077015 (rounded up)
+total_cpu 2472.6s
+exit=0

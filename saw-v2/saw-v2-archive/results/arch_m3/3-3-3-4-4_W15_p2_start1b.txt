@@ -1,0 +1,15 @@
+## 2026-11-28T01:08:08Z start (ulimit -v 10000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/3-3-3-4-4.lat 0 1 1 0 --threads 1 --starts 1 --lean --dbtoo --lean2 9 --certfrom 15 --leanload /home/user/wt-sawarch/build/ltab/3-3-3-4-4_h01 --cert 15 0x1.3338a68324442p-2
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=1 threads=1
+# LEAN2: spans 9 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=1 W=2): 19 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=1 W=2): 134 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.3338a68324442p-2 0.30002079177308272
+# leanload /home/user/wt-sawarch/build/ltab/3-3-3-4-4_h01/lean_i1_W15.bin (checksum 6628a149b634498e verified, 6.3s)
+# lean i=1 W=15 K=0 cap=0 sweeps=10 closed=1 states=359564450 maxstage=27941092 moves=733790044 dropped_moves=0 pruned=0 rows=300 (build 6.3s, total 2964.7s, rss=3986MB)
+LOW 1 15 0 0x1.a171e69800223p-1
+DB 1 15 0 0.81532211881028471 136.86584023866794
+# total 2964.8s
+## rtime wall=2964.8s user=1632.5s maxrss=3986MB rc=0
+## 2026-11-28T01:57:32Z done

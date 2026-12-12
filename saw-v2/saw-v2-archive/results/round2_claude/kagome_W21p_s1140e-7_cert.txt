@@ -1,0 +1,109 @@
+# merged by src/round2_claude/merge_certs.py from: kagome_W21p_s1140e-7_start0.txt kagome_W21p_s1140e-7_start1.txt kagome_W21p_s1140e-7_start2.txt
+# [kagome_W21p_s1140e-7_start0.txt] 2026-11-26T11:50:08Z start: bper problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --threads 1 --starts 0 --topskip 2 --cert 21 0x1.919ca3ab7fda7p-2
+# [kagome_W21p_s1140e-7_start0.txt] bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=0 threads=1
+# [kagome_W21p_s1140e-7_start0.txt] rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+# [kagome_W21p_s1140e-7_start0.txt] rtime wall=250.8s user=245.2s maxrss=3182MB rc=0
+# [kagome_W21p_s1140e-7_start0.txt] 2026-11-26T11:54:19Z done
+# [kagome_W21p_s1140e-7_start1.txt] 2026-11-26T11:54:19Z start: bper problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --threads 1 --starts 1 --topskip 2 --cert 21 0x1.919ca3ab7fda7p-2
+# [kagome_W21p_s1140e-7_start1.txt] bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=1 threads=1
+# [kagome_W21p_s1140e-7_start1.txt] rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+# [kagome_W21p_s1140e-7_start1.txt] rtime wall=267.2s user=258.5s maxrss=3255MB rc=0
+# [kagome_W21p_s1140e-7_start1.txt] 2026-11-26T11:58:46Z done
+# [kagome_W21p_s1140e-7_start2.txt] 2026-11-26T11:58:46Z start: bper problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --threads 1 --starts 2 --topskip 2 --cert 21 0x1.919ca3ab7fda7p-2
+# [kagome_W21p_s1140e-7_start2.txt] bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=2 threads=1
+# [kagome_W21p_s1140e-7_start2.txt] rounding self-test (1 threads): 13 strict dn<up, 0 order violations
+# [kagome_W21p_s1140e-7_start2.txt] rtime wall=241.1s user=234.4s maxrss=2670MB rc=0
+# [kagome_W21p_s1140e-7_start2.txt] 2026-11-26T12:02:47Z done
+XC 0x1.919ca3ab7fda7p-2 0.39219909414529258
+CERT 0 1 2 0x1.919ca3ab7fda7p-2 0x1.919ca3ab7fda7p-2 0x0p+0 0x0p+0
+CERT 0 2 0 0x1.847c601b326c6p-2 0x1.847c601b326dep-2 0x1.01f5a115ce441p-44 0x1.b6935ae2056c8p-3
+CERT 0 2 1 0x1.847c601b325a6p-2 0x1.847c601b325bcp-2 0x1.0651420d03c82p-43 0x1.b6935ae2056c8p-3
+CERT 0 3 2 0x1.55316551fa812p-2 0x1.55316551fa832p-2 0x1.4c844a3d4b6b9p-45 0x1.314ad2e2a48acp-2
+CERT 0 4 0 0x1.5b13ff456ebb9p-2 0x1.5b13ff456ebeap-2 0x1.41b6a89ea6941p-45 0x1.99f797f4ac293p-2
+CERT 0 4 1 0x1.5b13ff456ec13p-2 0x1.5b13ff456ec44p-2 0x1.f82a824a12e1p-46 0x1.99f797f4ac293p-2
+CERT 0 5 2 0x1.392dd549af1bep-2 0x1.392dd549af1f6p-2 0x1.f0673784e5f71p-46 0x1.d7fcdc26bf23bp-2
+CERT 0 6 0 0x1.452fe7026d29bp-2 0x1.452fe7026d2e7p-2 0x1.890932783a0bcp-46 0x1.0cd9f495f4308p-1
+CERT 0 6 1 0x1.452fe7026d261p-2 0x1.452fe7026d2afp-2 0x1.bd5125a9e5457p-46 0x1.0cd9f495f4308p-1
+CERT 0 7 2 0x1.29293e0053f9p-2 0x1.29293e0053fe7p-2 0x1.e2ccac2c0370dp-47 0x1.2200743e48235p-1
+CERT 0 8 0 0x1.380a7e4424f0bp-2 0x1.380a7e4424f89p-2 0x1.df4e17216f8b5p-47 0x1.38378ad8839ecp-1
+CERT 0 8 1 0x1.380a7e4424f29p-2 0x1.380a7e4424fa3p-2 0x1.badc408bcdcb6p-47 0x1.38378ad8839ecp-1
+CERT 0 9 2 0x1.1f496e7d0823cp-2 0x1.1f496e7d082b8p-2 0x1.fa5d615c80cadp-47 0x1.4746dc02906fcp-1
+CERT 0 10 0 0x1.2fdb2c9ca6f36p-2 0x1.2fdb2c9ca6fe2p-2 0x1.e95d18ec61544p-47 0x1.573f1fba04fc4p-1
+CERT 0 10 1 0x1.2fdb2c9ca6f18p-2 0x1.2fdb2c9ca6fc5p-2 0x1.027272e40b3cfp-46 0x1.573f1fba04fc4p-1
+CERT 0 11 2 0x1.1929a2b6d6cfp-2 0x1.1929a2b6d6d9ep-2 0x1.82a6b67e95292p-47 0x1.6273cf644defap-1
+CERT 0 12 0 0x1.2ae6bac5edff8p-2 0x1.2ae6bac5ee11fp-2 0x1.2cdd429260859p-47 0x1.6e7a3cb11f6aep-1
+CERT 0 12 1 0x1.2ae6bac5ee006p-2 0x1.2ae6bac5ee128p-2 0x1.20d7e48dbcae6p-47 0x1.6e7a3cb11f6aep-1
+CERT 0 13 2 0x1.1599090184b8fp-2 0x1.1599090184c9ep-2 0x1.5722fc6ecbf89p-47 0x1.771ff1db90bb3p-1
+CERT 0 14 0 0x1.2841015c453dp-2 0x1.2841015c45574p-2 0x1.1c27f5ce07155p-47 0x1.8081f3f8d9ed4p-1
+CERT 0 14 1 0x1.2841015c453c2p-2 0x1.2841015c45562p-2 0x1.253c8351282e6p-47 0x1.8081f3f8d9ed4p-1
+CERT 0 15 2 0x1.13ecc8612ec08p-2 0x1.13ecc8612ed9cp-2 0x1.03ca09e2e495ap-47 0x1.87612c082a76dp-1
+CERT 0 16 0 0x1.275f8bd6cd14dp-2 0x1.275f8bd6cd476p-2 0x1.e5594d5b4e8a1p-48 0x1.8ee897616af99p-1
+CERT 0 16 1 0x1.275f8bd6cd166p-2 0x1.275f8bd6cd477p-2 0x1.d945091642439p-48 0x1.8ee897616af99p-1
+CERT 0 17 2 0x1.13bd5ef428a23p-2 0x1.13bd5ef428ce9p-2 0x1.c62e030bd431cp-48 0x1.94806a30d194p-1
+CERT 0 18 0 0x1.27ebeb514deeap-2 0x1.27ebeb514e39bp-2 0x1.bc49e7660f69dp-48 0x1.9aae417562fa5p-1
+CERT 0 18 1 0x1.27ebeb514deeap-2 0x1.27ebeb514e38ep-2 0x1.c585010fecd8ep-48 0x1.9aae417562fa5p-1
+CERT 0 19 2 0x1.14c8cc1ee506ep-2 0x1.14c8cc1ee5487p-2 0x1.ba88c05c32745p-48 0x1.9f52c1bf2bb1cp-1
+CERT 0 20 0 0x1.29adf66de2c31p-2 0x1.29adf66de362ap-2 0x1.7e0b69e25b8e7p-48 0x1.a47d399f6407dp-1
+CERT 0 20 1 0x1.29adf66de2c34p-2 0x1.29adf66de3657p-2 0x1.778a5aaf638b4p-48 0x1.a47d399f6407dp-1
+LOW 0 21 2 0x1.16e3a5e557378p-2
+CERT 1 1 2 0x1.919ca3ab7fda7p-2 0x1.919ca3ab7fda7p-2 0x0p+0 0x0p+0
+CERT 1 2 0 0x1.847c601b326c6p-2 0x1.847c601b326dep-2 0x1.01f5a115ce441p-44 0x1.b6935ae2056c8p-3
+CERT 1 2 1 0x1.847c601b325a6p-2 0x1.847c601b325bcp-2 0x1.0651420d03c82p-43 0x1.b6935ae2056c8p-3
+CERT 1 3 2 0x1.55316551fa812p-2 0x1.55316551fa832p-2 0x1.4c844a3d4b6b9p-45 0x1.314ad2e2a48acp-2
+CERT 1 4 0 0x1.5b13ff456ebb9p-2 0x1.5b13ff456ebeap-2 0x1.41b6a89ea693ep-45 0x1.99f797f4ac284p-2
+CERT 1 4 1 0x1.5b13ff456ec13p-2 0x1.5b13ff456ec44p-2 0x1.f82a824a12e0bp-46 0x1.99f797f4ac284p-2
+CERT 1 5 2 0x1.392dd549af1bep-2 0x1.392dd549af1f6p-2 0x1.f0673784e5f67p-46 0x1.d7fcdc26bf228p-2
+CERT 1 6 0 0x1.452fe7026d29ap-2 0x1.452fe7026d2e7p-2 0x1.890932783a0aep-46 0x1.0cd9f495f42f5p-1
+CERT 1 6 1 0x1.452fe7026d261p-2 0x1.452fe7026d2aep-2 0x1.bd5125a9e5448p-46 0x1.0cd9f495f42f5p-1
+CERT 1 7 2 0x1.29293e0053f9p-2 0x1.29293e0053fe7p-2 0x1.e2ccac2c036fdp-47 0x1.2200743e48219p-1
+CERT 1 8 0 0x1.380a7e4424f0cp-2 0x1.380a7e4424f89p-2 0x1.df4e17216f8a2p-47 0x1.38378ad8839c5p-1
+CERT 1 8 1 0x1.380a7e4424f29p-2 0x1.380a7e4424fa3p-2 0x1.badc408bcdcap-47 0x1.38378ad8839c5p-1
+CERT 1 9 2 0x1.1f496e7d0823cp-2 0x1.1f496e7d082b8p-2 0x1.fa5d615c80c94p-47 0x1.4746dc02906cdp-1
+CERT 1 10 0 0x1.2fdb2c9ca6f35p-2 0x1.2fdb2c9ca6fe2p-2 0x1.e95d18ec61522p-47 0x1.573f1fba04f8fp-1
+CERT 1 10 1 0x1.2fdb2c9ca6f18p-2 0x1.2fdb2c9ca6fc4p-2 0x1.027272e40b3bfp-46 0x1.573f1fba04f8fp-1
+CERT 1 11 2 0x1.1929a2b6d6cfp-2 0x1.1929a2b6d6d9ep-2 0x1.82a6b67e9527dp-47 0x1.6273cf644deb2p-1
+CERT 1 12 0 0x1.2ae6bac5edff8p-2 0x1.2ae6bac5ee11ep-2 0x1.2cdd42926084p-47 0x1.6e7a3cb11f668p-1
+CERT 1 12 1 0x1.2ae6bac5ee006p-2 0x1.2ae6bac5ee128p-2 0x1.20d7e48dbcadp-47 0x1.6e7a3cb11f668p-1
+CERT 1 13 2 0x1.1599090184b9p-2 0x1.1599090184c9ep-2 0x1.5722fc6ecbf67p-47 0x1.771ff1db90b53p-1
+CERT 1 14 0 0x1.2841015c453cfp-2 0x1.2841015c45574p-2 0x1.1c27f5ce0713dp-47 0x1.8081f3f8d9e8p-1
+CERT 1 14 1 0x1.2841015c453c3p-2 0x1.2841015c45561p-2 0x1.253c8351282cep-47 0x1.8081f3f8d9e8p-1
+CERT 1 15 2 0x1.13ecc8612ec07p-2 0x1.13ecc8612ed9cp-2 0x1.03ca09e2e493fp-47 0x1.87612c082a703p-1
+CERT 1 16 0 0x1.275f8bd6cd14dp-2 0x1.275f8bd6cd477p-2 0x1.e5594d5b4e86cp-48 0x1.8ee897616af33p-1
+CERT 1 16 1 0x1.275f8bd6cd165p-2 0x1.275f8bd6cd477p-2 0x1.d945091642407p-48 0x1.8ee897616af33p-1
+CERT 1 17 2 0x1.13bd5ef428a22p-2 0x1.13bd5ef428ceap-2 0x1.c62e030bd42e1p-48 0x1.94806a30d18bbp-1
+CERT 1 18 0 0x1.27ebeb514dee5p-2 0x1.27ebeb514e3ap-2 0x1.bc49e7660f669p-48 0x1.9aae417562f12p-1
+CERT 1 18 1 0x1.27ebeb514dee8p-2 0x1.27ebeb514e38fp-2 0x1.c585010fecd5ap-48 0x1.9aae417562f12p-1
+CERT 1 19 2 0x1.14c8cc1ee506ap-2 0x1.14c8cc1ee548bp-2 0x1.ba88c05c32717p-48 0x1.9f52c1bf2ba7bp-1
+CERT 1 20 0 0x1.29adf66de2c2cp-2 0x1.29adf66de362cp-2 0x1.7e0b69e25b8b1p-48 0x1.a47d399f63fccp-1
+CERT 1 20 1 0x1.29adf66de2c31p-2 0x1.29adf66de365bp-2 0x1.778a5aaf63882p-48 0x1.a47d399f63fccp-1
+LOW 1 21 2 0x1.16e3a5e55736ep-2
+CERT 2 1 0 0x1.cbf4cea429bcep-1 0x1.cbf4cea429be1p-1 0x1.50437912f5ac2p-44 0x1.3b060c4b941aep-3
+CERT 2 1 1 0x1.cbf4cea429b1p-1 0x1.cbf4cea429b23p-1 0x1.acb09c0eccdbcp-43 0x1.3b060c4b941aep-3
+CERT 2 2 2 0x1.847c601b32738p-1 0x1.847c601b32751p-1 0x1.393378bd2b6f5p-44 0x1.b6935ae2056c9p-3
+CERT 2 3 0 0x1.84645e8c5ea01p-1 0x1.84645e8c5ea2ap-1 0x1.caeaad7b2f5f7p-45 0x1.5305edb82ea38p-2
+CERT 2 3 1 0x1.84645e8c5ea42p-1 0x1.84645e8c5ea6dp-1 0x1.43a103b21c597p-45 0x1.5305edb82ea38p-2
+CERT 2 4 2 0x1.5b13ff456eb95p-1 0x1.5b13ff456ebc8p-1 0x1.596c92171c1b5p-44 0x1.99f797f4ac287p-2
+CERT 2 5 0 0x1.659a17636cb7cp-1 0x1.659a17636cbc4p-1 0x1.d59ac807da756p-45 0x1.e85a9c3dbc23cp-2
+CERT 2 5 1 0x1.659a17636cb32p-1 0x1.659a17636cb78p-1 0x1.13ac8f607669bp-44 0x1.e85a9c3dbc23cp-2
+CERT 2 6 2 0x1.452fe7026d23dp-1 0x1.452fe7026d288p-1 0x1.deaab7ee07961p-45 0x1.0cd9f495f42f1p-1
+CERT 2 7 0 0x1.53f3459c647dp-1 0x1.53f3459c64849p-1 0x1.a31e308a95831p-45 0x1.26e06646536e3p-1
+CERT 2 7 1 0x1.53f3459c64806p-1 0x1.53f3459c6487bp-1 0x1.7cfd42c0b3f87p-45 0x1.26e06646536e3p-1
+CERT 2 8 2 0x1.380a7e4424fp-1 0x1.380a7e4424f7ap-1 0x1.f1acac4843b2ap-46 0x1.38378ad8839bap-1
+CERT 2 9 0 0x1.4910aa70850ap-1 0x1.4910aa708515p-1 0x1.d35c552cd92d1p-46 0x1.4a8bf71141d37p-1
+CERT 2 9 1 0x1.4910aa708508ap-1 0x1.4910aa7085134p-1 0x1.f217daf4d4beap-46 0x1.4a8bf71141d37p-1
+CERT 2 10 2 0x1.2fdb2c9ca6fb9p-1 0x1.2fdb2c9ca7061p-1 0x1.65d94d1859d56p-46 0x1.573f1fba04f82p-1
+CERT 2 11 0 0x1.42569dea0af47p-1 0x1.42569dea0b067p-1 0x1.818b95397f98fp-46 0x1.64d047b856682p-1
+CERT 2 11 1 0x1.42569dea0af52p-1 0x1.42569dea0b071p-1 0x1.70194f644ca6bp-46 0x1.64d047b856682p-1
+CERT 2 12 2 0x1.2ae6bac5edff1p-1 0x1.2ae6bac5ee103p-1 0x1.336a2dee81b2dp-46 0x1.6e7a3cb11f64fp-1
+CERT 2 13 0 0x1.3e77a58655b93p-1 0x1.3e77a58655d3bp-1 0x1.504d574e9a9a2p-46 0x1.78ead72c824e1p-1
+CERT 2 13 1 0x1.3e77a58655b7ep-1 0x1.3e77a58655d29p-1 0x1.5c5347d08f0aep-46 0x1.78ead72c824e1p-1
+CERT 2 14 2 0x1.2841015c453c5p-1 0x1.2841015c45555p-1 0x1.2ab7955f725bfp-46 0x1.8081f3f8d9e4cp-1
+CERT 2 15 0 0x1.3cb7fc1552af4p-1 0x1.3cb7fc1552e29p-1 0x1.0cf89323c9fa6p-46 0x1.88ca7433d3f4dp-1
+CERT 2 15 1 0x1.3cb7fc1552b01p-1 0x1.3cb7fc1552e3ap-1 0x1.0599941582e8ep-46 0x1.88ca7433d3f4dp-1
+CERT 2 16 2 0x1.275f8bd6cd173p-1 0x1.275f8bd6cd452p-1 0x1.ec21ca3df6733p-47 0x1.8ee897616aefdp-1
+CERT 2 17 0 0x1.3ca5736ef5d4dp-1 0x1.3ca5736ef626p-1 0x1.d3a2dbefafa7dp-47 0x1.95a4d7768620ep-1
+CERT 2 17 1 0x1.3ca5736ef5d5bp-1 0x1.3ca5736ef623fp-1 0x1.de418692df59ep-47 0x1.95a4d7768620ep-1
+CERT 2 18 2 0x1.27ebeb514df03p-1 0x1.27ebeb514e37dp-1 0x1.cb0b68cf4da4dp-47 0x1.9aae417562ee2p-1
+CERT 2 19 0 0x1.3df70d45ae4f1p-1 0x1.3df70d45aeff7p-1 0x1.d88e17afff1cdp-47 0x1.a044b15768dd2p-1
+CERT 2 19 1 0x1.3df70d45ae515p-1 0x1.3df70d45aefd8p-1 0x1.cfd83a467a1e3p-47 0x1.a044b15768dd2p-1
+CERT 2 20 2 0x1.29adf66de2cc6p-1 0x1.29adf66de35c5p-1 0x1.81c0975abbdcp-47 0x1.a47d399f63f85p-1

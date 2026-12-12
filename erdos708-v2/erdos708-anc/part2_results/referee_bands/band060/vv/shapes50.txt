@@ -1,0 +1,7 @@
+S = 50 tight ratios 658 connected primitive shapes 200131
+max R over sigma < 29/8 : 11/25 at ((10, 14, 15), Fraction(25, 7))
+max R over sigma < 19/4 : 16/29 at ((6, 8, 9), Fraction(29, 8))
+max R over sigma < 31/6 : 12/19 at ((4, 6, 9), Fraction(19, 4))
+max R over sigma < all : 20/31 at ((2, 3, 5), Fraction(31, 6))
+max (N - 1/lcm3)/D : (Fraction(9, 31), (2, 3, 5))
+not-connected bound max(4/S, 2/5+2/S) = 11/25

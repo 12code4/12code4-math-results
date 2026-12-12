@@ -1,0 +1,24 @@
+#### d4_window_k8_p31
+d 4 k 8 states checked 23986 of 23986
+pairs compared 163500 stored < mine: 0 time 60.2s
+min relative margin (up-w)/w = 6.443e-11 at state 1 step (1, 0, 0, 0)  stored 1.0381148922175627  mine np.float64(1.0381148921506813)
+min margin relative to (w-1): 1.253e-09
+relative margin quantiles [min,1%,50%,max]: 6.443e-11 7.415e-11 8.546e-11 1.275e-10
+mp spot-check (12 full-window states, dps 40): max |float64 - mp|/w = 1.129e-16 ; min stored margin vs mp = 7.977e-11
+runtime 78 s
+#### d5_window_k8_p52
+d 5 k 8 states checked 29350 of 29350
+pairs compared 259269 stored < mine: 0 time 126.8s
+min relative margin (up-w)/w = 1.307e-15 at state 2 step (0, -1, 0, 0, 0)  stored 1.019554236204588  mine np.float64(1.0195542362045866)
+min margin relative to (w-1): 6.206e-14
+relative margin quantiles [min,1%,50%,max]: 1.307e-15 1.307e-15 1.313e-15 1.759e-15
+mp spot-check (12 full-window states, dps 40): max |float64 - mp|/w = 1.278e-16 ; min stored margin vs mp = 1.261e-15
+runtime 162 s
+#### d6_window_k8_p75
+d 6 k 8 states checked 30173 of 30173
+pairs compared 326983 stored < mine: 0 time 205.1s
+min relative margin (up-w)/w = 8.780e-16 at state 8137 step (0, 0, -1, 0, 0, 0)  stored 1.011621572918991  mine np.float64(1.0116215729189901)
+min margin relative to (w-1): 7.642e-14
+relative margin quantiles [min,1%,50%,max]: 8.780e-16 8.780e-16 1.098e-15 1.104e-15
+mp spot-check (12 full-window states, dps 40): max |float64 - mp|/w = 1.453e-16 ; min stored margin vs mp = 9.901e-16
+runtime 260 s

@@ -1,0 +1,2 @@
+class 0: exact-path (tm_build) rows W<=12 at x_c: 12 CERT lines; bit-identical to committed p2: YES; ## rtime wall=25.0s maxrss=437MB rc=0
+class 1: exact-path (tm_build) rows W<=12 at x_c: 12 CERT lines; bit-identical to committed p2: YES; ## rtime wall=23.4s maxrss=447MB rc=0

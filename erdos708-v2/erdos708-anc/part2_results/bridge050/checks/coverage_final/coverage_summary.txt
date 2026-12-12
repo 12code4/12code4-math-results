@@ -1,0 +1,5 @@
+full list: 903178 cells, 903178 distinct, concatenated batch lists sha256 cb5a5482563135c0f250bfc022fae6d95f5513222f61318af4f18a72aa4140e5 (matches sizing/lists_SHA256SUMS.txt)
+batches passing: 71 of 71
+cells with exactly one output line: 903178 of 903178; exact cover True
+lines with Etot > 0: 0; summed per-cell time 1189248 s
+RESULT: PASS

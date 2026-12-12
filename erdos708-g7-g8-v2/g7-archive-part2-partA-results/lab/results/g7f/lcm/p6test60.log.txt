@@ -1,0 +1,2 @@
+M 60 gpool 8 opool 31 Gsets 245 nodes 236967 cutL3 67101 cutUB 85941 allS 0 residue 130483 ubnew 597833 time 9.72
+M 60 sets 5000 (sample seed 1) certified 4999 rest 1 six_sets_decided 3418 OK 3418 nodes 80412472 stage1 9.9 peel 367.3

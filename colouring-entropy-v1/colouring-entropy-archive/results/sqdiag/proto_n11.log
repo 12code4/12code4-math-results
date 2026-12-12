@@ -1,0 +1,9 @@
+n=2 sites/diag  Lambda=36.000000000000  upper W<=2.4494897428
+n=3 sites/diag  Lambda=175.604123376674  upper W<=2.3664052395  lower W>=2.2085951001
+n=4 sites/diag  Lambda=916.953469937904  upper W<=2.3458131273  lower W>=2.2851057044
+n=5 sites/diag  Lambda=4911.947640674146  upper W<=2.3395125157  lower W>=2.3144788432
+n=6 sites/diag  Lambda=26588.826582815251  upper W<=2.3373563586  lower W>=2.3266053444
+n=7 sites/diag  Lambda=144575.028381101729  upper W<=2.3365662099  lower W>=2.3318309234
+n=8 sites/diag  Lambda=787674.587685510400  upper W<=2.3362627103  lower W>=2.3341393168
+n=9 sites/diag  Lambda=4295228.708828052506  upper W<=2.3361420062  lower W>=2.3351765981
+n=10 sites/diag  Lambda=23431571.239102646708  upper W<=2.3360926908  lower W>=2.3356488991

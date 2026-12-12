@@ -1,0 +1,9 @@
+n=10 r=18: compared 864563 (M,d) pairs (all M<=1200, 40 random M<6480); mismatches 0; sampled M in [r^2(r+2), 2r^2(r+2)) with nonempty GS: []
+n=11 r=20: compared 924564 (M,d) pairs (all M<=1200, 40 random M<8800); mismatches 0; sampled M in [r^2(r+2), 2r^2(r+2)) with nonempty GS: []
+n=12 r=22: compared 981475 (M,d) pairs (all M<=1200, 40 random M<11616); mismatches 0; sampled M in [r^2(r+2), 2r^2(r+2)) with nonempty GS: []
+n=13 r=24: compared 1031056 (M,d) pairs (all M<=1200, 40 random M<14976); mismatches 0; sampled M in [r^2(r+2), 2r^2(r+2)) with nonempty GS: []
+n=14 r=26: compared 1071007 (M,d) pairs (all M<=1200, 40 random M<18928); mismatches 0; sampled M in [r^2(r+2), 2r^2(r+2)) with nonempty GS: []
+
+real	0m4.759s
+user	0m5.074s
+sys	0m0.012s

@@ -1,0 +1,3 @@
+m=4 k=6 b=2 p=3 size=2024 K=78 wmax_bits=79 bad_v=0 clamped=0 inexact=0 zero_rows=0 candidates=8 approx_max=32381766.915418923 time=1.40s
+sumTw=16187886432995179541476843739676672
+  wall 1.405160314s

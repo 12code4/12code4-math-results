@@ -1,0 +1,93 @@
+# math-lab commit a7450912145064c8e794b926e14717788c4bba77 (pt_auto.c sha256 9139a613718eeb745c2733fe5d6db434ecbf032aa2ac015155a23f4228a4d6e1)
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           0          15           0           0          15
+--- zd 3 16 policy=3
+lattice Z^3 policy_alt 3 k 16 states 12994574 transitions 53163332 build_cpu 56.2s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678 21175146054 100121875974
+policy round 0: lam 4.731908554500, switched 30222381
+policy round 1: lam 4.728806127841, switched 4881700
+policy round 2: lam 4.728434069068, switched 973077
+policy round 3: lam 4.728425377880, switched 135065
+policy round 4: lam 4.728425293380, switched 26335
+policy round 5: lam 4.728425291723, switched 7757
+policy round 6: lam 4.728425291619, switched 2713
+policy round 7: lam 4.728425291611, switched 1105
+policy round 8: lam 4.728425291611, switched 484
+policy round 9: lam 4.728425291610, switched 136
+policy round 10: lam 4.728425291610, switched 12
+policy round 11: lam 4.728425291610, switched 1
+policy round 12: lam 4.728425291610, switched 0
+reachable states 12994574
+a_n_final: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510
+refine_passes 1
+power_iter 51 float_lam 4.728425291610
+certified mu <= 98827533296/20900728509 = 4.7284252917 (rounded up)
+total_cpu 247.8s
+real	2m10.610s
+user	4m6.488s
+--- zd 4 14 policy=3
+lattice Z^4 policy_alt 3 k 14 states 4512528 transitions 26768405 build_cpu 26.3s
+a_n: 8 56 392 2696 18584 127160 871256 5946200 40613816 276750536 1886784200 12843449288 87456597656 594876193016
+policy round 0: lam 6.803959696917, switched 15220604
+policy round 1: lam 6.802185784802, switched 1931907
+policy round 2: lam 6.802001781385, switched 330573
+policy round 3: lam 6.801998730165, switched 40501
+policy round 4: lam 6.801998719573, switched 9689
+policy round 5: lam 6.801998719329, switched 3916
+policy round 6: lam 6.801998719311, switched 1929
+policy round 7: lam 6.801998719309, switched 800
+policy round 8: lam 6.801998719308, switched 32
+policy round 9: lam 6.801998719308, switched 0
+reachable states 4512528
+a_n_final: 8 56 392 2696 18584 127160 871256 5946200 40613816 276750536 1886784200 12843449288 87456597656
+refine_passes 1
+power_iter 51 float_lam 6.801998719308
+certified mu <= 3217524835929/473026380730 = 6.8019987194 (rounded up)
+total_cpu 87.4s
+real	0m46.908s
+user	1m26.981s
+--- zd 5 14 policy=3
+lattice Z^5 policy_alt 3 k 14 states 8159687 transitions 60194899 build_cpu 54.4s
+a_n: 10 90 810 7210 64250 570330 5065530 44906970 398227610 3527691690 31255491850 276741169130 2450591960890 21690684337690
+policy round 0: lam 8.852027983619, switched 35297988
+policy round 1: lam 8.851180198476, switched 3884756
+policy round 2: lam 8.851090995453, switched 655303
+policy round 3: lam 8.851089608216, switched 87088
+policy round 4: lam 8.851089605382, switched 26006
+policy round 5: lam 8.851089605330, switched 12748
+policy round 6: lam 8.851089605326, switched 6616
+policy round 7: lam 8.851089605326, switched 2470
+policy round 8: lam 8.851089605326, switched 47
+policy round 9: lam 8.851089605326, switched 0
+reachable states 8159687
+a_n_final: 10 90 810 7210 64250 570330 5065530 44906970 398227610 3527691690 31255491850 276741169130 2450591960890
+refine_passes 1
+power_iter 51 float_lam 8.851089605326
+certified mu <= 5831227420630/658814640981 = 8.8510896054 (rounded up)
+total_cpu 167.4s
+real	1m36.348s
+user	2m46.563s
+--- tri 16 policy=3
+lattice tri policy_alt 3 k 16 states 16333113 transitions 55613840 build_cpu 113.2s
+a_n: 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320734686 1362791250 5781765582 24497330322
+policy round 0: lam 4.240790616369, switched 34230258
+policy round 1: lam 4.227709523773, switched 11568648
+policy round 2: lam 4.225710333734, switched 3416392
+policy round 3: lam 4.225587529663, switched 608670
+policy round 4: lam 4.225583946359, switched 79961
+policy round 5: lam 4.225583877463, switched 8914
+policy round 6: lam 4.225583876789, switched 1116
+policy round 7: lam 4.225583876777, switched 76
+policy round 8: lam 4.225583876777, switched 5
+policy round 9: lam 4.225583876777, switched 0
+reachable states 16333113
+a_n_final: 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320739306
+refine_passes 4
+power_iter 51 float_lam 4.225583876777
+certified mu <= 5886719893/1393113961 = 4.2255838775 (rounded up)
+total_cpu 312.2s
+real	3m12.157s
+user	5m10.895s
+DONE

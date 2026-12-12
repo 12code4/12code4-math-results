@@ -1,0 +1,17 @@
+# Provenance of results/round2_claude/ (Claude, lane R2-D, 2026-11-26)
+Machine: cloud container, 4 cores (Intel Xeon @ 2.30GHz), 15 GB; this lane used 1 core and <= 4.4 GB (ulimit -v 4400000).
+Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0.  Python 3.13.18, numpy 2.5.3 (no sympy, gmpy2 or flint).
+Base commit: 12e3b5a (branch claude/project-thread-yfj254, fast-forwarded into this worktree).
+
+bper   = gcc -O2 -fopenmp -frounding-math -o bper  src/bridges_per.c -lm   (bridges_per.c at 12e3b5a, sha256 500323ec42146e6f...)
+         used for kagome_W20_{e4e-9,e3e-6,orig}_start*.txt
+bper2  = same command on src/bridges_per.c with the round-2 --topskip option (sha256 4fd973b0dde034cf...; this lane's commit);
+         without --topskip its CERT/LOW output is byte-identical to bper (checked at kagome Wmax = 8);
+         used for kagome_W21p_*_start*.txt
+bb     = gcc -O2 -fopenmp -frounding-math -o bb src/bridges_beam.c -lm   (12e3b5a)          -> calib_a_*.txt
+pt_auto= gcc -O2 -fopenmp -o pt_auto src/pt_auto.c -lm                     (12e3b5a)          -> calib_b_*.txt
+z3_lower.py (12e3b5a, float numerics)                                                         -> calib_c_*.txt
+
+Commands: src/round2_claude/run_kagome_recert.sh, run_kagome_w21.sh, run_calibrations.sh (each file's first line repeats its command).
+Merged certificates: src/round2_claude/merge_certs.py; checks: src/round2_claude/cert_centered.py (centered + naive),
+src/referee_arch_lower_fable/cert_fable.py (Fable referee, unchanged), src/bridges_per_post.py (production, unchanged).

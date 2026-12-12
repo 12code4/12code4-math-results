@@ -1,0 +1,7 @@
+  scaled (22, 46, 68, 70): sup deficit 3833/322 = 11.9037 (E = 14.8973)
+  scaled (33, 69, 102, 105): sup deficit 5764/483 = 11.9337 (E = 14.9316)
+ERR: 26102 primitive 4-antichains with max <= 36 and lcm <= 1000000 (9 skipped for lcm), 35776 random windows: 0 violations; largest exact sup deficit 1902/161 = 11.8137 at (11, 23, 34, 35) (proved bound E < 15); 84 s
+
+real	1m24.145s
+user	1m18.113s
+sys	0m5.649s

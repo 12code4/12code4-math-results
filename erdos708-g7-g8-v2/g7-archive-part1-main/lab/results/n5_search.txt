@@ -1,0 +1,94 @@
+Erdős Problem #708 — Exhaustive n = 5 Search Results
+======================================================
+Date: 2026-10-14
+Agent: Gemini (Jules VM)
+Search Range: n = 5, 6 <= max(A) <= 20
+Total Sets Evaluated: 11,628 sets
+Runtime: 978.49 seconds (4 CPU threads, OpenMP)
+Machine Environment: Jules VM (Linux x86_64, 4 CPU cores)
+Method: Fast C solver (h_solver.c) using exact branch-and-bound set cover over multiset prime power demands with SWAR 64-bit bitmask pruning.
+Validation: [verified] range 6 <= max(A) <= 20. Independently verified against referee_check.py --table output (0.07 s vs 12.39 s), and single-instance validation for {13, 26, 77, 91, 143} on [5935, 6077] giving h = 6.
+
+Worst-Case Distribution of max_I h(A, I):
+----------------------------------------
+  h = 3 :     54 sets ( 0.46%)
+  h = 4 :  3,956 sets (34.02%)
+  h = 5 :  7,609 sets (65.44%)
+  h = 6 :      9 sets ( 0.08%)
+  h >= 7:      0 sets ( 0.00%)
+
+Search Results for max(A) <= 10:
+--------------------------------
+Total 5-element sets with max(A) <= 10: 126
+  h = 4: 36 sets (28.57%)
+  h = 5: 90 sets (71.43%)
+  h >= 6: 0 sets (0.00%)
+  Maximum h for max(A) <= 10 is h = 5 (reproducing known result).
+
+5-Element Sets Attaining max_I h(A, I) = 6:
+-------------------------------------------
+1. A = {6, 8, 10, 12, 15}  (max(A) = 15)
+   Worst-case interval: I = [1281, 1295] (|I| = 15)
+   Witness subset B = {1281, 1282, 1284, 1285, 1288, 1290}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 7, e_3 = 3, e_5 = 2
+
+2. A = {6, 9, 10, 12, 15}  (max(A) = 15)
+   Worst-case interval: I = [55, 69] (|I| = 15)
+   Witness subset B = {55, 56, 57, 60, 63, 66}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 4, e_3 = 5, e_5 = 2
+
+3. A = {5, 10, 12, 15, 20}  (max(A) = 20)
+   Worst-case interval: I = [51, 70] (|I| = 20)
+   Witness subset B = {51, 52, 55, 60, 65, 70}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 5, e_3 = 2, e_5 = 4
+
+4. A = {10, 11, 12, 15, 20}  (max(A) = 20)
+   Worst-case interval: I = [6051, 6070] (|I| = 20)
+   Witness subset B = {6051, 6052, 6055, 6060, 6061, 6070}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 5, e_3 = 2, e_5 = 3, e_11 = 1
+
+5. A = {10, 12, 13, 15, 20}  (max(A) = 20)
+   Worst-case interval: I = [1851, 1870] (|I| = 20)
+   Witness subset B = {1851, 1852, 1855, 1859, 1860, 1870}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 5, e_3 = 2, e_5 = 3, e_13 = 1
+
+6. A = {10, 12, 15, 16, 20}  (max(A) = 20)
+   Worst-case interval: I = [651, 670] (|I| = 20)
+   Witness subset B = {651, 652, 655, 656, 660, 670}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 9, e_3 = 2, e_5 = 3
+
+7. A = {10, 12, 15, 17, 20}  (max(A) = 20)
+   Worst-case interval: I = [1129, 1148] (|I| = 20)
+   Witness subset B = {1130, 1131, 1132, 1135, 1139, 1140}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 5, e_3 = 2, e_5 = 3, e_17 = 1
+
+8. A = {10, 12, 15, 18, 20}  (max(A) = 20)
+   Worst-case interval: I = [651, 670] (|I| = 20)
+   Witness subset B = {651, 652, 655, 660, 666, 670}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 6, e_3 = 4, e_5 = 3
+
+9. A = {10, 12, 15, 19, 20}  (max(A) = 20)
+   Worst-case interval: I = [3651, 3670] (|I| = 20)
+   Witness subset B = {3651, 3652, 3655, 3660, 3667, 3670}
+   Exact divisibility: ∏A | ∏B (prod(B) % prod(A) == 0: CHECKED)
+   Demands: e_2 = 5, e_3 = 2, e_5 = 3, e_19 = 1
+
+Sets Attaining max_I h(A, I) >= 7:
+----------------------------------
+None (0 sets).
+
+Summary Findings:
+-----------------
+1. For max(A) <= 10, max h = 5 is reproduced across all 126 5-element sets.
+2. For max(A) <= 20, exactly 9 5-element sets achieve max_I h(A, I) = 6 (0.08% of all 11,628 sets).
+3. Seven of the nine h = 6 sets consist of the unique extremal n=4 quadruple {10, 12, 15, 20} augmented by an element a_5 in {5, 11, 13, 16, 17, 18, 19}.
+4. No 5-element set in the range max(A) <= 20 achieves h(A, I) >= 7.
+5. These findings support the conjecture g(5) = 6.

@@ -1,0 +1,7 @@
+d=3 k=11: rebuilt 1117894 states, 5304537 (state,step) pairs; stored 1117894 states
+state sets identical: True
+stored (src, e) pairs not matching my (allowed step, dst): 0
+states whose (dst -> total mult) differ from rebuild: 0
+merged transitions (mult>1): 23752 ; of these, groups not equal to the stabiliser orbit of e: 0
+states whose weight keys != allowed steps: 0
+ALL OK

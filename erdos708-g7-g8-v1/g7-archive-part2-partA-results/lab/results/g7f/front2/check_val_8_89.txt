@@ -1,0 +1,68 @@
+# --check output (integer arithmetic, frontier recomputed from scratch); cloud container; commit 50a75c1; 2026-11-27 02:38 UTC
+M 8 fine 0 Flines 0 invalid 0 uncovered 0
+M 9 fine 0 Flines 0 invalid 0 uncovered 0
+M 10 fine 0 Flines 0 invalid 0 uncovered 0
+M 12 fine 0 Flines 0 invalid 0 uncovered 0
+M 14 fine 1 Flines 1 invalid 0 uncovered 0
+M 15 fine 5 Flines 5 invalid 0 uncovered 0
+M 16 fine 14 Flines 14 invalid 0 uncovered 0
+M 18 fine 21 Flines 21 invalid 0 uncovered 0
+M 20 fine 28 Flines 28 invalid 0 uncovered 0
+M 21 fine 37 Flines 37 invalid 0 uncovered 0
+M 22 fine 59 Flines 59 invalid 0 uncovered 0
+M 24 fine 118 Flines 118 invalid 0 uncovered 0
+M 25 fine 121 Flines 121 invalid 0 uncovered 0
+M 26 fine 175 Flines 175 invalid 0 uncovered 0
+M 27 fine 321 Flines 321 invalid 0 uncovered 0
+M 28 fine 411 Flines 411 invalid 0 uncovered 0
+M 30 fine 494 Flines 494 invalid 0 uncovered 0
+M 32 fine 504 Flines 504 invalid 0 uncovered 0
+M 33 fine 548 Flines 548 invalid 0 uncovered 0
+M 34 fine 231 Flines 231 invalid 0 uncovered 0
+M 35 fine 1254 Flines 1254 invalid 0 uncovered 0
+M 36 fine 1514 Flines 1514 invalid 0 uncovered 0
+M 38 fine 317 Flines 317 invalid 0 uncovered 0
+M 39 fine 2481 Flines 2481 invalid 0 uncovered 0
+M 40 fine 3201 Flines 3201 invalid 0 uncovered 0
+M 42 fine 3252 Flines 3252 invalid 0 uncovered 0
+M 44 fine 3337 Flines 3337 invalid 0 uncovered 0
+M 45 fine 3699 Flines 3699 invalid 0 uncovered 0
+M 46 fine 360 Flines 360 invalid 0 uncovered 0
+M 48 fine 6264 Flines 6264 invalid 0 uncovered 0
+M 49 fine 6123 Flines 6123 invalid 0 uncovered 0
+M 50 fine 7426 Flines 7426 invalid 0 uncovered 0
+M 51 fine 1378 Flines 1378 invalid 0 uncovered 0
+M 52 fine 9783 Flines 9783 invalid 0 uncovered 0
+M 54 fine 10560 Flines 10560 invalid 0 uncovered 0
+M 55 fine 10972 Flines 10972 invalid 0 uncovered 0
+M 56 fine 12506 Flines 12506 invalid 0 uncovered 0
+M 57 fine 3734 Flines 3734 invalid 0 uncovered 0
+M 58 fine 517 Flines 517 invalid 0 uncovered 0
+M 60 fine 17293 Flines 17293 invalid 0 uncovered 0
+M 62 fine 521 Flines 521 invalid 0 uncovered 0
+M 63 fine 17787 Flines 17787 invalid 0 uncovered 0
+M 64 fine 18936 Flines 18936 invalid 0 uncovered 0
+M 65 fine 19381 Flines 19381 invalid 0 uncovered 0
+M 66 fine 21752 Flines 21752 invalid 0 uncovered 0
+M 68 fine 8091 Flines 8091 invalid 0 uncovered 0
+M 69 fine 4221 Flines 4221 invalid 0 uncovered 0
+M 70 fine 25355 Flines 25355 invalid 0 uncovered 0
+M 72 fine 25639 Flines 25639 invalid 0 uncovered 0
+M 74 fine 284 Flines 284 invalid 0 uncovered 0
+M 75 fine 25693 Flines 25693 invalid 0 uncovered 0
+M 76 fine 15917 Flines 15917 invalid 0 uncovered 0
+M 77 fine 28378 Flines 28378 invalid 0 uncovered 0
+M 78 fine 31701 Flines 31701 invalid 0 uncovered 0
+M 80 fine 31968 Flines 31968 invalid 0 uncovered 0
+M 81 fine 32069 Flines 32069 invalid 0 uncovered 0
+M 82 fine 1291 Flines 1291 invalid 0 uncovered 0
+M 84 fine 34480 Flines 34480 invalid 0 uncovered 0
+M 85 fine 24139 Flines 24139 invalid 0 uncovered 0
+M 86 fine 261 Flines 261 invalid 0 uncovered 0
+M 87 fine 4841 Flines 4841 invalid 0 uncovered 0
+M 88 fine 39055 Flines 39055 invalid 0 uncovered 0
+verdict ALL CERTIFIED
+
+real	0m11.531s
+user	0m11.343s
+sys	0m0.167s

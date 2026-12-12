@@ -1,0 +1,17 @@
+# 4-6-12.lat: N=5 classes=12 deg=3 maxstep=1 rank=01; ccw order per class: [120] [021] [102] [210] [210] [201] [201] [102] [210] [210] [021] [012]
+autom 4-6-12.lat R=01 K=32: states=51914556 (roots 12) edges=79207200 build=87.4s edge-into-root=0 max-nonroot-deg=2 deg-hist: 3506298 17609328 30798918 12
+  P/2^40: 0.574949872390 0.574953086331
+  weighted Perron float bracket [0.999585633824, 0.999585633824] its=500 time 83.5s
+  refine 0: max ratio 1.1499061727 exact failures 1959108 raised 1959234
+  refine 1: max ratio 1.7248496172 exact failures 821766 raised 822708
+  refine 2: max ratio 1.7248496172 exact failures 524484 raised 524784
+  refine 3: max ratio 1.7248496172 exact failures 204570 raised 204762
+  refine 4: max ratio 1.7248496172 exact failures 83184 raised 83220
+  refine 5: max ratio 1.7248496172 exact failures 20790 raised 20814
+  refine 6: max ratio 1.7248496172 exact failures 12582 raised 12582
+  refine 7: max ratio 1.7248496172 exact failures 2814 raised 2814
+  refine 8: max ratio 1.7248496172 exact failures 1254 raised 1266
+  refine 9: max ratio 1.7248496172 exact failures 312 raised 312
+  refine 10: max ratio 0.9995856348 exact failures 0 raised 0
+  WCERT 4-6-12.lat R=01 K=32 P=632164070081,632167603847: PASS failures=0 non-root states=51914544 max ratio=0.999585635 (state 43235095 deg 2) xmax=2^40.00 time=177.6s
+  maxrss 3714 MB

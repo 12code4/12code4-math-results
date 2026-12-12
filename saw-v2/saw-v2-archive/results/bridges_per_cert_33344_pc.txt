@@ -1,0 +1,99 @@
+# Certified lower bound for mu(3^3.4^2 (elongated triangular)) by multi-class irreducible bridges (bridges_per.c, Theorem M of notes/arch-lower-opus.md)
+# lattice src/lattices/3-3-3-4-4.lat; height/sweep "0 1 1 0|-" (h = a x + b y on the integer embedding, s = c x + d y, offsets 0); top span Wmax = 10
+# previous best rigorous lower bound: Alm 2005 (Table 1) 3.266402
+# machine: owner's PC (Windows 11, Ryzen 7 5800X3D), PC switch OFF => short local runs (<= 26 s each, 4 OpenMP threads)
+# build: gcc -O2 -Wall -static -fopenmp -frounding-math -o bper.exe problems/saw-connective/src/bridges_per.c -lm  (WinLibs gcc 16.2)
+# code: branch wip/arch-saw-lower, commit ebd4aa6 (binary built from this tree)
+# driver: python bridges_per_pipeline.py bper.exe lattices 3-3-3-4-4 22 PREFIX --force "0 1 1 0|-" --wstart 4
+# post-processing: bridges_per_post.py post (exact rationals); re-check with: python src/bridges_per_post.py post THIS_FILE
+#
+# pipeline log (each span is an independent certified run; runtime per span):
+#   CERTRUN 3-3-3-4-4 W=4 time=0.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/2753858448051849 = 3.270756077210 >= 3.270756077
+#   CERTRUN 3-3-3-4-4 W=5 time=0.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5486956944232673 = 3.283131012795 >= 3.283131012
+#   CERTRUN 3-3-3-4-4 W=6 time=0.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 4503599627370496/1364617977513499 = 3.300264031093 >= 3.300264031
+#   CERTRUN 3-3-3-4-4 W=7 time=0.4s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5449230625178195 = 3.305860909290 >= 3.305860909
+#   CERTRUN 3-3-3-4-4 W=8 time=1.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5434827255195321 = 3.314622096270 >= 3.314622096
+#   CERTRUN 3-3-3-4-4 W=9 time=3.5s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 4503599627370496/1357428309526909 = 3.317743998532 >= 3.317743998
+#   CERTRUN 3-3-3-4-4 W=10 time=10.4s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/2710580402603659 = 3.322978077348 >= 3.322978077
+#   CERTRUN 3-3-3-4-4 stop: next predicted 31s, elapsed 16s, budget 22s
+#
+# raw output of the top run (W = 10) without the CERT/LOW lines (they are in the certificate below):
+#   # command: <local scratch path> lattices\3-3-3-4-4.lat 0 1 1 0 --run 10 3.3202415203416 --newton 8 --eps 1e-9
+#   # bridges_per: lattices\3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0,1 threads=4
+#   # rounding self-test (4 threads): 19 strict dn<up, 0 order violations
+#   DUAL 0 1 states=6 edges=7 (0.0s) j1:0.560796321283
+#   DUAL 0 2 states=29 edges=48 (0.0s) j0:0.816169906514
+#   DUAL 0 3 states=106 edges=177 (0.0s) j1:0.4822035097
+#   DUAL 0 4 states=436 edges=792 (0.0s) j0:0.759305433997
+#   DUAL 0 5 states=1432 edges=2552 (0.0s) j1:0.455275264801
+#   DUAL 0 6 states=5502 edges=10352 (0.0s) j0:0.740239042643
+#   DUAL 0 7 states=17563 edges=32452 (0.0s) j1:0.447172053418
+#   DUAL 0 8 states=65616 edges=126080 (0.1s) j0:0.740732523673
+#   DUAL 0 9 states=208389 edges=394144 (0.2s) j1:0.44962034012
+#   DUAL 0 10 states=768615 edges=1498013 (0.6s) j0:0.754426449306
+#   DUAL 1 1 states=6 edges=8 (0.0s) j0:1.12159264257
+#   DUAL 1 2 states=26 edges=41 (0.0s) j1:0.643556507125
+#   DUAL 1 3 states=115 edges=206 (0.0s) j0:0.964407019401
+#   DUAL 1 4 states=384 edges=682 (0.0s) j1:0.572571521914
+#   DUAL 1 5 states=1563 edges=2961 (0.0s) j0:0.910550529601
+#   DUAL 1 6 states=4942 edges=9234 (0.0s) j1:0.547159879648
+#   DUAL 1 7 states=19160 edges=37309 (0.0s) j0:0.894344106836
+#   DUAL 1 8 states=59905 edges=115302 (0.1s) j1:0.540980436524
+#   DUAL 1 9 states=226718 edges=449431 (0.2s) j0:0.899240680239
+#   DUAL 1 10 states=709632 edges=1392867 (0.6s) j1:0.546341841069
+#   NEWTON 0 x=0.3011829090966599 rho=1.004752116203291 drho=19.41377713 -> x=0.30093812848687768 (1/x=3.322942177610)
+#   NEWTON 1 x=0.30093812848687768 rho=1.000061492780903 drho=18.91546526 -> x=0.30093487756071452 (1/x=3.322978074545)
+#   NEWTON 2 x=0.30093487756071452 rho=1.000000010491073 drho=18.90901176 -> x=0.30093487700589583 (1/x=3.322978080671)
+#   NEWTON 3 x=0.30093487700589583 rho=0.999999999999996 drho=18.90901066 -> x=0.300934877005896 (1/x=3.322978080671)
+#   XC 0x1.342845c108d16p-2 0.30093487730683088
+#   # i=0 W=1 states=6 edges=7 rows=25 theta=0.300935 (0.0s)
+#   # i=0 W=2 states=29 edges=48 rows=53 theta=0.563069 (0.0s)
+#   # i=0 W=3 states=106 edges=177 rows=61 theta=0.603076 (0.0s)
+#   # i=0 W=4 states=436 edges=792 rows=87 theta=0.701718 (0.0s)
+#   # i=0 W=5 states=1432 edges=2552 rows=95 theta=0.723231 (0.0s)
+#   # i=0 W=6 states=5502 edges=10352 rows=122 theta=0.777273 (0.0s)
+#   # i=0 W=7 states=17563 edges=32452 rows=131 theta=0.790296 (0.0s)
+#   # i=0 W=8 states=65616 edges=126080 rows=159 theta=0.824345 (0.3s)
+#   # i=0 W=9 states=208389 edges=394144 rows=169 theta=0.833040 (0.4s)
+#   # i=0 W=10 states=768615 edges=1498013 rows=218 theta=0.000000 (0.7s)
+#   # i=1 W=1 states=6 edges=8 rows=25 theta=0.300935 (0.0s)
+#   # i=1 W=2 states=26 edges=41 rows=33 theta=0.391497 (0.0s)
+#   # i=1 W=3 states=115 edges=206 rows=61 theta=0.603076 (0.0s)
+#   # i=1 W=4 states=384 edges=682 rows=69 theta=0.638169 (0.0s)
+#   # i=1 W=5 states=1563 edges=2961 rows=95 theta=0.723231 (0.0s)
+#   # i=1 W=6 states=4942 edges=9234 rows=103 theta=0.742218 (0.0s)
+#   # i=1 W=7 states=19160 edges=37309 rows=131 theta=0.790296 (0.0s)
+#   # i=1 W=8 states=59905 edges=115302 rows=140 theta=0.802057 (0.2s)
+#   # i=1 W=9 states=226718 edges=449431 rows=168 theta=0.833040 (0.4s)
+#   # i=1 W=10 states=709632 edges=1392867 rows=197 theta=0.000000 (0.7s)
+#   # total 10.4s
+#
+# certificate:
+# Certificate (bridges_per_post.py): rho(sum_W A_W^lo(x_c)) >= 1 => mu >= 1/x_c
+# source <local scratch path> x_c = 0x1.342845c108d16p-2
+# bridges_per: lattices\3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0,1 threads=4
+XC 0x1.342845c108d16p-2 0.30093487730683088
+CERT 0 1 1 0x1.1ebc1bee4f63dp-1 0x1.1ebc1bee4f656p-1 0x1.0c494865f70b9p-43 0x1.342845c108d2ep-2
+CERT 0 2 0 0x1.a068ad1d1c925p-1 0x1.a068ad1d1c963p-1 0x1.dd1c8e2fcfce2p-45 0x1.204aa4b01aa27p-1
+CERT 0 3 1 0x1.eb3a3169a2cd6p-2 0x1.eb3a3169a2d27p-2 0x1.8de46d2061b8p-46 0x1.34c6558ed1bcep-1
+CERT 0 4 0 0x1.81a8421a6ba63p-1 0x1.81a8421a6badep-1 0x1.b76aaffb1242fp-46 0x1.67479b3874179p-1
+CERT 0 5 1 0x1.cd9fa29f2ab1ep-2 0x1.cd9fa29f2abbep-2 0x1.0b1d4a23db862p-46 0x1.724b48ab2ef23p-1
+CERT 0 6 0 0x1.7601c218f9aeep-1 0x1.7601c218f9bc1p-1 0x1.5306871545d14p-46 0x1.8df6be5090dbp-1
+CERT 0 7 1 0x1.c2f64fcf7d60fp-2 0x1.c2f64fcf7d719p-2 0x1.69c2b6cf4b627p-47 0x1.94a1a4b5f5827p-1
+CERT 0 8 0 0x1.740dbee28c79cp-1 0x1.740dbee28c8ebp-1 0x1.0a68a78416bf9p-46 0x1.a61081cfb3a3cp-1
+CERT 0 9 1 0x1.c2b1b90e6bbp-2 0x1.c2b1b90e6bccbp-2 0x1.0a58b8a5c4a2dp-47 0x1.aa842f4008c93p-1
+LOW 0 10 0 0x1.787753294c1afp-1
+CERT 1 1 0 0x1.1ebc1bee4f63dp+0 0x1.1ebc1bee4f656p+0 0x1.0c494865f70b9p-42 0x1.342845c108d2ep-2
+CERT 1 2 1 0x1.489227cc26317p-1 0x1.489227cc2633bp-1 0x1.245ba36211fecp-44 0x1.90e481513561ep-2
+CERT 1 3 0 0x1.eb3a3169a2ceep-1 0x1.eb3a3169a2d45p-1 0x1.7ac9c0af0571p-45 0x1.34c6558ed1badp-1
+CERT 1 4 1 0x1.23259e715e75dp-1 0x1.23259e715e7b3p-1 0x1.86d9de11633a7p-46 0x1.46be14d653892p-1
+CERT 1 5 0 0x1.cd9fa29f2ab2ep-1 0x1.cd9fa29f2abd1p-1 0x1.03c3fe90b3876p-45 0x1.724b48ab2ef19p-1
+CERT 1 6 1 0x1.14df429414095p-1 0x1.14df42941412cp-1 0x1.46f7e14b1ba9ap-46 0x1.7c03f67d623aap-1
+CERT 1 7 0 0x1.c2f64fcf7d614p-1 0x1.c2f64fcf7d729p-1 0x1.632b0c4b46138p-46 0x1.94a1a4b5f584ap-1
+CERT 1 8 1 0x1.1039b6913e6d1p-1 0x1.1039b6913e7c3p-1 0x1.8a34439dcd645p-47 0x1.9aa72905e1ab9p-1
+CERT 1 9 0 0x1.c2b1b90e6ba88p-1 0x1.c2b1b90e6bc5cp-1 0x1.3b8cfff32b8d2p-46 0x1.aa842f4008caep-1
+LOW 1 10 1 0x1.1139050a1fe44p-1
+# rational Perron certificate vector v (At^lo v >= v):
+V 0 8159076510958971/18014398509481984
+V 1 2463830499630753/4503599627370496
+# result: CERTIFIED mu >= 3.322978077

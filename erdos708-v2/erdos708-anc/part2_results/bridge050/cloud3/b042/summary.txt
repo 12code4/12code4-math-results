@@ -1,0 +1,2 @@
+START b042 2026-12-07T19:46:51Z lines=7238 procs=4 chunks=16 host=vm Linux commit=cc1014ff bin=1bfb9f5fc661bf13
+END b042 2026-12-07T21:06:31Z wall=4780s summed_point_s=19060 keys=equal X_pos_lines=0 fails_lines=0 rcs=0  err_bytes=0

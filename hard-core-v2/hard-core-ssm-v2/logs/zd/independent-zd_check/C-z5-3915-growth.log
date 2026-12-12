@@ -1,0 +1,7 @@
+dump d=5 K=14 states=3964560 transitions=30154608 max non-root degree=9 threads=2
+float power iteration: rho = 8.399355884363 after 87 iterations
+EXACT Collatz-Wielandt bound: growth <= 9683798023929085961 / 1152921504606846977 = 8.399355884364 (attained at state 1)
+
+real	0m40.163s
+user	0m45.526s
+sys	0m0.256s

@@ -1,0 +1,861 @@
+# RESULT: smoke test, not a referee run: 860 of the 30,839 K lines of klines_99_124.ref.txt.gz (the first ones in its seeded random order, alternate lines on 2 processes, 480 s each) re-decided with src/refg7m_exact_m2_claude.c (the Entry 159 referee's checker, built here with gcc -O2, --cap 2e7): 860 OK, 0 FAIL, 0 CAP; inputs and outputs matched line by line. Machine: cloud container, 2 cores; 2026-11-27; commit 7a476a4.
+OK M 120 T 7 2^4 3^5 5^3 7^3 13^3 nodes 45112 time 0.181
+OK M 110 T 7 2^4 3^7 5^2 7^3 11^3 nodes 29895 time 0.117
+OK M 104 T 5 2^21 3^1 7^1 11^1 nodes 8688 time 0.053
+OK M 112 T 5 2^17 3^6 7^2 nodes 18679 time 0.138
+OK M 119 T 5 3^6 5^2 7^2 13^1 17^1 nodes 4603 time 0.007
+OK M 116 T 5 2^19 5^4 7^1 nodes 39593 time 0.352
+OK M 100 T 8 2^11 3^4 5^3 7^1 11^4 nodes 10511 time 0.100
+OK M 120 T 9 2^23 3^12 5^1 nodes 608 time 0.003
+OK M 114 T 5 2^10 3^2 5^2 7^5 nodes 275738 time 4.720
+OK M 110 T 7 2^15 3^2 5^2 11^4 nodes 15022 time 0.093
+OK M 104 T 8 2^7 3^3 5^5 7^1 13^4 nodes 38364 time 0.156
+OK M 110 T 8 2^17 3^5 5^1 7^5 nodes 19686 time 0.057
+OK M 105 T 6 2^2 3^5 5^3 7^2 11^1 13^2 nodes 234063 time 1.701
+OK M 115 T 4 2^5 3^5 5^3 17^1 nodes 71419 time 0.270
+OK M 104 T 4 2^10 3^7 11^1 nodes 19450 time 0.136
+OK M 114 T 8 2^8 3^8 5^1 11^5 nodes 8548 time 0.045
+OK M 110 T 6 2^6 3^3 5^5 7^2 11^2 nodes 20915 time 0.062
+OK M 100 T 7 2^4 5^4 7^8 nodes 10505 time 0.034
+OK M 119 T 7 2^8 3^4 5^1 7^4 13^3 nodes 58104 time 0.208
+OK M 100 T 6 2^8 3^4 5^4 7^4 nodes 2692 time 0.006
+OK M 100 T 6 2^8 3^2 5^8 7^1 nodes 2786 time 0.005
+OK M 119 T 3 2^4 3^4 7^2 13^1 nodes 9588 time 0.022
+OK M 117 T 6 2^7 3^17 nodes 9559 time 0.030
+OK M 119 T 5 2^9 5^1 7^5 13^1 nodes 6098 time 0.011
+OK M 99 T 5 2^3 3^5 5^3 7^3 11^1 nodes 86527 time 0.232
+OK M 120 T 9 2^27 3^3 5^3 7^2 nodes 2017 time 0.004
+OK M 110 T 7 2^18 5^2 7^3 11^2 nodes 1338 time 0.005
+OK M 115 T 4 2^6 3^6 5^1 7^3 nodes 511876 time 11.819
+OK M 120 T 9 2^10 3^4 5^4 7^7 nodes 13706 time 0.050
+OK M 112 T 8 2^18 3^2 5^3 7^5 nodes 23726 time 0.060
+OK M 120 T 5 2^6 3^4 5^5 7^3 nodes 172290 time 0.763
+OK M 105 T 8 2^15 3^3 5^8 7^1 nodes 4303 time 0.018
+OK M 119 T 6 2^12 3^2 7^2 17^3 nodes 15965 time 0.065
+OK M 99 T 9 2^6 3^5 5^3 11^6 nodes 17899 time 0.045
+OK M 112 T 7 2^13 3^12 5^2 7^1 nodes 11497 time 0.069
+OK M 104 T 5 2^18 3^2 11^2 nodes 1920 time 0.010
+OK M 102 T 6 2^6 3^2 5^4 7^1 13^3 nodes 7379 time 0.018
+OK M 120 T 7 2^20 3^2 5^2 7^4 nodes 8490 time 0.078
+OK M 119 T 8 2^4 3^6 5^1 7^3 11^1 13^4 nodes 5501 time 0.046
+OK M 124 T 6 2^10 3^2 5^2 7^1 11^4 nodes 15686 time 0.057
+OK M 117 T 8 2^2 3^11 5^3 7^2 11^3 nodes 755785 time 4.262
+OK M 119 T 6 2^6 3^3 5^1 7^5 13^2 nodes 10687 time 0.044
+OK M 104 T 6 2^11 7^4 11^3 nodes 31808 time 0.105
+OK M 105 T 6 2^9 3^7 5^3 7^3 nodes 166767 time 3.058
+OK M 112 T 8 2^12 3^1 5^2 7^8 nodes 5784 time 0.016
+OK M 117 T 6 2^1 3^5 5^6 7^1 13^2 nodes 21199 time 0.099
+OK M 110 T 8 2^13 3^3 5^8 7^2 nodes 1607 time 0.007
+OK M 112 T 5 2^14 7^3 11^2 nodes 92981 time 0.457
+OK M 110 T 8 2^3 3^5 5^3 7^2 11^5 nodes 128828 time 0.494
+OK M 102 T 6 2^6 3^4 5^1 13^4 nodes 21494 time 0.051
+OK M 110 T 8 2^9 3^9 5^2 11^4 nodes 53631 time 0.205
+OK M 100 T 6 2^5 3^1 5^5 7^1 13^3 nodes 9407 time 0.043
+OK M 104 T 7 2^8 5^7 13^3 nodes 23629 time 0.084
+OK M 99 T 5 2^6 3^5 5^5 11^1 nodes 68658 time 0.271
+OK M 108 T 9 2^8 3^13 5^6 7^1 nodes 28131 time 0.121
+OK M 110 T 8 2^13 3^8 5^7 nodes 9061 time 0.044
+OK M 108 T 8 2^25 3^5 5^1 7^2 nodes 8496 time 0.029
+OK M 105 T 8 2^10 3^6 5^1 7^2 11^1 13^3 nodes 9880 time 0.063
+OK M 124 T 5 2^6 3^1 5^3 7^1 11^1 17^2 nodes 163672 time 1.006
+OK M 117 T 7 2^6 3^2 5^6 11^1 13^3 nodes 3134 time 0.009
+OK M 124 T 7 2^3 3^1 5^4 7^2 11^4 13^1 nodes 41912 time 0.158
+OK M 112 T 6 2^20 7^2 11^2 nodes 3622 time 0.013
+OK M 104 T 6 2^7 3^1 5^3 7^1 11^1 13^3 nodes 33625 time 0.113
+OK M 100 T 5 2^6 3^3 5^7 7^1 nodes 121867 time 1.322
+OK M 100 T 9 2^19 3^1 5^4 7^5 nodes 260 time 0.001
+OK M 117 T 8 2^2 3^5 5^3 7^4 11^4 nodes 24230 time 0.070
+OK M 110 T 6 2^14 3^5 5^1 7^4 nodes 8030 time 0.049
+OK M 120 T 9 2^9 3^9 5^1 7^1 11^1 13^4 nodes 80437 time 0.844
+OK M 104 T 5 2^4 3^2 5^2 7^2 11^1 13^2 nodes 14225 time 0.032
+OK M 124 T 7 2^13 7^4 11^4 nodes 446 time 0.003
+OK M 117 T 6 2^4 3^6 5^6 11^2 nodes 17913 time 0.119
+OK M 117 T 8 2^2 3^7 5^1 7^1 11^1 13^5 nodes 1515 time 0.004
+OK M 104 T 6 2^9 5^4 7^1 13^3 nodes 53744 time 0.172
+OK M 100 T 8 2^7 3^6 5^9 7^1 nodes 50789 time 0.222
+OK M 120 T 5 2^20 3^1 5^2 7^2 nodes 39757 time 0.514
+OK M 119 T 4 2^2 5^3 7^3 11^1 13^1 nodes 63799 time 0.280
+OK M 105 T 8 2^4 3^8 5^2 7^7 nodes 5011 time 0.011
+OK M 108 T 8 2^8 3^7 5^4 7^5 nodes 6473 time 0.019
+OK M 104 T 9 2^7 3^2 5^1 7^3 13^6 nodes 2229 time 0.007
+OK M 99 T 7 2^8 3^6 5^2 11^4 nodes 87577 time 0.250
+OK M 112 T 9 2^11 3^3 5^3 7^2 11^5 nodes 12024 time 0.075
+OK M 119 T 6 2^4 3^1 5^3 7^2 13^4 nodes 135668 time 6.406
+OK M 110 T 5 2^20 3^1 5^3 7^1 nodes 52072 time 0.596
+OK M 110 T 6 2^5 3^1 5^2 7^8 nodes 120157 time 0.405
+OK M 108 T 7 2^5 3^9 5^1 7^6 nodes 36748 time 0.141
+OK M 114 T 6 2^11 3^1 5^3 7^3 11^2 nodes 1054091 time 22.391
+OK M 117 T 8 2^3 3^8 5^3 7^2 11^2 13^2 nodes 1599271 time 7.267
+OK M 124 T 7 2^4 3^4 5^1 7^1 11^2 13^4 nodes 123403 time 0.387
+OK M 114 T 8 2^2 3^4 5^3 7^3 11^3 13^2 nodes 2608219 time 44.549
+OK M 114 T 5 2^4 3^3 5^2 7^3 13^2 nodes 10821 time 0.031
+OK M 99 T 5 2^5 3^5 5^1 7^1 11^3 nodes 22674 time 0.049
+OK M 114 T 4 2^8 3^2 5^5 11^1 nodes 29613 time 0.229
+OK M 110 T 5 2^2 5^5 7^3 11^2 nodes 21949 time 0.142
+OK M 99 T 7 2^7 3^5 5^3 11^2 13^2 nodes 87721 time 0.880
+OK M 112 T 6 2^12 3^1 5^1 7^3 11^3 nodes 9879 time 0.042
+OK M 119 T 5 2^4 3^1 5^4 7^6 nodes 169528 time 2.382
+OK M 124 T 6 2^16 3^5 11^3 nodes 10051 time 0.021
+OK M 110 T 6 2^7 3^2 5^7 11^2 nodes 3148 time 0.008
+OK M 104 T 6 2^8 3^2 5^1 7^3 13^3 nodes 69639 time 0.182
+OK M 112 T 8 2^18 3^1 5^6 7^3 nodes 1706 time 0.009
+OK M 102 T 6 2^3 3^9 5^2 11^3 nodes 15959 time 0.061
+OK M 120 T 8 2^20 3^2 5^7 7^1 nodes 660 time 0.002
+OK M 117 T 7 2^2 3^6 5^3 7^2 11^3 13^1 nodes 7033 time 0.034
+OK M 110 T 8 2^13 3^1 5^1 7^2 11^5 nodes 2690 time 0.014
+OK M 124 T 6 2^11 3^7 7^1 11^3 nodes 23554 time 0.277
+OK M 104 T 4 2^13 5^1 7^2 11^1 nodes 5627 time 0.053
+OK M 102 T 3 2^4 3^5 5^1 13^1 nodes 1479 time 0.003
+OK M 99 T 7 2^10 3^6 7^1 11^4 nodes 87792 time 0.334
+OK M 119 T 5 2^19 7^2 13^1 nodes 8345 time 0.052
+OK M 100 T 9 2^15 3^1 5^3 7^7 nodes 7209 time 0.048
+OK M 124 T 6 2^3 5^3 7^2 11^3 13^2 nodes 82178 time 0.307
+OK M 99 T 8 2^2 3^13 5^5 7^2 nodes 3359 time 0.008
+OK M 114 T 5 2^4 3^3 5^8 7^1 nodes 29183 time 0.203
+OK M 104 T 8 2^6 3^6 5^1 7^3 13^4 nodes 20742 time 0.131
+OK M 124 T 7 2^16 5^1 7^2 11^4 nodes 20761 time 0.209
+OK M 100 T 7 2^13 3^5 5^7 nodes 4913 time 0.023
+OK M 119 T 8 2^4 3^7 5^1 7^2 11^1 13^1 17^3 nodes 8480 time 0.170
+OK M 120 T 9 2^14 3^12 5^2 7^3 nodes 6696 time 0.031
+OK M 99 T 7 2^15 3^5 5^3 7^3 nodes 86487 time 0.291
+OK M 119 T 7 2^1 3^7 5^2 7^2 13^2 17^2 nodes 29318 time 0.133
+OK M 99 T 7 2^18 3^5 11^3 nodes 11045 time 0.075
+OK M 117 T 7 2^3 3^14 5^1 7^4 nodes 5846 time 0.186
+OK M 99 T 8 2^8 3^2 5^1 7^3 11^5 nodes 54750 time 0.192
+OK M 117 T 5 2^7 3^5 5^3 7^1 11^2 nodes 242915 time 10.790
+OK M 110 T 7 2^7 3^6 5^3 11^4 nodes 487901 time 2.099
+OK M 117 T 7 2^4 3^5 5^1 7^3 13^4 nodes 52261 time 0.134
+OK M 116 T 7 2^15 5^4 7^1 11^3 nodes 11565 time 0.020
+OK M 117 T 7 3^10 5^3 7^3 11^2 nodes 222848 time 0.399
+OK M 120 T 9 2^14 3^2 5^10 7^1 nodes 986 time 0.004
+OK M 108 T 9 2^4 3^16 5^5 7^1 nodes 5337 time 0.015
+OK M 110 T 7 2^6 3^2 5^2 7^5 11^3 nodes 80460 time 0.567
+OK M 120 T 6 2^7 3^3 5^2 7^2 13^1 17^2 nodes 9073 time 0.027
+OK M 112 T 7 2^5 3^8 7^7 nodes 4567 time 0.010
+OK M 119 T 4 2^5 3^1 5^4 7^2 13^1 nodes 84634 time 0.475
+OK M 102 T 5 2^5 3^6 5^4 7^1 11^1 nodes 9946 time 0.033
+OK M 105 T 5 2^2 3^2 5^3 7^5 11^1 nodes 63987 time 0.856
+OK M 110 T 7 2^7 3^3 5^4 7^1 11^4 nodes 32805 time 0.207
+OK M 115 T 5 2^11 3^2 5^1 11^1 17^2 nodes 5913 time 0.024
+OK M 104 T 3 2^7 3^5 5^2 nodes 50811 time 0.176
+OK M 120 T 7 2^4 3^6 5^6 11^3 nodes 10372 time 0.019
+OK M 119 T 4 2^1 3^2 5^5 7^2 13^1 nodes 81317 time 1.103
+OK M 117 T 9 2^7 3^11 5^1 7^2 11^2 13^2 nodes 855449 time 5.825
+OK M 104 T 4 2^17 3^1 13^1 nodes 1406 time 0.006
+OK M 100 T 5 2^7 5^9 nodes 2526 time 0.006
+OK M 117 T 6 2^3 3^5 5^3 7^2 11^1 13^2 nodes 10548 time 0.040
+OK M 114 T 6 2^6 3^5 7^1 13^4 nodes 53862 time 0.137
+OK M 120 T 7 2^13 3^3 5^2 7^6 nodes 3764 time 0.011
+OK M 114 T 5 2^17 3^4 7^3 nodes 19363 time 0.101
+OK M 104 T 6 2^12 5^2 7^2 11^3 nodes 8481 time 0.011
+OK M 119 T 7 2^8 3^2 5^2 7^3 11^1 13^3 nodes 4022 time 0.017
+OK M 110 T 7 2^6 3^4 5^6 7^2 11^2 nodes 34945 time 0.088
+OK M 105 T 6 2^7 3^2 5^3 7^2 11^1 13^2 nodes 35876 time 0.113
+OK M 119 T 7 2^9 3^1 5^4 7^3 11^3 nodes 17549 time 0.053
+OK M 110 T 8 2^12 3^5 5^9 nodes 3370 time 0.011
+OK M 124 T 5 2^6 3^3 5^2 7^2 11^3 nodes 654930 time 4.838
+OK M 120 T 5 2^6 3^4 5^6 7^2 nodes 57094 time 0.195
+OK M 108 T 9 2^14 3^6 5^6 7^3 nodes 6924 time 0.020
+OK M 117 T 8 2^6 3^13 11^4 nodes 420 time 0.001
+OK M 104 T 6 2^17 3^8 5^1 7^1 nodes 4610 time 0.019
+OK M 120 T 7 2^18 3^4 5^3 7^3 nodes 28508 time 0.276
+OK M 119 T 7 2^6 3^1 5^4 7^2 13^4 nodes 59067 time 0.555
+OK M 110 T 6 2^11 3^1 5^8 7^1 nodes 14757 time 0.471
+OK M 117 T 6 2^5 3^5 5^3 7^1 13^3 nodes 243429 time 1.397
+OK M 124 T 4 2^3 3^1 5^2 7^2 11^2 13^1 nodes 7033 time 0.037
+OK M 112 T 9 2^10 3^2 5^2 7^2 11^6 nodes 121819 time 0.706
+OK M 124 T 8 2^9 3^1 5^7 11^4 nodes 47097 time 0.343
+OK M 105 T 6 2^3 3^4 5^6 7^4 nodes 124289 time 1.499
+OK M 119 T 8 2^3 3^4 5^2 7^2 11^3 17^3 nodes 36471 time 0.518
+OK M 117 T 6 2^4 3^5 5^2 7^1 11^1 13^3 nodes 20953 time 0.069
+OK M 120 T 7 2^16 3^2 5^5 7^3 nodes 2542 time 0.007
+OK M 119 T 7 2^5 3^4 5^3 7^1 17^4 nodes 358528 time 1.778
+OK M 117 T 6 2^10 3^5 5^1 7^3 11^2 nodes 54027 time 0.272
+OK M 100 T 5 2^11 3^1 5^5 7^2 nodes 168884 time 4.829
+OK M 119 T 6 2^1 3^3 5^3 7^1 13^1 17^1 19^2 nodes 3615 time 0.024
+OK M 117 T 7 2^3 3^8 5^1 7^2 11^1 13^3 nodes 237714 time 2.615
+OK M 100 T 6 2^7 3^3 5^6 7^3 nodes 33695 time 0.101
+OK M 120 T 5 2^5 3^5 5^2 7^2 11^1 13^1 nodes 19281 time 0.089
+OK M 110 T 6 2^4 3^7 5^4 7^4 nodes 20293 time 0.093
+OK M 104 T 6 2^9 3^7 5^3 11^2 nodes 33614 time 0.179
+OK M 124 T 6 2^4 3^1 7^5 11^4 nodes 6028 time 0.012
+OK M 124 T 8 2^9 3^5 7^1 11^6 nodes 58677 time 0.365
+OK M 114 T 6 2^11 3^2 5^1 13^1 17^3 nodes 3028 time 0.011
+OK M 104 T 8 2^4 3^4 5^2 7^1 11^1 13^5 nodes 9541 time 0.034
+OK M 110 T 7 2^5 3^4 5^5 11^4 nodes 13487 time 0.033
+OK M 100 T 7 2^24 3^4 5^3 nodes 2631 time 0.012
+OK M 119 T 6 2^6 3^5 5^1 7^4 13^2 nodes 67131 time 0.394
+OK M 110 T 8 2^9 3^1 5^5 7^2 11^4 nodes 64334 time 0.389
+OK M 117 T 5 2^9 3^7 11^3 nodes 333630 time 1.710
+OK M 116 T 5 2^9 5^3 7^1 11^3 nodes 81840 time 0.536
+OK M 99 T 9 2^13 3^3 5^1 11^6 nodes 2181 time 0.007
+OK M 114 T 5 2^7 3^3 5^3 11^1 13^2 nodes 293486 time 2.284
+OK M 115 T 3 2^7 3^3 5^2 13^1 nodes 269664 time 1.733
+OK M 115 T 6 2^1 5^4 7^5 13^2 nodes 968 time 0.002
+OK M 105 T 7 2^7 3^6 5^8 7^1 nodes 51870 time 0.213
+OK M 108 T 5 2^9 3^12 7^1 nodes 42315 time 0.280
+OK M 108 T 6 2^9 3^11 7^3 nodes 153873 time 0.571
+OK M 110 T 7 2^7 3^11 5^4 7^2 nodes 7175 time 0.018
+OK M 99 T 6 2^4 3^6 5^3 7^2 11^2 nodes 44231 time 0.139
+OK M 120 T 7 2^9 3^7 5^3 7^2 11^2 nodes 667157 time 3.257
+OK M 124 T 5 2^6 3^2 7^4 11^3 nodes 298077 time 1.523
+OK M 104 T 6 2^10 3^2 5^1 7^1 11^4 nodes 11339 time 0.063
+OK M 119 T 5 2^7 3^4 5^2 7^1 17^2 nodes 280016 time 2.239
+OK M 110 T 9 2^8 3^6 5^4 7^3 11^1 13^2 nodes 4491410 time 44.645
+OK M 100 T 8 2^10 3^2 5^10 7^1 nodes 2713 time 0.006
+OK M 119 T 5 2^2 5^3 7^6 11^1 nodes 31306 time 0.134
+OK M 115 T 8 2^7 3^3 5^3 7^1 13^1 17^1 19^3 nodes 7574 time 0.103
+OK M 117 T 9 2^7 3^4 5^1 7^1 11^1 13^6 nodes 3802 time 0.020
+OK M 119 T 6 2^1 3^4 5^3 7^2 17^2 19^1 nodes 3489 time 0.009
+OK M 102 T 5 2^8 3^2 7^2 11^1 13^2 nodes 1693 time 0.004
+OK M 100 T 7 2^25 3^3 5^3 nodes 1502 time 0.004
+OK M 110 T 7 2^6 3^8 5^4 7^4 nodes 11148 time 0.038
+OK M 119 T 6 2^4 3^4 5^2 7^1 13^1 17^3 nodes 20398 time 0.051
+OK M 102 T 3 2^8 3^3 5^1 13^1 nodes 2969 time 0.006
+OK M 100 T 6 2^13 5^7 7^1 nodes 2823 time 0.007
+OK M 114 T 6 2^5 3^7 5^1 7^2 11^3 nodes 9649 time 0.026
+OK M 117 T 6 2^7 3^8 7^1 13^3 nodes 6371 time 0.021
+OK M 117 T 5 2^6 3^6 5^2 11^3 nodes 23956 time 0.055
+OK M 105 T 9 2^1 3^9 5^2 7^2 11^1 13^4 nodes 40705 time 0.141
+OK M 115 T 6 2^7 5^4 7^2 13^3 nodes 52652 time 0.141
+OK M 99 T 4 2^3 3^8 5^2 11^1 nodes 1788 time 0.003
+OK M 124 T 7 2^3 3^3 5^3 11^2 13^3 19^1 nodes 86720 time 0.921
+OK M 115 T 5 2^8 3^6 5^2 13^2 nodes 4150 time 0.012
+OK M 108 T 5 2^4 3^11 5^1 7^1 11^1 nodes 13565 time 0.055
+OK M 104 T 6 2^26 3^3 5^1 nodes 8106 time 0.059
+OK M 104 T 5 2^17 3^1 5^2 7^1 11^1 nodes 18607 time 0.404
+OK M 112 T 8 2^14 3^7 7^6 nodes 9238 time 0.046
+OK M 104 T 6 2^6 3^4 7^3 13^3 nodes 797 time 0.002
+OK M 116 T 6 2^19 5^1 7^2 11^2 nodes 105778 time 1.057
+OK M 110 T 8 2^13 3^5 5^3 11^4 nodes 35311 time 0.218
+OK M 104 T 6 2^8 3^1 5^2 7^3 11^1 13^2 nodes 61023 time 1.291
+OK M 119 T 7 2^6 3^2 5^1 7^3 11^3 13^2 nodes 20485 time 0.145
+OK M 112 T 5 2^11 3^6 7^4 nodes 199324 time 0.865
+OK M 119 T 8 2^7 3^3 7^4 13^5 nodes 46083 time 0.112
+OK M 105 T 9 2^7 3^10 5^6 7^3 nodes 199691 time 0.463
+OK M 114 T 4 2^6 3^2 5^5 13^1 nodes 46778 time 0.287
+OK M 110 T 5 2^2 3^2 5^4 7^3 11^2 nodes 37970 time 0.979
+OK M 124 T 6 2^11 3^1 7^4 11^2 13^1 nodes 538 time 0.003
+OK M 114 T 7 2^5 3^3 5^3 7^1 11^2 13^3 nodes 418668 time 10.078
+OK M 117 T 7 2^11 3^5 5^2 7^2 11^3 nodes 32791 time 0.166
+OK M 110 T 6 2^4 3^1 5^6 7^1 11^3 nodes 5233 time 0.012
+OK M 100 T 6 2^7 3^4 5^3 7^1 11^3 nodes 29006 time 0.164
+OK M 120 T 8 2^9 3^3 5^5 7^1 11^4 nodes 12358 time 0.095
+OK M 115 T 5 2^3 3^3 5^3 7^1 13^3 nodes 21830 time 0.074
+OK M 112 T 8 2^12 3^2 5^9 7^2 nodes 2952 time 0.015
+OK M 108 T 8 2^6 3^12 5^4 7^3 nodes 15860 time 0.061
+OK M 100 T 4 2^8 3^4 5^5 nodes 42162 time 0.264
+OK M 117 T 6 2^6 3^10 7^2 11^2 nodes 5199 time 0.022
+OK M 119 T 5 2^2 3^7 7^5 11^1 nodes 20331 time 0.263
+OK M 120 T 7 2^9 3^8 5^2 7^1 11^3 nodes 20172 time 0.173
+OK M 117 T 8 2^6 3^6 5^1 7^1 11^2 13^4 nodes 6200 time 0.075
+OK M 99 T 6 2^4 3^4 5^2 7^4 11^2 nodes 16332 time 0.038
+OK M 99 T 6 2^2 3^4 7^6 11^2 nodes 34565 time 0.093
+OK M 124 T 8 2^3 3^3 5^3 7^2 11^4 13^2 nodes 13117 time 0.052
+OK M 117 T 5 2^1 3^5 5^6 11^2 nodes 347216 time 6.427
+OK M 104 T 7 2^11 3^6 5^3 11^3 nodes 5414 time 0.016
+OK M 100 T 8 2^23 3^4 5^5 nodes 2231 time 0.012
+OK M 114 T 6 2^13 3^5 5^3 11^2 nodes 137737 time 0.680
+OK M 102 T 6 2^7 3^6 5^3 7^4 nodes 210048 time 0.777
+OK M 108 T 9 2^15 3^17 nodes 82 time 0.001
+OK M 108 T 8 2^6 3^12 5^7 nodes 1228 time 0.002
+OK M 119 T 5 2^8 3^1 7^5 11^2 nodes 658326 time 18.752
+OK M 110 T 7 2^2 3^3 5^3 7^2 11^3 13^2 nodes 26969 time 0.155
+OK M 119 T 5 2^6 5^4 7^3 11^2 nodes 587822 time 1.572
+OK M 108 T 8 2^16 3^11 7^3 nodes 6079 time 0.036
+OK M 108 T 8 2^10 3^14 5^4 nodes 6089 time 0.025
+OK M 99 T 6 2^4 3^8 5^3 7^1 11^2 nodes 17513 time 0.134
+OK M 114 T 5 2^3 3^7 5^6 7^1 nodes 31050 time 0.697
+OK M 124 T 6 2^12 7^3 11^4 nodes 19440 time 0.078
+OK M 117 T 6 2^2 3^5 7^7 11^1 nodes 13013 time 0.074
+OK M 99 T 9 2^7 3^6 5^3 7^1 11^2 13^3 nodes 6493 time 0.116
+OK M 104 T 6 2^7 3^4 5^2 11^1 13^3 nodes 60210 time 0.243
+OK M 117 T 6 2^5 3^6 7^2 11^4 nodes 20854 time 0.060
+OK M 117 T 4 2^15 3^3 7^1 11^1 nodes 9207 time 0.079
+OK M 115 T 4 2^6 3^1 5^2 7^3 13^1 nodes 19260 time 0.072
+OK M 104 T 5 2^7 3^1 5^3 7^4 11^1 nodes 8668 time 0.059
+OK M 112 T 9 2^15 3^10 7^5 nodes 9210 time 0.053
+OK M 120 T 9 2^8 3^4 5^3 7^1 11^1 13^5 nodes 9883 time 0.091
+OK M 120 T 7 2^16 3^5 5^2 11^3 nodes 3626 time 0.009
+OK M 99 T 8 2^6 3^8 5^1 7^2 11^4 nodes 5301 time 0.016
+OK M 99 T 4 2^8 3^4 5^1 11^2 nodes 93504 time 0.890
+OK M 104 T 6 2^12 5^5 7^1 11^2 nodes 2499 time 0.012
+OK M 117 T 5 2^1 3^4 5^6 13^2 nodes 90764 time 1.058
+OK M 110 T 6 2^3 3^9 5^4 7^3 nodes 4704 time 0.013
+OK M 104 T 8 2^15 3^3 7^1 11^1 13^4 nodes 1674 time 0.007
+OK M 117 T 6 2^5 3^7 5^3 7^2 11^2 nodes 80166 time 0.343
+OK M 110 T 5 2^7 3^1 5^1 7^7 nodes 94252 time 0.267
+OK M 120 T 9 2^20 3^2 5^6 7^3 nodes 1064 time 0.003
+OK M 119 T 5 2^4 3^5 5^1 7^2 11^3 nodes 40089 time 0.381
+OK M 120 T 9 2^12 3^9 5^4 7^4 nodes 511828 time 3.124
+OK M 124 T 6 2^6 3^2 5^1 7^2 11^5 nodes 7870 time 0.015
+OK M 117 T 7 2^1 3^6 5^6 7^1 11^3 nodes 12483 time 0.064
+OK M 124 T 7 2^4 3^10 5^2 11^4 nodes 19431 time 0.091
+OK M 117 T 5 2^2 3^10 5^1 7^4 nodes 50331 time 0.656
+OK M 120 T 6 2^9 3^4 5^3 7^5 nodes 527256 time 1.954
+OK M 104 T 5 2^9 3^1 5^4 7^4 nodes 108737 time 5.618
+OK M 99 T 6 2^7 3^2 5^3 11^4 nodes 3621 time 0.010
+OK M 124 T 8 2^7 3^1 5^2 7^2 11^1 13^2 17^3 nodes 54607 time 0.469
+OK M 112 T 6 2^15 3^10 5^1 7^1 nodes 9364 time 0.051
+OK M 102 T 4 2^16 3^5 nodes 8365 time 0.030
+OK M 112 T 4 2^16 3^1 7^3 nodes 21110 time 0.131
+OK M 112 T 8 2^15 3^6 5^2 7^5 nodes 9482 time 0.046
+OK M 110 T 8 2^11 3^2 5^7 7^4 nodes 38790 time 0.225
+OK M 120 T 6 2^7 3^1 5^4 7^1 17^3 nodes 131078 time 0.466
+OK M 117 T 6 2^7 3^8 5^1 7^1 11^3 nodes 9959 time 0.075
+OK M 110 T 8 2^14 3^11 5^1 7^3 nodes 19975 time 0.151
+OK M 105 T 6 2^3 3^4 5^5 7^5 nodes 129897 time 1.739
+OK M 119 T 4 2^1 3^5 5^3 7^1 11^1 13^1 nodes 639438 time 22.289
+OK M 115 T 5 2^7 3^5 5^3 13^2 nodes 1046670 time 6.701
+OK M 120 T 8 2^21 3^10 5^1 7^1 nodes 898 time 0.006
+OK M 114 T 7 2^11 3^1 5^6 11^3 nodes 3611 time 0.016
+OK M 124 T 8 2^3 3^3 5^3 7^2 11^6 nodes 25591 time 0.053
+OK M 124 T 7 2^4 3^5 5^1 7^2 11^3 17^2 nodes 26263 time 0.232
+OK M 124 T 5 2^14 3^1 7^3 11^2 nodes 481473 time 17.336
+OK M 112 T 5 2^11 5^2 7^2 13^2 nodes 1684 time 0.004
+OK M 119 T 7 2^7 3^2 7^2 13^1 17^4 nodes 772 time 0.002
+OK M 120 T 7 2^18 3^3 5^6 7^1 nodes 6398 time 0.032
+OK M 117 T 7 2^4 3^5 5^5 11^4 nodes 8201 time 0.023
+OK M 112 T 6 2^8 3^2 7^8 nodes 41939 time 0.085
+OK M 104 T 5 2^13 3^8 7^2 nodes 10184 time 0.041
+OK M 105 T 9 2^11 3^12 5^4 7^2 nodes 448 time 0.002
+OK M 117 T 6 2^4 3^4 5^4 11^4 nodes 94389 time 0.248
+OK M 108 T 5 2^16 3^8 7^1 nodes 28019 time 0.325
+OK M 108 T 7 2^17 3^10 7^2 nodes 1814 time 0.009
+OK M 100 T 9 2^15 3^5 5^9 nodes 8231 time 0.026
+OK M 110 T 8 2^10 3^11 5^3 7^3 nodes 351188 time 1.291
+OK M 124 T 6 2^2 3^5 5^1 7^3 11^4 nodes 8103 time 0.015
+OK M 99 T 6 2^3 3^5 5^6 7^3 nodes 30459 time 0.072
+OK M 100 T 6 2^21 3^2 5^3 7^1 nodes 2713 time 0.011
+OK M 124 T 6 2^11 3^2 7^2 11^2 13^2 nodes 2130533 time 30.067
+OK M 114 T 6 2^12 3^7 5^1 7^1 11^2 nodes 1736 time 0.007
+OK M 114 T 6 2^8 3^2 7^8 nodes 40635 time 0.090
+OK M 104 T 7 2^19 3^2 7^1 13^3 nodes 1128 time 0.002
+OK M 124 T 6 2^8 3^3 5^1 11^2 13^3 nodes 530543 time 3.145
+OK M 108 T 4 2^4 3^11 5^1 nodes 5363 time 0.014
+OK M 102 T 5 2^8 3^4 7^1 11^1 13^2 nodes 2262 time 0.008
+OK M 99 T 9 2^8 3^3 7^3 11^6 nodes 3411 time 0.007
+OK M 120 T 5 2^18 3^1 5^5 nodes 34688 time 0.571
+OK M 100 T 6 2^3 5^5 7^4 11^2 nodes 16210 time 0.121
+OK M 119 T 5 2^10 3^2 5^1 7^2 17^2 nodes 3871 time 0.018
+OK M 99 T 9 2^12 3^3 5^1 7^1 11^6 nodes 2222 time 0.008
+OK M 120 T 7 2^13 3^8 5^6 nodes 6092 time 0.029
+OK M 117 T 6 2^13 3^7 11^3 nodes 2066 time 0.009
+OK M 120 T 8 2^12 3^3 5^5 11^2 13^2 nodes 141779 time 0.597
+OK M 99 T 4 2^1 3^11 11^1 nodes 2195 time 0.004
+OK M 99 T 4 2^8 3^2 7^1 11^1 13^1 nodes 3521 time 0.007
+OK M 115 T 4 2^10 3^2 5^2 11^1 13^1 nodes 15654 time 0.065
+OK M 114 T 7 2^6 3^5 5^4 11^4 nodes 27771 time 0.060
+OK M 114 T 6 2^10 3^3 7^4 13^2 nodes 1708 time 0.004
+OK M 120 T 7 2^10 3^11 5^3 7^2 nodes 132268 time 0.692
+OK M 105 T 7 2^3 3^4 5^4 7^3 11^3 nodes 24636 time 0.072
+OK M 110 T 8 2^6 3^1 5^7 7^6 nodes 13825 time 0.045
+OK M 112 T 7 2^20 3^2 5^2 7^4 nodes 10490 time 0.083
+OK M 117 T 9 2^11 3^3 7^4 13^5 nodes 46469 time 0.156
+OK M 120 T 7 2^17 3^11 5^1 7^1 nodes 5622 time 0.033
+OK M 99 T 7 2^5 3^9 5^2 7^5 nodes 5466 time 0.018
+OK M 110 T 7 2^8 5^9 11^2 nodes 5834 time 0.023
+OK M 119 T 7 2^4 3^1 5^1 7^8 11^2 nodes 419624 time 7.511
+OK M 112 T 7 2^9 3^6 5^1 7^2 13^3 nodes 858310 time 20.809
+OK M 99 T 4 2^4 3^4 5^3 11^2 nodes 58105 time 0.245
+OK M 108 T 5 2^9 3^7 5^2 7^1 11^1 nodes 11115 time 0.056
+OK M 124 T 7 2^3 3^6 5^1 7^2 11^5 nodes 9885 time 0.026
+OK M 105 T 9 2^2 3^12 5^5 7^4 nodes 2348 time 0.008
+OK M 119 T 8 2^9 3^3 5^4 7^2 11^2 13^2 nodes 123651 time 3.221
+OK M 117 T 4 2^11 3^6 13^1 nodes 13062 time 0.084
+OK M 115 T 4 2^6 3^2 5^1 7^2 11^1 13^1 nodes 1890 time 0.005
+OK M 112 T 9 2^20 3^12 7^2 nodes 248 time 0.002
+OK M 119 T 8 2^1 3^4 5^5 7^3 11^1 13^3 nodes 116288 time 3.577
+OK M 104 T 8 2^11 3^3 5^1 7^3 13^4 nodes 12684 time 0.069
+OK M 99 T 7 2^6 3^4 5^2 7^2 11^4 nodes 1271 time 0.003
+OK M 110 T 8 2^14 3^5 5^4 7^4 nodes 5523 time 0.012
+OK M 108 T 9 2^13 3^7 7^1 11^5 nodes 3504 time 0.017
+OK M 99 T 8 2^12 3^6 7^2 11^4 nodes 4365 time 0.017
+OK M 99 T 4 2^8 3^4 5^3 11^1 nodes 121278 time 0.797
+OK M 120 T 7 2^8 3^4 5^8 7^2 nodes 31258 time 0.157
+OK M 112 T 9 2^8 3^15 5^3 7^2 nodes 9515 time 0.030
+OK M 102 T 6 2^2 3^6 5^1 7^1 11^1 13^3 nodes 1437 time 0.004
+OK M 120 T 7 2^10 3^3 5^9 7^1 nodes 19238 time 0.102
+OK M 99 T 8 2^6 3^6 5^7 7^3 nodes 4140 time 0.009
+OK M 102 T 4 2^6 3^3 5^2 13^2 nodes 12552 time 0.035
+OK M 117 T 5 2^9 3^10 7^1 11^1 nodes 9803 time 0.037
+OK M 114 T 4 2^7 3^3 7^4 11^1 nodes 390471 time 4.360
+OK M 117 T 6 2^2 3^11 7^4 11^1 nodes 6357 time 0.074
+OK M 105 T 6 2^6 3^9 5^4 7^2 nodes 3918 time 0.009
+OK M 112 T 9 2^8 3^2 5^9 7^4 nodes 1263 time 0.004
+OK M 110 T 8 2^8 5^3 7^3 11^2 13^3 nodes 806397 time 11.509
+OK M 117 T 6 2^4 3^7 5^2 11^2 13^2 nodes 38677 time 0.097
+OK M 112 T 9 2^29 3^2 5^2 7^2 nodes 1211 time 0.008
+OK M 99 T 4 2^14 3^4 11^1 nodes 21075 time 0.123
+OK M 120 T 9 2^11 3^5 5^3 7^7 nodes 1002872 time 6.012
+OK M 124 T 7 2^3 3^3 5^2 7^2 11^1 13^1 17^3 nodes 9275 time 0.041
+OK M 124 T 5 2^9 5^3 11^4 nodes 1309100 time 4.820
+OK M 117 T 5 2^4 3^4 5^7 11^1 nodes 133995 time 0.717
+OK M 110 T 5 2^1 3^8 5^6 7^1 nodes 33289 time 0.682
+OK M 100 T 5 2^2 3^2 5^5 7^2 11^2 nodes 101869 time 1.874
+OK M 117 T 7 2^2 3^5 5^3 7^1 11^5 nodes 94978 time 0.585
+OK M 100 T 5 2^17 3^4 5^3 nodes 2631 time 0.010
+OK M 99 T 8 2^6 3^11 5^4 7^3 nodes 22002 time 0.055
+OK M 120 T 8 2^10 3^6 5^4 7^5 nodes 10207 time 0.047
+OK M 99 T 6 2^13 3^4 5^2 7^1 11^2 nodes 43159 time 0.347
+OK M 119 T 4 2^8 3^1 5^1 7^2 13^2 nodes 133938 time 3.781
+OK M 117 T 7 2^1 3^14 5^4 7^2 nodes 4516 time 0.019
+OK M 120 T 8 2^15 3^10 5^4 7^1 nodes 13668 time 0.074
+OK M 102 T 6 2^7 3^1 5^1 7^4 11^3 nodes 33100 time 0.086
+OK M 99 T 8 2^6 3^3 5^1 7^5 11^4 nodes 10717 time 0.039
+OK M 112 T 7 2^12 3^2 7^3 11^4 nodes 4183 time 0.022
+OK M 114 T 4 2^5 3^5 5^2 11^1 13^1 nodes 5431 time 0.012
+OK M 104 T 5 2^11 3^3 5^1 7^1 13^2 nodes 2230 time 0.010
+OK M 117 T 6 2^5 3^6 5^4 11^3 nodes 34592 time 0.133
+OK M 99 T 8 2^8 3^5 11^6 nodes 67814 time 0.218
+OK M 114 T 5 2^7 3^1 5^5 7^1 11^2 nodes 8832 time 0.061
+OK M 112 T 9 2^13 3^8 5^4 7^4 nodes 4530 time 0.027
+OK M 104 T 4 2^15 3^3 5^1 11^1 nodes 15685 time 0.130
+OK M 105 T 8 2^7 3^4 5^2 7^2 11^5 nodes 5448 time 0.020
+OK M 119 T 5 2^9 7^5 11^2 nodes 505248 time 1.718
+OK M 110 T 7 2^4 3^12 5^2 7^4 nodes 20607 time 0.119
+OK M 110 T 5 2^9 5^4 11^3 nodes 57107 time 0.196
+OK M 104 T 7 2^8 3^2 5^3 7^2 11^4 nodes 109278 time 0.662
+OK M 108 T 8 2^13 3^16 5^1 nodes 6123 time 0.025
+OK M 104 T 6 2^8 3^5 5^1 7^3 11^2 nodes 136141 time 2.505
+OK M 124 T 4 2^3 3^3 5^2 7^1 11^2 13^1 nodes 8166 time 0.021
+OK M 120 T 8 2^4 3^5 5^3 7^3 13^4 nodes 45112 time 0.178
+OK M 114 T 4 2^9 3^2 5^1 7^1 11^1 13^1 nodes 1821 time 0.005
+OK M 102 T 6 2^3 3^4 7^6 11^2 nodes 33362 time 0.077
+OK M 120 T 8 2^5 3^6 5^3 7^4 11^3 nodes 436359 time 3.846
+OK M 99 T 5 2^3 3^5 5^5 7^1 11^1 nodes 12946 time 0.039
+OK M 114 T 7 2^4 3^10 5^1 7^2 11^3 nodes 16776 time 0.118
+OK M 119 T 5 2^8 3^5 7^1 11^1 13^2 nodes 113158 time 0.447
+OK M 112 T 9 2^29 3^5 7^2 nodes 1495 time 0.009
+OK M 104 T 5 2^14 3^5 5^3 7^1 nodes 149232 time 2.653
+OK M 117 T 5 2^5 3^5 5^4 7^2 11^1 nodes 1749717 time 13.368
+OK M 115 T 6 2^4 3^5 5^4 13^3 nodes 69027 time 0.163
+OK M 117 T 9 2^5 3^4 5^1 7^3 13^6 nodes 100958 time 0.249
+OK M 110 T 7 2^18 3^1 5^1 11^4 nodes 562 time 0.002
+OK M 100 T 9 2^12 3^10 5^6 7^1 nodes 10394 time 0.091
+OK M 119 T 6 2^3 3^4 5^5 7^1 11^2 13^1 nodes 31587 time 0.121
+OK M 99 T 6 2^1 3^4 5^5 7^1 11^3 nodes 16490 time 0.052
+OK M 112 T 8 2^14 3^2 5^5 7^5 nodes 9615 time 0.060
+OK M 119 T 5 2^8 5^1 7^6 11^1 nodes 6142 time 0.014
+OK M 112 T 7 2^16 3^4 7^2 11^3 nodes 966 time 0.002
+OK M 124 T 8 2^9 3^3 5^2 7^1 11^6 nodes 20528 time 0.054
+OK M 117 T 8 2^2 3^5 5^2 7^3 11^1 13^4 nodes 206615 time 3.380
+OK M 120 T 6 2^9 3^4 5^4 7^1 13^2 nodes 54537 time 0.566
+OK M 120 T 9 2^25 3^4 5^1 7^4 nodes 664 time 0.007
+OK M 104 T 6 2^19 3^2 5^4 7^1 nodes 4497 time 0.029
+OK M 120 T 6 2^5 3^7 5^1 7^2 11^1 13^2 nodes 12835 time 0.044
+OK M 102 T 5 2^12 3^1 5^1 7^2 11^2 nodes 13337 time 0.065
+OK M 99 T 6 2^4 3^3 5^4 11^4 nodes 35137 time 0.196
+OK M 124 T 6 2^6 3^1 5^1 7^2 11^2 13^3 nodes 105370 time 0.458
+OK M 105 T 8 2^8 3^5 5^5 7^5 nodes 84180 time 0.333
+OK M 110 T 5 2^1 3^9 5^2 7^4 nodes 62756 time 1.556
+OK M 119 T 5 2^12 3^5 7^1 13^2 nodes 9295 time 0.056
+OK M 117 T 8 2^5 3^18 7^2 nodes 1900 time 0.007
+OK M 117 T 5 2^3 3^6 5^1 7^1 13^3 nodes 9348 time 0.028
+OK M 117 T 9 2^9 3^6 5^4 11^1 13^4 nodes 853127 time 5.704
+OK M 117 T 8 2^4 3^11 7^2 11^4 nodes 5954 time 0.016
+OK M 124 T 8 2^21 3^2 7^1 11^4 nodes 8816 time 0.016
+OK M 104 T 6 2^16 5^3 7^1 11^2 nodes 1514 time 0.003
+OK M 120 T 7 2^27 3^2 5^1 7^2 nodes 1407 time 0.009
+OK M 115 T 4 2^8 3^3 5^1 7^2 13^1 nodes 10144 time 0.036
+OK M 117 T 8 2^3 3^15 5^4 7^2 nodes 22624 time 0.052
+OK M 114 T 8 2^9 3^2 5^2 7^1 11^2 13^4 nodes 158939 time 2.659
+OK M 110 T 8 2^10 3^7 5^8 7^1 nodes 14489 time 0.111
+OK M 108 T 8 2^15 3^13 7^2 nodes 198 time 0.001
+OK M 110 T 7 2^7 3^8 5^5 7^3 nodes 97846 time 0.404
+OK M 105 T 8 2^2 3^12 5^5 7^3 nodes 4318 time 0.011
+OK M 108 T 8 2^7 3^13 5^6 nodes 6302 time 0.011
+OK M 99 T 8 2^3 3^11 5^5 7^3 nodes 9299 time 0.023
+OK M 99 T 8 2^7 3^6 5^1 7^3 11^4 nodes 39070 time 0.193
+OK M 120 T 7 2^7 3^5 5^2 7^1 13^1 17^3 nodes 39028 time 0.223
+OK M 112 T 6 2^6 3^11 7^4 nodes 9753 time 0.048
+OK M 116 T 5 2^5 5^6 7^2 13^1 nodes 39661 time 0.150
+OK M 99 T 6 2^1 3^7 5^2 7^2 11^3 nodes 1181 time 0.003
+OK M 119 T 7 2^5 3^6 5^2 7^2 11^2 13^2 nodes 294852 time 1.091
+OK M 104 T 5 2^13 5^5 7^2 nodes 4416 time 0.020
+OK M 119 T 7 3^3 5^2 7^3 11^1 13^2 17^2 nodes 78963 time 0.263
+OK M 104 T 6 2^8 3^5 5^1 7^1 13^3 nodes 92265 time 0.298
+OK M 112 T 7 2^12 3^13 7^2 nodes 979 time 0.004
+OK M 119 T 7 2^3 3^3 5^3 7^3 13^4 nodes 565962 time 2.384
+OK M 117 T 8 2^7 3^5 5^3 7^2 13^4 nodes 21528 time 0.069
+OK M 120 T 7 2^11 3^2 5^2 7^3 13^3 nodes 20926 time 0.122
+OK M 119 T 5 2^7 3^2 5^1 7^3 11^3 nodes 41502 time 2.991
+OK M 99 T 6 2^1 3^7 5^2 7^6 nodes 4100 time 0.007
+OK M 114 T 9 2^2 3^3 5^6 7^2 11^1 13^1 17^1 19^2 nodes 3502481 time 81.503
+OK M 120 T 8 2^22 3^7 5^3 7^1 nodes 1008 time 0.007
+OK M 120 T 9 2^11 3^6 5^10 nodes 600 time 0.002
+OK M 117 T 7 2^13 3^9 13^3 nodes 84811 time 0.473
+OK M 124 T 8 2^4 3^2 5^2 7^3 11^6 nodes 128146 time 0.844
+OK M 120 T 6 2^11 3^14 5^1 nodes 21403 time 0.316
+OK M 105 T 9 2^4 3^4 5^3 7^9 nodes 7058 time 0.018
+OK M 114 T 7 2^10 3^6 5^6 7^2 nodes 9535 time 0.041
+OK M 110 T 6 2^6 3^4 5^4 7^5 nodes 17776 time 0.054
+OK M 112 T 8 2^9 3^8 5^3 7^5 nodes 114119 time 0.631
+OK M 108 T 7 2^4 3^14 5^4 7^1 nodes 31972 time 0.186
+OK M 120 T 7 2^4 3^11 5^4 7^3 nodes 97183 time 0.498
+OK M 114 T 7 2^10 3^3 5^3 13^4 nodes 2174 time 0.006
+OK M 102 T 7 2^6 3^9 5^1 11^4 nodes 44409 time 0.186
+OK M 114 T 6 2^5 3^4 5^3 7^2 11^3 nodes 33255 time 0.086
+OK M 119 T 5 2^5 3^1 5^2 7^2 13^1 17^2 nodes 27397 time 0.123
+OK M 114 T 5 2^10 3^3 5^1 7^1 11^3 nodes 52709 time 0.403
+OK M 112 T 7 2^10 3^6 5^1 7^2 11^1 13^2 nodes 1983 time 0.010
+OK M 112 T 8 2^7 3^4 5^1 7^9 nodes 324573 time 1.046
+OK M 99 T 7 2^1 3^8 5^4 7^1 11^3 nodes 2051 time 0.009
+OK M 99 T 8 2^4 3^8 5^3 7^1 11^4 nodes 7367 time 0.026
+OK M 99 T 5 2^7 3^6 5^2 11^2 nodes 19141 time 0.057
+OK M 119 T 5 2^4 3^4 5^2 7^3 11^1 13^1 nodes 93653 time 1.987
+OK M 105 T 8 2^13 3^5 5^3 7^5 nodes 32589 time 0.209
+OK M 104 T 5 2^5 3^4 5^3 7^1 13^2 nodes 204282 time 1.007
+OK M 99 T 6 2^3 3^13 11^2 nodes 479 time 0.002
+OK M 110 T 6 2^20 3^2 5^4 7^1 nodes 7413 time 0.041
+OK M 114 T 4 2^10 3^1 5^5 7^1 nodes 70245 time 1.345
+OK M 112 T 9 2^27 3^3 7^4 nodes 166 time 0.001
+OK M 110 T 5 2^13 3^1 5^6 7^1 nodes 35001 time 1.095
+OK M 112 T 9 2^8 3^6 5^9 7^2 nodes 9454 time 0.035
+OK M 102 T 4 2^3 3^7 5^1 11^2 nodes 671 time 0.001
+OK M 99 T 7 2^4 3^3 5^7 11^3 nodes 5119 time 0.009
+OK M 112 T 5 2^9 3^2 5^1 7^6 nodes 67951 time 1.069
+OK M 110 T 5 2^7 3^9 5^2 7^2 nodes 115761 time 0.694
+OK M 102 T 6 2^8 3^3 5^1 7^2 13^3 nodes 82205 time 0.325
+OK M 102 T 6 2^8 3^6 5^1 13^3 nodes 1777 time 0.006
+OK M 105 T 8 2^5 3^3 5^4 7^3 11^4 nodes 17763 time 0.089
+OK M 99 T 8 2^6 3^5 5^4 7^1 11^4 nodes 12522 time 0.065
+OK M 100 T 7 2^16 3^1 5^4 7^4 nodes 260 time 0.002
+OK M 105 T 9 2^6 3^9 5^6 7^4 nodes 756 time 0.005
+OK M 120 T 9 2^15 3^6 5^2 7^6 nodes 10138 time 0.085
+OK M 120 T 8 2^17 3^9 5^5 nodes 9363 time 0.046
+OK M 104 T 7 2^10 3^3 5^2 7^1 13^4 nodes 7016 time 0.030
+OK M 124 T 8 2^12 3^4 7^2 11^5 nodes 720 time 0.007
+OK M 124 T 4 2^3 3^2 5^1 7^4 11^2 nodes 660974 time 14.770
+OK M 108 T 6 2^8 3^16 nodes 8830 time 0.030
+OK M 99 T 8 2^5 3^18 5^1 7^1 nodes 2179 time 0.009
+OK M 104 T 6 2^6 3^3 5^4 7^1 11^1 13^2 nodes 7643 time 0.030
+OK M 108 T 7 2^7 3^16 5^1 7^1 nodes 6906 time 0.027
+OK M 120 T 6 2^17 3^3 5^5 7^1 nodes 127513 time 1.434
+OK M 114 T 7 2^8 3^2 5^3 11^1 13^1 17^3 nodes 40307 time 0.196
+OK M 110 T 8 2^12 3^2 5^1 7^2 11^5 nodes 2456 time 0.009
+OK M 105 T 9 2^8 3^4 5^3 7^8 nodes 9739 time 0.023
+OK M 119 T 6 2^1 3^4 5^2 7^3 13^1 17^1 19^1 nodes 7133 time 0.017
+OK M 110 T 8 2^18 3^6 5^4 7^2 nodes 9947 time 0.028
+OK M 112 T 9 2^19 3^2 5^4 7^5 nodes 5178 time 0.011
+OK M 120 T 9 2^21 3^8 5^5 nodes 5268 time 0.017
+OK M 114 T 6 2^7 3^6 7^1 11^4 nodes 101824 time 0.498
+OK M 102 T 3 2^7 3^1 5^3 11^1 nodes 8740 time 0.043
+OK M 100 T 5 2^9 3^3 5^7 nodes 36787 time 0.125
+OK M 110 T 5 2^10 3^1 5^2 7^1 11^3 nodes 57662 time 0.353
+OK M 110 T 5 2^7 3^1 5^8 7^1 nodes 50924 time 0.295
+OK M 100 T 7 2^6 3^1 5^5 13^4 nodes 6509 time 0.010
+OK M 120 T 7 2^8 3^6 5^3 11^4 nodes 880955 time 4.771
+OK M 105 T 7 2^1 3^15 5^1 7^3 nodes 2134 time 0.016
+OK M 104 T 6 2^6 3^9 5^1 11^3 nodes 37866 time 0.136
+OK M 117 T 5 2^4 3^9 7^2 11^2 nodes 408135 time 2.500
+OK M 108 T 7 2^19 3^5 7^4 nodes 9345 time 0.055
+OK M 112 T 9 2^26 3^8 7^2 nodes 1495 time 0.012
+OK M 117 T 6 2^3 3^5 5^1 7^2 11^1 13^3 nodes 44179 time 0.138
+OK M 117 T 7 2^10 3^15 5^1 7^1 nodes 9733 time 0.045
+OK M 102 T 6 2^14 3^5 5^2 11^2 nodes 40119 time 0.300
+OK M 110 T 5 2^12 3^3 5^3 7^3 nodes 38851 time 0.514
+OK M 114 T 5 2^3 3^4 5^4 7^1 13^2 nodes 4302 time 0.010
+OK M 110 T 4 2^9 3^2 5^3 11^2 nodes 181570 time 2.414
+OK M 104 T 6 2^22 3^2 7^3 nodes 7172 time 0.068
+OK M 99 T 6 2^2 3^9 5^6 7^1 nodes 2174 time 0.007
+OK M 110 T 6 2^16 3^6 5^1 11^2 nodes 5500 time 0.016
+OK M 120 T 9 2^13 3^11 5^2 7^4 nodes 736 time 0.005
+OK M 119 T 5 3^4 5^3 7^2 17^2 nodes 3344 time 0.010
+OK M 108 T 9 2^10 3^12 5^6 7^1 nodes 7062 time 0.022
+OK M 117 T 6 2^9 3^7 7^1 13^3 nodes 2102 time 0.006
+OK M 110 T 7 2^19 5^4 7^1 11^2 nodes 7507 time 0.040
+OK M 102 T 5 2^1 3^4 5^3 7^2 13^2 nodes 729 time 0.002
+OK M 100 T 8 2^12 3^14 5^3 nodes 2683 time 0.009
+OK M 119 T 5 2^6 3^3 5^4 7^1 13^2 nodes 40230 time 0.438
+OK M 102 T 7 2^5 3^2 5^2 7^3 13^4 nodes 8060 time 0.026
+OK M 120 T 5 2^17 3^2 5^5 nodes 50834 time 0.610
+OK M 117 T 7 2^2 3^10 5^4 11^3 nodes 2388 time 0.006
+OK M 100 T 9 2^4 3^11 5^8 7^1 nodes 1942 time 0.006
+OK M 119 T 5 2^8 3^2 7^6 11^1 nodes 6163 time 0.012
+OK M 119 T 5 2^3 3^5 5^1 7^2 13^3 nodes 54494 time 0.251
+OK M 119 T 7 2^7 3^4 7^2 13^5 nodes 2504 time 0.006
+OK M 119 T 5 2^10 3^2 7^1 17^3 nodes 2247 time 0.005
+OK M 110 T 9 2^7 3^8 5^1 11^6 nodes 6917 time 0.018
+OK M 108 T 9 2^13 3^8 5^4 7^4 nodes 3245 time 0.020
+OK M 119 T 6 2^8 3^6 7^1 17^3 nodes 2447 time 0.006
+OK M 124 T 8 2^12 3^2 5^4 11^3 13^2 nodes 267494 time 1.033
+OK M 105 T 5 3^4 5^3 7^2 11^1 17^1 nodes 15643 time 0.047
+OK M 120 T 6 2^20 3^4 5^4 nodes 12834 time 0.080
+OK M 110 T 8 2^6 3^9 5^2 7^6 nodes 15389 time 0.093
+OK M 110 T 9 2^15 3^6 5^1 11^5 nodes 2221 time 0.013
+OK M 110 T 8 2^8 3^11 5^6 7^1 nodes 29975 time 0.194
+OK M 102 T 5 2^7 3^3 7^5 11^1 nodes 75580 time 0.266
+OK M 124 T 7 2^18 3^2 5^2 7^1 11^3 nodes 855 time 0.006
+OK M 119 T 4 2^6 3^3 5^1 7^1 17^2 nodes 18733 time 0.063
+OK M 112 T 8 2^15 3^2 5^3 7^6 nodes 37363 time 0.292
+OK M 120 T 6 2^9 3^3 5^2 7^2 11^1 13^2 nodes 20326 time 0.255
+OK M 100 T 7 2^8 3^1 5^6 7^5 nodes 10265 time 0.043
+OK M 120 T 6 2^7 3^3 5^4 17^3 nodes 129553 time 0.466
+OK M 114 T 4 2^3 3^5 5^3 7^3 nodes 722638 time 6.875
+OK M 110 T 8 2^9 5^3 7^4 11^4 nodes 36987 time 0.112
+OK M 104 T 4 2^7 3^2 5^5 11^1 nodes 4538 time 0.009
+OK M 120 T 6 2^16 3^8 5^2 7^1 nodes 45443 time 0.602
+OK M 99 T 8 2^3 3^15 5^2 7^3 nodes 10240 time 0.041
+OK M 99 T 8 2^4 3^12 5^4 7^3 nodes 6547 time 0.018
+OK M 119 T 4 2^7 3^4 7^3 13^1 nodes 234215 time 1.746
+OK M 120 T 7 2^8 3^3 5^6 13^3 nodes 7015 time 0.023
+OK M 105 T 5 2^5 3^3 5^5 7^2 11^1 nodes 228935 time 2.359
+OK M 99 T 5 2^3 3^4 5^2 7^3 11^2 nodes 426960 time 1.991
+OK M 102 T 5 2^11 3^9 11^1 nodes 8718 time 0.043
+OK M 120 T 7 2^9 3^10 5^1 13^3 nodes 7987 time 0.041
+OK M 110 T 5 2^10 3^2 5^2 7^5 nodes 291580 time 5.639
+OK M 100 T 7 2^9 3^2 5^6 7^4 nodes 1086 time 0.003
+OK M 115 T 6 2^2 3^4 5^4 11^1 13^1 17^2 nodes 62875 time 0.310
+OK M 119 T 4 2^8 3^1 5^4 7^1 13^1 nodes 165717 time 2.184
+OK M 117 T 7 2^9 3^5 13^5 nodes 92764 time 0.339
+OK M 99 T 7 2^7 3^15 7^2 nodes 4276 time 0.012
+OK M 108 T 5 2^11 3^7 5^4 nodes 159889 time 1.021
+OK M 119 T 5 2^2 3^3 5^2 7^4 13^2 nodes 579 time 0.001
+OK M 117 T 7 2^4 3^9 5^4 11^3 nodes 18346 time 0.040
+OK M 119 T 6 2^6 3^2 5^4 7^1 17^3 nodes 5283 time 0.014
+OK M 110 T 5 2^9 3^2 5^1 7^2 11^3 nodes 45462 time 0.803
+OK M 110 T 7 2^3 3^10 5^6 7^2 nodes 12000 time 0.027
+OK M 120 T 6 2^6 3^3 5^7 11^2 nodes 19544 time 0.058
+OK M 120 T 8 2^11 3^2 5^2 7^3 13^4 nodes 20926 time 0.123
+OK M 110 T 7 2^7 3^10 5^1 7^1 11^3 nodes 14850 time 0.169
+OK M 117 T 8 2^4 3^5 5^1 7^2 11^2 13^4 nodes 733179 time 36.108
+OK M 120 T 7 2^12 3^3 5^1 7^3 13^3 nodes 10686 time 0.118
+OK M 120 T 7 2^6 3^5 5^3 7^1 11^1 13^3 nodes 161022 time 1.619
+OK M 112 T 9 2^16 3^2 5^1 7^2 11^5 nodes 2768 time 0.022
+OK M 110 T 7 2^20 3^3 5^1 11^3 nodes 1943 time 0.003
+OK M 115 T 4 2^4 5^4 7^1 13^2 nodes 5187 time 0.035
+OK M 110 T 5 2^10 3^1 5^1 7^2 11^3 nodes 168918 time 5.660
+OK M 120 T 9 2^10 3^12 5^5 7^2 nodes 1040 time 0.005
+OK M 124 T 8 2^13 3^5 7^1 11^5 nodes 1681 time 0.011
+OK M 120 T 6 2^15 3^4 5^2 7^1 11^2 nodes 810038 time 10.242
+OK M 124 T 6 2^11 3^3 5^1 7^1 11^4 nodes 15596 time 0.057
+OK M 117 T 7 2^8 3^5 7^1 13^5 nodes 123115 time 0.558
+OK M 117 T 6 2^16 3^5 7^1 13^2 nodes 7914 time 0.023
+OK M 108 T 5 2^10 3^7 5^1 7^3 nodes 82846 time 6.083
+OK M 120 T 7 2^7 3^3 5^8 7^3 nodes 73553 time 0.382
+OK M 102 T 5 2^6 3^1 7^6 11^1 nodes 3045 time 0.006
+OK M 114 T 4 2^14 3^2 7^2 11^1 nodes 36667 time 0.365
+OK M 108 T 4 2^7 3^6 5^3 7^1 nodes 592763 time 12.486
+OK M 110 T 8 2^15 5^2 7^1 11^5 nodes 7066 time 0.039
+OK M 100 T 8 2^5 3^3 5^6 7^1 11^4 nodes 42674 time 0.426
+OK M 100 T 9 2^15 3^1 5^8 7^3 nodes 17960 time 0.118
+OK M 117 T 6 2^8 3^8 5^1 13^3 nodes 7645 time 0.038
+OK M 120 T 8 2^7 3^7 5^8 7^2 nodes 759 time 0.003
+OK M 120 T 8 2^12 3^6 5^3 11^2 13^2 nodes 6287524 time 31.374
+OK M 105 T 8 2^21 3^3 5^2 7^4 nodes 1327 time 0.008
+OK M 124 T 5 2^7 3^2 7^2 11^3 13^1 nodes 636 time 0.004
+OK M 110 T 6 2^6 3^3 5^2 7^3 11^3 nodes 54428 time 0.144
+OK M 120 T 4 2^10 3^3 5^3 13^1 nodes 273054 time 2.219
+OK M 119 T 7 2^6 5^1 7^9 11^1 nodes 121595 time 0.513
+OK M 110 T 6 2^18 3^5 5^3 7^1 nodes 34836 time 0.250
+OK M 104 T 8 2^9 3^3 5^2 7^1 13^5 nodes 7337 time 0.026
+OK M 112 T 6 2^5 3^7 5^1 7^6 nodes 102630 time 1.330
+OK M 100 T 5 2^4 3^3 5^5 7^2 11^1 nodes 150044 time 0.729
+OK M 110 T 8 2^11 3^2 5^4 11^5 nodes 62102 time 0.382
+OK M 120 T 8 2^15 3^4 5^2 7^6 nodes 41208 time 0.267
+OK M 124 T 5 2^10 3^2 5^2 7^1 11^3 nodes 18258 time 0.067
+OK M 114 T 8 2^7 3^7 5^3 7^1 11^4 nodes 2949 time 0.016
+OK M 100 T 6 2^2 3^2 5^7 7^1 13^2 nodes 2834 time 0.009
+OK M 99 T 4 2^2 3^5 5^3 11^2 nodes 36224 time 0.343
+OK M 114 T 6 2^11 3^3 5^6 7^2 nodes 18861 time 0.096
+OK M 110 T 5 2^16 5^3 7^3 nodes 335169 time 2.150
+OK M 112 T 7 2^15 3^1 5^8 7^1 nodes 3352 time 0.018
+OK M 115 T 6 2^8 3^1 5^3 13^1 17^3 nodes 3943 time 0.019
+OK M 115 T 5 2^3 3^4 5^3 7^2 13^2 nodes 317988 time 1.449
+OK M 105 T 7 2^18 3^4 5^5 7^1 nodes 3984 time 0.013
+OK M 114 T 3 2^5 3^7 11^1 nodes 24230 time 0.107
+OK M 104 T 5 2^9 3^8 5^4 nodes 85763 time 0.467
+OK M 110 T 5 2^5 3^2 5^4 7^5 nodes 241229 time 3.705
+OK M 120 T 5 2^14 3^9 5^2 nodes 40353 time 0.477
+OK M 108 T 5 2^9 3^8 7^2 11^1 nodes 110358 time 0.839
+OK M 108 T 4 2^5 3^4 5^4 7^2 nodes 568361 time 3.132
+OK M 120 T 7 2^18 3^3 5^5 7^2 nodes 2857 time 0.010
+OK M 120 T 8 2^8 3^6 5^2 7^2 13^4 nodes 9718 time 0.043
+OK M 112 T 5 2^12 3^4 7^2 11^2 nodes 31540 time 0.094
+OK M 112 T 9 2^14 3^7 7^7 nodes 9238 time 0.043
+OK M 120 T 9 2^15 3^6 5^4 7^1 11^1 13^2 nodes 127432 time 0.945
+OK M 117 T 6 2^5 3^13 13^2 nodes 512 time 0.001
+OK M 119 T 6 3^4 5^2 7^3 11^2 13^2 nodes 292833 time 1.066
+OK M 117 T 6 2^3 3^8 7^1 11^1 13^3 nodes 2640 time 0.010
+OK M 117 T 8 2^5 3^6 5^2 7^2 11^2 13^3 nodes 1783629 time 11.460
+OK M 120 T 7 2^11 3^4 5^2 13^4 nodes 1911 time 0.006
+OK M 99 T 6 2^3 3^10 5^5 7^1 nodes 2211 time 0.007
+OK M 100 T 8 2^21 3^1 5^3 7^4 nodes 1632 time 0.009
+OK M 108 T 8 2^7 3^7 5^1 7^1 11^1 13^4 nodes 174741 time 4.299
+OK M 124 T 8 2^20 5^2 7^1 11^4 nodes 3239 time 0.006
+OK M 100 T 8 2^7 3^11 5^5 7^2 nodes 4086 time 0.008
+OK M 124 T 5 2^6 3^3 5^1 7^1 11^3 13^1 nodes 10190 time 0.040
+OK M 110 T 5 2^7 3^6 5^2 7^1 11^2 nodes 668501 time 9.860
+OK M 124 T 6 2^13 3^3 7^1 11^4 nodes 76961 time 0.462
+OK M 117 T 8 2^9 3^6 7^2 11^1 13^4 nodes 26820 time 0.113
+OK M 104 T 6 2^13 7^3 11^3 nodes 5235 time 0.020
+OK M 100 T 6 2^16 5^7 nodes 2526 time 0.007
+OK M 117 T 6 2^2 3^7 5^5 7^1 11^2 nodes 1097 time 0.003
+OK M 104 T 7 2^7 3^3 5^2 13^5 nodes 2163 time 0.004
+OK M 120 T 8 2^11 3^8 5^6 7^2 nodes 16356 time 0.054
+OK M 112 T 6 2^8 3^6 5^2 7^5 nodes 7049 time 0.014
+OK M 99 T 7 2^17 3^7 5^3 7^1 nodes 2740 time 0.011
+OK M 114 T 5 2^5 3^4 5^3 11^1 13^2 nodes 230334 time 1.059
+OK M 117 T 9 2^8 3^5 5^2 7^1 11^1 13^5 nodes 122318 time 0.905
+OK M 117 T 7 2^6 3^5 5^1 7^3 11^4 nodes 294247 time 2.712
+OK M 119 T 4 2^10 3^1 7^4 11^1 nodes 101371 time 1.370
+OK M 120 T 8 2^15 3^4 5^3 11^2 13^2 nodes 100928 time 0.203
+OK M 117 T 8 2^4 3^15 7^1 11^3 nodes 805 time 0.002
+OK M 110 T 8 2^9 3^1 5^6 7^1 11^4 nodes 60854 time 0.236
+OK M 119 T 5 2^3 3^9 5^1 7^1 13^2 nodes 9067 time 0.041
+OK M 99 T 7 2^22 3^7 5^2 nodes 2534 time 0.015
+OK M 110 T 6 2^7 3^2 5^5 7^2 11^2 nodes 10930 time 0.041
+OK M 112 T 9 2^10 3^11 5^2 7^5 nodes 5776 time 0.016
+OK M 100 T 8 2^10 3^1 5^4 7^7 nodes 4986 time 0.011
+OK M 119 T 8 2^3 3^3 5^6 7^2 11^1 13^1 17^2 nodes 23479 time 0.093
+OK M 104 T 6 2^11 5^3 7^1 13^3 nodes 1729 time 0.003
+OK M 120 T 6 2^17 3^1 5^6 7^1 nodes 13173 time 0.073
+OK M 119 T 6 2^2 3^6 5^2 7^2 13^1 17^2 nodes 72524 time 0.397
+OK M 102 T 5 2^3 3^11 5^1 7^1 11^1 nodes 6185 time 0.017
+OK M 110 T 8 2^12 5^3 7^3 11^4 nodes 23778 time 0.093
+OK M 114 T 6 2^8 3^1 5^3 7^1 11^4 nodes 92540 time 0.860
+OK M 110 T 6 2^9 3^6 5^6 7^1 nodes 16211 time 0.059
+OK M 120 T 7 2^7 3^11 5^3 7^3 nodes 380835 time 2.139
+OK M 124 T 4 2^7 3^8 11^2 nodes 10256 time 0.028
+OK M 99 T 4 2^2 3^7 7^1 11^2 nodes 515 time 0.001
+OK M 117 T 6 2^14 3^5 5^1 7^1 13^2 nodes 10297 time 0.045
+OK M 117 T 6 2^5 3^15 5^1 11^1 nodes 2779 time 0.010
+OK M 99 T 8 2^6 3^4 7^2 11^6 nodes 1065 time 0.002
+OK M 99 T 9 2^5 3^3 5^1 7^5 11^5 nodes 5457 time 0.017
+OK M 114 T 8 2^13 3^8 5^1 11^4 nodes 6373 time 0.027
+OK M 114 T 4 2^6 3^3 5^3 11^1 13^1 nodes 3878 time 0.008
+OK M 102 T 4 2^4 3^4 5^1 7^1 13^2 nodes 13203 time 0.029
+OK M 99 T 6 2^5 3^10 5^2 11^2 nodes 487 time 0.001
+OK M 105 T 9 2^7 3^5 5^10 7^2 nodes 2991 time 0.008
+OK M 105 T 9 2^6 3^4 5^4 7^8 nodes 2350 time 0.005
+OK M 102 T 5 2^3 3^7 5^1 11^3 nodes 1039 time 0.002
+OK M 114 T 7 2^14 3^4 5^2 7^5 nodes 16721 time 0.090
+OK M 120 T 9 2^27 3^7 5^2 7^1 nodes 13917 time 0.049
+OK M 99 T 7 2^8 3^4 5^5 11^3 nodes 56156 time 0.172
+OK M 120 T 7 2^25 3^1 5^4 7^1 nodes 12893 time 0.111
+OK M 114 T 7 2^13 3^5 13^4 nodes 2763 time 0.012
+OK M 115 T 5 2^1 3^3 5^4 7^4 11^1 nodes 12438 time 0.074
+OK M 100 T 8 2^9 3^5 5^7 7^3 nodes 331540 time 1.494
+OK M 102 T 6 2^6 3^3 5^2 13^4 nodes 1644 time 0.003
+OK M 117 T 8 2^12 3^6 13^5 nodes 2553 time 0.007
+OK M 108 T 7 2^20 3^7 5^2 7^1 nodes 14157 time 0.039
+OK M 119 T 9 2^1 3^4 5^2 7^4 11^2 13^1 17^3 nodes 11623 time 1.061
+OK M 108 T 7 2^10 3^7 5^1 11^4 nodes 1648 time 0.005
+OK M 120 T 9 2^17 3^4 5^8 7^1 nodes 13486 time 0.043
+OK M 108 T 8 2^15 3^8 5^4 7^2 nodes 6487 time 0.030
+OK M 110 T 7 2^14 5^1 7^4 11^3 nodes 20501 time 0.119
+OK M 104 T 6 2^17 5^2 7^1 13^2 nodes 5526 time 0.030
+OK M 114 T 8 2^3 3^6 5^4 11^5 nodes 1448 time 0.003
+OK M 119 T 8 2^8 3^5 5^2 7^1 11^1 13^1 17^3 nodes 118648 time 0.846
+OK M 108 T 7 2^16 3^12 7^1 nodes 8951 time 0.037
+OK M 119 T 6 2^8 3^2 7^6 11^2 nodes 58009 time 0.223
+OK M 105 T 7 2^11 3^1 5^5 7^5 nodes 8193 time 0.055
+OK M 105 T 3 2^1 3^4 5^4 7^1 nodes 55460 time 0.285
+OK M 117 T 8 2^9 3^5 7^4 11^2 13^2 nodes 4053434 time 29.454
+OK M 108 T 4 2^9 3^9 7^1 nodes 53739 time 0.301
+OK M 120 T 9 2^10 3^6 5^4 11^2 13^3 nodes 1384474 time 6.730
+OK M 117 T 6 2^3 3^4 5^4 7^2 11^3 nodes 335988 time 1.893
+OK M 117 T 7 2^11 3^4 5^2 7^1 11^4 nodes 249677 time 1.840
+OK M 119 T 6 2^3 5^5 7^4 13^2 nodes 4566 time 0.031
+OK M 119 T 5 2^5 3^2 5^2 7^2 13^3 nodes 324583 time 1.527
+OK M 112 T 7 2^9 5^1 7^9 nodes 25811 time 0.070
+OK M 124 T 6 2^10 3^3 7^2 11^2 13^2 nodes 22168 time 0.207
+OK M 104 T 7 2^10 3^1 5^2 7^4 11^3 nodes 32037 time 0.119
+OK M 110 T 7 2^7 3^4 5^4 7^2 11^3 nodes 23860 time 0.098
+OK M 105 T 9 2^5 3^11 5^7 7^2 nodes 9312 time 0.027
+OK M 112 T 5 2^13 3^10 7^1 nodes 32255 time 0.541
+OK M 104 T 7 2^12 3^2 5^2 7^1 11^4 nodes 2321 time 0.010
+OK M 114 T 4 2^9 3^1 5^2 7^4 nodes 118686 time 2.584
+OK M 100 T 7 2^7 3^8 5^2 7^1 11^3 nodes 164197 time 1.353
+OK M 105 T 8 2^1 3^4 5^5 7^2 11^1 17^3 nodes 10994 time 0.062
+OK M 112 T 9 2^13 3^3 5^9 7^2 nodes 1087 time 0.004
+OK M 114 T 5 2^7 3^2 5^2 7^1 11^1 13^1 17^1 nodes 3315 time 0.010
+OK M 108 T 8 2^5 3^12 7^6 nodes 2724 time 0.007
+OK M 117 T 7 2^3 3^5 5^1 7^4 11^4 nodes 12133 time 0.029
+OK M 99 T 8 2^7 3^6 5^3 7^1 11^2 13^2 nodes 174557 time 7.703
+OK M 112 T 3 2^5 3^4 5^1 7^2 nodes 9023 time 0.022
+OK M 105 T 9 2^15 3^11 5^3 7^2 nodes 5036 time 0.017
+OK M 116 T 4 2^10 3^1 7^5 nodes 22051 time 0.114
+OK M 100 T 6 2^2 3^2 5^6 7^1 11^3 nodes 3654 time 0.007
+OK M 104 T 7 2^8 5^5 7^1 11^1 13^3 nodes 33401 time 0.101
+OK M 117 T 9 2^8 3^6 5^1 7^1 13^6 nodes 6278 time 0.022
+OK M 124 T 6 2^9 3^3 5^3 11^4 nodes 16592 time 0.047
+OK M 104 T 6 2^11 3^2 5^2 7^1 13^3 nodes 1861 time 0.006
+OK M 117 T 5 3^9 5^5 11^1 nodes 13143 time 0.062
+OK M 99 T 8 2^6 3^4 5^1 7^3 11^5 nodes 185175 time 0.830
+OK M 105 T 6 2^3 3^7 5^3 7^5 nodes 36365 time 0.428
+OK M 105 T 8 2^4 3^4 5^2 7^3 11^5 nodes 100328 time 0.325
+OK M 120 T 8 2^17 3^2 5^5 7^4 nodes 1869 time 0.009
+OK M 104 T 7 2^23 3^2 5^5 nodes 3288 time 0.017
+OK M 115 T 5 2^4 3^3 5^4 7^1 17^2 nodes 4323 time 0.011
+OK M 108 T 4 2^8 3^4 5^4 7^1 nodes 846276 time 15.417
+OK M 112 T 6 2^19 3^3 7^4 nodes 5654 time 0.027
+OK M 104 T 6 2^19 3^1 5^2 11^2 nodes 1366 time 0.005
+OK M 104 T 7 2^9 5^4 7^3 11^3 nodes 5030 time 0.014
+OK M 120 T 9 2^29 3^3 5^3 7^1 nodes 1244 time 0.008
+OK M 114 T 8 2^10 3^1 5^2 7^2 11^1 13^1 19^3 nodes 94052 time 2.122
+OK M 119 T 9 2^2 3^2 5^2 7^5 11^3 13^1 17^2 nodes 54125 time 1.277
+OK M 117 T 8 2^6 3^5 5^1 7^1 11^1 13^5 nodes 53211 time 0.201
+OK M 110 T 8 2^14 3^6 5^2 7^5 nodes 9294 time 0.046
+OK M 112 T 8 2^11 3^2 5^5 7^6 nodes 45587 time 0.351
+OK M 117 T 8 2^9 3^10 7^1 11^4 nodes 1442 time 0.005
+OK M 105 T 9 2^10 3^12 5^2 7^4 nodes 262 time 0.002
+OK M 119 T 7 2^9 3^1 5^2 7^2 17^4 nodes 3140 time 0.017
+OK M 110 T 7 2^6 3^13 5^4 7^1 nodes 18319 time 0.077
+OK M 99 T 4 2^8 3^3 7^3 11^1 nodes 122131 time 0.646
+OK M 110 T 5 2^4 3^3 5^8 7^1 nodes 72409 time 0.364
+OK M 110 T 8 2^7 3^3 5^3 11^6 nodes 6327 time 0.024
+OK M 120 T 8 2^15 3^13 5^2 7^1 nodes 3934 time 0.020
+OK M 120 T 6 2^10 3^4 5^5 7^3 nodes 27417 time 0.107
+OK M 105 T 9 2^10 3^4 5^5 7^6 nodes 2572 time 0.009
+OK M 104 T 7 2^11 3^7 7^2 11^3 nodes 1111 time 0.004
+OK M 110 T 6 2^6 5^8 7^3 nodes 14505 time 0.042
+OK M 99 T 6 2^1 3^5 5^2 7^2 11^1 17^1 19^1 nodes 7313 time 0.016
+OK M 112 T 9 2^11 3^9 5^4 7^4 nodes 274698 time 1.546
+OK M 120 T 9 2^6 3^8 5^7 11^3 nodes 5035 time 0.014
+OK M 104 T 9 2^5 3^2 5^1 7^4 11^1 13^5 nodes 24694 time 0.237
+OK M 105 T 8 2^12 3^8 5^4 7^3 nodes 25747 time 0.146
+OK M 119 T 4 2^4 3^3 5^1 7^3 17^1 nodes 3205 time 0.007
+OK M 115 T 4 2^6 3^2 5^4 11^1 13^1 nodes 34366 time 0.156
+OK M 119 T 5 2^3 5^2 7^6 13^1 nodes 899 time 0.002
+OK M 100 T 7 2^8 3^3 5^6 7^4 nodes 2889 time 0.008
+OK M 117 T 7 2^5 3^5 5^3 11^5 nodes 88648 time 0.346
+OK M 120 T 7 2^13 3^1 5^3 7^6 nodes 4756 time 0.021
+OK M 114 T 7 2^8 3^3 7^2 11^1 13^4 nodes 43781 time 0.186
+OK M 124 T 7 2^6 3^4 5^1 7^1 11^6 nodes 9894 time 0.021
+OK M 112 T 9 2^8 3^7 5^4 7^6 nodes 8513 time 0.029
+OK M 120 T 4 2^5 3^5 5^3 7^1 13^1 nodes 80203 time 0.363
+OK M 102 T 3 2^10 3^1 5^2 11^1 nodes 53065 time 0.405
+OK M 110 T 4 2^7 3^1 5^4 7^3 nodes 437718 time 12.192
+OK M 108 T 8 2^14 3^6 7^1 13^4 nodes 2590 time 0.010
+OK M 104 T 9 2^7 3^3 5^1 7^4 13^5 nodes 286398 time 4.171
+OK M 110 T 7 2^5 3^2 5^1 7^6 11^3 nodes 8468 time 0.028
+OK M 124 T 8 2^8 3^1 5^2 7^2 11^6 nodes 11290 time 0.085
+OK M 110 T 8 2^2 3^3 5^3 7^2 11^3 13^3 nodes 45358 time 0.211
+OK M 120 T 7 2^5 3^12 5^3 7^3 nodes 4409 time 0.014
+OK M 117 T 7 2^1 3^9 5^2 7^3 11^3 nodes 17171 time 0.072
+OK M 100 T 8 2^20 5^6 7^2 nodes 131 time 0.001
+OK M 112 T 9 2^10 3^6 5^1 7^8 nodes 3655 time 0.009
+OK M 112 T 6 2^26 3^3 7^1 nodes 7541 time 0.054
+OK M 120 T 7 2^9 3^6 5^2 7^2 11^3 nodes 48856 time 0.251
+OK M 112 T 9 2^24 3^4 5^5 7^1 nodes 1913 time 0.004
+OK M 104 T 6 2^20 3^1 7^1 13^2 nodes 512 time 0.001
+OK M 117 T 5 2^1 3^6 5^2 7^3 11^2 nodes 4576 time 0.010
+OK M 114 T 6 2^11 3^3 5^3 7^2 11^2 nodes 63590 time 0.187
+OK M 115 T 7 2^6 3^5 5^3 13^1 17^3 nodes 138291 time 0.673
+OK M 104 T 9 2^6 3^4 5^2 7^3 13^5 nodes 143368 time 0.730
+OK M 120 T 8 2^10 3^3 5^2 7^3 13^4 nodes 20550 time 0.130
+OK M 108 T 9 2^3 3^11 5^1 7^1 11^5 nodes 18943 time 0.088
+OK M 117 T 7 2^6 3^8 5^4 11^3 nodes 49913 time 0.138
+OK M 117 T 8 2^4 3^5 5^2 7^1 11^1 13^5 nodes 20953 time 0.074
+OK M 104 T 7 2^11 3^2 13^5 nodes 1479 time 0.004
+OK M 117 T 8 2^13 3^16 7^1 nodes 4489 time 0.022
+OK M 114 T 5 2^9 3^2 5^3 11^3 nodes 98198 time 0.613
+OK M 117 T 7 2^3 3^3 5^3 7^3 11^1 13^3 nodes 128447 time 1.000
+OK M 112 T 6 2^13 3^5 5^3 7^3 nodes 451540 time 4.308
+OK M 110 T 7 2^8 3^4 5^3 7^6 nodes 18609 time 0.056
+OK M 102 T 4 2^4 3^4 5^4 7^1 11^1 nodes 40413 time 0.307
+OK M 116 T 5 2^24 3^1 5^1 7^1 nodes 17338 time 0.136
+OK M 117 T 5 2^4 3^13 13^1 nodes 5612 time 0.032
+OK M 100 T 9 2^23 3^2 5^3 7^4 nodes 410 time 0.002

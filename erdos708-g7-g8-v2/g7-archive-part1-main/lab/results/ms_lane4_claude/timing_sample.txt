@@ -1,0 +1,10 @@
+3481 NOSEED |C|=938 |Z|=163 {'cand': 938, 'zcand': 163} {} 0.0 0.0
+3007 DONE |C|=813 |Z|=129 seeds=8 leaves=71610 surv=0 {'cand': 813, 'zcand': 129, 'leaf_nf2p': 71610, 'leaves': 71610} {} 0.3 0.0
+2501 NOSEED |C|=775 |Z|=133 {'cand': 775, 'zcand': 133} {} 0.0 0.0
+2006 DONE |C|=722 |Z|=143 seeds=6 leaves=6241185 surv=11 {'cand': 722, 'zcand': 143, 'leaf_nf2p': 6241159, 'leaf_nf02': 15, 'leaves': 6241185} {(8, 0): 11} 28.9 0.0
+1537 DONE |C|=558 |Z|=90 seeds=8 leaves=301923 surv=0 {'cand': 558, 'zcand': 90, 'leaf_nf2p': 301923, 'leaves': 301923} {} 1.3 0.0
+1260 DONE |C|=452 |Z|=0 seeds=M leaves=0 surv=0 {'cand': 452, 'zcand': 0, 'leaves': 0} {} 0.1 0.0
+1000 DONE |C|=435 |Z|=0 seeds=M leaves=0 surv=0 {'cand': 435, 'zcand': 0, 'leaves': 0} {} 0.0 0.0
+800 DONE |C|=416 |Z|=0 seeds=M leaves=0 surv=0 {'cand': 416, 'zcand': 0, 'leaves': 0} {} 0.0 0.0
+600 DONE |C|=312 |Z|=8 seeds=M leaves=28 surv=0 {'cand': 312, 'zcand': 8, 'leaf_nf2p': 28, 'leaves': 28} {} 0.0 0.0
+total 30.8

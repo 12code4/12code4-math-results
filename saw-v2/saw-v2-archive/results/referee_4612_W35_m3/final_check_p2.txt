@@ -1,0 +1,16 @@
+# file results/arch_m3/4-6-12_W35_p2_cert.txt
+# x = 0x1.1f11d8daab5b6p-1 = 2525091918600923/4503599627370496; 1/x = 4503599627370496/2525091918600923 = 1.7835388859292711; floor9(1/x) = 1783538885e-9 (exact integer division)
+# Wmax = 35, classes [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], 808 CERT + 32 LOW; hi rounded up to 2^-200; max relative bracket width 1.6397e-13
+# self-test of the Dy arithmetic: naive M recomputed in fractions.Fraction equals the Dy result exactly: True (2.8s)
+[naive ] rho(M) >= 1 by leading minors of I - M: True  (first nonpositive minor at order 12; minors ['1.000e+00', '1.000e+00', '9.992e-01', '9.869e-01', '9.758e-01', '9.732e-01', '9.206e-01', '8.680e-01', '5.815e-01', '4.586e-01', '4.288e-01', '-5.072e-06']); A^hi<0: 0, A^lo<0: 4; float rho - 1 = 1.5618e-06; own v (2^-50): M v >= v True, min ratio - 1 = 1.5618e-06; file V: M v >= v True, min ratio - 1 = 1.5618e-06  (0.4s)
+[right ] rho(M) >= 1 by leading minors of I - M: True  (first nonpositive minor at order 12; minors ['1.000e+00', '1.000e+00', '9.992e-01', '9.869e-01', '9.758e-01', '9.732e-01', '9.206e-01', '8.680e-01', '5.815e-01', '4.586e-01', '4.288e-01', '-5.072e-06']); A^hi<0: 0, A^lo<0: 4; float rho - 1 = 1.5619e-06; own v (2^-50): M v >= v True, min ratio - 1 = 1.5619e-06  (0.4s)
+[center] rho(M) >= 1 by leading minors of I - M: True  (first nonpositive minor at order 12; minors ['1.000e+00', '1.000e+00', '9.992e-01', '9.869e-01', '9.758e-01', '9.732e-01', '9.206e-01', '8.680e-01', '5.815e-01', '4.586e-01', '4.288e-01', '-5.421e-06']); A^hi<0: 0, A^lo<0: 4; float rho - 1 = 1.6693e-06; own v (2^-50): M v >= v True, min ratio - 1 = 1.6693e-06  (0.6s)
+[naive ] reserve (a) uniform relative delta = 1.0072e-13 (0.614x the max width); (b) brackets may be 15.52x as wide (radius scaling about the midpoints)  (15s)
+[right ] reserve (a) uniform relative delta = 1.0073e-13 (0.614x the max width); (b) brackets may be 15.54x as wide (radius scaling about the midpoints)  (15s)
+[center] reserve (a) uniform relative delta = 1.6361e-08 (9.98e+04x the max width); (b) brackets may be 3.748e+05x as wide (radius scaling about the midpoints)  (33s)
+>>> final step holds for: ['naive', 'right', 'center']; HOLDS: mu >= 4503599627370496/2525091918600923 >= 1.783538885  (total 67s)
+
+real	1m6.589s
+user	1m6.239s
+sys	0m0.052s
+rc=0

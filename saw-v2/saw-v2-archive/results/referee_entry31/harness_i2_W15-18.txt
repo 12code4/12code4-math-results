@@ -1,0 +1,33 @@
+# lean_harness: problems/saw-connective/src/lattices/kagome36.lat h=1x+1y s=1x+-1y i=2 W=15..18 x=0x1.918dd72e66079p-2 NMAX=0 ROWS=40
+XC 0x1.918dd72e66079p-2 0.39214264126486104
+STRUCT i=2 W=15 P=24 states tm=2592042 lean=2592042 moves tm=4014481 lean=4014481 closed=1 dropped=0 ok
+FINGERPRINT i=2 W=15 rows=40 stages_compared=1920 coverage=2592042/2592042 mismatches=0 ok
+CERT 2 15 0 0x1.3ae98ffc2090fp-1 0x1.3ae98ffc20c4p-1 0x1.4602c6154f9b6p-46 0x1.888c548dd91d6p-1
+TMLOW 2 15 0 0x1.3ae98ffc20b15p-1 131
+LEANLOW 2 15 0 0x1.3ae98ffc20b15p-1 131
+CERT 2 15 1 0x1.3ae98ffc2091dp-1 0x1.3ae98ffc20c4dp-1 0x1.3d0cfbca8e438p-46 0x1.888c548dd91d6p-1
+TMLOW 2 15 1 0x1.3ae98ffc20b14p-1 131
+LEANLOW 2 15 1 0x1.3ae98ffc20b14p-1 131
+# i=2 W=15 states=2592042 (12.5s, rss=114MB)
+STRUCT i=2 W=16 P=25 states tm=2107665 lean=2107665 moves tm=3217014 lean=3217014 closed=1 dropped=0 ok
+FINGERPRINT i=2 W=16 rows=40 stages_compared=2000 coverage=2107665/2107665 mismatches=0 ok
+CERT 2 16 2 0x1.25915316f2c4ep-1 0x1.25915316f2f2cp-1 0x1.23ff17761f51bp-46 0x1.8ea86a3007a48p-1
+TMLOW 2 16 2 0x1.25915316f2e3bp-1 138
+LEANLOW 2 16 2 0x1.25915316f2e3bp-1 138
+# i=2 W=16 states=2107665 (10.4s, rss=114MB)
+STRUCT i=2 W=17 P=27 states tm=11911522 lean=11911522 moves tm=18354270 lean=18354270 closed=1 dropped=0 ok
+FINGERPRINT i=2 W=17 rows=40 stages_compared=2160 coverage=11911522/11911522 mismatches=0 ok
+CERT 2 17 0 0x1.3a8490053c034p-1 0x1.3a8490053c544p-1 0x1.0ebb37ce54dd7p-46 0x1.9562126a3fbcp-1
+TMLOW 2 17 0 0x1.3a8490053c225p-1 148
+LEANLOW 2 17 0 0x1.3a8490053c225p-1 148
+CERT 2 17 1 0x1.3a8490053c044p-1 0x1.3a8490053c528p-1 0x1.14e6b31099df2p-46 0x1.9562126a3fbcp-1
+TMLOW 2 17 1 0x1.3a8490053c23fp-1 148
+LEANLOW 2 17 1 0x1.3a8490053c23fp-1 148
+# i=2 W=17 states=11911522 (67.0s, rss=552MB)
+STRUCT i=2 W=18 P=28 states tm=10716684 lean=10716684 moves tm=16377496 lean=16377496 closed=1 dropped=0 ok
+FINGERPRINT i=2 W=18 rows=40 stages_compared=2240 coverage=10716684/10716684 mismatches=0 ok
+CERT 2 18 2 0x1.25cdec7cc1cbp-1 0x1.25cdec7cc212p-1 0x1.a2589e6eea9c5p-47 0x1.9a69992b38f35p-1
+TMLOW 2 18 2 0x1.25cdec7cc1e3fp-1 155
+LEANLOW 2 18 2 0x1.25cdec7cc1e3fp-1 155
+# i=2 W=18 states=10716684 (58.8s, rss=552MB)
+HARNESS ALL OK (0 problems)

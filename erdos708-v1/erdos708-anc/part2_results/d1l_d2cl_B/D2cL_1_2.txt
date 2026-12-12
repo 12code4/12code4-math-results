@@ -1,0 +1,2 @@
+D2cL checker B every n  c=1/2  n in [597, 16115]: certified PASS 15519 of 15519; not certified: none; 249 s
+  point from n=597: (T, lam)=(9/5, 0)

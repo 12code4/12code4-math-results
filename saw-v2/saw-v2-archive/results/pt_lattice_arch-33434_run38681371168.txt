@@ -1,0 +1,118 @@
+# commit 897b3f6f6921ba53fa608c8f4293603875e62e4f ref wip/archimedean-saw
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           1           3           0           3           6
+--- k=12
+lattice problems/saw-connective/src/lattices/3-3-4-3-4.lat k 12 policy 3 dmax 5 classes 4 bits 3 states 522800 transitions 1501364
+class 0: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 1: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 2: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 3: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+policy round 0: lam 3.471129530425 switched 629352
+policy round 1: lam 3.460633875936 switched 218912
+policy round 2: lam 3.459103926406 switched 38248
+policy round 3: lam 3.459052215982 switched 4016
+policy round 4: lam 3.459050862127 switched 256
+policy round 5: lam 3.459050857922 switched 24
+policy round 6: lam 3.459050857661 switched 0
+reachable states 522800
+class 0 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 1 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 2 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 3 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+refine_passes 1
+float_lam 3.459050857661
+certified mu <= 10388047800/3003149773 = 3.4590508584 (rounded up)
+--- k=13
+lattice problems/saw-connective/src/lattices/3-3-4-3-4.lat k 13 policy 3 dmax 5 classes 4 bits 3 states 1548968 transitions 4416332
+class 0: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 1: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 2: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 3: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+policy round 0: lam 3.463820382240 switched 1948080
+policy round 1: lam 3.453832749621 switched 681920
+policy round 2: lam 3.452231913670 switched 127544
+policy round 3: lam 3.452178166265 switched 13888
+policy round 4: lam 3.452177207082 switched 1048
+policy round 5: lam 3.452177198244 switched 88
+policy round 6: lam 3.452177198208 switched 0
+reachable states 1548968
+class 0 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 1 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 2 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 3 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+refine_passes 2
+float_lam 3.452177198208
+certified mu <= 24748294024/7168894469 = 3.4521771985 (rounded up)
+--- k=14
+lattice problems/saw-connective/src/lattices/3-3-4-3-4.lat k 14 policy 3 dmax 5 classes 4 bits 3 states 4632392 transitions 13139956
+class 0: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 1: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 2: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 3: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+policy round 0: lam 3.457532448609 switched 6103160
+policy round 1: lam 3.448065673986 switched 2123240
+policy round 2: lam 3.446493704414 switched 445720
+policy round 3: lam 3.446426381771 switched 64944
+policy round 4: lam 3.446424788142 switched 7272
+policy round 5: lam 3.446424764829 switched 576
+policy round 6: lam 3.446424764725 switched 32
+policy round 7: lam 3.446424764725 switched 0
+reachable states 4632392
+class 0 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 1 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 2 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 3 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+refine_passes 2
+float_lam 3.446424764725
+certified mu <= 5549874865/1610328164 = 3.4464247656 (rounded up)
+--- k=15
+lattice problems/saw-connective/src/lattices/3-3-4-3-4.lat k 15 policy 3 dmax 5 classes 4 bits 3 states 13967080 transitions 39472244
+class 0: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 1: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 2: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 3: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+policy round 0: lam 3.452063946681 switched 19076632
+policy round 1: lam 3.443042935050 switched 6661656
+policy round 2: lam 3.441491873069 switched 1498696
+policy round 3: lam 3.441419659966 switched 238976
+policy round 4: lam 3.441417745226 switched 27640
+policy round 5: lam 3.441417701288 switched 2752
+policy round 6: lam 3.441417701116 switched 208
+policy round 7: lam 3.441417701115 switched 8
+policy round 8: lam 3.441417701115 switched 0
+reachable states 13967080
+class 0 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 1 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 2 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 3 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+refine_passes 3
+float_lam 3.441417701115
+certified mu <= 14152857471/4112507896 = 3.4414177016 (rounded up)
+--- k=16
+lattice problems/saw-connective/src/lattices/3-3-4-3-4.lat k 16 policy 3 dmax 5 classes 4 bits 3 states 42418592 transitions 119548420
+class 0: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 1: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 2: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+class 3: n a_n c_n: 1:5/5 2:20/20 3:74/74 4:270/270 5:970/970 6:3440/3440 7:12148/12148 8:42652/42652  OK (a_n = c_n for n <= K)
+policy round 0: lam 3.447268454671 switched 60056504
+policy round 1: lam 3.438629531862 switched 21005488
+policy round 2: lam 3.437106569263 switched 5121128
+policy round 3: lam 3.437024441727 switched 925816
+policy round 4: lam 3.437021865785 switched 119064
+policy round 5: lam 3.437021799129 switched 15432
+policy round 6: lam 3.437021798124 switched 2616
+policy round 7: lam 3.437021798120 switched 408
+policy round 8: lam 3.437021798120 switched 8
+policy round 9: lam 3.437021798120 switched 0
+reachable states 42418592
+class 0 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 1 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 2 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+class 3 a_n_final: 5 20 74 270 970 3440 12148 42652  OK (>= c_n)
+refine_passes 4
+float_lam 3.437021798120
+certified mu <= 2383182818/693386006 = 3.4370217994 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:54.85
+	Maximum resident set size (kbytes): 2664988

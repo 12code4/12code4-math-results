@@ -1,0 +1,25 @@
+#### d5_window_k8_p52
+d 5 k 8 states 29350 pairs 259269 time 172.2s
+max refinement residual 5.08e-21
+pairs with stored < mine (long double): 0
+min relative margin 1.2398e-15 at state 6682 step (-1, 0, 0, 0, 0) stored 1.007154857491282 mine np.longdouble('1.0071548574912808364')
+quantiles [min,0.1%,50%,max]: 1.2398e-15 1.2560e-15 1.3783e-15 1.6995e-15
+runtime 174 s
+#### d6_window_k8_p75
+d 6 k 8 states 30173 pairs 326983 time 286.3s
+max refinement residual 5.08e-21
+pairs with stored < mine (long double): 0
+min relative margin 9.8773e-16 at state 24648 step (1, 0, 0, 0, 0, 0) stored 1.0116171821015474 mine np.longdouble('1.0116171821015463861')
+quantiles [min,0.1%,50%,max]: 9.8773e-16 9.8813e-16 1.0980e-15 1.2140e-15
+runtime 288 s
+#### d4_window_k8_p31
+d 4 k 8 states 23986 pairs 163500 time 77.9s
+max refinement residual 1.36e-20
+pairs with stored < mine (long double): 0
+min relative margin 6.4426e-11 at state 1 step (1, 0, 0, 0) stored 1.0381148922175627 mine np.longdouble('1.0381148921506812222')
+quantiles [min,0.1%,50%,max]: 6.4426e-11 7.1125e-11 8.5460e-11 1.2751e-10
+runtime 78 s
+#### green d6 h=1/32 vs 1/64
+d 6 N 13 keys 298 max rel diff h vs h/2: 2.95e-34
+C(0) = 1.116963373226671843685644  return prob 0.104715495628822
+max |harmonicity residual| over |x|_1 <= 12 : 6.5e-34

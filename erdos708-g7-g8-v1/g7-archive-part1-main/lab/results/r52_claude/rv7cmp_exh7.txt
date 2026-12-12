@@ -1,0 +1,15 @@
+# R52 rv7cmp rv7exh7: exh M 8-17 n 7; cpu 516.3 s (incl. rv7 children)
+STAT own_dp_checked 580
+STAT sets 5800
+STAT stopped_by_budget 1
+STAT tight_H0 4761
+STAT tight_Hb 4761
+HIST maxh 5 H0 5 Hb 5 : 143
+HIST maxh 5 H0 6 Hb 6 : 63
+HIST maxh 6 H0 6 Hb 6 : 2519
+HIST maxh 6 H0 7 Hb 7 : 788
+HIST maxh 6 H0 8 Hb 8 : 6
+HIST maxh 7 H0 7 Hb 7 : 2071
+HIST maxh 7 H0 8 Hb 8 : 181
+HIST maxh 8 H0 8 Hb 8 : 28
+HIST maxh 8 H0 9 Hb 9 : 1

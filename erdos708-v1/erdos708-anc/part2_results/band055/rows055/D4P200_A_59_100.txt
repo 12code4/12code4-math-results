@@ -1,0 +1,2 @@
+D4P(H=1/200) checker A  c=59/100  n in [250, 517]: last failing n = 306 (row holds on [307, 517]); pieces {'empty': 87540}; 30 s
+D4P(H=1/200) checker A  c=59/100  n=306: pieces with every grid point certified failing: [124]; 1 s

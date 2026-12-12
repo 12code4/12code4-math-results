@@ -1,0 +1,8 @@
+dir=/tmp/thmH/d5_window_k9_p50 d=5 k=9 p=50 states=211306 trans=1608370 weights=1866032
+sum of mult per state: min 5 max 10 root 10
+weights used by transitions: 1608370 of 1866032
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 5587 -> uniform relative weight slack eps = 0.0
+lambda = 22.20054577120600210690033
+mu bound (50 digits) = 8.8356811887359741391236259558
+claim mu >= 1767136237747193/200000000000000 (=8.835681188735965) exact-rational valid: True

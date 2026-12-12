@@ -1,0 +1,33 @@
+# stage-1 census only (g7f_enum 56 100 --keepS, residue lines dropped), commit cfd974f code, cloud container 4 cores (1 used); killed by its 1800 s timeout during M = 95, so M in [56, 94] ONLY
+# g7f_enum MLO=56 MHI=100 step=1 off=0 g3=off no5=0 keepS=1
+M 56 gpool 8 opool 28 Gsets 244 nodes 161554 cutL3 13067 cutUB 72156 allS 0 residue 84923 ubnew 423369 time 6.20
+M 57 gpool 9 opool 18 Gsets 453 nodes 138536 cutL3 38637 cutUB 58204 allS 25 residue 73724 ubnew 367847 time 6.17
+M 58 gpool 9 opool 6 Gsets 439 nodes 6984 cutL3 0 cutUB 2365 allS 0 residue 2340 ubnew 17907 time 0.22
+M 60 gpool 8 opool 31 Gsets 245 nodes 236967 cutL3 67101 cutUB 85941 allS 0 residue 130483 ubnew 597833 time 11.38
+M 62 gpool 9 opool 7 Gsets 443 nodes 10288 cutL3 377 cutUB 3182 allS 0 residue 3911 ubnew 25703 time 0.33
+M 63 gpool 9 opool 32 Gsets 440 nodes 219961 cutL3 20120 cutUB 68982 allS 0 residue 123671 ubnew 543993 time 12.24
+M 64 gpool 10 opool 32 Gsets 718 nodes 149971 cutL3 13096 cutUB 96216 allS 0 residue 67480 ubnew 430835 time 6.70
+M 65 gpool 11 opool 30 Gsets 1284 nodes 252677 cutL3 21926 cutUB 99683 allS 0 residue 141114 ubnew 662365 time 10.41
+M 66 gpool 11 opool 30 Gsets 1329 nodes 338530 cutL3 21555 cutUB 127353 allS 0 residue 199108 ubnew 888817 time 14.45
+M 68 gpool 11 opool 20 Gsets 1264 nodes 304953 cutL3 39178 cutUB 109487 allS 0 residue 184125 ubnew 788403 time 13.93
+M 69 gpool 11 opool 14 Gsets 1246 nodes 137575 cutL3 16668 cutUB 46605 allS 0 residue 79151 ubnew 352603 time 5.67
+M 70 gpool 11 opool 35 Gsets 1137 nodes 418411 cutL3 20364 cutUB 134980 allS 0 residue 263240 ubnew 1038581 time 17.71
+M 72 gpool 8 opool 37 Gsets 240 nodes 378310 cutL3 34851 cutUB 110063 allS 0 residue 235508 ubnew 916963 time 16.09
+M 74 gpool 7 opool 5 Gsets 119 nodes 2227 cutL3 0 cutUB 223 allS 0 residue 665 ubnew 4865 time 0.06
+M 75 gpool 9 opool 40 Gsets 449 nodes 457104 cutL3 71249 cutUB 130187 allS 0 residue 285711 ubnew 1117263 time 20.96
+M 76 gpool 10 opool 24 Gsets 800 nodes 460032 cutL3 118245 cutUB 91359 allS 0 residue 299972 ubnew 1080155 time 37.11
+M 77 gpool 10 opool 39 Gsets 814 nodes 844271 cutL3 117901 cutUB 104716 allS 7 residue 593300 ubnew 1881431 time 34.96
+M 78 gpool 10 opool 38 Gsets 825 nodes 1000807 cutL3 109224 cutUB 151967 allS 0 residue 710667 ubnew 2278453 time 51.86
+M 80 gpool 9 opool 42 Gsets 449 nodes 1049583 cutL3 104312 cutUB 200932 allS 0 residue 735281 ubnew 2433251 time 50.54
+M 81 gpool 5 opool 47 Gsets 32 nodes 931182 cutL3 94324 cutUB 429495 allS 0 residue 592879 ubnew 2421655 time 47.13
+M 82 gpool 5 opool 11 Gsets 32 nodes 11450 cutL3 0 cutUB 2700 allS 0 residue 4820 ubnew 26941 time 0.43
+M 84 gpool 6 opool 48 Gsets 62 nodes 593157 cutL3 58356 cutUB 176030 allS 0 residue 379353 ubnew 1436829 time 25.93
+M 85 gpool 7 opool 33 Gsets 124 nodes 758643 cutL3 61499 cutUB 158321 allS 43 residue 518523 ubnew 1781325 time 33.52
+M 86 gpool 5 opool 6 Gsets 32 nodes 1391 cutL3 0 cutUB 81 allS 0 residue 377 ubnew 2895 time 0.04
+M 87 gpool 7 opool 17 Gsets 121 nodes 120354 cutL3 8507 cutUB 25990 allS 7 residue 72612 ubnew 282641 time 4.81
+M 88 gpool 7 opool 49 Gsets 125 nodes 1145280 cutL3 100941 cutUB 159581 allS 0 residue 817805 ubnew 2568463 time 50.77
+M 90 gpool 2 opool 56 Gsets 4 nodes 1148479 cutL3 112842 cutUB 276169 allS 0 residue 786151 ubnew 2679689 time 95.60
+M 91 gpool 2 opool 57 Gsets 4 nodes 1667049 cutL3 115295 cutUB 165111 allS 175 residue 1227440 ubnew 3602823 time 137.70
+M 92 gpool 2 opool 32 Gsets 4 nodes 938493 cutL3 52012 cutUB 121559 allS 0 residue 681848 ubnew 2066553 time 792.19
+M 93 gpool 2 opool 25 Gsets 4 nodes 241993 cutL3 11777 cutUB 32659 allS 28 residue 159964 ubnew 532913 time 9.23
+M 94 gpool 2 opool 12 Gsets 4 nodes 6084 cutL3 0 cutUB 345 allS 0 residue 2633 ubnew 12601 time 0.18

@@ -1,0 +1,16 @@
++ env KILL_RANK=01 DUMP=hc30.bin ./pt_lattice_w <archive>/lattices/honeycomb.lat 30
+kill_rank 01 lattice <archive>/lattices/honeycomb.lat k 30 policy 0 dmax 3 classes 2 bits 2 states 11915750 transitions 19187868
+dumped
+
+real	0m17.309s
+user	0m16.840s
+sys	0m0.407s
++ env 'WCERT=599317316963 599329303310 599329303310' OMP_NUM_THREADS=4 ./w_check hc30.bin
+dump hc30.bin: states 11915750 transitions 19187868, states by degree: 0:534222 1:3575190 2:7806336 3:2
+weighted float rho 0.999941538644
+refine_passes 7
+max_i (A M x)_i / x_i ~ 0.999941638464 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS
+
+real	0m7.931s
+user	0m25.932s
+sys	0m0.203s

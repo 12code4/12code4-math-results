@@ -1,0 +1,2 @@
+q 109/25 B 18 stats {'nodes': 1719235, 'pruned': 728439, 'leaves': 0, 'infeasible': 964834} unresolved leaves 0
+exit 0

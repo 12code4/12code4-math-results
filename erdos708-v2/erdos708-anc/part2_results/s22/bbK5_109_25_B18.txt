@@ -1,0 +1,6 @@
+q 109/25 B 18 stats {'nodes': 1719235, 'pruned': 728439, 'leaves': 0, 'infeasible': 964834} unresolved leaves 0
+
+real	2m20.758s
+user	2m19.431s
+sys	0m0.209s
+done

@@ -1,0 +1,1 @@
+# gsample ncof 5: types 6000 (tries 22382), failing 0, stats {'closed_H7': 2963, 'closed_H8': 2912, 'closed_H9': 125, 'stage_0': 6000}, 25.4 s

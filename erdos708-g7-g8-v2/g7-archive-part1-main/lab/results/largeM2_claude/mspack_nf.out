@@ -1,0 +1,4 @@
+# mspack medband M in [10000, 1000000] seed 5: {'M_tried': 22, 'killed_pair': 400, 'leaves': 1829514, 'pk_a_applies': 469, 'sets': 400} (26.9 s, cpu 26.7 s)
+# mspack mixed M in [10000, 1000000] seed 5: {'M_tried': 21, 'killed_pair': 400, 'leaves': 1125969, 'pk_a_applies': 256, 'sets': 400} (27.4 s, cpu 27.2 s)
+# mspack smooth M in [10000, 1000000] seed 3: {'M_tried': 16, 'killed_pair': 400, 'leaves': 6643, 'sets': 400} (24.0 s, cpu 23.8 s)
+# mspack fano M in [10000, 1000000] seed 3: {'M_tried': 58, 'killed_pair': 275, 'leaves': 10054543, 'sets': 275} (90.1 s, cpu 89.6 s)

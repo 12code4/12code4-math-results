@@ -1,0 +1,44 @@
+M 85 gpool 7 opool 33 Gsets 124 nodes 758643 cutL3 61499 cutUB 158321 allS 43 residue 518523 ubnew 1781325 time 30.05
+M 85 residue 518523 distinct 31006 uncovered 0 P0used {11: 29487, 17: 1519}
+M 86 gpool 5 opool 6 Gsets 32 nodes 1391 cutL3 0 cutUB 81 allS 0 residue 377 ubnew 2895 time 0.08
+M 86 residue 377 distinct 215 uncovered 0 P0used {11: 215}
+M 87 gpool 7 opool 17 Gsets 121 nodes 120354 cutL3 8507 cutUB 25990 allS 7 residue 72612 ubnew 282641 time 4.28
+M 87 residue 72612 distinct 9719 uncovered 0 P0used {11: 9610, 17: 109}
+M 88 gpool 7 opool 49 Gsets 125 nodes 1145280 cutL3 100941 cutUB 159581 allS 0 residue 817805 ubnew 2568463 time 45.97
+M 88 residue 817805 distinct 47784 uncovered 0 P0used {11: 43939, 17: 3845}
+M 90 gpool 2 opool 56 Gsets 4 nodes 1148479 cutL3 112842 cutUB 276169 allS 0 residue 786151 ubnew 2679689 time 86.06
+M 90 residue 786151 distinct 47203 uncovered 0 P0used {11: 46588, 17: 615}
+M 91 gpool 2 opool 57 Gsets 4 nodes 1667049 cutL3 115295 cutUB 165111 allS 175 residue 1227440 ubnew 3602823 time 123.41
+M 91 residue 1227440 distinct 54734 uncovered 0 P0used {11: 48039, 17: 6695}
+M 63 gpool 9 opool 32 Gsets 440 nodes 219961 cutL3 20120 cutUB 68982 allS 0 residue 123671 ubnew 543993 time 10.35
+M 63 residue 123671 distinct 11617 uncovered 0 P0used {11: 11617}
+M 64 gpool 10 opool 32 Gsets 718 nodes 149971 cutL3 13096 cutUB 96216 allS 0 residue 67480 ubnew 430835 time 5.69
+M 64 residue 67480 distinct 8294 uncovered 0 P0used {11: 8294}
+M 65 gpool 11 opool 30 Gsets 1284 nodes 252677 cutL3 21926 cutUB 99683 allS 0 residue 141114 ubnew 662365 time 9.19
+M 65 residue 141114 distinct 13052 uncovered 0 P0used {11: 13052}
+M 66 gpool 11 opool 30 Gsets 1329 nodes 338530 cutL3 21555 cutUB 127353 allS 0 residue 199108 ubnew 888817 time 12.67
+M 66 residue 199108 distinct 17319 uncovered 0 P0used {11: 17242, 17: 77}
+M 68 gpool 11 opool 20 Gsets 1264 nodes 304953 cutL3 39178 cutUB 109487 allS 0 residue 184125 ubnew 788403 time 11.79
+M 68 residue 184125 distinct 14509 uncovered 0 P0used {11: 14260, 17: 249}
+M 69 gpool 11 opool 14 Gsets 1246 nodes 137575 cutL3 16668 cutUB 46605 allS 0 residue 79151 ubnew 352603 time 5.02
+M 69 residue 79151 distinct 8933 uncovered 0 P0used {11: 8848, 17: 85}
+M 70 gpool 11 opool 35 Gsets 1137 nodes 418411 cutL3 20364 cutUB 134980 allS 0 residue 263240 ubnew 1038581 time 15.12
+M 70 residue 263240 distinct 25721 uncovered 0 P0used {11: 25693, 17: 28}
+M 72 gpool 8 opool 37 Gsets 240 nodes 378310 cutL3 34851 cutUB 110063 allS 0 residue 235508 ubnew 916963 time 13.68
+M 72 residue 235508 distinct 22283 uncovered 0 P0used {11: 22255, 17: 28}
+M 75 gpool 9 opool 40 Gsets 449 nodes 457104 cutL3 71249 cutUB 130187 allS 0 residue 285711 ubnew 1117263 time 17.40
+M 75 residue 285711 distinct 23230 uncovered 0 P0used {11: 23202, 17: 28}
+M 76 gpool 10 opool 24 Gsets 800 nodes 460032 cutL3 118245 cutUB 91359 allS 0 residue 299972 ubnew 1080155 time 31.60
+M 76 residue 299972 distinct 23305 uncovered 0 P0used {11: 22867, 17: 438}
+M 77 gpool 10 opool 39 Gsets 814 nodes 844271 cutL3 117901 cutUB 104716 allS 7 residue 593300 ubnew 1881431 time 31.37
+M 77 residue 593300 distinct 37928 uncovered 0 P0used {11: 36511, 17: 1417}
+M 78 gpool 10 opool 38 Gsets 825 nodes 1000807 cutL3 109224 cutUB 151967 allS 0 residue 710667 ubnew 2278453 time 43.57
+M 78 residue 710667 distinct 43056 uncovered 0 P0used {11: 40361, 17: 2695}
+M 80 gpool 9 opool 42 Gsets 449 nodes 1049583 cutL3 104312 cutUB 200932 allS 0 residue 735281 ubnew 2433251 time 42.97
+M 80 residue 735281 distinct 44035 uncovered 0 P0used {11: 43608, 17: 427}
+M 81 gpool 5 opool 47 Gsets 32 nodes 931182 cutL3 94324 cutUB 429495 allS 0 residue 592879 ubnew 2421655 time 40.41
+M 81 residue 592879 distinct 38375 uncovered 0 P0used {11: 37999, 17: 376}
+M 82 gpool 5 opool 11 Gsets 32 nodes 11450 cutL3 0 cutUB 2700 allS 0 residue 4820 ubnew 26941 time 0.37
+M 82 residue 4820 distinct 1388 uncovered 0 P0used {11: 1388}
+M 84 gpool 6 opool 48 Gsets 62 nodes 593157 cutL3 58356 cutUB 176030 allS 0 residue 379353 ubnew 1436829 time 22.89
+M 84 residue 379353 distinct 28452 uncovered 0 P0used {11: 28370, 17: 82}

@@ -1,0 +1,4 @@
+d=3 kind=A: states=549 pairs=4240 dpnodes=25237 terms=219476 build 96.8s
+x_c in [0.1079658994,0.1079658994]  rate in [9.262184,9.262184]
+shrink 2e-06: iterations 4730, 1/x = 9.262221, exact check ok=True worst=0.999997999999 fails=0
+d=3: lambda_3 <= 9.26224 (certificate ../../results/window-cert-d3A.pkl.gz, 309s)

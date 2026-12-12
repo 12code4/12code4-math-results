@@ -1,0 +1,35 @@
+cert524/p0.cand: # m=5 k=4 b=2 p=0 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 0; exact max Tw/w = 16192/1
+   = 16192.0000000000000000000000000
+cert524/p1.cand: # m=5 k=4 b=2 p=1 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 0; exact max Tw/w = 170688/1
+   = 170688.0000000000000000000000000
+cert524/p2.cand: # m=5 k=4 b=2 p=2 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 46; exact max Tw/w = 262550136449066282779/281474976710656
+   = 932765.4611335357613874919024965
+cert524/p3.cand: # m=5 k=4 b=2 p=3 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 149; exact max Tw/w = 15700029403316409752447/4503599627370496
+   = 3486106.8261707672261022761261984
+cert524/p4.cand: # m=5 k=4 b=2 p=4 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 1622; exact max Tw/w = 22376500844067671339475/2251799813685248
+   = 9937162.5790512713558455537565806
+cert524/p5.cand: # m=5 k=4 b=2 p=5 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 3565; exact max Tw/w = 204182951426235590664838/8960953463365363
+   = 22785851.1107090305559235573578378
+cert524/p6.cand: # m=5 k=4 b=2 p=6 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 6707; exact max Tw/w = 98243366864042712947283/2251799813685248
+   = 43628819.1636625523927164316262406
+cert524/p7.cand: # m=5 k=4 b=2 p=7 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 10282; exact max Tw/w = 1237851836491423463240255/17442714716307262
+   = 70966696.2181151168365462426319356
+cert524/p8.cand: # m=5 k=4 b=2 p=8 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 21951; exact max Tw/w = 1564703729577431747245973/15968031021385866
+   = 97989772.6577456919902622789884976
+cert524/p9.cand: # m=5 k=4 b=2 p=9 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 135255; exact max Tw/w = 3057727439908375197247093/25566332719827120
+   = 119599767.1397374979085467686363752
+cert524/p10.cand: # m=5 k=4 b=2 p=10 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 87066; exact max Tw/w = 725573321055496402653113/5687263780108568
+   = 127578629.9192272467376293097268981
+OVERALL max = 127578629.9192272467376293097268981 (from cert524/p10.cand)
+D = 2.5426635464  (D^20 >= max: True; (D-1e-10)^20 < max: True)

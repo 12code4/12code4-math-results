@@ -1,0 +1,5 @@
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=11/20  n in [250, 517]: last failing n = 473 (row holds on [474, 517]); pieces {'empty': 11336, 'cert': 10560}; 211 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=14/25  n in [250, 517]: last failing n = 462 (row holds on [463, 517]); pieces {'empty': 15029, 'cert': 11083}; 201 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=57/100  n in [250, 517]: last failing n = 445 (row holds on [446, 517]); pieces {'empty': 22237, 'cert': 10366}; 160 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=29/50  n in [250, 517]: last failing n = 412 (row holds on [413, 517]); pieces {'empty': 38697, 'cert': 6679}; 101 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=59/100  n in [250, 517]: last failing n = 306 (row holds on [307, 517]); pieces {'empty': 87540}; 33 s

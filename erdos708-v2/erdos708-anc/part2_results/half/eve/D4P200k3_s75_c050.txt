@@ -1,0 +1,10 @@
+D4P(k<=n+3, H=1/200, table to s=15/2) checker A  c=1/2  n in [550, 848]: last failing n = 779 (row holds on [780, 848]); pieces {'cert': 42191, 'empty': 612}; 477 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker A  c=1/2  n=779: piece with every grid point certified failing: [596]; 15 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B  c=1/2 n=779: piece 596: every grid point certified FAILING; 29.6 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B  c=1/2 n=780: certified PASS; 101.3 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [780, 789] (10 values): not certified none; 100 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [790, 799] (10 values): not certified none; 103 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [800, 809] (10 values): not certified none; 102 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [810, 819] (10 values): not certified none; 98 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [820, 829] (10 values): not certified none; 96 s
+D4P(k<=n+3, H=1/200, table to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [830, 839] (10 values): not certified none; 95 s

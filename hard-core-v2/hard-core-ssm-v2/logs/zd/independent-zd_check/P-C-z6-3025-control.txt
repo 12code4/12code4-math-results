@@ -1,0 +1,24 @@
+# psi_bounds.py lam=0.3035 q=48/25 Dmax=11 tol=1e-06 (python-flint arb, 80 bits)
+# alpha(1): closed form upper 0.0737585152384012; 1D B&B upper 0.0737585889274961 (closed-form value 0.0737585152384012)
+# family j=1: rigorous sup <= 0.0856809681054579, best point 0.0856808911696588, rel gap 8.98e-07, boxes 468, alive 415, 0.0s
+# family j=2: rigorous sup <= 0.0903197012489267, best point 0.0903196111090065, rel gap 9.98e-07, boxes 524, alive 457, 0.0s
+# family j=3: rigorous sup <= 0.0926357885544785, best point 0.0926357009647242, rel gap 9.46e-07, boxes 588, alive 505, 0.0s
+# family j=4: rigorous sup <= 0.0939434372399352, best point 0.0939433548478355, rel gap 8.77e-07, boxes 680, alive 574, 0.0s
+# family j=5: rigorous sup <= 0.094734043563547, best point 0.0947339542809425, rel gap 9.42e-07, boxes 776, alive 646, 0.0s
+# family j=7: rigorous sup <= 0.0955458766758941, best point 0.0955457836641996, rel gap 9.73e-07, boxes 928, alive 760, 0.0s
+# family j=6: rigorous sup <= 0.0952301410430727, best point 0.095230045909032, rel gap 9.99e-07, boxes 852, alive 703, 0.0s
+# family j=8: rigorous sup <= 0.0957452016967268, best point 0.0957451090378565, rel gap 9.68e-07, boxes 1048, alive 850, 0.0s
+# family j=9: rigorous sup <= 0.0958663441805315, best point 0.0958662644864354, rel gap 8.31e-07, boxes 1132, alive 913, 0.0s
+# family j=10: rigorous sup <= 0.0959333941824999, best point 0.0959333075143366, rel gap 9.03e-07, boxes 1268, alive 1015, 0.0s
+1 81098345153
+2 94207220712
+3 99307561741
+4 101854126664
+5 103291901599
+6 104161182445
+7 104706647392
+8 105053802392
+9 105272962570
+10 105406160139
+11 105479882396
+# total 0.6s

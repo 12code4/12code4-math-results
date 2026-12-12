@@ -1,0 +1,8 @@
+n=1  max(2n - min Delta) = 1  attained by edges=((0, 1),) loops=()
+n=2  max(2n - min Delta) = 2  attained by edges=((0, 1), (0, 2)) loops=()
+n=3  max(2n - min Delta) = 4  attained by edges=((0, 1), (0, 2), (1, 2)) loops=()
+n=4  max(2n - min Delta) = 5  attained by edges=((0, 1), (0, 2), (0, 3), (1, 2)) loops=()
+n=5  max(2n - min Delta) = 6  attained by edges=((0, 1), (0, 2), (0, 3), (0, 4), (1, 2)) loops=()
+n=6  max(2n - min Delta) = 8  attained by edges=((0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (3, 4)) loops=()
+n=7  max(2n - min Delta) = 9  attained by edges=((0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (3, 4)) loops=()
+graphs seen 33930, partition-checked 876, VMAX=6, 2.3s

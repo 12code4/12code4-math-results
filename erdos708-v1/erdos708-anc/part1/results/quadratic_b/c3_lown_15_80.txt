@@ -1,0 +1,67 @@
+15 R0 26 M checked 451 least slack -1.3333333333333333 (225, 21, 3, 7, 10) FAIL
+16 R0 27 M checked 473 least slack -1.0 (256, 27, 3, 9, 9) FAIL
+17 R0 27 M checked 440 least slack -1.0 (289, 27, 3, 9, 10) FAIL
+18 R0 28 M checked 460 least slack -0.6 (324, 35, 5, 7, 9) FAIL
+19 R0 29 M checked 480 least slack -0.8 (363, 33, 3, 11, 11) FAIL
+20 R0 30 M checked 500 least slack -0.8 (400, 33, 3, 11, 12) FAIL
+21 R0 30 M checked 459 least slack -0.8 (441, 33, 3, 11, 13) FAIL
+22 R0 31 M checked 477 least slack -1.0571428571428572 (484, 49, 7, 7, 9) FAIL
+23 R0 31 M checked 432 least slack -1.2 (529, 39, 3, 13, 13) FAIL
+24 R0 32 M checked 448 least slack -1.2 (576, 39, 3, 13, 14) FAIL
+25 R0 32 M checked 399 least slack -0.3333333333333333 (625, 49, 7, 7, 12) FAIL
+26 R0 33 M checked 413 least slack -0.3333333333333333 (676, 49, 7, 7, 13) FAIL
+27 R0 33 M checked 360 least slack -0.3333333333333333 (729, 49, 7, 7, 14) FAIL
+28 R0 34 M checked 372 least slack 0.0 (784, 49, 7, 7, 16) PASS
+29 R0 34 M checked 315 least slack 0.0 (841, 49, 7, 7, 17) PASS
+30 R0 35 M checked 325 least slack -0.1111111111111111 (900, 51, 3, 17, 17) FAIL
+31 R0 35 M checked 264 least slack -0.1111111111111111 (961, 51, 3, 17, 18) FAIL
+32 R0 36 M checked 272 least slack 0.0 (1024, 49, 7, 7, 20) PASS
+33 R0 36 M checked 207 least slack 0.2222222222222222 (1089, 57, 3, 19, 19) PASS
+34 R0 37 M checked 213 least slack 0.2222222222222222 (1156, 57, 3, 19, 20) PASS
+35 R0 37 M checked 144 least slack 0.0 (1225, 77, 7, 11, 15) PASS
+36 R0 38 M checked 148 least slack 0.8163265306122449 (1296, 77, 7, 11, 16) PASS
+37 R0 38 M checked 75 least slack 0.8163265306122449 (1369, 77, 7, 11, 17) PASS
+38 R0 40 M checked 156 least slack 0.8163265306122449 (1444, 77, 7, 11, 18) PASS
+39 R0 42 M checked 243 least slack 0.8163265306122449 (1521, 77, 7, 11, 19) PASS
+40 R0 44 M checked 336 least slack 0.8163265306122449 (1600, 77, 7, 11, 20) PASS
+41 R0 46 M checked 435 least slack 0.6233766233766234 (1681, 121, 11, 11, 13) PASS
+42 R0 49 M checked 637 least slack 0.6233766233766234 (1764, 121, 11, 11, 14) PASS
+43 R0 50 M checked 651 least slack 0.6233766233766234 (1849, 121, 11, 11, 15) PASS
+44 R0 50 M checked 564 least slack 0.6233766233766234 (1936, 121, 11, 11, 16) PASS
+45 R0 51 M checked 576 least slack 0.37662337662337664 (2025, 121, 11, 11, 16) PASS
+46 R0 51 M checked 485 least slack 0.37662337662337664 (2116, 121, 11, 11, 17) PASS
+47 R0 52 M checked 495 least slack 0.37662337662337664 (2209, 121, 11, 11, 18) PASS
+48 R0 52 M checked 400 least slack 0.37662337662337664 (2304, 121, 11, 11, 19) PASS
+49 R0 53 M checked 408 least slack 0.9090909090909091 (2401, 121, 11, 11, 19) PASS
+50 R0 53 M checked 309 least slack 0.9090909090909091 (2500, 121, 11, 11, 20) PASS
+51 R0 54 M checked 315 least slack 0.9090909090909091 (2601, 121, 11, 11, 21) PASS
+52 R0 54 M checked 212 least slack 0.9090909090909091 (2704, 121, 11, 11, 22) PASS
+53 R0 54 M checked 107 least slack 0.9090909090909091 (2809, 121, 11, 11, 23) PASS
+54 R0 55 M checked 109 least slack 0.9090909090909091 (2916, 121, 11, 11, 24) PASS
+55 R0 57 M checked 224 least slack 0.9090909090909091 (3025, 121, 11, 11, 25) PASS
+56 R0 59 M checked 345 least slack 0.6818181818181818 (3136, 121, 11, 11, 25) PASS
+57 R0 61 M checked 472 least slack 0.6818181818181818 (3249, 121, 11, 11, 26) PASS
+58 R0 62 M checked 480 least slack 0.6818181818181818 (3364, 121, 11, 11, 27) PASS
+59 R0 63 M checked 488 least slack 0.6818181818181818 (3481, 121, 11, 11, 28) PASS
+60 R0 63 M checked 369 least slack 0.6818181818181818 (3600, 121, 11, 11, 29) PASS
+61 R0 64 M checked 375 least slack 0.6818181818181818 (3721, 121, 11, 11, 30) PASS
+62 R0 64 M checked 252 least slack 0.6818181818181818 (3844, 121, 11, 11, 31) PASS
+63 R0 64 M checked 127 least slack 0.6818181818181818 (3969, 121, 11, 11, 32) PASS
+64 R0 65 M checked 129 least slack 1.303030303030303 (4096, 121, 11, 11, 33) PASS
+65 R0 65 M checked 0 least slack None None PASS
+66 R0 66 M checked 0 least slack None None PASS
+67 R0 67 M checked 0 least slack None None PASS
+68 R0 68 M checked 0 least slack None None PASS
+69 R0 69 M checked 0 least slack None None PASS
+70 R0 70 M checked 0 least slack None None PASS
+71 R0 71 M checked 0 least slack None None PASS
+72 R0 72 M checked 0 least slack None None PASS
+73 R0 73 M checked 0 least slack None None PASS
+74 R0 74 M checked 0 least slack None None PASS
+75 R0 75 M checked 0 least slack None None PASS
+76 R0 76 M checked 0 least slack None None PASS
+77 R0 77 M checked 0 least slack None None PASS
+78 R0 78 M checked 0 least slack None None PASS
+79 R0 79 M checked 0 least slack None None PASS
+80 R0 80 M checked 0 least slack None None PASS
+all n in [32, 80] pass

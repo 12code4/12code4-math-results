@@ -1,0 +1,1 @@
+4-6-12: classes ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'], W <= 15: 360 nonzero (i,W,j) keys, series BR == LSER == SER: 360/360; STRUCT mismatches 0; lean_cert == eval_cert bit for bit: 144/144

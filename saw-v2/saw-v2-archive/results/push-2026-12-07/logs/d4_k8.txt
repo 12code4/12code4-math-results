@@ -1,0 +1,17 @@
+Mon Dec  7 09:24:31 UTC 2026
+python-flint 0.9.0 prec 128 T = 1e10
+  tail(0) in [0, [1.5421e-11 +/- 2.57e-16]]
+  71 Green values (|x|_1 <= 9) in 5.7s; max radius 3.08e-11
+  automaton: 710 states, 3996 transitions (5.7s)
+  interval loop weights done (8.8s)
+CERT d=4 mode=window k=6 p=43: states=710 lambda_p <= 30.521782097532 (exact fraction, 99-bit num; float 30.521782002731); mu >= 6.758830690 (rounded DOWN; lower end 6.758830690549)  [8.9s]
+  tail(0) in [0, [1.5421e-11 +/- 2.57e-16]]
+  121 Green values (|x|_1 <= 11) in 8.8s; max radius 3.08e-11
+  automaton: 23986 states, 150333 transitions (9.3s)
+  interval loop weights done (176.2s)
+CERT d=4 mode=window k=8 p=31: states=23986 lambda_p <= 19.828250608140 (exact fraction, 101-bit num; float 19.828250558951); mu >= 6.761221462 (rounded DOWN; lower end 6.761221462047)  [179.8s]
+
+real	3m9.121s
+user	3m6.692s
+sys	0m0.203s
+Mon Dec  7 09:27:40 UTC 2026

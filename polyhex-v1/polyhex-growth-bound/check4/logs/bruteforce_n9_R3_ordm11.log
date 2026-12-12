@@ -1,0 +1,12 @@
+closure (from C): (33432, 317952)
+n=1 A(n)=1 pairs=1 fails=0 (2s)
+n=2 A(n)=3 pairs=6 fails=0 (2s)
+n=3 A(n)=11 pairs=33 fails=0 (2s)
+n=4 A(n)=44 pairs=176 fails=0 (2s)
+n=5 A(n)=186 pairs=930 fails=0 (3s)
+n=6 A(n)=814 pairs=4884 fails=0 (3s)
+n=7 A(n)=3652 pairs=25564 fails=0 (8s)
+n=8 A(n)=16689 pairs=133512 fails=0 (37s)
+n=9 A(n)=77359 pairs=696231 fails=0 (205s)
+A(n) = [1, 3, 11, 44, 186, 814, 3652, 16689, 77359]
+total pairs 861337 failures 0

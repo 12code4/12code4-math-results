@@ -1,0 +1,13 @@
+# R47 CPU ledger (core-seconds; user time from `time`, estimates marked ~), cloud container, nice 19, <= 2 processes
+1.9 orbit count (r47_orbits_claude)
+101 list check (r47_listcheck_claude, 1 220 154 lines)
+401 own C DP, sigma1 = 26, all 1 220 154 types
+17 own C DP, sigma1 = 35, c <= 4
+554 original kv on 1 696 fast-produced c = 5-7 types (+ 10 s smoke test)
+~250 real-set generation and l3_zv_claude.dp (882 sets)
+133 sigma1 sweep on 1/20 samples (20, 15, 12, 10, 8)
+642 own C DP, sigma1 = 8, all types
+815 own C DP, sigma1 = 7, all types
+196 lane fast DP at sigma1 = 8 on 800 types
+~90 log parsing, comparisons, misc
+# total ~3 200

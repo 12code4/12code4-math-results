@@ -1,0 +1,12 @@
+## 2026-11-27T04:35:30Z bash src/arch_m3/test_leanf4.sh build/bper5 build/bper6 (bper5 from source da34d66a, bper6 from source b22da264 = this commit); machine 3, 1 thread, nice 19, ulimit -v 2000000
+T1 class 0: identical (33 lines)
+T1 class 1: identical (33 lines)
+T1 class 2: identical (33 lines)
+T1 class 3: identical (33 lines)
+T2a leanload = build (37 lines; 1 load)
+T2b lean2load = build (41 lines; 1 load)
+T3 4.8.8 table into 3.3.4.3.4: rc=1 FATAL: leanload: header does not match this lattice/height/sweep/class/span
+T4 same geometry, other file bytes: rc=1 FATAL: leanload: header does not match this lattice/height/sweep/class/span
+T5 pre-F4 table: rc=1 FATAL: leanload: header does not match this lattice/height/sweep/class/span
+T6 target out of range (valid checksum): rc=1 FATAL: leanload: target out of range of the next stage
+T6 class out of range (valid checksum): rc=1 FATAL: leanload: completion class out of range

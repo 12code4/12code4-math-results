@@ -1,0 +1,7 @@
+M 90 residue 786151 distinctP 47203 Vlines 20757 invalid 0 uncovered 0
+M 91 residue 1227440 distinctP 54734 Vlines 22108 invalid 0 uncovered 0
+total residue 2013591 verdict ALL CERTIFIED
+
+real	5m59.179s
+user	5m56.018s
+sys	0m1.071s

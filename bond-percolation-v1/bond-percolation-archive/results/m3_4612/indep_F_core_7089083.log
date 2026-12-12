@@ -1,0 +1,37 @@
+== indep 7089083 (../results/m3_4612/cert_F_core_7089083.json)
+(4,6,12) F: units ABABAB, n=12; tiling/boundary checked (lattice and reference cells); ARBITRARY core law (machine 3), crit = 1.4577e-09 exact (brute force over the generator); mu = {(0, 0, 0): 0.282564, (0, 0, 1): 0.144957, (0, 1, 0): 0.144958, (0, 1, 1): 0.144958, (0, 1, 2): 0.282564}
+wrote /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/indep_7089083.txt units 6 boundary 12
+  glue stage 1: 1 states x 132 parts -> 132 states, 6 live, max fan-in 1
+  glue stage 2: 132 states x 105 parts -> 1050 states, 8 live, max fan-in 91
+  glue stage 3: 1050 states x 132 parts -> 11624 states, 10 live, max fan-in 123
+  glue stage 4: 11624 states x 105 parts -> 86450 states, 12 live, max fan-in 159
+  glue stage 5: 86450 states x 132 parts -> 1065524 states, 14 live, max fan-in 183
+  glue stage 6: 1065524 states x 105 parts -> 196634 states, 12 live, max fan-in 17370
+input /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/indep_7089083.txt: upper bound, n = 12, 6 units, K = 58
+gluing: 196634 final states, error bound d = 17945, gamma_d = 9.728e-16 (8.1s)
+NC(12) = 208012 partitions, 1961256 covers (C(2n,n-2) = 1961256) (8.4s)
+realised partitions 196634 of NC(12); sum P - 1 = 4.879e-18, sum Q - 1 = -5.529e-18
+weights: source total (sum of -W over W<0) = 105893951995291193, sink capacity = 105946933613575498
+network: 208014 nodes, 4315778 arcs (8.5s)
+max-flow: 105893951995291193 of 105893951995291193 (119 phases, 16.6s)
+flow re-check: 0 violations of in(x) - out(x) <= W_x over 208011 nodes
+RESULT: VERIFIED -- sum_U (P-Q) >= 2^-58 sum_U W >= 0 for every up-set U of NC(12) (total 16.6s)
+peak RSS 0.24 GB
+== indep ctrl (/tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/cert_ctrl.json)
+(4,6,12) F: units ABABAB, n=12; tiling/boundary checked (lattice and reference cells); ARBITRARY core law (machine 3), crit = 1.4577e-09 exact (brute force over the generator); mu = {(0, 0, 0): 0.282564, (0, 0, 1): 0.144957, (0, 1, 0): 0.144958, (0, 1, 1): 0.144958, (0, 1, 2): 0.282564}
+wrote /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/indep_ctrl.txt units 6 boundary 12
+  glue stage 1: 1 states x 132 parts -> 132 states, 6 live, max fan-in 1
+  glue stage 2: 132 states x 105 parts -> 1050 states, 8 live, max fan-in 91
+  glue stage 3: 1050 states x 132 parts -> 11624 states, 10 live, max fan-in 123
+  glue stage 4: 11624 states x 105 parts -> 86450 states, 12 live, max fan-in 159
+  glue stage 5: 86450 states x 132 parts -> 1065524 states, 14 live, max fan-in 183
+  glue stage 6: 1065524 states x 105 parts -> 196634 states, 12 live, max fan-in 17370
+input /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/indep_ctrl.txt: upper bound, n = 12, 6 units, K = 58
+gluing: 196634 final states, error bound d = 17945, gamma_d = 9.728e-16 (8.1s)
+NC(12) = 208012 partitions, 1961256 covers (C(2n,n-2) = 1961256) (8.4s)
+realised partitions 196634 of NC(12); sum P - 1 = -1.567e-17, sum Q - 1 = -5.529e-18
+weights: source total (sum of -W over W<0) = 105893915128569515, sink capacity = 105946896626607091
+network: 208014 nodes, 4315778 arcs (8.5s)
+max-flow: 105893885666524611 of 105893915128569515 (127 phases, 17.2s)
+RESULT: NOT VERIFIED -- an up-set U with sum_U W = -29462044904 < 0 exists (residual cut)
+peak RSS 0.24 GB

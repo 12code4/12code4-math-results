@@ -1,0 +1,9 @@
+K=16 ranks turn S,F2,B2,F3,B3,O = 9 7 1 3 5 4 ; straight S,F2,B2,F3,B3,O,P = 9 5 7 1 3 0 0
+states incl. root = 4520222
+transitions (distinct (state,target) pairs, incl. the root's 1) = 16741091 ; sum of multiplicities = 16759811
+non-root states by out-degree 0..5: 12037 111086 440500 1104262 1806747 1045589 ; root degree 6
+max stored length = 15 ; build time 7.6 s
+a_n (n=1..16): 6 30 150 702 3222 14358 64014 281454 1238478 5407662 23624190 102712806 446756742 1937332902 8411665398 36476227254
+equivariance self-test: 1179192 (state,step) pairs OK
+dumped to a16.bin
+total time 8.4 s

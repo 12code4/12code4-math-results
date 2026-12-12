@@ -1,0 +1,1 @@
+X6C Case 1 (Y >= 3 tau) random chain test: 187030 configurations; lhs > chain bound: 0 (max ratio 1.000000); chain bound > condition (A) at M0: 0 (max ratio 0.997746)

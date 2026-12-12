@@ -1,0 +1,5 @@
+a=5 B=8 c=2 (c mod a = 2) P=55 states=503284375 N=40 threads=4
+log2(sum V) = 62.03
+Y storage: 8 bytes per state
+pass 1 (M^T V) 244.50 s; log2(sum Y) = 82.97
+pass 2 (M Y) 248.53 s

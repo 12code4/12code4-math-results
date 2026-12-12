@@ -1,0 +1,8 @@
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-3-6.lat N=3 C=6 h=1x+1y off=0,0,0,0,0,0 s=1x+-1y starts=2 threads=1
+# rounding self-test (1 threads): 27 strict dn<up, 0 order violations
+XC 0x1.39434c6fff2c8p-2 0.30592078622411778
+CERT 2 13 0 0x1.28bd7e6bf5755p-4 0x1.28bd7e6bf58f3p-4 0x1.ba436d7601042p-49 0x1.3ca6d79d084adp-1
+CERT 2 13 1 0x1.c648b59bbbc71p-4 0x1.c648b59bbbf04p-4 0x1.49fc205557392p-48 0x1.3ca6d79d084adp-1
+# i=2 W=13 states=1608779 edges=2889087 rows=65 theta=0.618460 (1.5s)
+# i=2 W=14 top span skipped (--topskip): no LOW line, lower bound 0
+# total 1.5s

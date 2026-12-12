@@ -1,0 +1,26 @@
+lean lattice tri0 k 18 policy 3 states 232777442 transitions 791522229 build 1709.0s
+a_n(plain): 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320734686 1362791250 5781765582 24497330322
+round 0 iters 94 lam 4.230957360838 switched 396920072  [2307s]
+round 1 iters 119 lam 4.218962574106 switched 164359135  [2868s]
+round 2 iters 88 lam 4.217047638246 switched 51669691  [3437s]
+round 3 iters 82 lam 4.216912782029 switched 10500812  [3943s]
+round 4 iters 70 lam 4.216907808452 switched 1562499  [4483s]
+round 5 iters 63 lam 4.216907702622 switched 195974  [5033s]
+round 6 iters 51 lam 4.216907700884 switched 22441  [5549s]
+round 7 iters 51 lam 4.216907700843 switched 3985  [6039s]
+round 8 iters 51 lam 4.216907700843 switched 763  [6531s]
+round 9 iters 51 lam 4.216907700843 switched 357  [7032s]
+round 10 iters 51 lam 4.216907700843 switched 121  [7517s]
+round 11 iters 51 lam 4.216907700843 switched 48  [8016s]
+round 12 iters 51 lam 4.216907700843 switched 11  [8546s]
+round 13 iters 51 lam 4.216907700843 switched 0  [9075s]
+wrote mode choices (791522229 transitions, 2 bits each) to /tmp/k18/trik18_choice.bin
+reachable 232777442
+a_n(final): 6 30 138 618 2730 11946 51882 224130 964134 4133166 17668938 75355206 320734686 1362797766 5782093674 24502705302
+refine passes 5
+float_lam 4.216907700843
+certified mu <= 6760995068/1603306391 = 4.2169077015 (rounded up)
+wrote x (232777442 reachable states) to /tmp/k18/trik18_x.bin
+claim 6760995068/1603306391: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+wall 9679.9s
+rc=0

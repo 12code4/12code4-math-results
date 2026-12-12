@@ -1,0 +1,5 @@
+m=4 k=4 p=0 rayleigh=2970
+CW_LOWER_approx 2970
+CW_UPPER_HEX 0x1.734p+11
+CW_UPPER 2970
+W_le_approx 1.6483418232

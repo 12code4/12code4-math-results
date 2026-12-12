@@ -1,0 +1,15 @@
+== opt: --leansweeps 1
+FATAL: lean2: tables not the full transfer matrix (S0 not closed or moves dropped)
+rc=1
+== opt: --leansweeps 2
+FATAL: lean2: tables not the full transfer matrix (S0 not closed or moves dropped)
+rc=1
+== opt: --leancap 0.0001
+FATAL: lean2: tables not the full transfer matrix (S0 not closed or moves dropped)
+rc=1
+== opt: 
+CERT 0 6 0 0x1.ac26bd29314f3p-2 0x1.ac26bd293154bp-2 0x1.0cc912ef7b40ep-45 0x1.beafc414c2f89p-2
+CERT 0 6 1 0x1.02bee5fe816b2p-1 0x1.02bee5fe816f6p-1 0x1.183ae5420f67p-45 0x1.beafc414c2f89p-2
+# lean2 i=0 W=6 sweeps=4 states=1391 maxstage=293 moves=2552 rows=38 theta=0.436217 (build 0.0s, total 0.0s, rss=3MB)
+LOW 0 7 2 0x1.f7101b5689cb9p-2
+rc=0

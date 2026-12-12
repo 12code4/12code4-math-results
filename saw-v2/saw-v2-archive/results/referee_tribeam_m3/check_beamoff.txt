@@ -1,0 +1,8 @@
+beamoff orig_series7.txt vs new_series7.txt: 13 / 13 lines, identical: True
+ALL OK
+beamoff orig_run10_t1.txt vs new_run10_t1.txt: 33 / 33 lines, identical: True
+ALL OK
+beamoff orig_cert9_x02_t1.txt vs new_cert9_x02_t1.txt: 18 / 18 lines, identical: True
+ALL OK
+beamoff orig_bounds10_t1.txt vs new_bounds10_t1.txt: 105 / 105 lines, identical: True
+ALL OK

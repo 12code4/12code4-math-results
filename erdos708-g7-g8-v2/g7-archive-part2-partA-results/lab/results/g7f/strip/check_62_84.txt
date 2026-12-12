@@ -1,0 +1,19 @@
+M 62 residue 3911 distinctP 878 Vlines 440 invalid 0 uncovered 0
+M 63 residue 123671 distinctP 11617 Vlines 4860 invalid 0 uncovered 0
+M 64 residue 67480 distinctP 8294 Vlines 4096 invalid 0 uncovered 0
+M 65 residue 141114 distinctP 13052 Vlines 5339 invalid 0 uncovered 0
+M 66 residue 199108 distinctP 17319 Vlines 7210 invalid 0 uncovered 0
+M 68 residue 184125 distinctP 14509 Vlines 5936 invalid 0 uncovered 0
+M 69 residue 79151 distinctP 8933 Vlines 3835 invalid 0 uncovered 0
+M 70 residue 263240 distinctP 25721 Vlines 10654 invalid 0 uncovered 0
+M 72 residue 235508 distinctP 22283 Vlines 10335 invalid 0 uncovered 0
+M 74 residue 665 distinctP 307 Vlines 225 invalid 0 uncovered 0
+M 75 residue 285711 distinctP 23230 Vlines 10643 invalid 0 uncovered 0
+M 76 residue 299972 distinctP 23305 Vlines 10895 invalid 0 uncovered 0
+M 77 residue 593300 distinctP 37928 Vlines 15820 invalid 0 uncovered 0
+M 78 residue 710667 distinctP 43056 Vlines 18050 invalid 0 uncovered 0
+M 80 residue 735281 distinctP 44035 Vlines 19627 invalid 0 uncovered 0
+M 81 residue 592879 distinctP 38375 Vlines 17719 invalid 0 uncovered 0
+M 82 residue 4820 distinctP 1388 Vlines 985 invalid 0 uncovered 0
+M 84 residue 379353 distinctP 28452 Vlines 12672 invalid 0 uncovered 0
+total residue 4899956 verdict ALL CERTIFIED

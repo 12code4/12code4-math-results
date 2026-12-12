@@ -1,0 +1,10 @@
+# ref1114 scan n=3 r=4 M in [4,95] (Mtop=r^2(r+2)-1=95); machine vm 4 cpus; python 3.13.18
+# feasible M (M in GS, |GS|>=n): 3; GS enumeration 0.0s
+M=16 |GS|=3 maxTV=4 reeval=4 ok=True nodes=5 rootUB=4.000 states=1 peak=1 witness [8, 12, 16]
+M=18 |GS|=4 maxTV=4 reeval=4 ok=True nodes=5 rootUB=4.714 states=1 peak=1 witness [12, 16, 18]
+M=27 |GS|=3 maxTV=4 reeval=4 ok=True nodes=5 rootUB=4.000 states=1 peak=1 witness [18, 24, 27]
+# SUMMARY n=3: feasible M = 3 (16..27); max TV = 4 (2n = 6) attained at 3 M, first [16, 18, 27]; re-evaluation failures 0; B&B 0.0s; total 0.0s
+
+real	0m0.083s
+user	0m0.250s
+sys	0m0.000s

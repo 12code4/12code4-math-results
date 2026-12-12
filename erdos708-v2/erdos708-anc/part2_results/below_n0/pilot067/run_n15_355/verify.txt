@@ -1,0 +1,2 @@
+blocks 14, output lines 156034 (work list 156034), bad 0
+points 156034 S 222927385550 F 165533537 C 14014519 X 0; points with C>0 156026; max nodes/n^2 31.45 at (353 83074); slowest 1.108 s at (312 65367); summed time 30559 s

@@ -1,0 +1,43 @@
+START list 050L (cert2g) 400..495 width 5 procs 3 2026-12-05T19:50:27Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 201..399 width 5 procs 1 2026-12-05T19:50:27Z host vm cores 4 bin 1bfb9f5fc661bf13
+RESTART (first start at 19:50:27Z launched B early: run055 wall.txt already had 'ALL 15..289 done'; killed, partial n201_205 and n400_404 outputs deleted) 2026-12-05T19:51:00Z
+START list 050L (cert2g) 201..399 width 5 procs 1 2026-12-05T19:51:06Z host vm cores 4 bin 1bfb9f5fc661bf13
+n201_205 wall 534 s 2026-12-05T20:00:00Z
+n206_210 wall 578 s 2026-12-05T20:09:38Z
+n211_215 wall 685 s 2026-12-05T20:21:03Z
+n216_220 wall 775 s 2026-12-05T20:33:58Z
+n221_225 wall 881 s 2026-12-05T20:48:39Z
+n226_230 wall 1031 s 2026-12-05T21:05:50Z
+n231_235 wall 1177 s 2026-12-05T21:25:27Z
+n236_240 wall 1305 s 2026-12-05T21:47:13Z
+n241_245 wall 1500 s 2026-12-05T22:12:13Z
+START list 050L (cert2g) 246..250 width 5 procs 4 2026-12-06T01:44:09Z host vm cores 4 bin 1bfb9f5fc661bf13
+n246_250 wall 344 s 2026-12-06T01:49:54Z
+ALL 246..250 done 2026-12-06T01:49:54Z
+START list 050L (cert2g) 251..255 width 5 procs 4 2026-12-06T01:50:15Z host vm cores 4 bin 1bfb9f5fc661bf13
+n251_255 wall 394 s 2026-12-06T01:56:49Z
+ALL 251..255 done 2026-12-06T01:56:49Z
+START list 050L (cert2g) 256..260 width 5 procs 4 2026-12-06T01:57:11Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 256..260 width 5 procs 4 2026-12-06T02:13:16Z host vm cores 4 bin 1bfb9f5fc661bf13
+n256_260 wall 413 s 2026-12-06T02:20:09Z
+ALL 256..260 done 2026-12-06T02:20:09Z
+START list 050L (cert2g) 261..265 width 5 procs 4 2026-12-06T02:20:30Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 261..265 width 5 procs 4 2026-12-06T04:01:42Z host vm cores 4 bin 1bfb9f5fc661bf13
+n261_265 wall 693 s 2026-12-06T04:13:15Z
+ALL 261..265 done 2026-12-06T04:13:15Z
+START list 050L (cert2g) 266..270 width 5 procs 4 2026-12-06T04:13:36Z host vm cores 4 bin 1bfb9f5fc661bf13
+n266_270 wall 849 s 2026-12-06T04:27:46Z
+ALL 266..270 done 2026-12-06T04:27:46Z
+START list 050L (cert2g) 271..275 width 5 procs 4 2026-12-06T04:28:08Z host vm cores 4 bin 1bfb9f5fc661bf13
+n271_275 wall 1144 s 2026-12-06T04:47:12Z
+ALL 271..275 done 2026-12-06T04:47:12Z
+START list 050L (cert2g) 276..280 width 5 procs 4 2026-12-06T04:47:33Z host vm cores 4 bin 1bfb9f5fc661bf13
+n276_280 wall 1011 s 2026-12-06T05:04:24Z
+ALL 276..280 done 2026-12-06T05:04:24Z
+START list 050L (cert2g) 281..285 width 5 procs 4 2026-12-06T05:04:46Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 281..285 width 5 procs 4 2026-12-06T05:04:46Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 281..285 width 5 procs 4 2026-12-06T05:05:26Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 281..285 width 5 procs 4 2026-12-06T06:23:51Z host vm cores 4 bin 1bfb9f5fc661bf13
+START list 050L (cert2g) 281..285 width 5 procs 4 2026-12-06T06:33:29Z host vm cores 4 bin 1bfb9f5fc661bf13
+n281_285 wall 693 s 2026-12-06T06:45:02Z
+ALL 281..285 done 2026-12-06T06:45:02Z

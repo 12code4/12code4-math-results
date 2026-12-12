@@ -1,0 +1,6 @@
+# 3-3-3-4-4.lat: N=2 classes=2 deg=5 maxstep=2 rank=0321; ccw order per class: [24130] [14203]
+autom 3-3-3-4-4.lat R=0321 K=20: states=97004868 (roots 2) edges=220712874 build=192.1s edge-into-root=0 max-nonroot-deg=4 deg-hist: 8012726 18041892 26779540 27570940 16599768 2
+  LAMSTAR 3-3-3-4-4.lat K=20 q=1.66000 lam*=1.87821950 (632s)
+  LAMSTAR 3-3-3-4-4.lat K=20 q=1.68000 lam*=1.87929458 (859s)
+  LAMSTAR 3-3-3-4-4.lat K=20 q=1.70000 lam*=1.88031599 (1103s)
+  LAMSTAR 3-3-3-4-4.lat K=20 q=1.72000 lam*=1.87786322 (1294s)

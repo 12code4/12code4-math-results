@@ -1,0 +1,45 @@
+identity (HSS 2.13) agrees with the transfer counts L_n as polynomials in d, n <= 16
+N = 16 (exact loop counts), M = 16 (exact p_2m)
+  Wbar_SS = 1 t^0 + 1 t^2 + 4 t^3 + 22 t^4 + 146 t^5 + 1078 t^6
+  Wbar_ST = 1 t^0 + 1 t^2 + 4 t^3 + 23 t^4 + 154 t^5 + 1126 t^6
+  Wbar_TS = 1 t^0 + 1 t^2 + 4 t^3 + 22 t^4 + 140 t^5 + 1003 t^6
+  Wbar_TT1 = 1 t^0 + 1 t^2 + 4 t^3 + 23 t^4 + 148 t^5 + 1051 t^6
+  Wbar_TT2 = 1 t^0 + 1 t^2 + 4 t^3 + 23 t^4 + 152 t^5 + 1093 t^6
+  Wbar_TT3 = 1 t^0 + 1 t^2 + 4 t^3 + 23 t^4 + 148 t^5 + 1053 t^6
+d >= 200, C = 19:
+  SS   lowest term 2 t^4, sum|higher| t1^(k-k0) = 0.380335, dominance True; Sturm roots in (0,t1]: 0
+  TT1  lowest term 1 t^4, sum|higher| t1^(k-k0) = 0.342367, dominance True; Sturm roots in (0,t1]: 0
+  TT2  lowest term 1 t^4, sum|higher| t1^(k-k0) = 0.352532, dominance True; Sturm roots in (0,t1]: 0
+  TT3  lowest term 1 t^4, sum|higher| t1^(k-k0) = 0.342354, dominance True; Sturm roots in (0,t1]: 0
+  ST*TS lowest term 3 t^4, sum|higher| t1^(k-k0) = 0.884121, dominance True; Sturm roots in (0,t1]: 0
+  => HOLDS
+d >= 2000, C = 37/2:
+  SS   lowest term 3/2 t^4, sum|higher| t1^(k-k0) = 0.0353234, dominance True; Sturm roots in (0,t1]: 0
+  TT1  lowest term 1/2 t^4, sum|higher| t1^(k-k0) = 0.0315688, dominance True; Sturm roots in (0,t1]: 0
+  TT2  lowest term 1/2 t^4, sum|higher| t1^(k-k0) = 0.0325704, dominance True; Sturm roots in (0,t1]: 0
+  TT3  lowest term 1/2 t^4, sum|higher| t1^(k-k0) = 0.0315686, dominance True; Sturm roots in (0,t1]: 0
+  ST*TS lowest term 2 t^4, sum|higher| t1^(k-k0) = 0.0756941, dominance True; Sturm roots in (0,t1]: 0
+  => HOLDS
+d >= 200, C = 187/10:
+  SS   lowest term 17/10 t^4, sum|higher| t1^(k-k0) = 0.368105, dominance True; Sturm roots in (0,t1]: 0
+  TT1  lowest term 7/10 t^4, sum|higher| t1^(k-k0) = 0.330137, dominance True; Sturm roots in (0,t1]: 0
+  TT2  lowest term 7/10 t^4, sum|higher| t1^(k-k0) = 0.340302, dominance True; Sturm roots in (0,t1]: 0
+  TT3  lowest term 7/10 t^4, sum|higher| t1^(k-k0) = 0.330125, dominance True; Sturm roots in (0,t1]: 0
+  ST*TS lowest term 12/5 t^4, sum|higher| t1^(k-k0) = 0.832585, dominance True; Sturm roots in (0,t1]: 0
+  => HOLDS
+d >= 200, C = 92/5:
+  SS   lowest term 7/5 t^4, sum|higher| t1^(k-k0) = 0.355876, dominance True; Sturm roots in (0,t1]: 0
+  TT1  lowest term 2/5 t^4, sum|higher| t1^(k-k0) = 0.317908, dominance True; Sturm roots in (0,t1]: 0
+  TT2  lowest term 2/5 t^4, sum|higher| t1^(k-k0) = 0.328073, dominance True; Sturm roots in (0,t1]: 0
+  TT3  lowest term 2/5 t^4, sum|higher| t1^(k-k0) = 0.317895, dominance True; Sturm roots in (0,t1]: 0
+  ST*TS lowest term 9/5 t^4, sum|higher| t1^(k-k0) = 0.781048, dominance True; Sturm roots in (0,t1]: 0
+  => HOLDS
+d >= 200, C = 183/10:
+  SS   lowest term 13/10 t^4, sum|higher| t1^(k-k0) = 0.351799, dominance True; Sturm roots in (0,t1]: 0
+  TT1  lowest term 3/10 t^4, sum|higher| t1^(k-k0) = 0.313831, dominance False; Sturm roots in (0,t1]: 1
+  TT2  lowest term 3/10 t^4, sum|higher| t1^(k-k0) = 0.323996, dominance False; Sturm roots in (0,t1]: 1
+  TT3  lowest term 3/10 t^4, sum|higher| t1^(k-k0) = 0.313819, dominance False; Sturm roots in (0,t1]: 1
+
+real	15m0.013s
+user	14m53.448s
+sys	0m0.560s

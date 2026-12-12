@@ -1,0 +1,23 @@
+# n=7, alarm at H>=10
+# M sets distinctP searched maxH time_s example_P
+M=10 sets=28 dominated=20 undominated_distinctP=8 searched=8 maxH=7 time=0.00s nodes=672 P=2^8.3^4.5^1.
+M=11 sets=84 dominated=71 undominated_distinctP=13 searched=13 maxH=7 time=0.00s nodes=783 P=2^8.3^1.5^2.11^1.
+M=12 sets=210 dominated=179 undominated_distinctP=31 searched=31 maxH=7 time=0.00s nodes=4105 P=2^10.3^2.5^2.
+M=13 sets=462 dominated=422 undominated_distinctP=39 searched=39 maxH=7 time=0.00s nodes=4257 P=2^10.3^2.5^1.13^1.
+M=14 sets=924 dominated=839 undominated_distinctP=81 searched=81 maxH=7 time=0.01s nodes=20094 P=2^11.3^2.5^1.7^1.
+M=15 sets=1716 dominated=1590 undominated_distinctP=118 searched=118 maxH=8 time=0.00s nodes=13860 P=2^4.3^6.5^3.
+M=16 sets=3003 dominated=2813 undominated_distinctP=158 searched=158 maxH=7 time=0.03s nodes=64431 P=2^10.3^6.5^1.
+M=17 sets=5005 dominated=4764 undominated_distinctP=208 searched=207 maxH=7 time=0.03s nodes=61292 P=2^4.3^6.5^2.17^1.
+M=18 sets=8008 dominated=7562 undominated_distinctP=389 searched=321 maxH=8 time=0.01s nodes=31667 P=2^5.3^8.5^2.
+M=19 sets=12376 dominated=11869 undominated_distinctP=446 searched=303 maxH=8 time=0.01s nodes=40394 P=2^5.3^7.5^2.19^1.
+M=20 sets=18564 dominated=17681 undominated_distinctP=782 searched=723 maxH=8 time=0.03s nodes=97081 P=2^6.3^8.5^2.
+M=21 sets=27132 dominated=26098 undominated_distinctP=892 searched=847 maxH=8 time=0.11s nodes=247744 P=2^5.3^7.7^3.
+M=22 sets=38760 dominated=37265 undominated_distinctP=1153 searched=1062 maxH=8 time=0.28s nodes=618504 P=2^6.3^7.7^2.11^1.
+M=23 sets=54264 dominated=52430 undominated_distinctP=1434 searched=1194 maxH=8 time=0.09s nodes=255880 P=2^5.3^7.7^2.23^1.
+M=24 sets=74613 dominated=71685 undominated_distinctP=2323 searched=2238 maxH=8 time=0.31s nodes=924060 P=2^12.3^3.5^4.
+M=25 sets=100947 dominated=97970 undominated_distinctP=2293 searched=2293 maxH=7 time=9.50s nodes=9028508 P=2^16.3^2.5^3.
+M=26 sets=134596 dominated=130027 undominated_distinctP=3374 searched=3373 maxH=7 time=17.81s nodes=17025454 P=2^17.3^2.5^1.13^1.
+M=27 sets=177100 dominated=171788 undominated_distinctP=3988 searched=3974 maxH=7 time=16.87s nodes=17115535 P=2^16.3^5.5^1.
+M=28 sets=230230 dominated=223031 undominated_distinctP=4880 searched=4491 maxH=8 time=1.95s nodes=4286335 P=2^12.3^3.7^4.
+M=29 sets=296010 dominated=287999 undominated_distinctP=5382 searched=4516 maxH=8 time=3.50s nodes=4854135 P=2^12.3^3.7^3.29^1.
+M=30 sets=376740 dominated=364999 undominated_distinctP=8096 searched=7048 maxH=8 time=4.16s nodes=8113984 P=2^16.3^3.5^3.

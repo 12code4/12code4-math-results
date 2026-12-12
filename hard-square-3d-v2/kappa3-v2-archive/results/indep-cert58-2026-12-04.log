@@ -1,0 +1,11 @@
+vector: /tmp/claude-0/s/445872840186/scratchpad/hs3/v58.bin  sha256 f35fb87f75327570f4fb7db3b867f592d6e35c916eb8867a82f2ba9d9f6801af
+code:   tubecheck.c sha256 946275f43f1574d9b905a473abb78239d1951837c0fc1153fb1c8b9f4ce36f2c  commit 8414083
+machine: vm 4 cores; threads 4; started 2026-12-04T19:58:04Z
+a=5 B=8 q=47 states=229345007 threads=4
+CERT a=5 B=8 q=47 states=229345007
+R_upper (>= max_s (M M^T v)_s / v_s >= lambda_max(M M^T)) = 4047698596213.9541  hex 0x1.d736d188bafa2p+41
+R_UPPER_HEX 0x1.d736d188bafa2p+41
+argmax state index 212215173
+kappa3 <= R^(1/80) ~ 1.437441245051 (float display; use kappa_bound.py for a rigorous decimal)
+runtime: 270 s
+kappa_3 <= 1.437441245052   (exact check: d^80 >= R = 4047698596213.954)

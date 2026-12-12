@@ -1,0 +1,78 @@
+# validate_helix.py output, 2026-12-07 (helixcert built with gcc 13.3 -O3 -march=native -fopenmp)
+== 1+2: layer structure from coordinates, dense M vs helixcert apply ==
+(a,B,c)=(2,2,0): layer graph = conventions: True; valid set = helix rule: True; #valid=9; W(C) == W(dense): True
+(a,B,c)=(2,2,1): layer graph = conventions: True; valid set = helix rule: True; #valid=7; W(C) == W(dense): True
+(a,B,c)=(3,2,1): layer graph = conventions: True; valid set = helix rule: True; #valid=18; W(C) == W(dense): True
+(a,B,c)=(3,2,2): layer graph = conventions: True; valid set = helix rule: True; #valid=18; W(C) == W(dense): True
+(a,B,c)=(4,2,1): layer graph = conventions: True; valid set = helix rule: True; #valid=47; W(C) == W(dense): True
+(a,B,c)=(4,2,3): layer graph = conventions: True; valid set = helix rule: True; #valid=47; W(C) == W(dense): True
+(a,B,c)=(2,4,0): layer graph = conventions: True; valid set = helix rule: True; #valid=49; W(C) == W(dense): True
+(a,B,c)=(2,4,1): layer graph = conventions: True; valid set = helix rule: True; #valid=47; W(C) == W(dense): True
+(a,B,c)=(3,4,0): layer graph = conventions: True; valid set = helix rule: True; #valid=343; W(C) == W(dense): True
+(a,B,c)=(3,4,1): layer graph = conventions: True; valid set = helix rule: True; #valid=322; W(C) == W(dense): True
+(a,B,c)=(3,4,2): layer graph = conventions: True; valid set = helix rule: True; #valid=322; W(C) == W(dense): True
+(a,B,c)=(3,4,-1): layer graph = conventions: True; valid set = helix rule: True; #valid=322; W(C) == W(dense): True
+(a,B,c)=(4,4,1): layer graph = conventions: True; valid set = helix rule: True; #valid=2207; W(C) == W(dense): True
+(a,B,c)=(4,4,2): layer graph = conventions: True; valid set = helix rule: True; #valid=2209; W(C) == W(dense): True
+(a,B,c)=(2,6,1): layer graph = conventions: True; valid set = helix rule: True; #valid=322; W(C) == W(dense): True
+(a,B,c)=(5,2,2): layer graph = conventions: True; valid set = helix rule: True; #valid=123; W(C) == W(dense): True
+(a,B,c)=(2,4,3): layer graph = conventions: True; valid set = helix rule: True; #valid=47; W(C) == W(dense): True
+== 5: exact R, dense Fractions vs helixcert cert ==
+(a,B,c)=(4,4,2): R(dense) = 1067339297578/9080615  R(C) == R(dense): True  argmax equal: True  R^(1/2N) ~ 1.440268131155
+(a,B,c)=(4,4,1): R(dense) = 47346648510/400081  R(C) == R(dense): True  argmax equal: True  R^(1/2N) ~ 1.440574311456
+(a,B,c)=(2,8,1): R(dense) = 11850072476279/89593864  R(C) == R(dense): True  argmax equal: True  R^(1/2N) ~ 1.445589834608
+(a,B,c)=(3,4,1): R(dense) = 93295113945/14161439  R(C) == R(dense): True  argmax equal: True  R^(1/2N) ~ 1.442496095829
+== 3: torus counts vs traces ==
+(a,B,c)=(2,2,0) L=1: sites=8  #I[T=(L,-L,0)]=35  tr((MM^T)^L)=35  eq=True | #I[T=(2L,0,0)]=35  tr(A^L Pi^+L)=35 tr(A^L Pi^-L)=35  eq=True
+(a,B,c)=(2,2,0) L=2: sites=16  #I[T=(L,-L,0)]=611  tr((MM^T)^L)=611  eq=True | #I[T=(2L,0,0)]=611  tr(A^L Pi^+L)=611 tr(A^L Pi^-L)=611  eq=True
+(a,B,c)=(2,2,0) L=3: sites=24  #I[T=(L,-L,0)]=12719  tr((MM^T)^L)=12719  eq=True | #I[T=(2L,0,0)]=12719  tr(A^L Pi^+L)=12719 tr(A^L Pi^-L)=12719  eq=True
+(a,B,c)=(2,2,0) L=4: sites=32  #I[T=(L,-L,0)]=280547  tr((MM^T)^L)=280547  eq=True | #I[T=(2L,0,0)]=280547  tr(A^L Pi^+L)=280547 tr(A^L Pi^-L)=280547  eq=True
+(a,B,c)=(2,2,0) L=5: sites=40  #I[T=(L,-L,0)]=6326495  tr((MM^T)^L)=6326495  eq=True | #I[T=(2L,0,0)]=6326495  tr(A^L Pi^+L)=6326495 tr(A^L Pi^-L)=6326495  eq=True
+(a,B,c)=(2,2,1) L=1: sites=8  #I[T=(L,-L,0)]=31  tr((MM^T)^L)=31  eq=True | #I[T=(2L,0,0)]=31  tr(A^L Pi^+L)=31 tr(A^L Pi^-L)=31  eq=True
+(a,B,c)=(2,2,1) L=2: sites=16  #I[T=(L,-L,0)]=547  tr((MM^T)^L)=547  eq=True | #I[T=(2L,0,0)]=547  tr(A^L Pi^+L)=547 tr(A^L Pi^-L)=547  eq=True
+(a,B,c)=(2,2,1) L=3: sites=24  #I[T=(L,-L,0)]=10783  tr((MM^T)^L)=10783  eq=True | #I[T=(2L,0,0)]=10783  tr(A^L Pi^+L)=10783 tr(A^L Pi^-L)=10783  eq=True
+(a,B,c)=(2,2,1) L=4: sites=32  #I[T=(L,-L,0)]=223555  tr((MM^T)^L)=223555  eq=True | #I[T=(2L,0,0)]=223555  tr(A^L Pi^+L)=223555 tr(A^L Pi^-L)=223555  eq=True
+(a,B,c)=(2,2,1) L=5: sites=40  #I[T=(L,-L,0)]=4742431  tr((MM^T)^L)=4742431  eq=True | #I[T=(2L,0,0)]=4742431  tr(A^L Pi^+L)=4742431 tr(A^L Pi^-L)=4742431  eq=True
+(a,B,c)=(3,2,1) L=1: sites=12  #I[T=(L,-L,0)]=154  tr((MM^T)^L)=154  eq=True | #I[T=(2L,0,0)]=133  tr(A^L Pi^+L)=133 tr(A^L Pi^-L)=133  eq=True
+(a,B,c)=(3,2,1) L=2: sites=24  #I[T=(L,-L,0)]=10094  tr((MM^T)^L)=10094  eq=True | #I[T=(2L,0,0)]=9989  tr(A^L Pi^+L)=9989 tr(A^L Pi^-L)=9989  eq=True
+(a,B,c)=(3,2,1) L=3: sites=36  #I[T=(L,-L,0)]=812830  tr((MM^T)^L)=812830  eq=True | #I[T=(2L,0,0)]=812830  tr(A^L Pi^+L)=812830 tr(A^L Pi^-L)=812830  eq=True
+(a,B,c)=(3,2,2) L=1: sites=12  #I[T=(L,-L,0)]=154  tr((MM^T)^L)=154  eq=True | #I[T=(2L,0,0)]=133  tr(A^L Pi^+L)=133 tr(A^L Pi^-L)=133  eq=True
+(a,B,c)=(3,2,2) L=2: sites=24  #I[T=(L,-L,0)]=10094  tr((MM^T)^L)=10094  eq=True | #I[T=(2L,0,0)]=9989  tr(A^L Pi^+L)=9989 tr(A^L Pi^-L)=9989  eq=True
+(a,B,c)=(3,2,2) L=3: sites=36  #I[T=(L,-L,0)]=812830  tr((MM^T)^L)=812830  eq=True | #I[T=(2L,0,0)]=812830  tr(A^L Pi^+L)=812830 tr(A^L Pi^-L)=812830  eq=True
+(a,B,c)=(4,2,1) L=1: sites=16  #I[T=(L,-L,0)]=799  tr((MM^T)^L)=799  eq=True | #I[T=(2L,0,0)]=607  tr(A^L Pi^+L)=607 tr(A^L Pi^-L)=607  eq=True
+(a,B,c)=(4,2,1) L=2: sites=32  #I[T=(L,-L,0)]=196227  tr((MM^T)^L)=196227  eq=True | #I[T=(2L,0,0)]=186307  tr(A^L Pi^+L)=186307 tr(A^L Pi^-L)=186307  eq=True
+(a,B,c)=(4,2,1) L=3: sites=48  #I[T=(L,-L,0)]=66257215  tr((MM^T)^L)=66257215  eq=True | #I[T=(2L,0,0)]=66011743  tr(A^L Pi^+L)=66011743 tr(A^L Pi^-L)=66011743  eq=True
+(a,B,c)=(4,2,2) L=1: sites=16  #I[T=(L,-L,0)]=739  tr((MM^T)^L)=739  eq=True | #I[T=(2L,0,0)]=611  tr(A^L Pi^+L)=611 tr(A^L Pi^-L)=611  eq=True
+(a,B,c)=(4,2,2) L=2: sites=32  #I[T=(L,-L,0)]=180739  tr((MM^T)^L)=180739  eq=True | #I[T=(2L,0,0)]=177347  tr(A^L Pi^+L)=177347 tr(A^L Pi^-L)=177347  eq=True
+(a,B,c)=(4,2,2) L=3: sites=48  #I[T=(L,-L,0)]=59282719  tr((MM^T)^L)=59282719  eq=True | #I[T=(2L,0,0)]=59248007  tr(A^L Pi^+L)=59248007 tr(A^L Pi^-L)=59248007  eq=True
+(a,B,c)=(2,4,1) L=1: sites=16  #I[T=(L,-L,0)]=739  tr((MM^T)^L)=739  eq=True | #I[T=(2L,0,0)]=739  tr(A^L Pi^+L)=739 tr(A^L Pi^-L)=739  eq=True
+(a,B,c)=(2,4,1) L=2: sites=32  #I[T=(L,-L,0)]=187847  tr((MM^T)^L)=187847  eq=True | #I[T=(2L,0,0)]=187847  tr(A^L Pi^+L)=187847 tr(A^L Pi^-L)=187847  eq=True
+(a,B,c)=(3,4,1) L=1: sites=24  #I[T=(L,-L,0)]=18614  tr((MM^T)^L)=18614  eq=True | #I[T=(2L,0,0)]=12377  tr(A^L Pi^+L)=12377 tr(A^L Pi^-L)=12377  eq=True
+(a,B,c)=(3,4,1) L=2: sites=48  #I[T=(L,-L,0)]=62023130  tr((MM^T)^L)=62023130  eq=True | #I[T=(2L,0,0)]=60487961  tr(A^L Pi^+L)=60487961 tr(A^L Pi^-L)=60487961  eq=True
+(a,B,c)=(3,4,2) L=1: sites=24  #I[T=(L,-L,0)]=18614  tr((MM^T)^L)=18614  eq=True | #I[T=(2L,0,0)]=12377  tr(A^L Pi^+L)=12377 tr(A^L Pi^-L)=12377  eq=True
+(a,B,c)=(2,6,1) L=1: sites=24  #I[T=(L,-L,0)]=18991  tr((MM^T)^L)=18991  eq=True | #I[T=(2L,0,0)]=18991  tr(A^L Pi^+L)=18991 tr(A^L Pi^-L)=18991  eq=True
+(a,B,c)=(2,6,1) L=2: sites=48  #I[T=(L,-L,0)]=71018563  tr((MM^T)^L)=71018563  eq=True | #I[T=(2L,0,0)]=71018563  tr(A^L Pi^+L)=71018563 tr(A^L Pi^-L)=71018563  eq=True
+(a,B,c)=(5,2,2) L=1: sites=20  #I[T=(L,-L,0)]=3692  tr((MM^T)^L)=3692  eq=True | #I[T=(2L,0,0)]=2737  tr(A^L Pi^+L)=2737 tr(A^L Pi^-L)=2737  eq=True
+(a,B,c)=(5,2,2) L=2: sites=40  #I[T=(L,-L,0)]=3353440  tr((MM^T)^L)=3353440  eq=True | #I[T=(2L,0,0)]=3225705  tr(A^L Pi^+L)=3225705 tr(A^L Pi^-L)=3225705  eq=True
+== 4: dense power iteration (float64) ==
+(a,B,c)=(4,4,0): lambda in [119461.380751015051,119461.381333711979]  lambda^(1/2N) ~ 1.4409979413 (CW bracket^(1/2N): [1.440997941170,1.440997941389])
+(a,B,c)=(4,4,1): lambda in [118342.650284906194,118342.650699286038]  lambda^(1/2N) ~ 1.4405743090 (CW bracket^(1/2N): [1.440574308945,1.440574309102])
+(a,B,c)=(4,4,2): lambda in [117540.412438259242,117540.412718239531]  lambda^(1/2N) ~ 1.4402681285 (CW bracket^(1/2N): [1.440268128402,1.440268128509])
+(a,B,c)=(2,8,1): lambda in [132264.325859010365,132264.326816649642]  lambda^(1/2N) ~ 1.4455898330 (CW bracket^(1/2N): [1.445589832881,1.445589833208])
+== 6: sampled W_s by direct enumeration vs helixcert apply ==
+(a,B,c)=(5,4,2): states=32768 sampled=15 W(C) == direct: True; zero on invalid: True
+(a,B,c)=(6,4,1): states=262144 sampled=15 W(C) == direct: True; zero on invalid: True
+(a,B,c)=(6,2,3): states=729 sampled=15 W(C) == direct: True; zero on invalid: True
+(a,B,c)=(7,2,2): states=2187 sampled=15 W(C) == direct: True; zero on invalid: True
+(a,B,c)=(6,4,0): states=262144 sampled=15 W(C) == direct: True; zero on invalid: True
+(a,B,c)=(5,6,1): stopped (python enumeration too slow on the shared machine)
+== 7: wide Y storage, W(2^k V) == 2^k W(V) ==
+(a,B,c)=(4,4,2) k=41: log2(sum 2^k V) = 72; equal: True
+(a,B,c)=(5,6,1) k=42: log2(sum 2^k V) = 82; equal: True
+== C power iteration + exact cert (lead's six cases) ==
+(4,4,2): R^(1/2N) ~ 1.440268131154636   (2N = 32) min ratio ~ 117540.387216149742215521, ^(1/2N) ~ 1.440268118743641 
+(4,4,1): R^(1/2N) ~ 1.440574311456134   (2N = 32) min ratio ~ 118342.644744796476523163, ^(1/2N) ~ 1.440574306837206 
+(3,6,1): R^(1/2N) ~ 1.440092815121840   (2N = 36) min ratio ~ 503567.112522383457076103, ^(1/2N) ~ 1.440092810394531 
+(5,4,2): R^(1/2N) ~ 1.439260634620923   (2N = 40) min ratio ~ 2116302.774474352945162536, ^(1/2N) ~ 1.439260627709466 
+(2,8,1): R^(1/2N) ~ 1.445589834608488   (2N = 32) min ratio ~ 132264.314910441010439968, ^(1/2N) ~ 1.445589829141280 
+(4,4,0): R^(1/2N) ~ 1.440997943297022   (2N = 32) min ratio ~ 119461.360866489023713655, ^(1/2N) ~ 1.440997933674233 

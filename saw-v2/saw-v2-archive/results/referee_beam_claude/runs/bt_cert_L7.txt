@@ -1,0 +1,24 @@
+# bridges_tm.c threads=1 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (1 threads): scalar ok; kernel: 2936 strict dn<up, 0 order violations
+# build L=2: closure in 2 frontier rows, 0.0s, rss=2MB
+STRUCT 2 S=7 mid=14 nnz=39 invalid=0 build=0.0s mem=0MB rss=2MB
+# build L=3: closure in 3 frontier rows, 0.0s, rss=2MB
+STRUCT 3 S=17 mid=34 nnz=144 invalid=0 build=0.0s mem=0MB rss=2MB
+# build L=4: closure in 3 frontier rows, 0.0s, rss=2MB
+STRUCT 4 S=42 mid=84 nnz=484 invalid=0 build=0.0s mem=0MB rss=2MB
+# build L=5: closure in 4 frontier rows, 0.0s, rss=2MB
+STRUCT 5 S=106 mid=212 nnz=1553 invalid=0 build=0.0s mem=0MB rss=2MB
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+STRUCT 6 S=272 mid=544 nnz=4849 invalid=0 build=0.0s mem=0MB rss=2MB
+# build L=7: closure in 5 frontier rows, 0.0s, rss=2MB
+STRUCT 7 S=708 mid=1416 nnz=14886 invalid=0 build=0.0s mem=0MB rss=2MB
+XC 7 0x1.85a1d92218969p-2 0.38050021429639586
+CERT 7 2 0x1.8b59459a96a7cp-1 0x1.8b59459a96ae9p-1 0x1.e35b130a5113p-48 0x1.0cf195179acap-1 51   # lo=7.721654654699956e-01 relwidth=2.54e-14 theta=0.525281 minlo=1.57e-43 zerolo=0 0.0s rss=2MB
+CERT 7 3 0x1.736f7d54df3bap-1 0x1.736f7d54df44fp-1 0x1.c1945ffec4d0bp-49 0x1.3c44ee4b6d027p-1 69   # lo=7.254599729636688e-01 relwidth=2.98e-14 theta=0.617713 minlo=4.04e-46 zerolo=0 0.0s rss=2MB
+CERT 7 4 0x1.6305849c02bedp-1 0x1.6305849c02ca6p-1 0x1.9ee4c04ffa2e1p-49 0x1.5cab0c9895c17p-1 86   # lo=6.934014740412501e-01 relwidth=3.86e-14 theta=0.680993 minlo=9.51e-48 zerolo=0 0.0s rss=2MB
+CERT 7 5 0x1.5715e0646bd3p-1 0x1.5715e0646be17p-1 0x1.210560a9ac027p-49 0x1.7427c70c21ec3p-1 104   # lo=6.700887796959361e-01 relwidth=4.64e-14 theta=0.726866 minlo=5.41e-49 zerolo=0 0.0s rss=2MB
+CERT 7 6 0x1.4e1e464d107edp-1 0x1.4e1e464d108fdp-1 0x1.c843b490eea1bp-50 0x1.85f0d994fff87p-1 122   # lo=6.525747269699856e-01 relwidth=5.43e-14 theta=0.761603 minlo=4.78e-52 zerolo=0 0.0s rss=2MB
+CERT 7 7 0x1.47439e2ae2273p-1 0x1.47439e2ae23b2p-1 0x1.8809f651d313ep-50 0x1.93debc79efde4p-1 140   # lo=6.391877581928170e-01 relwidth=6.36e-14 theta=0.788809 minlo=3.27e-53 zerolo=0 0.0s rss=2MB
+CSUM 7 sumAlo=0.96706338394740887 ok=0 A_L>=6.262667e-03 1/x=2.628119413413
+# finished in 0.0s, peak rss 2 MB

@@ -1,0 +1,19 @@
+R1 3-3-4-3-4 i=0 --cert 13: no-flag NEW vs OLD identical (37 lines)
+R1 3-3-4-3-4 i=1 --cert 13: no-flag NEW vs OLD identical (37 lines)
+R1 3-3-4-3-4 i=2 --cert 13: no-flag NEW vs OLD identical (33 lines)
+R1 3-3-4-3-4 i=3 --cert 13: no-flag NEW vs OLD identical (33 lines)
+R1 3-3-3-4-4 i=0 --cert 11: no-flag NEW vs OLD identical (23 lines)
+R1 3-3-3-4-4 i=1 --cert 11: no-flag NEW vs OLD identical (23 lines)
+R2 3-3-4-3-4 i=0: span 13 saved by --cert 13, used two-sided in --cert 15: lean2load vs build identical (41 lines, 1 leanload)
+R2 3-3-4-3-4 i=0: --lean2load + --leanload vs build identical (2 leanload)
+R2 3-3-4-3-4 i=1: span 13 saved by --cert 13, used two-sided in --cert 15: lean2load vs build identical (41 lines, 1 leanload)
+R2 3-3-4-3-4 i=1: --lean2load + --leanload vs build identical (2 leanload)
+R2 3-3-3-4-4 i=0: span 11 saved by --cert 11, used two-sided in --cert 13: lean2load vs build identical (27 lines, 1 leanload)
+R2 3-3-3-4-4 i=0: --lean2load + --leanload vs build identical (2 leanload)
+R2 3-3-3-4-4 i=1: span 11 saved by --cert 11, used two-sided in --cert 13: lean2load vs build identical (27 lines, 1 leanload)
+R2 3-3-3-4-4 i=1: --lean2load + --leanload vs build identical (2 leanload)
+R3 class-1 file renamed to class 0: rc=1 FATAL: leanload: header does not match this lattice/height/sweep/class/span FATAL: leanload: header does not match this lattice/height/sweep/class/span 
+R3 span-15 file renamed to span 13: rc=1 FATAL: leanload: header does not match this lattice/height/sweep/class/span FATAL: leanload: header does not match this lattice/height/sweep/class/span 
+R3 4.8.8 file (N=3 C=4, same height/offsets) into 3.3.4.3.4: rc=1 FATAL: leanload: header does not match this lattice/height/sweep/class/span FATAL: leanload: header does not match this lattice/height/sweep/class/span 
+MAXC 16
+R4 closed=0 with a valid checksum: rc=1 FATAL: leanload: tables not the full transfer matrix FATAL: leanload: tables not the full transfer matrix 

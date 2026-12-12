@@ -1,0 +1,15 @@
+# bridges_tri.c threads=1 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (1 threads): scalar ok; kernel: 18034 strict dn<up, 0 order violations
+# build L=6: closure in 4 frontier rows, 0.0s, rss=3MB
+# beam rounding self-test (1 threads): K=0 (up-dn)/dn 2.07e-14, K=300 (up-dn)/dn 1.64e-14, K=300/K=0 0.608858, |beam-k_pass|/k_pass 0.00e+00: ok
+XB 10 0x1.f2314b1c76ff6p-3 0.24325808220498829
+# beam pass L=10 nd=1 K=0 rows=138: 107.0s (generate 84.4s, reduce 22.6s, select 0.0s) maxD=624802 maxE=1390307 rss=106MB
+BEAMPASS 10 0 0x1.47af66e6636c7p-1 138   # lo=6.400100857005889e-01 maxD=624802 maxE=1390307 maxkept=624802 pruned=0 107.0s rss=106MB
+# beam pass L=10 nd=1 K=187441 rows=138: 36.6s (generate 26.0s, reduce 7.8s, select 2.7s) maxD=271915 maxE=462424 rss=106MB
+BEAMPASS 10 187441 0x1.46f61dbff6312p-1 138   # lo=6.385964676693183e-01 maxD=271915 maxE=462424 maxkept=187441 pruned=75103991 36.6s rss=106MB
+# beam pass L=10 nd=1 K=1000 rows=91: 0.3s (generate 0.1s, reduce 0.1s, select 0.1s) maxD=4088 maxE=5029 rss=106MB
+BEAMPASS 10 1000 0x1.11d8a207bdbb9p-3 91   # lo=1.337139757740411e-01 maxD=4088 maxE=5029 maxkept=1000 pruned=1053260 0.3s rss=106MB
+# beam pass L=10 nd=1 K=3 rows=20000: 19.4s (generate 0.4s, reduce 4.1s, select 0.9s) maxD=21 maxE=21 rss=106MB
+BEAMPASS 10 3 0x0p+0 20000   # lo=0.000000000000000e+00 maxD=21 maxE=21 maxkept=3 pruned=43804 19.4s rss=106MB
+# finished in 163.3s, peak rss 106 MB

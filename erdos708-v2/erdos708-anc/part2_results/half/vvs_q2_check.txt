@@ -1,0 +1,6 @@
+q=2 S=20 s<=11/2: tree enumeration sizes {2: 36}, identical to generator: True
+q=2 S=30 s<=22/5: tree enumeration sizes {2: 72}, identical to generator: True
+q=2 S=40 s<=18/5: tree enumeration sizes {2: 104}, identical to generator: True
+table recomputed from tree enumeration: 70 rows, mismatches 0
+brute force: primitive 2-antichains with max <= 1500 and t <= 11/2: 532137 sets, failures 0, max R/rho = 1.0000
+ALL CHECKS PASS

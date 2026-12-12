@@ -1,0 +1,11 @@
+valid states 228826127; zero-check failures 0; positivity failures 0
+EXACT mode: V = v * 2^35
+valid states scanned 228826127
+R = max (M M^T V)_s / V_s = 97403784933157176820294 / 24077430784
+R (reduced) = 48701892466578588410147 / 12038715392
+R ~ 4045439308162.572135925292968750
+R^(1/2N) ~ 1.437431213149241   (2N = 80)
+argmax (smallest index among exact ties) index 464062398 = lines 00001000 00100000 10000100 00010001 00100101 (bit z left to right, line 0 first)
+min ratio (lower bound on lambda) ~ 4045437232221.861992597579956055, ^(1/2N) ~ 1.437431203928911
+CERTIFIED: K = 1.4374312132 satisfies K^80 >= R (and K-1e-10 does not)
+K = 1.4374312387 : K^80 >= R is TRUE (kappa_3 <= K certified)

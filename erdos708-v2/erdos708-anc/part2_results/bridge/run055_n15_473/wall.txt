@@ -1,0 +1,18 @@
+START bridge 055 15..473 width 25 procs 4 2026-12-05T09:35:29Z host vm cores 4
+n15_39 wall 0 s 2026-12-05T09:35:29Z
+n40_64 wall 1 s 2026-12-05T09:35:30Z
+n65_89 wall 5 s 2026-12-05T09:35:35Z
+n90_114 wall 17 s 2026-12-05T09:35:52Z
+n115_139 wall 49 s 2026-12-05T09:36:41Z
+n140_164 wall 114 s 2026-12-05T09:38:35Z
+n165_189 wall 259 s 2026-12-05T09:42:54Z
+n190_214 wall 504 s 2026-12-05T09:51:18Z
+n215_239 wall 974 s 2026-12-05T10:07:32Z
+n240_264 wall 1716 s 2026-12-05T10:36:08Z
+n265_289 wall 2720 s 2026-12-05T11:21:29Z
+n290_314 wall 4205 s 2026-12-05T12:31:34Z
+n315_339 wall 6578 s 2026-12-05T14:21:12Z
+n340_364 wall 9772 s 2026-12-05T17:04:04Z
+n365_389 wall 13191 s 2026-12-05T20:43:56Z
+n390_414 wall 18617 s 2026-12-06T01:54:14Z
+STOP after n390_414 (driver loop stopped 21:16Z by plan, Entry 287: n415-473 run in other containers in their own folders; this block's line written by hand from the same start time)

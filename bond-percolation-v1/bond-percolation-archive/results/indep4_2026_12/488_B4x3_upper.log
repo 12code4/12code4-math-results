@@ -1,0 +1,20 @@
+# indep4 re-check, case 488_B4x3_upper, 2026-12-07 05:12:08 UTC
+# machine: cloud container, 4 cores (x86_64), python 3.13.18
+# parameters copied from: results/b4x3_488_m2_claude/r5A.txt line 7
+lattice (4,8^2) bond, region B4x3 (12 units), side upper
+p* = 6849781/10000000 = 0.6849781000
+reference wedge-T: r1 = 415568453837/500000000000, r2 = 27061/32000, b = 43091/64000, y = 31667/100000
+crit = mu_ABC - mu_0 = 159426701307003545912559915097085323/104857600000000000000000000000000000000000000000 ~ 1.520412e-12  (brute force over 2^7 generator states; equals Entry 7 closed form)
+mu (partitions of (A,B,C) as RGS): (0, 0, 0) 0.252764178, (0, 0, 1) 0.245772138, (0, 1, 0) 0.245772138, (0, 1, 1) 0.002927368, (0, 1, 2) 0.252764178
+crit sign required: > 0 -> OK
+boundary: n = 14 vertices, cyclic order (identical for lattice and reference): [(-1, 4), (-1, 0), (0, -1), (4, -1), (8, -1), (12, -1), (15, 0), (15, 4), (15, 8), (12, 11), (8, 11), (4, 11), (0, 11), (-1, 8)]
+reference law Q: 1333219 partitions in support, DP peak 1333219 states, 25.6 s, denominator 1875 bits
+lattice law P:   2521038 partitions in support, DP peak 2521038 states, 49.2 s, denominator 1675 bits
+sum P = sum Q = 1 exactly (asserted); all support partitions found in NC(14) (asserted)
+Strassen flow (upper: P >=_st Q, w = P - Q), K = 59, bottom pinned: demand=101884017017251548 maxflow=101884017017251548 phases=49 FEASIBLE
+flow re-check (numpy int64, exact Python-int overflow guard: sum of arc flows = 256882918863803002 < 2^62): 0 violations; arcs carrying flow re-verified finer->coarser
+W sha256[:16] aa49e6846cdf10f3, flow sha256[:16] d9b1b77028e0400a
+RESULT at p* = 6849781/10000000: VERIFIED  (169.2 s)
+CONTROL p = 342489/500000 (0.6849780000): NOT VERIFIED (as required); min-cut up-set U (2205200 nodes) with exact sum_U w = -9.631464e-08 (exact rational, 555/562 digits), sum_U W = -55522643559 (127.8 s)
+runtime 296.9 s; peak RSS: python 4.80 GB, largest child (glue/ncflow) 4.28 GB
+sources sha256: {"README.md": "cca0bb16f183470c205838a53df6ce2081bb2a749dba482c8886bc54286247ae", "common.py": "42cbdaed79c4549b7ce1349a04577e0eea92e9d645fa2fdc349e0d727a2889cb", "crosscheck_b4x3.py": "e480dabb75c6f750a362a4691774a961ce390e5610b237e06b80297aeba017da", "geom4612.py": "6122b3681375a2f07490afd0c8f36488fbc292c390abd3be7879f03bcea7faac", "geom488.py": "eec94e84a6326984df85f2d4b56086aa1f8324ff489bc9f69074f0857d7c95aa", "glue.c": "cd30cc5703cabfdbbc49d57b8f4ddce28c79f7a754b8207ad2bca67c9503d483", "ncflow.c": "ad11d90de6e3f8ad80c57ed4f72b21da2ee76553a47b77c44be5ff03ae50875f", "run_cert.py": "31e05fb3d240cec129bd594300608e999bfd903eeb683cef5c819364032239f7", "validate.py": "14159f5cf8b9bdb0c240651687fe3bc3246b35239dc15e061849126ed3131c40", "validate4612.py": "7cf313c806690ee6562969a46b1cb470825c44a8ed2ab4bed053a65e32650769"}

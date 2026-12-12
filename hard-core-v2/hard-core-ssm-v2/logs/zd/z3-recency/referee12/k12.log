@@ -1,0 +1,11 @@
+K=12 ranks turn S,F2,B2,F3,B3,O = 9 7 1 3 5 4 ; straight S,F2,B2,F3,B3,O,P = 9 5 7 1 3 0 0
+states incl. root = 25866
+transitions (distinct (state,target) pairs, incl. the root's 1) = 96772 ; sum of multiplicities = 97761
+non-root states by out-degree 0..5: 30 451 2190 6125 10796 6273 ; root degree 6
+max stored length = 11 ; build time 0.0 s
+a_n (n=1..12): 6 30 150 702 3222 14358 64014 281502 1239246 5416350 23736246 103747806
+equivariance self-test: 155190 (state,step) pairs OK
+brute force (full history, strict kills) OK up to n=13: every walk of T^rho and each of its T^rho-children accepted by the unlumped step function and present in the lumped automaton
+c_n (n=0..13): 1 6 30 150 702 3222 14358 64014 281454 1238478 5407614 23623422 102704070 446657262
+extra accepted steps from T^rho nodes that are not T^rho children, by child length: 0 0 0 0 0 0 48 576 5856 81240 655632 3624240
+total time 164.1 s

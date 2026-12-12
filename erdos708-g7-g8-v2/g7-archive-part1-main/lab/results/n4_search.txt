@@ -1,0 +1,44 @@
+Erdős Problem #708 — Exhaustive n = 4 Search Results
+======================================================
+Date: 2026-10-14
+Agent: Gemini (Jules VM)
+Search Range: n = 4, 5 <= max(A) <= 29
+Total Sets Evaluated: 20,475 sets
+Runtime: 396.67 seconds (4 CPU threads, OpenMP)
+Machine Environment: Jules VM (Linux x86_64, 4 CPU cores)
+Method: Fast C solver (h_solver.c) using exact branch-and-bound set cover over multiset prime power demands with SWAR 64-bit bitmask pruning.
+Validation: Independently verified against referee_check.py --table output (0.08 s vs 12.35 s).
+
+Worst-Case Distribution of max_I h(A, I):
+----------------------------------------
+  h = 2 :      5 sets ( 0.02%)
+  h = 3 :  3,844 sets (18.77%)
+  h = 4 : 16,625 sets (81.20%)
+  h = 5 :      1 set  ( 0.00%)
+  h >= 6:      0 sets ( 0.00%)
+
+Smallest 4-Element Set Attaining max_I h(A, I) = 5:
+---------------------------------------------------
+A = {10, 12, 15, 20}  (max(A) = 20)
+Worst-case interval: I = [51, 70] (|I| = 20)
+Worst-case h(A, I) = 5
+Witness subset B = {51, 52, 55, 60, 70}
+Exact divisibility check: ∏A | ∏B (CHECKED: prod(B) % prod(A) == 0)
+
+Structural Certificate for A = {10, 12, 15, 20} on I = [51, 70]:
+  Prime power demands e_p: 2:5, 3:2, 5:3  (prod(A) = 36000)
+  Elements in I divisible by >= 2 primes of A:
+    - 54: divisible by {2, 3}
+    - 60: divisible by {2, 3, 5}
+    - 66: divisible by {2, 3}
+    - 70: divisible by {2, 5}
+  Elements in I divisible by p^2:
+    - 2^2 = 4 : [52, 56, 60, 64, 68]
+    - 3^2 = 9 : [54, 63]
+    - 5^2 = 25: [] (none in I)
+
+Summary Findings:
+-----------------
+1. g(4) >= 5 is confirmed; the smallest 4-element set attaining worst-case h = 5 is A = {10, 12, 15, 20} with max(A) = 20 on interval [51, 70].
+2. For all 20,475 quadruples with max(A) <= 29, max_I h(A, I) <= 5.
+3. No counterexample to g(4) = 5 exists in the range max(A) <= 29.

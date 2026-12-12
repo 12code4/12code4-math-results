@@ -1,0 +1,8 @@
+b4x3_upper_m2_claude.py /tmp/claude-0/-home-user-math-lab/7c3550f0-7e1f-5289-9a98-28f1b5bdbb8a/scratchpad/perc/closure_flow 0.84765625,0.677296875,0.32067;0.84565625,0.681296875,0.32467;0.84965625,0.681296875,0.32467  (python 3.13.18, numpy 2.5.3)
+488t:B4x3: n=14 boundary vertices, 12 units, unit tables [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14] (frontier DP 0.01s); gluing 182.92s; realised partitions 2521038 of NC(14)=2674440; poset 30421755 covers (32.18s)
+  all 30421755 arcs verified finer->coarser; region digest sha256 4e278ed592fdca7e57261efa0750a461
+  EVAL upper free=0.84765625,0.677296875,0.32067  p=0.685097087  flows=6 797.9s
+  EVAL upper free=0.84565625,0.681296875,0.32467  p=0.685084294  flows=3 422.0s
+  EVAL upper free=0.84965625,0.681296875,0.32467  p=0.685222741  flows=3 420.2s
+total runtime 1863.3s
+rc 0

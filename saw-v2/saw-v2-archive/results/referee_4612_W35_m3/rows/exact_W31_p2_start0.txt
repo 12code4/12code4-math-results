@@ -1,0 +1,32 @@
+## 2026-11-28T09:18:24Z start (ulimit -v 5000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/4-6-12.lat 1 1 1 -1 --threads 1 --starts 0 --topskip 0 --cert 32 0x1.1f11d8daab5b6p-1
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=0 threads=1
+# rounding self-test (1 threads): 34 strict dn<up, 0 order violations
+XC 0x1.1f11d8daab5b6p-1 0.56068303746513126
+# i=0 W=1 states=3 edges=2 rows=2 theta=0.000000 (0.0s)
+# i=0 W=3 states=9 edges=8 rows=2 theta=0.000000 (0.0s)
+# i=0 W=4 states=55 edges=63 rows=2 theta=0.040834 (0.0s)
+# i=0 W=5 states=166 edges=216 rows=2 theta=0.194812 (0.0s)
+# i=0 W=6 states=120 edges=152 rows=2 theta=0.971579 (0.0s)
+# i=0 W=8 states=156 edges=194 rows=3 theta=0.286311 (0.0s)
+# i=0 W=9 states=648 edges=816 rows=3 theta=0.461908 (0.0s)
+# i=0 W=10 states=1565 edges=2085 rows=3 theta=0.512678 (0.0s)
+# i=0 W=11 states=1168 edges=1564 rows=3 theta=0.535860 (0.0s)
+# i=0 W=13 states=1531 edges=1983 rows=3 theta=0.541090 (0.0s)
+# i=0 W=14 states=5982 edges=8048 rows=4 theta=0.593563 (0.0s)
+# i=0 W=15 states=14937 edges=20669 rows=4 theta=0.766029 (0.0s)
+# i=0 W=16 states=10620 edges=14774 rows=4 theta=0.963344 (0.0s)
+# i=0 W=18 states=12650 edges=17177 rows=5 theta=0.665360 (0.0s)
+# i=0 W=19 states=54083 edges=74574 rows=5 theta=0.768328 (0.0s)
+# i=0 W=20 states=126926 edges=178829 rows=5 theta=0.897734 (0.0s)
+# i=0 W=21 states=91402 edges=128662 rows=6 theta=0.749760 (0.0s)
+# i=0 W=23 states=111607 edges=152313 rows=6 theta=0.758723 (0.0s)
+# i=0 W=24 states=467891 edges=657499 rows=6 theta=0.880968 (0.2s)
+# i=0 W=25 states=1100501 edges=1564446 rows=7 theta=0.792146 (0.4s)
+# i=0 W=26 states=798576 edges=1140154 rows=7 theta=0.816711 (0.3s)
+# i=0 W=28 states=930288 edges=1297396 rows=7 theta=0.848260 (0.4s)
+# i=0 W=29 states=4104500 edges=5815028 rows=8 theta=0.822450 (1.8s)
+# i=0 W=30 states=9562515 edges=13745761 rows=8 theta=0.882986 (4.4s)
+# i=0 W=31 states=6846112 edges=9814378 rows=8 theta=0.923821 (3.1s)
+# total 10.7s
+## rtime wall=10.7s user=10.3s maxrss=389MB rc=0
+## 2026-11-28T09:18:35Z done

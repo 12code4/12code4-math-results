@@ -1,0 +1,3 @@
+# sweep w1 killed by its 1800 s timeout during M 264 (not logged as an M line; its SURV lines for 264 are partial)
+# upper bound for the unlogged CPU: 1800 s wall - 1417.7 s logged
+382.3 sweep_w1_killed_extra

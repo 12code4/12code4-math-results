@@ -1,0 +1,19 @@
+# R52 zvbrute tag exh seed 0 style mix L 8-14 n 3-5 nwin 24 exh True
+# stopped_by_budget False cpu 356.0 s wall 359.3 s
+STAT DP_tight 18973
+STAT DPsub 1249752
+STAT PV 6450528
+STAT ZK 2833656
+STAT ZV 2833656
+STAT ZV_lt_ZK 357463
+STAT ZV_tight_lt_ZK 230021
+STAT ctrl_PV+1_fail 27790
+STAT ctrl_PV_fullD_fail 8
+STAT ctrl_ZV+1_fail 11309
+STAT sets 2247
+STAT windows 53928
+TIGHT_EXAMPLE ('ZV', (2, 3, 8), 0, [2, 8], 8, 2, 1, 1, 2)
+TIGHT_EXAMPLE ('ZV', (2, 3, 8), 0, [2, 3, 8], 8, 2, 1, 1, 2)
+TIGHT_EXAMPLE ('ZV', (2, 3, 8), 1, [2, 8], 8, 2, 1, 1, 2)
+TIGHT_EXAMPLE ('ZV', (2, 3, 8), 1, [2, 3, 8], 8, 2, 1, 1, 2)
+TIGHT_EXAMPLE ('ZV', (2, 3, 8), 2, [2, 8], 8, 2, 1, 1, 2)

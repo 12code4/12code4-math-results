@@ -1,0 +1,25 @@
+# bridges_tri.c threads=1 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (1 threads): scalar ok; kernel: 18034 strict dn<up, 0 order violations
+# build L=6: closure in 4 frontier rows, 0.0s, rss=3MB
+# beam rounding self-test (1 threads): K=0 (up-dn)/dn 2.07e-14, K=300 (up-dn)/dn 1.64e-14, K=300/K=0 0.608858, |beam-k_pass|/k_pass 0.00e+00: ok
+SERIES 1 2 4 4 4 4 4 4 4 4 4 4 4 4
+# build L=2: closure in 3 frontier rows, 0.0s, rss=3MB
+STRUCT 2 S=9 mid=18 nnz=60 invalid=0 build=0.0s mem=0MB rss=3MB
+SERIES 2 0 4 16 36 72 156 352 796 1776 3932 8680 19156 42272
+# build L=3: closure in 3 frontier rows, 0.0s, rss=3MB
+STRUCT 3 S=31 mid=74 nnz=349 invalid=0 build=0.0s mem=0MB rss=3MB
+SERIES 3 0 0 8 48 160 432 1140 3092 8584 24164 68352 193136 543460
+# build L=4: closure in 3 frontier rows, 0.0s, rss=3MB
+STRUCT 4 S=110 mid=276 nnz=1795 invalid=0 build=0.0s mem=0MB rss=3MB
+SERIES 4 0 0 0 16 128 560 1888 5808 17584 53588 165056 513328 1608384
+# build L=5: closure in 4 frontier rows, 0.0s, rss=3MB
+STRUCT 5 S=392 mid=1000 nnz=8505 invalid=0 build=0.0s mem=0MB rss=3MB
+SERIES 5 0 0 0 0 32 320 1728 6976 24592 82160 269968 885232 2911992
+# build L=6: closure in 4 frontier rows, 0.0s, rss=4MB
+STRUCT 6 S=1399 mid=3600 nnz=38205 invalid=0 build=0.0s mem=0MB rss=4MB
+SERIES 6 0 0 0 0 0 64 768 4928 23168 92352 338816 1195760 4149952
+# build L=7: closure in 5 frontier rows, 0.0s, rss=5MB
+STRUCT 7 S=5007 mid=12979 nnz=165794 invalid=0 build=0.0s mem=1MB rss=5MB
+SERIES 7 0 0 0 0 0 0 128 1792 13312 71424 318272 1276480 4831232
+# finished in 0.1s, peak rss 7 MB

@@ -1,0 +1,6 @@
+# lattice src/lattices/3-3-3-4-4.lat: N=2 C=2; edge set symmetric: True; row y holds class y mod 2: True; up-edges class 0 [(-1, 1)], class 1 [(-1, 1), (1, 1)]
+# sigma(x,y) = (1-x, 1-y): vertices -> vertices with class swap: True; edges -> edges: True
+3-3-3-4-4_W15_p1_cert.txt: odd W < 15: 7 pairs, intervals 2[lo01,hi01] and [lo10,hi10] intersect: 7/7; max |2 mid01/mid10 - 1| = 2.55e-15; top W=15 LOW: 2 lo01/lo10 - 1 = -2.72e-15
+3-3-3-4-4_W15_p2_cert.txt: odd W < 15: 7 pairs, intervals 2[lo01,hi01] and [lo10,hi10] intersect: 7/7; max |2 mid01/mid10 - 1| = 1.24e-14; top W=15 LOW: 2 lo01/lo10 - 1 = -4.09e-15
+3-3-3-4-4_W14_p1_cert.txt: odd W < 14: 7 pairs, intervals 2[lo01,hi01] and [lo10,hi10] intersect: 7/7; max |2 mid01/mid10 - 1| = 2.66e-15
+3-3-3-4-4_W14_p2_cert.txt: odd W < 14: 7 pairs, intervals 2[lo01,hi01] and [lo10,hi10] intersect: 7/7; max |2 mid01/mid10 - 1| = 7.11e-15

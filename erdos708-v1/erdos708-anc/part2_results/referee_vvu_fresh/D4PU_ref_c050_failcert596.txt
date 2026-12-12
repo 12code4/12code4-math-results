@@ -1,0 +1,1 @@
+D4P-VVu(ref, half, k<=n+3, H=1/200) c=1/2 n=596: search finds no point on pieces [309, 323, 336]; certified failing at every grid point (T 1.50..4.50, lam i/8): [309]; 3 s

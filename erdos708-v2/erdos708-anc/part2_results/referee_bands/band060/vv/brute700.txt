@@ -1,0 +1,3 @@
+NMAX 700 antichain triples 54541537 (primitive 45794535)  S1 fails 0  S2 fails 0
+max R/Rhat = 1/1 at (2,3,5); triples with equality 340
+max Q/(9/31) = 1/1 at (2,3,5)

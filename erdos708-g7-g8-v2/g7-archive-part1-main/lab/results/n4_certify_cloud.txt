@@ -1,0 +1,9 @@
+failing M in 12..59: {}
+case (a) 60..3455 (sets, fails): (4251, [])
+exact max h, max(A) = 11: (4, [2, 4, 8, 11])
+seconds 76.4
+exit: 0
+git rev-parse HEAD: 0fe5ab313b63a3e25cc3ef724870b0b5c025fa1a
+nproc: 4
+python version: Python 3.12.13
+wall-clock runtime: 76.68s

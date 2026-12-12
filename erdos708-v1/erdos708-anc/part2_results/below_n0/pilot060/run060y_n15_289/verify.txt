@@ -1,0 +1,2 @@
+list 060y: blocks 11, output lines 121825 (work list 121825), bad 0
+points 121825 S 185650187445 F 890327226 C 4120696824 X 0; points with C>0 121825; max nodes/n^2 77.56 at (289 50115); slowest 3.799 s at (254 39004); summed time 53153 s

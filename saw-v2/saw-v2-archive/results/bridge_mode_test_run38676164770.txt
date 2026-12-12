@@ -1,0 +1,91 @@
+# commit 159316bf3b265381af48c6c713bdcfc0b8d62fc9 ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           1           3           0           3           6
+--- zd 2 k=8 bridge=0
+lattice Z^2 k 8 states 74 transitions 174 build_cpu 0.0s
+certified mu <= 1750470509818/637820063473 = 2.7444582102 (rounded up)
+--- zd 2 k=8 bridge=1
+lattice Z^2 bridge_mode 1 k 8 states 74 transitions 172 build_cpu 0.0s
+certified mu <= 1218313398600/439915651033 = 2.7694249926 (rounded up)
+--- zd 2 k=8 bridge=2
+lattice Z^2 bridge_mode 2 k 8 states 74 transitions 173 build_cpu 0.0s
+certified mu <= 685502684289/247430526777 = 2.7704854903 (rounded up)
+--- zd 2 k=10 bridge=0
+lattice Z^2 k 10 states 364 transitions 846 build_cpu 0.0s
+certified mu <= 621393012124/228050952792 = 2.7247990176 (rounded up)
+--- zd 2 k=10 bridge=1
+lattice Z^2 bridge_mode 1 k 10 states 364 transitions 843 build_cpu 0.0s
+certified mu <= 519550597313/188155526256 = 2.7612826881 (rounded up)
+--- zd 2 k=10 bridge=2
+lattice Z^2 bridge_mode 2 k 10 states 364 transitions 844 build_cpu 0.0s
+certified mu <= 1244405411939/450374919505 = 2.7630433181 (rounded up)
+--- zd 2 k=12 bridge=0
+lattice Z^2 k 12 states 1907 transitions 4364 build_cpu 0.0s
+certified mu <= 30198949473/11138376551 = 2.7112523387 (rounded up)
+--- zd 2 k=12 bridge=1
+lattice Z^2 bridge_mode 1 k 12 states 1907 transitions 4360 build_cpu 0.0s
+certified mu <= 82717205019/30005247221 = 2.7567579901 (rounded up)
+--- zd 2 k=12 bridge=2
+lattice Z^2 bridge_mode 2 k 12 states 1907 transitions 4361 build_cpu 0.0s
+certified mu <= 172761771406/62607564473 = 2.7594392605 (rounded up)
+--- zd 2 k=14 bridge=0
+lattice Z^2 k 14 states 10397 transitions 23518 build_cpu 0.0s
+certified mu <= 29430452553/10894622378 = 2.7013742682 (rounded up)
+--- zd 2 k=14 bridge=1
+lattice Z^2 bridge_mode 1 k 14 states 10397 transitions 23513 build_cpu 0.0s
+certified mu <= 14588678024/5298260194 = 2.7534846327 (rounded up)
+--- zd 2 k=14 bridge=2
+lattice Z^2 bridge_mode 2 k 14 states 10397 transitions 23514 build_cpu 0.0s
+certified mu <= 8129893736/2948664462 = 2.7571444092 (rounded up)
+--- zd 3 k=8 bridge=0
+lattice Z^3 k 8 states 237 transitions 925 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 387966
+certified mu <= 3087906760565/646280079121 = 4.7779698932 (rounded up)
+--- zd 3 k=8 bridge=1
+lattice Z^3 bridge_mode 1 k 8 states 237 transitions 890 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81798 392838
+certified mu <= 2380859649961/494704777576 = 4.8126878047 (rounded up)
+--- zd 3 k=8 bridge=2
+lattice Z^3 bridge_mode 2 k 8 states 237 transitions 905 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81798 393102
+certified mu <= 2517231155223/523027569849 = 4.8128077760 (rounded up)
+--- zd 3 k=10 bridge=0
+lattice Z^3 k 10 states 3084 transitions 12520 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878
+certified mu <= 1726663065417/362756716710 = 4.7598376154 (rounded up)
+--- zd 3 k=10 bridge=1
+lattice Z^3 bridge_mode 1 k 10 states 3084 transitions 12289 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 389622 1874910 8999286
+certified mu <= 2522565749649/524727579743 = 4.8073816720 (rounded up)
+--- zd 3 k=10 bridge=2
+lattice Z^3 bridge_mode 2 k 10 states 3084 transitions 12377 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 389622 1877166 9016374
+certified mu <= 1829310347623/380431801599 = 4.8085105923 (rounded up)
+--- zd 3 k=12 bridge=0
+lattice Z^3 k 12 states 46562 transitions 190647 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742
+certified mu <= 890328970132/187535390085 = 4.7475250924 (rounded up)
+--- zd 3 k=12 bridge=1
+lattice Z^3 bridge_mode 1 k 12 states 46562 transitions 189211 build_cpu 0.1s
+a_n: 6 30 150 726 3534 16926 81390 387966 1859766 8890230 42702246 204735246
+certified mu <= 1583308297751/329575145121 = 4.8040889042 (rounded up)
+--- zd 3 k=12 bridge=2
+lattice Z^3 bridge_mode 2 k 12 states 46562 transitions 189698 build_cpu 0.0s
+a_n: 6 30 150 726 3534 16926 81390 387966 1859766 8903214 42830622 205670214
+certified mu <= 2138303356391/444916587100 = 4.8060769556 (rounded up)
+--- zd 3 k=14 bridge=0
+lattice Z^3 k 14 states 759774 transitions 3112374 build_cpu 0.8s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678
+certified mu <= 644474096102/136004286198 = 4.7386307750 (rounded up)
+--- zd 3 k=14 bridge=1
+lattice Z^3 bridge_mode 1 k 14 states 759774 transitions 3103514 build_cpu 0.7s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8829390 42219534 201729798 967197822 4634105094
+certified mu <= 726298001342/151273335777 = 4.8012294937 (rounded up)
+--- zd 3 k=14 bridge=2
+lattice Z^3 bridge_mode 2 k 14 states 759774 transitions 3106221 build_cpu 0.8s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8829390 42279558 202436334 972976326 4671027534
+certified mu <= 742838306590/154631830083 = 4.8039158962 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.03
+	Maximum resident set size (kbytes): 43276

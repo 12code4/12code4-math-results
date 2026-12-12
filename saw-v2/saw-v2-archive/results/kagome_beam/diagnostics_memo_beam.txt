@@ -1,0 +1,46 @@
+# Diagnostics behind notes/kagome-beam-2026-11-claude.md Section 3.2 (Claude, 2026-11-26). Interactive runs, outputs copied verbatim.
+# Machine: cloud container, 4 cores, 1 core used. Source: commit c86b3b2 (src/bridges_per.c, src/kagome_beam/importance.c, sweeps.c).
+# x = 0x1.919ca3ab7fda7p-2 throughout; lattice src/lattices/kagome36.lat, h = x + y, s = x - y.
+
+## (1) memoised value beam with a memory cap: bper ... --threads 1 --starts 2 --wmin 17 --beammem M --beamval 17 X K..
+## (deficit = 1 - beam/Plo_exact, from beamval_check.py)
+# M = 3.6 (30% of the 11.9M states)
+# beam i=2 W=17 K=150000 mem=3.6 rows=124 known=3600000 expanded=3182357 ... pruned=46828398 dropped_moves=504771   deficit 1.67e-01 .. 1.75e-01
+# beam i=2 W=17 K=300000 mem=3.6 rows=92  known=3600000 expanded=3553380 ... dropped_moves=238012                    deficit 7.61e-01 .. 7.68e-01
+# beam i=2 W=17 K=0      mem=3.6 rows=79  known=3600000 (BFS-order cap only)                                         deficit 9.12e-01 .. 9.15e-01
+# M = 6 (50%)
+# beam i=2 W=17 K=150000 mem=6 known=5392138 ... deficit 1.09e-01 .. 1.15e-01
+# beam i=2 W=17 K=300000 mem=6 known=6000000 ... deficit 4.12e-02 .. 4.29e-02
+# beam i=2 W=17 K=600000 mem=6 known=6000000 ... deficit 9.86e-02 .. 9.87e-02
+# no cap: bper ... --starts 2 --wmin 17 --beamval 17 X 100000,200000,400000,700000   (maxstage 1130773, 11911522 states)
+# K=100000 known=4350304  deficit 2.12e-01 .. 2.21e-01
+# K=200000 known=6317332  deficit 6.13e-02 .. 6.52e-02
+# K=400000 known=8834443  deficit 8.15e-03 .. 8.98e-03
+# K=700000 known=10962318 deficit 2.95e-04 .. 3.38e-04
+
+## (2) static truncation by forward mass F or by importance F*g (exact backward g): imp LAT 1 1 1 -1 2 W X q..
+# i=2 W=15 P=24 states=2592042 maxstage=352009
+# B = 1.237182383733758e+00 rows=141; check g_0(init) = 1.237182383733755e+00
+F   q=0.100 deficit=6.6208e-01
+F   q=0.200 deficit=3.5159e-01
+F   q=0.300 deficit=1.7628e-01
+F   q=0.400 deficit=8.6498e-02
+F   q=0.500 deficit=3.8969e-02
+F*g q=0.100 deficit=6.0166e-02
+F*g q=0.200 deficit=1.0541e-02
+F*g q=0.300 deficit=2.5956e-03
+F*g q=0.400 deficit=7.2848e-04
+F*g q=0.500 deficit=1.9946e-04
+# i=2 W=17 P=27 states=11911522 maxstage=1130773
+# B = 1.236899580564656e+00 rows=159; check g_0(init) = 1.236899580564657e+00
+F*g q=0.150 deficit=9.5959e-03
+F*g q=0.200 deficit=4.1646e-03
+F*g q=0.250 deficit=1.9672e-03
+F*g q=0.300 deficit=9.7643e-04
+F*g q=0.400 deficit=2.5775e-04
+
+## (3) rolling closure (sweeps.c), class 2, W = 17: S0 closes after 5 sweeps (+14358, +70235, +26420, +2376, +51, +0);
+## total 11911522 states = tm_build's; maxstage 1130773; 25.8 s.
+
+## (4) sensitivity: B_W / A_W^lo (centered) from results/round2_claude/kagome_W21p_s1140e-7_cert.txt:
+## W = 19: 300-383; W = 20: 357; W = 21 (classes 0, 1 -> 2): 423.

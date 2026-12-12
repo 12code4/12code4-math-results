@@ -1,0 +1,8 @@
+B=18 q=22/5 order=top fractions=84
+stats: {'nodes': 2915501, 'infeasible': 2254072, 'pruned': 627125, 'branched': 34300, 'forced': 951, 'unresolved': 4}
+unresolved leaves: 4, least bound 275/63 = 4.365079
+  UNRESOLVED 193/44 4.386363636363637 comp [0, 0, 0, 0, 0] rho ['3/2', '6/5', '9/8', '12/11', '1'] star []
+  UNRESOLVED 275/63 4.365079365079365 comp [0, 0, 0, 0, 0] rho ['5/3', '5/4', '10/9', '15/14', '1'] star []
+  UNRESOLVED 307/70 4.385714285714286 comp [0, 0, 0, 0, 0] rho ['3/2', '6/5', '9/8', '36/35', '1'] star [(2, 3), (3, 4)]
+  UNRESOLVED 79/18 4.388888888888889 comp [0, 0, 0, 0, 0] rho ['5/3', '5/4', '10/9', '25/24', '1'] star [(3, 4)]
+runtime_s=142.6

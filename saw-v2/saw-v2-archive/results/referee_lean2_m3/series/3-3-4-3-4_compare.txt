@@ -1,0 +1,1 @@
+3-3-4-3-4: classes ['0', '1', '2', '3'], W <= 12: 64 nonzero (i,W,j) keys, series BR == LSER == SER: 64/64; STRUCT mismatches 0; lean_cert == eval_cert bit for bit: 32/32

@@ -1,0 +1,160 @@
+# GitHub Actions c-run run 38777529791 (ubuntu-latest, 2 cores, 7 GB), branch wip/z3-lower commit fc1f950, 2026-10-15, 1h42m wall.
+# build: pip install python-flint numpy; python3 src/flint_probe.py (output at end).  run: src/z3_certify.py (Arb, prec 128, T=1e10).
+# commit fc1f950d682e391fc7490e73e4212ccd1141944c ref wip/z3-lower
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           3           0           3           6
+python-flint 0.9.0 prec 128 T = 1e10
+  Watson C(0) = [1.5163860591519780182 +/- 4.40e-20]; tail(0) = [1.269872719e-6 +/- 3.00e-16]
+  23 Green values (|x|_1 <= 6) in 1.4s; max radius 3.28e-14
+  automaton: 10 states, 31 transitions (1.4s)
+  interval loop weights done (1.4s)
+CERT d=3 mode=window k=3 p=51: states=10 lambda_p <= 335.509689591414 (exact fraction, 101-bit num; float 335.509689555982); mu >= 4.596585080  [1.4s]
+  Watson C(0) = [1.5163860591519780182 +/- 4.40e-20]; tail(0) = [1.269872719e-6 +/- 3.00e-16]
+  31 Green values (|x|_1 <= 7) in 1.8s; max radius 4.46e-14
+  automaton: 32 states, 123 transitions (1.8s)
+  interval loop weights done (1.8s)
+CERT d=3 mode=window k=4 p=38: states=32 lambda_p <= 102.462328745107 (exact fraction, 99-bit num; float 102.462328741106); mu >= 4.608095935  [1.8s]
+python-flint 0.9.0 prec 128 T = 1e10
+  tail(0) in [0, [1.5421e-11 +/- 2.57e-16]]
+  71 Green values (|x|_1 <= 9) in 5.8s; max radius 3.08e-11
+  automaton: 710 states, 3996 transitions (5.8s)
+  interval loop weights done (8.5s)
+CERT d=4 mode=window k=6 p=43: states=710 lambda_p <= 30.521782097532 (exact fraction, 99-bit num; float 30.521782002731); mu >= 6.758830691  [8.5s]
+python-flint 0.9.0 prec 128 T = 1e10
+  tail(0) in [0, [6.4426e-17 +/- 4.03e-22]]
+  83 Green values (|x|_1 <= 9) in 8.5s; max radius 1.61e-16
+  automaton: 736 states, 4413 transitions (8.5s)
+  interval loop weights done (13.9s)
+CERT d=5 mode=window k=6 p=74: states=736 lambda_p <= 34.878755683736 (exact fraction, 101-bit num; float 34.878755683680); mu >= 8.834528015  [14.0s]
+python-flint 0.9.0 prec 128 T = 1e10
+  tail(0) in [0, [3.0280e-22 +/- 4.33e-27]]
+  90 Green values (|x|_1 <= 9) in 11.1s; max radius 9.08e-22
+  automaton: 737 states, 4450 transitions (11.2s)
+  interval loop weights done (20.0s)
+CERT d=6 mode=window k=6 p=109: states=737 lambda_p <= 37.125924000683 (exact fraction, 102-bit num; float 37.125924000631); mu >= 10.876800459  [20.1s]
+python-flint 0.9.0 prec 128 T = 1e10
+  Watson C(0) = [1.5163860591519780182 +/- 4.40e-20]; tail(0) = [1.269872719e-6 +/- 3.00e-16]
+  83 Green values (|x|_1 <= 11) in 4.8s; max radius 1.10e-13
+  automaton: 10811 states, 50450 transitions (5.1s)
+  interval loop weights done (30.4s)
+CERT d=3 mode=window k=8 p=16: states=10811 lambda_p <= 15.802120747639 (exact fraction, 98-bit num; float 15.802120747418); mu >= 4.630774640  [30.6s]
+  Watson C(0) = [1.5163860591519780182 +/- 4.40e-20]; tail(0) = [1.269872719e-6 +/- 3.00e-16]
+  102 Green values (|x|_1 <= 12) in 6.0s; max radius 1.31e-13
+  automaton: 50451 states, 236746 transitions (7.1s)
+  interval loop weights done (153.9s)
+CERT d=3 mode=window k=9 p=14: states=50451 lambda_p <= 13.429423601512 (exact fraction, 94-bit num; float 13.429423601302); mu >= 4.634077405  [154.8s]
+  Watson C(0) = [1.5163860591519780182 +/- 4.40e-20]; tail(0) = [1.269872719e-6 +/- 3.00e-16]
+  123 Green values (|x|_1 <= 13) in 7.2s; max radius 1.54e-13
+  automaton: 236747 states, 1117893 transitions (13.2s)
+  interval loop weights done (869.1s)
+CERT d=3 mode=window k=10 p=13: states=236747 lambda_p <= 12.367815967333 (exact fraction, 98-bit num; float 12.367815967112); mu >= 4.636530135  [873.5s]
+python-flint 0.9.0 prec 128 T = 1e10
+  Watson C(0) = [1.5163860591519780182 +/- 4.40e-20]; tail(0) = [1.269872719e-6 +/- 3.00e-16]
+  147 Green values (|x|_1 <= 14) in 8.7s; max radius 1.79e-13
+  automaton: 1117894 states, 5280759 transitions (42.3s)
+  interval loop weights done (4949.6s)
+CERT d=3 mode=window k=11 p=13: states=1117894 lambda_p <= 12.292242712703 (exact fraction, 96-bit num; float 12.292242712337); mu >= 4.638898934  [5011.4s]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:41:59
+	Maximum resident set size (kbytes): 4011280
+
+## build.txt (flint probe)
+python-flint 0.9.0
+bessel_i acb.bessel_i(self, n, bool scaled=False)
+
+Bessel function `I_n(z)`, where the argument *z* is given by
+*self* and the order *n* is passed as an extra parameter.
+Optionally a scaled Bessel function can be computed.
+
+    >>> from flint import showgood
+    >>> showgood(lambda: acb(5).bessel_i(1), dps=25)
+    24.33564214245052719914305
+    >>> showgood(lambda: acb(5).bessel_i(1, scaled=True), dps=25)
+    0.1639722669445423569261229
+integral acb.integral(func, a, b, params=None, rel_tol=None, abs_tol=None, deg_limit=None, eval_limit=None, depth_limit=None, use_heap=None, verbose=None)
+
+Computes the integral `\int_a^b f(x) dx` where the integrand
+*f* is defined by *func*.
+
+    >>> from flint import arb
+    >>> from flint import showgood
+    >>> showgood(lambda: acb.integral(lambda x, _: x.sin(), 0, arb.pi()), dps=25)
+    2.000000000000000000000000
+    >>> showgood(lambda: acb.integral(lambda x, _: (x + x.sin()).gamma(), 1, 1+1j), dps=25)
+    -0.2732681890680958866139676 + 0.7064496061603478580993410j
+
+The function *func* takes two parameters as input: the
+argument *x* and a boolean flag *analytic*. If *analytic*
+is False, *func* should return `f(x)`, and in this case
+there are no restrictions on *f*; for instance, the integrand
+can be discontinuous on *x*.
+If *analytic* is True, *func* must verify that *f* is analytic
+on *x*, and if not, return a non-finite ball instead of `f(x)`.
+
+The *analytic* flag can be ignored for meromorphic functions,
+because evaluation at poles automatically leads to non-finite
+balls. However, it *must* be checked for functions that are
+non-analytic in some regions (for instance, functions with
+branch cuts such as `\sqrt{x}` and `\log(x)`), even if the
+integration path does not touch any non-analytic points.
+Some methods have an *analytic* option built-in, so the user
+simply has to forward this flag:
+
+    >>> from flint import showgood
+    >>> showgood(lambda: acb.integral(lambda x, _: x.sqrt(), 1, 4), dps=25)  # WRONG!!!
+    4.669414894781006338774348
+    >>> showgood(lambda: acb.integral(lambda x, a: x.sqrt(analytic=a), 1, 4), dps=25)  # correct
+    4.666666666666666666666667
+
+The following works without handling the *analytic* flag,
+because the integrand is meromorphic:
+
+    >>> from flint import showgood
+    >>> showgood(lambda: acb.integral(lambda x, _: x.sech(), -1000, 1000), dps=25)
+    3.141592653589793238462643
+
+The options *rel_tol* and *abs_tol* specify the relative
+and absolute tolerance goal for the integration.
+Both default to `2^{-p}` where *p* is the current precision.
+
+The options *deg_limit*, *eval_limit*, *depth_limit* and
+*use_heap* allow control over the amount of work done before
+aborting; see the documentation for *acb_calc_integrate* for
+details.
+arb_mat.solve arb_mat.solve(s, t, bool nonstop=False, algorithm=None)
+
+Solves `AX = B` where *A* is a square matrix given by *s* and
+`B` is a matrix given by *t*.
+
+If *A* is numerically singular, raises :exc:`ZeroDivisionError`
+unless *nonstop* is set in which case a matrix with NaN entries
+is returned.
+
+    >>> from flint import arb_mat, ctx
+    >>> ctx.prec = 53
+    >>> A = arb_mat(2, 2, [1, 2, 3, 4])
+    >>> X = arb_mat(2, 3, range(6))
+    >>> B = A * X
+    >>> print(A.solve(B))
+    [                 [+/- 4.74e-15], [1.00000000000000 +/- 4.78e-15], [2.00000000000000 +/- 8.52e-15]]
+    [[3.00000000000000 +/- 3.56e-15], [4.00000000000000 +/- 3.59e-15], [5.00000000000000 +/- 6.28e-15]]
+    >>> arb_mat([[1,1],[0,0]]).solve(arb_mat(2,3))
+    Traceback (most recent call last):
+      ...
+    ZeroDivisionError: singular matrix in solve()
+    >>> arb_mat([[1,1],[0,0]]).solve(arb_mat(2,3), nonstop=True)
+    [nan, nan, nan]
+    [nan, nan, nan]
+
+The optional *algorithm* can be None (default), "lu", or "precond".
+It can also be set to "approx" in which case an approximate
+floating-point solution (warning: without error bounds!) is returned.
+z.bessel_i(3) [0.47437040877803558955482401787 +/- 5.33e-30]
+z.bessel_i(3, scaled=True) [0.038938694351763360313229763794 +/- 3.88e-31]
+acb.bessel_i(z, 3) [0.47437040877803558955482401787 +/- 5.33e-30]
+gamma [0.041666666666666666666666666667 +/- 4.16e-31] [23.462487693183319881385711470 +/- 4.83e-28]
+int [0.15192076153016341184 +/- 4.03e-21] 0.14316177368164062
+solve42 0.0023415684700012207 [-0.06160870460921431753260326855 +/- 2.97e-30]
+mid/rad [1.2339999999999999857891452848 +/- 2.01e-30] [1.0000000010821361960908798515e-20 +/- 2.34e-49] 1.234 1.0000000010821362e-20 [1.2339999999999999857991452848 +/- 8.82e-30]
+union [+/- 2.01] float 0.3333333333333333 lower [0.33333333333333333333333333333 +/- 2.68e-30]

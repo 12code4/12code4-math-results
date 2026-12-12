@@ -1,0 +1,121 @@
+# Checker's second implementation: full run
+# date: 2026-12-07T05:45Z; machine: cloud container, 4 cores, Python 3.13.18; gmpy2 2.3.2, sympy 1.14.0, mpmath 1.3.0
+# code: problems/polycubes/src/check2 (run_all.sh); base commit fc492712
+== 1. certificates d=2..12, checker's exact verifier
+d  structures  ok  worst ratio (k,P,r)          lambda_d <=   K_d <=   K_d <= 3
+ 2      3     True  0.999999999558 (1, 0, 0)      4701913/1000000  2.9189  True
+ 3      6     True  0.999999999796 (3, 1, 0)       2356469/250000  2.8055  True
+ 4     10     True  0.999999999874 (5, 2, 0)       2900959/200000  2.6881  True
+ 5     15     True  0.999999999911 (7, 3, 0)       9867717/500000  2.6026  True
+ 6     21     True  0.999999999932 (9, 4, 0)     25040113/1000000  2.5409  True
+ 7     28     True  0.999999999945 (11, 5, 0)     30385563/1000000  2.4951  True
+ 8     36     True  0.999999999954 (13, 6, 0)       7151123/200000  2.4601  True
+ 9     45     True  0.999999999961 (15, 7, 0)     41141573/1000000  2.4325  True
+10     55     True  0.999999999966 (17, 8, 0)      23269191/500000  2.4103  True
+11     66     True  0.999999999970 (19, 9, 0)      12985727/250000  2.3920  True
+12     78     True  0.999999999973 (21, 10, 0)     57353113/1000000  2.3767  True
+all certificates verified and K <= 3: True (0.1 s)
+== 2. validity lemma on enumerated animals
+d=2 n<=10: 50148 animals, 482480 cells, zero violations; a_d(n) = [1, 2, 6, 19, 63, 216, 760, 2725, 9910, 36446]  (4 s)
+d=3 n<=7: 27622 animals, 188466 cells, zero violations; a_d(n) = [1, 3, 15, 86, 534, 3481, 23502]  (2 s)
+d=4 n<=6: 23701 animals, 139471 cells, zero violations; a_d(n) = [1, 4, 28, 234, 2162, 21272]  (2 s)
+== 3. exact numbers of grammar trees vs animal counts
+d=2: 15 reachable types; grammar trees t(n), n=1..12: [1, 2, 7, 25, 92, 349, 1359, 5401, 21820, 89351, 370040, 1547236]
+      a_d(n) <= t(n) for all n <= 12: True;  t(N)/t(N-1) = 4.1813  (0 s)
+d=3: 67 reachable types; grammar trees t(n), n=1..9: [1, 3, 18, 121, 861, 6387, 48906, 383769, 3070327]
+      a_d(n) <= t(n) for all n <= 9: True;  t(N)/t(N-1) = 8.0005  (0 s)
+d=4: 279 reachable types; grammar trees t(n), n=1..7: [1, 4, 34, 338, 3625, 40860, 477337]
+      a_d(n) <= t(n) for all n <= 7: True;  t(N)/t(N-1) = 11.6823  (0 s)
+== 4. certificates on reachable node types, geometric sums, d<=5
+d=2: 14 reachable non-root types, 3 slot structures; geometric sum = F(P,r) on all; x*sum <= B q^|S| on all; worst ratio 0.999999999558 at (k,P,r)=(1, 0, 0)  (0 s)
+d=3: 66 reachable non-root types, 6 slot structures; geometric sum = F(P,r) on all; x*sum <= B q^|S| on all; worst ratio 0.999999999796 at (k,P,r)=(3, 1, 0)  (0 s)
+d=4: 278 reachable non-root types, 10 slot structures; geometric sum = F(P,r) on all; x*sum <= B q^|S| on all; worst ratio 0.999999999874 at (k,P,r)=(5, 2, 0)  (0 s)
+d=5: 1130 reachable non-root types, 15 slot structures; geometric sum = F(P,r) on all; x*sum <= B q^|S| on all; worst ratio 0.999999999911 at (k,P,r)=(7, 3, 0)  (1 s)
+== 5. Lemma T: closed form vs finite sums (exact)
+d=  2: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 0.00612;  f(1/(2d)) = 0.4937642318130758829
+d=  3: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 0.00713;  f(1/(2d)) = 0.60915728757073040171
+d=  5: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 0.00247;  f(1/(2d)) = 0.73555459430030058049
+d=  8: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 0.00063;  f(1/(2d)) = 0.8246551162520130375
+d= 13: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 0.000138;  f(1/(2d)) = 0.88869583541034032829
+d= 26: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 1.54e-5;  f(1/(2d)) = 0.94322025079218018101
+d= 40: R_1..R_4 closed form = factorial moments (exact);  F_d <= truncated: True  rel. gap 4.0e-6;  f(1/(2d)) = 0.96287045042485965598
+== 6. symbolic c_2(a,b) and the condition
+f =  1 + ( -3 ) s + ( (3*a**2 - 18*a - 9*b + 65)/6 ) s^2 + ...
+c_2(a,b) - (a^2/2 - 3a - 3b/2 + 65/6) = 0
+condition  W q^(-mu) - (q-1) = ( 0 ) + ( 0 ) s + ( a - b - 1 ) s^2 + ( -2*a - b - c + 3 ) s^3 + ...
+on b = a-1: c_2 = a**2/2 - 9*a/2 + 37/3 ; minimum at a = [9/2] value 53/24
+s^3 coefficient of the condition at a=9/2, b=7/2, c=-10: 1/2
+c_2 at Entry 1's (a,b) = (0,-2): 83/6
+== 7. Lemma C
+E(s) = s^2 * n1(s)/D(s);  deg n1 = 27, deg D = 20
+n1(0) = 6144  D(0) = 12288  D(1/4) = 64948516875/524288  n1(1/4)/D(1/4) = 3.10124584594
+real roots of n1 in [0, 1/4]: 0 ;  of D in [0, 1/4]: 0
+sign of n1/D on (0, 1/4]: 1
+E(s) = s**2/2 - 15*s**3/4 + 3547*s**4/24 + O(s**5)
+t = q-1 = s*( -(20*s**2 - 7*s - 2)/2 ); roots of 1 + 7s/2 - 10 s^2: [-0.186421, 0.536421]
+rho = -2*s*(10*s + 1)/(20*s**2 - 7*s - 2)
+float sanity: min over s = i/10000 (i=1..2500) of [W q^-mu - (q-1)]/s^2 = 4.998013e-5 at s = 0.0001
+== 8. Taylor coefficients c_0..c_8
+0 1 1.0
+1 -3 -3.0
+2 53/24 2.2083333333333335
+3 189/16 11.8125
+4 162263/1440 112.68263888888889
+5 -23385/16 -1461.5625
+6 26622397/4536 5869.135141093474
+7 -336639497/48384 -6957.661561673281
+8 -859535385733/43545600 -19738.74250746344
+== 9. exact F_d/(Wq) against the two-term bound, d=2..600
+d=    2  K_d(simplified, lead's W,q) <= 3.852168   53/24+15/(2d) = 5.958333   below: True   K<=3: False
+d=    3  K_d(simplified, lead's W,q) <= 3.774494   53/24+15/(2d) = 4.708333   below: True   K<=3: False
+d=    4  K_d(simplified, lead's W,q) <= 3.568569   53/24+15/(2d) = 4.083333   below: True   K<=3: False
+d=    5  K_d(simplified, lead's W,q) <= 3.373913   53/24+15/(2d) = 3.708333   below: True   K<=3: False
+d=    6  K_d(simplified, lead's W,q) <= 3.212805   53/24+15/(2d) = 3.458333   below: True   K<=3: False
+d=    7  K_d(simplified, lead's W,q) <= 3.083124   53/24+15/(2d) = 3.279762   below: True   K<=3: False
+d=    8  K_d(simplified, lead's W,q) <= 2.978717   53/24+15/(2d) = 3.145833   below: True   K<=3: True
+d=    9  K_d(simplified, lead's W,q) <= 2.893888   53/24+15/(2d) = 3.041667   below: True   K<=3: True
+d=   10  K_d(simplified, lead's W,q) <= 2.824149   53/24+15/(2d) = 2.958333   below: True   K<=3: True
+d=   11  K_d(simplified, lead's W,q) <= 2.766118   53/24+15/(2d) = 2.890152   below: True   K<=3: True
+d=   12  K_d(simplified, lead's W,q) <= 2.717266   53/24+15/(2d) = 2.833333   below: True   K<=3: True
+d=   13  K_d(simplified, lead's W,q) <= 2.675700   53/24+15/(2d) = 2.785256   below: True   K<=3: True
+d=   14  K_d(simplified, lead's W,q) <= 2.639984   53/24+15/(2d) = 2.744048   below: True   K<=3: True
+d=   16  K_d(simplified, lead's W,q) <= 2.581962   53/24+15/(2d) = 2.677083   below: True   K<=3: True
+d=   20  K_d(simplified, lead's W,q) <= 2.501333   53/24+15/(2d) = 2.583333   below: True   K<=3: True
+d=   26  K_d(simplified, lead's W,q) <= 2.428341   53/24+15/(2d) = 2.496795   below: True   K<=3: True
+d=   32  K_d(simplified, lead's W,q) <= 2.383848   53/24+15/(2d) = 2.442708   below: True   K<=3: True
+d=   40  K_d(simplified, lead's W,q) <= 2.346225   53/24+15/(2d) = 2.395833   below: True   K<=3: True
+d=   64  K_d(simplified, lead's W,q) <= 2.291837   53/24+15/(2d) = 2.325521   below: True   K<=3: True
+d=  100  K_d(simplified, lead's W,q) <= 2.260624   53/24+15/(2d) = 2.283333   below: True   K<=3: True
+d=  128  K_d(simplified, lead's W,q) <= 2.248815   53/24+15/(2d) = 2.266927   below: True   K<=3: True
+d=  200  K_d(simplified, lead's W,q) <= 2.233926   53/24+15/(2d) = 2.245833   below: True   K<=3: True
+d=  256  K_d(simplified, lead's W,q) <= 2.228229   53/24+15/(2d) = 2.237630   below: True   K<=3: True
+d=  400  K_d(simplified, lead's W,q) <= 2.220984   53/24+15/(2d) = 2.227083   below: True   K<=3: True
+d=  600  K_d(simplified, lead's W,q) <= 2.216734   53/24+15/(2d) = 2.220833   below: True   K<=3: True
+d = 2..600 step 1: all below the Theorem U bound: True; smallest margin in K 0.0041 at d=600  (42 s)
+== 10. Taylor polynomial + hand tail, (0,1/26], R=1/13, N=40
+R = 1/13: analyticity bounds |W|<=0.1036 |q-1|<=0.1022 |qW|<=0.1141 |P-1|<=0.2189 (all < 1), |9s/2| = 0.3462
+hand bound M_R = max_|s|=R |f| <= 52.9625   (|corr| <= 1.579, |m ln P - 1| <= 2.872)
+   sampled max of |f| on |s| = R (2000 points, floats): 1.2476762  (must be below the hand bound: True)
+   s = 1/26: Taylor polynomial (N=40) - closed form = -1.4791e-30
+   s = 1/40: Taylor polynomial (N=40) - closed form = 5.9165e-31
+   s = 1/100: Taylor polynomial (N=40) - closed form = 3.3527e-30
+N = 40: sup over (0, 1/26] of sum_(k=3..N) c_k s^(k-3) <= 14.302410  (piece [0.038452, 0.038462]);  tail/s^3 <= 8.466e-07
+=> for 0 < s <= 1/26:  f(s) <= 1 - 3s + (53/24)s^2 + 14.302410 s^3 ;  claim with 15: True
+circle |z| = 1/26: max |sum_(k=3..N) c_k z^(k-3)| <= 14.879265 (interval values at 20001 points + Lipschitz term), near arg z = 1.173;  with tail: M_3 <= 14.879266
+(11 s)
+== 11. same, (0,1/10], R=1/6, N=90
+R = 1/6: analyticity bounds |W|<=0.2917 |q-1|<=0.3102 |qW|<=0.3821 |P-1|<=0.6948 (all < 1), |9s/2| = 0.7500
+hand bound M_R = max_|s|=R |f| <= 9516470.5852   (|corr| <= 1146.914, |m ln P - 1| <= 6.942)
+   sampled max of |f| on |s| = R (2000 points, floats): 2.0341852  (must be below the hand bound: True)
+   s = 1/10: Taylor polynomial (N=90) - closed form = -2.9582e-31
+   s = 1/40: Taylor polynomial (N=90) - closed form = 5.9165e-31
+   s = 1/100: Taylor polynomial (N=90) - closed form = 3.3527e-30
+N = 90: sup over (0, 1/10] of sum_(k=3..N) c_k s^(k-3) <= 14.495666  (piece [0.054761, 0.054785]);  tail/s^3 <= 1.542e-10
+=> for 0 < s <= 1/10:  f(s) <= 1 - 3s + (53/24)s^2 + 14.495666 s^3 ;  claim with 15: True
+circle |z| = 1/10: max |sum_(k=3..N) c_k z^(k-3)| <= 29.832352 (interval values at 20001 points + Lipschitz term), near arg z = 2.025;  with tail: M_3 <= 29.832352
+(22 s)
+== 12. grammar growth rate d=2..4 (floats)
+d=2: 15 types; grammar growth rate in [4.69260, 4.69260] (floats);  certificate 4.701913;  certificate >= grammar rate: True  (3 s)
+d=3: 67 types; grammar growth rate in [9.40403, 9.40403] (floats);  certificate 9.425876;  certificate >= grammar rate: True  (10 s)
+d=4: 279 types; grammar growth rate in [14.48701, 14.48701] (floats);  certificate 14.504795;  certificate >= grammar rate: True  (90 s)
+# total wall time 191 s

@@ -1,0 +1,8 @@
+Copyright (c) 2026 Juan Hernandez
+
+The paper (paper/kappa3-upper.tex, paper/kappa3-upper.pdf), the results, notes, journal and
+other documentation in this archive, the run logs and the test vectors (test-vectors/) are
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code (src/, paper/build.sh) is licensed under the MIT License; see LICENSE-MIT.

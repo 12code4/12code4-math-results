@@ -1,0 +1,6 @@
+XCHECK exact_h subsets 2488 mismatches 0
+FULLD_FAIL x 54 h 5 h(S-T) 2 cPV 3 cfullD 2
+FULLD_FAIL x 55 h 5 h(S-T) 2 cPV 3 cfullD 2
+XCHECK fullD control fails on {3,6,9,18,21},T={6,18}: windows 192 of 3000
+XCHECK dp vs l3_zv_claude.dp: sets x base 800 mismatching 0
+# cpu 41.6

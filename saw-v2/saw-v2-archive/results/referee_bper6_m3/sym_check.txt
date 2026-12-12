@@ -1,0 +1,11 @@
+# results/arch_m3/3-4-6-4_W28_p2_cert.txt: h = 1x+1y, 1 nontrivial symmetries: [(((0, 1), (1, 0)), [2, 1, 0, 5, 4, 3])]
+SYM R=((0, 1), (1, 0)) s=[2, 1, 0, 5, 4, 3]: 160 CERT pairs between different start classes (all intersect: True); max relative midpoint difference 2.18e-14 (= 3.12 x the bracket width); 8 LOW pairs, max relative difference 2.17e-14
+SYMCHECK OK
+# results/arch_m3/3-4-6-4_W28_p1_cert.txt: h = 1x+1y, 1 nontrivial symmetries: [(((0, 1), (1, 0)), [2, 1, 0, 5, 4, 3])]
+SYM R=((0, 1), (1, 0)) s=[2, 1, 0, 5, 4, 3]: 160 CERT pairs between different start classes (all intersect: True); max relative midpoint difference 2.19e-14 (= 3.13 x the bracket width); 8 LOW pairs, max relative difference 2.19e-14
+SYMCHECK OK
+# results/arch_m3/3-4-6-4_W26_p2_cert.txt: h = 1x+1y, 1 nontrivial symmetries: [(((0, 1), (1, 0)), [2, 1, 0, 5, 4, 3])]
+SYM R=((0, 1), (1, 0)) s=[2, 1, 0, 5, 4, 3]: 148 CERT pairs between different start classes (all intersect: True); max relative midpoint difference 2.25e-14 (= 3.17 x the bracket width); 8 LOW pairs, max relative difference 1.28e-14
+SYMCHECK OK
+# results/arch_m3/3-3-3-3-6_W17_p2_cert.txt: h = 1x+1y, 0 nontrivial symmetries: []
+# results/arch_m3/3-3-3-4-4_W14_p2_cert.txt: h = 0x+1y, 0 nontrivial symmetries: []

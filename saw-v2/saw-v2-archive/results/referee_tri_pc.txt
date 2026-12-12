@@ -1,0 +1,19 @@
+# referee_tri.py (independent row TM, union-find, edge-based cut) on the owner's PC, Python, 2026-10-15
+# python src/referee_tri.py series 4 9
+REFEREE-TRI series l<=4 n<=9: ALL OK (row states 14, 68, 336); b_{n,l} == own DFS, a via (R) == DFS by definition
+# python src/referee_tri.py point 5 0x1.f8bcf4ef8146ap-3   (the prototype's L=5 x_c), vs bridges_tri.py rigorous intervals
+REFPOINT 2 0x1.84a4ae8f5e5d5p-1 7.5906892299752349e-01 rows=42 states=14 (0.0s)
+REFPOINT 3 0x1.79e90a4344bbep-1 7.3810607978008824e-01 rows=60 states=68 (0.0s)
+REFPOINT 4 0x1.7868d05387cd7p-1 7.3517466563853417e-01 rows=79 states=336 (0.2s)
+REFPOINT 5 0x1.7d00c2870f940p-1 7.4414642237369577e-01 rows=99 states=1696 (1.9s)
+PROTO 2 0.7590689229975147 0.7590689229975326
+PROTO 3 0.7381060797800676 0.7381060797801099
+PROTO 4 0.7351746656384852 0.735174665638584
+PROTO 5 0.7441464223735756 0.7441464223738175
+# all four referee values lie inside the prototype intervals [lo, hi]
+# python src/referee_tri.py point 5 0x1.f0d799be02400p-3   (x_c of the L=13 certificate), vs CERT 13 l=2..5 of results/bridges_tri_run38782852774.txt
+REFPOINT 2 0x1.701ce279d0e7cp-1 7.1897037255298768e-01 rows=41 states=14 (0.0s)
+REFPOINT 3 0x1.59b7dbcfb22d3p-1 6.7523085508681857e-01 rows=58 states=68 (0.0s)
+REFPOINT 4 0x1.4b522c137cd8bp-1 6.4711129892241226e-01 rows=75 states=336 (0.1s)
+REFPOINT 5 0x1.4190b6999abc7p-1 6.2805719971708462e-01 rows=92 states=1696 (1.8s)
+# all four referee values lie inside the C certified intervals (exact comparison; outside by 0)

@@ -1,0 +1,22 @@
+ref1114: computations for Appendix A, "g(n) <= 2n for n <= 14" (run 2026-12-04).
+Machine: 4-core cloud container, 15 GB RAM, Python 3.13.18, gcc 13.3.0 (-O2). Every run single-process.
+Binaries: gcc -O2 -o tvmax_bb ref1114/tvmax_bb.c ; gcc -O2 -o tvmax_lag ref1114/tvmax_lag.c -lm
+
+Range for every scan: r = 2n-2, every M with n+1 <= M <= r^2(r+2) - 1 (Lemma GS(6): GS(M; r) does not contain M beyond).
+Feasible M = those with M in GS(M; r) and |GS(M; r)| >= n.
+
+tv{n}_lag_ref.txt, n = 2..14      python3 ref1114/scan_ref.py n ./tvmax_lag
+    method: memoised DP over capped demand vectors + min(separate, Lagrangian) bound; every optimum re-evaluated
+    from its witness (prod A as an integer); wall 0.09 s (n<=9) ... 0.19, 0.27, 0.41, 0.76, 1.82 s for n = 10..14.
+tv{n}_lagchord_ref.txt, n = 10..14 REF_NODESCENT=1 python3 ref1114/scan_ref.py n ./tvmax_lag
+    same, weaker multipliers (chord slopes, no descent): pruning cross-check; wall 0.18 .. 2.05 s.
+tv{n}_bb_ref.txt, n = 2..11       python3 ref1114/scan_ref.py n ./tvmax_bb
+    plain depth-first branch and bound, integer arithmetic, separate per-prime bound only; all M;
+    wall 20.8 s (n = 10), 588.8 s (n = 11).
+tv{n}_bb_partial_ref.txt, n = 12..14  REF_DUMP=in.txt python3 ref1114/scan_ref.py n x ;
+    python3 ref1114/bb_partial.py ./tvmax_bb in.txt 2 T  (T = 500, 420, 420 s)
+    same plain B&B, 2 s per M, easiest M first: finished 94/237, 91/298, 103/358 M; the rest are listed in each file.
+gs_crosscheck.txt                 python3 ref1114/gs_crosscheck.py 1200 40   (4.8 s)
+    GS via threshold M*(d) vs direct definition: all M <= 1200 + 40 random M < r^2(r+2), n = 10..14: 0 mismatches.
+tv_bound_test.txt                 python3 ref1114/tv_bound_test.py 500 20261204 ; ... 5000 7   (0.5 s, 5.2 s)
+    exact h(A, I) by window DP vs TV(A): 5500 random (A, I), 0 violations.

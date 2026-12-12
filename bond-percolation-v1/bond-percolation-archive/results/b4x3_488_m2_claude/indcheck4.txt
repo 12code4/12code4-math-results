@@ -1,0 +1,59 @@
+488B4x3up4 (4,8^2) B4x3: 12 units, n=14; tiling/boundary checked on a window; crit = 1.5204e-12 (exact sign checked, = closed form of Entry 7)
+wrote /tmp/claude-0/-home-user-math-lab/7c3550f0-7e1f-5289-9a98-28f1b5bdbb8a/scratchpad/perc/ind_up4.txt units 12 boundary 14
+488B4x3up4_fail (4,8^2) B4x3: 12 units, n=14; tiling/boundary checked on a window; crit = 1.5204e-12 (exact sign checked, = closed form of Entry 7)
+wrote /tmp/claude-0/-home-user-math-lab/7c3550f0-7e1f-5289-9a98-28f1b5bdbb8a/scratchpad/perc/ind_fail4.txt units 12 boundary 14
+== ind_up4
+  glue stage 1: 1 states x 14 parts -> 14 states, 4 live, max fan-in 1
+  glue stage 2: 14 states x 14 parts -> 106 states, 6 live, max fan-in 7
+  glue stage 3: 106 states x 14 parts -> 806 states, 8 live, max fan-in 9
+  glue stage 4: 806 states x 14 parts -> 6130 states, 10 live, max fan-in 11
+  glue stage 5: 6130 states x 14 parts -> 46622 states, 12 live, max fan-in 13
+  glue stage 6: 46622 states x 14 parts -> 78490 states, 12 live, max fan-in 152
+  glue stage 7: 78490 states x 14 parts -> 115290 states, 12 live, max fan-in 159
+  glue stage 8: 115290 states x 14 parts -> 161918 states, 12 live, max fan-in 162
+  glue stage 9: 161918 states x 14 parts -> 1262026 states, 14 live, max fan-in 15
+  glue stage 10: 1262026 states x 14 parts -> 1892172 states, 14 live, max fan-in 203
+  glue stage 11: 1892172 states x 14 parts -> 2273638 states, 14 live, max fan-in 203
+  glue stage 12: 2273638 states x 14 parts -> 2521038 states, 14 live, max fan-in 203
+input ind_up4.txt: upper bound, n = 14, 12 units, K = 58
+gluing: 2521038 final states, error bound d = 1174, gamma_d = 6.364e-17 (10.9s)
+NC(14) = 2674440 partitions, 30421755 covers (C(2n,n-2) = 30421755) (16.3s)
+realised partitions 2521038 of NC(14); sum P - 1 = 8.890e-18, sum Q - 1 = -8.224e-17
+weights: source total (sum of -W over W<0) = 50942008509971074, sink capacity = 51001367184137679
+network: 2674442 nodes, 65881546 arcs (18.2s)
+max-flow: 50942008509971074 of 50942008509971074 (47 phases, 128.9s)
+flow re-check: 0 violations of in(x) - out(x) <= W_x over 2674439 nodes
+RESULT: VERIFIED -- sum_U (P-Q) >= 2^-58 sum_U W >= 0 for every up-set U of NC(14) (total 129.1s)
+peak RSS 1.43 GB
+
+real	2m9.123s
+user	2m7.357s
+sys	0m1.209s
+rc 0
+== ind_fail4
+  glue stage 1: 1 states x 14 parts -> 14 states, 4 live, max fan-in 1
+  glue stage 2: 14 states x 14 parts -> 106 states, 6 live, max fan-in 7
+  glue stage 3: 106 states x 14 parts -> 806 states, 8 live, max fan-in 9
+  glue stage 4: 806 states x 14 parts -> 6130 states, 10 live, max fan-in 11
+  glue stage 5: 6130 states x 14 parts -> 46622 states, 12 live, max fan-in 13
+  glue stage 6: 46622 states x 14 parts -> 78490 states, 12 live, max fan-in 152
+  glue stage 7: 78490 states x 14 parts -> 115290 states, 12 live, max fan-in 159
+  glue stage 8: 115290 states x 14 parts -> 161918 states, 12 live, max fan-in 162
+  glue stage 9: 161918 states x 14 parts -> 1262026 states, 14 live, max fan-in 15
+  glue stage 10: 1262026 states x 14 parts -> 1892172 states, 14 live, max fan-in 203
+  glue stage 11: 1892172 states x 14 parts -> 2273638 states, 14 live, max fan-in 203
+  glue stage 12: 2273638 states x 14 parts -> 2521038 states, 14 live, max fan-in 203
+input ind_fail4.txt: upper bound, n = 14, 12 units, K = 58
+gluing: 2521038 final states, error bound d = 1174, gamma_d = 6.364e-17 (9.6s)
+NC(14) = 2674440 partitions, 30421755 covers (C(2n,n-2) = 30421755) (14.9s)
+realised partitions 2521038 of NC(14); sum P - 1 = -2.331e-18, sum Q - 1 = -8.224e-17
+weights: source total (sum of -W over W<0) = 50941929833269728, sink capacity = 51001288285966115
+network: 2674442 nodes, 65881546 arcs (16.2s)
+max-flow: 50941902067280897 of 50941929833269728 (48 phases, 138.4s)
+RESULT: NOT VERIFIED -- an up-set U with sum_U W = -27765988831 < 0 exists (residual cut)
+peak RSS 1.39 GB
+
+real	2m18.424s
+user	2m16.902s
+sys	0m1.056s
+rc 1

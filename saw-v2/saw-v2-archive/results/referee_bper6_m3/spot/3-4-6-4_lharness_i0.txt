@@ -1,0 +1,55 @@
+# lean_harness problems/saw-connective/src/lattices/3-4-6-4.lat h=1x+1y s=1x+-1y start=0 Wmax=12 NMAX=20 x=0x1.9117c0a4d6538p-2 mut=0
+STRUCT i=0 W=1 P=3 closed=1 dropped=0 lean_states=3 tm_states=3 stage_mismatch=0
+LSER 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+LSER 0 1 4 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+RES i=0 W=1 certified=1/1 rows=2/2 theta=0x0p+0/0x0p+0 bit_identical=1
+LCERT 0 1 1 0x1.9117c0a4d6538p-2 0x1.9117c0a4d6538p-2 0x0p+0 0x0p+0
+LCERT 0 1 4 0x1.9117c0a4d6538p-2 0x1.9117c0a4d6538p-2 0x0p+0 0x0p+0
+STRUCT i=0 W=2 P=5 closed=1 dropped=0 lean_states=29 tm_states=29 stage_mismatch=0
+LSER 0 2 3 0 0 2 2 2 3 4 4 5 7 8 9 12 15 17 21 27 32 38 48 59
+LSER 0 2 5 0 0 2 2 2 3 4 4 5 7 8 9 12 15 17 21 27 32 38 48 59
+RES i=0 W=2 certified=1/1 rows=13/13 theta=0x1.568f97eb4eb3p-4/0x1.568f97eb4eb3p-4 bit_identical=1
+LCERT 0 2 3 0x1.0e0d06270b8dcp-1 0x1.0e0d06270b8ecp-1 0x1.fdc392312e3a8p-45 0x1.568f97eb4eb3p-4
+LCERT 0 2 5 0x1.0e0d06270b861p-1 0x1.0e0d06270b86fp-1 0x1.cfb3bec18c9c3p-43 0x1.568f97eb4eb3p-4
+STRUCT i=0 W=4 P=7 closed=1 dropped=0 lean_states=63 tm_states=63 stage_mismatch=0
+LSER 0 4 0 0 0 0 2 4 4 5 7 10 13 17 23 30 40 53 70 93 123 163 216 286
+LSER 0 4 2 0 0 0 2 4 4 5 7 10 13 17 23 30 40 53 70 93 123 163 216 286
+RES i=0 W=4 certified=1/1 rows=14/14 theta=0x1.7c5351fba160ep-4/0x1.7c5351fba160ep-4 bit_identical=1
+LCERT 0 4 0 0x1.298b1c858d51p-2 0x1.298b1c858d521p-2 0x1.53cbf4d03d4c4p-45 0x1.7c5351fba160ep-4
+LCERT 0 4 2 0x1.298b1c858d505p-2 0x1.298b1c858d518p-2 0x1.8b9a06a9cad08p-45 0x1.7c5351fba160ep-4
+STRUCT i=0 W=5 P=9 closed=1 dropped=0 lean_states=199 tm_states=199 stage_mismatch=0
+LSER 0 5 1 0 0 0 0 4 8 12 18 30 50 80 128 214 372 612 972 1602 2638 4250 6890 11230
+LSER 0 5 4 0 0 0 0 4 8 12 22 34 54 90 144 242 412 656 1072 1792 2878 4652 7646 12374
+RES i=0 W=5 certified=1/1 rows=18/18 theta=0x1.4bbcb95600b33p-3/0x1.4bbcb95600b33p-3 bit_identical=1
+LCERT 0 5 1 0x1.2214ed1837307p-2 0x1.2214ed1837322p-2 0x1.9155ee556d065p-45 0x1.4bbcb95600b33p-3
+LCERT 0 5 4 0x1.2d59739dc8f71p-2 0x1.2d59739dc8f8bp-2 0x1.2b7aad79047edp-45 0x1.4bbcb95600b33p-3
+STRUCT i=0 W=6 P=11 closed=1 dropped=0 lean_states=509 tm_states=509 stage_mismatch=0
+LSER 0 6 3 0 0 0 0 0 8 24 48 92 180 360 704 1372 2720 5427 10781 21500 42999 85544 169470 335049
+LSER 0 6 5 0 0 0 0 0 8 24 48 92 180 360 704 1372 2720 5427 10781 21500 42999 85544 169470 335049
+RES i=0 W=6 certified=1/1 rows=28/28 theta=0x1.45858a9cd0f54p-2/0x1.45858a9cd0f54p-2 bit_identical=1
+LCERT 0 6 3 0x1.cfeecab4c0e4fp-2 0x1.cfeecab4c0e87p-2 0x1.1960cf5f6dc7ap-45 0x1.45858a9cd0f54p-2
+LCERT 0 6 5 0x1.cfeecab4c0e8p-2 0x1.cfeecab4c0eb5p-2 0x1.c5d3911f9a2eap-46 0x1.45858a9cd0f54p-2
+STRUCT i=0 W=8 P=13 closed=1 dropped=0 lean_states=674 tm_states=674 stage_mismatch=0
+LSER 0 8 0 0 0 0 0 0 0 8 32 72 140 272 548 1096 2170 4346 8761 17667 35677 72170 145695 293050
+LSER 0 8 2 0 0 0 0 0 0 8 32 72 140 272 548 1096 2170 4346 8761 17667 35677 72170 145695 293050
+RES i=0 W=8 certified=1/1 rows=29/29 theta=0x1.52028adb1a9ap-2/0x1.52028adb1a9ap-2 bit_identical=1
+LCERT 0 8 0 0x1.0262615e0cbb4p-2 0x1.0262615e0cbdfp-2 0x1.49f0d6fabe3d5p-46 0x1.52028adb1a9ap-2
+LCERT 0 8 2 0x1.0262615e0cbbcp-2 0x1.0262615e0cbe8p-2 0x1.3e0c81aa47cf4p-46 0x1.52028adb1a9ap-2
+STRUCT i=0 W=9 P=15 closed=1 dropped=0 lean_states=1914 tm_states=1914 stage_mismatch=0
+LSER 0 9 1 0 0 0 0 0 0 0 16 64 160 344 720 1520 3152 6452 13300 27726 58022 121704 255938 537768
+LSER 0 9 4 0 0 0 0 0 0 0 16 64 160 360 768 1616 3352 6876 14212 29570 61614 129048 271118 568756
+RES i=0 W=9 certified=1/1 rows=32/32 theta=0x1.818f743198ec5p-2/0x1.818f743198ec5p-2 bit_identical=1
+LCERT 0 9 1 0x1.02be31dfa8e94p-2 0x1.02be31dfa8ec6p-2 0x1.42eba46d7d4e1p-45 0x1.818f743198ec5p-2
+LCERT 0 9 4 0x1.0c9d439dba656p-2 0x1.0c9d439dba68dp-2 0x1.504fe1ab69a66p-45 0x1.818f743198ec5p-2
+STRUCT i=0 W=10 P=17 closed=1 dropped=0 lean_states=6282 tm_states=6282 stage_mismatch=0
+LSER 0 10 3 0 0 0 0 0 0 0 0 32 160 480 1200 2816 6496 14672 32520 71608 157388 345408 758984 1673580
+LSER 0 10 5 0 0 0 0 0 0 0 0 32 160 480 1200 2816 6496 14672 32520 71608 157388 345408 758984 1673580
+RES i=0 W=10 certified=1/1 rows=42/42 theta=0x1.e50c96236f5b1p-2/0x1.e50c96236f5b1p-2 bit_identical=1
+LCERT 0 10 3 0x1.af7270154cb7dp-2 0x1.af7270154cbe2p-2 0x1.ec86ce2d85a4ap-46 0x1.e50c96236f5b1p-2
+LCERT 0 10 5 0x1.af7270154cb54p-2 0x1.af7270154cbbcp-2 0x1.0bb8274b82758p-45 0x1.e50c96236f5b1p-2
+STRUCT i=0 W=12 P=19 closed=1 dropped=0 lean_states=10410 tm_states=10410 stage_mismatch=0
+LSER 0 12 0 0 0 0 0 0 0 0 0 0 32 192 640 1680 4016 9344 21360 47920 106440 235556 520328 1149460
+LSER 0 12 2 0 0 0 0 0 0 0 0 0 32 192 640 1680 4016 9344 21360 47920 106440 235556 520328 1149460
+RES i=0 W=12 certified=1/1 rows=43/43 theta=0x1.ede5b3e16a41dp-2/0x1.ede5b3e16a41dp-2 bit_identical=1
+LCERT 0 12 0 0x1.e253ea543bce3p-3 0x1.e253ea543bd56p-3 0x1.26d64cf16eb01p-46 0x1.ede5b3e16a41dp-2
+LCERT 0 12 2 0x1.e253ea543bcd7p-3 0x1.e253ea543bd4ap-3 0x1.2c7b2f9872f1ep-46 0x1.ede5b3e16a41dp-2

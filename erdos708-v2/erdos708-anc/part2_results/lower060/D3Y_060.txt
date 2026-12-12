@@ -1,0 +1,5 @@
+D3Y checker A  c=3/5  n in [100, 446]: last failing n = 289 (row holds on [290, 446]); 10 s
+  grid points used (T, lam): n-count  (103/50, 1): 157
+D3Y checker A  c=3/5  n=289: 2709 grid points, not certified failing: none -> certified FAIL at every grid point; 13 s
+D3Y checker B  c=3/5 n=289: grid points not certified failing: none -> certified FAIL at every grid point; 67 s
+D3Y checker B  c=3/5: 157 values of n in [290, 446] (uniform, seed 7) at (T, lam)=(103/50, 1) (other grid points for 0 n): not certified none; 13 s

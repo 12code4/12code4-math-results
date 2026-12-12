@@ -1,0 +1,172 @@
+# INFORMATIONAL ONLY (not claimed in Entry 169; these M are open): Method A at M = 119, 121, 123 against the same K lines.
+# My frontier sizes 61,792 / 68,400 / 14,475 equal the "fine" counts of results/g7f/cheap/check_99_124.txt; no F/G lines exist there (B: lines 0).
+# The uncovered counts only say what the cached K lines already give; they are not failures of a claim.
+# machine: cloud container 2, 4 cores, shared (1 core used); code commit 21852c2 (src/refg7m_f3cover_m2_claude.{py,c}; R29 stage 1 src/refg7m_pool_m2_claude.py + src/refg7m_enum_m2_claude.c, unchanged); gcc -O2; 2026-11-27 UTC.
+# wall 83 s (2026-11-27 ~07:52 UTC; default build of the 21852c2 source)
+# K lines loaded: 63100 (ids unique over the five files); by source {'cheap/prod0': 17449, 'cheap/prod1': 10982, 'cheap/cmpB': 2408, 'strip/main': 25375, 'front2/prod': 6886}
+# K lines with M0 in {119, 121, 123}: {119: 2617, 121: 0, 123: 0}
+# load 3.5 s
+M 119 pool 59 sets 45057474 maxima 61792 | A: covered 61399 (plain 60733: 31019/18329/9647/1685/53; pieces 666: 512/154/0/0/0) uncovered 393 | B: lines 0 (with pieces 0) frontier DIFF missing 61792 notmax 0 dupvec 0 invalid 0  | 29.0 s
+  M 119 distinct 328109 maxima 61792 klines_used_pool 58284 plain 31019 18329 9647 1685 53 (empty 0) pieces 512 154 0 0 0 (t0 0) uncovered 393
+  SRC plain 58797 1569 71 0 296 0 0 0 pieces 622 44 0 0 0 0 0 0
+  UNCOVERED 1 2 3 3 2 2 1 1 1
+  UNCOVERED 1 3 3 5 0 2 1 1 1
+  UNCOVERED 1 3 4 3 1 2 2 1 0
+  UNCOVERED 1 2 3 3 2 2 2 0 1
+  UNCOVERED 1 2 3 3 2 3 2 0 0
+  UNCOVERED 1 4 3 1 0 1 3 1 2
+  UNCOVERED 3 3 3 2 0 0 1 2 3
+  UNCOVERED 1 3 2 3 1 3 2 0 1
+  UNCOVERED 2 5 2 1 1 0 2 2 2
+  UNCOVERED 1 2 3 2 1 0 3 1 2
+  UNCOVERED 1 4 3 2 2 2 2 0 1
+  UNCOVERED 2 6 1 2 1 3 1 1 1
+  UNCOVERED 2 2 3 4 1 3 1 1 0
+  UNCOVERED 1 3 2 2 0 1 3 0 3
+  UNCOVERED 1 2 4 2 1 3 2 0 1
+  UNCOVERED 1 2 3 3 2 2 2 1 0
+  UNCOVERED 1 2 3 3 2 3 1 0 1
+  UNCOVERED 2 3 2 2 1 0 3 2 1
+  UNCOVERED 1 5 1 3 2 2 1 1 1
+  UNCOVERED 1 3 2 3 1 3 3 0 0
+  UNCOVERED 2 2 3 4 1 3 2 0 0
+  UNCOVERED 2 3 4 2 0 0 3 2 1
+  UNCOVERED 1 3 3 1 0 1 3 0 3
+  UNCOVERED 1 3 4 3 1 3 2 0 0
+  UNCOVERED 1 4 3 1 1 0 3 1 2
+  UNCOVERED 2 4 3 1 1 0 3 2 1
+  UNCOVERED 2 3 2 2 0 1 2 2 2
+  UNCOVERED 1 5 2 1 0 1 2 1 3
+  UNCOVERED 1 2 3 3 2 3 1 1 0
+  UNCOVERED 2 2 3 4 1 3 1 0 1
+  UNCOVERED 2 3 2 2 1 0 3 1 2
+  UNCOVERED 1 3 2 3 1 3 1 1 1
+  UNCOVERED 1 4 3 1 0 1 2 2 2
+  UNCOVERED 1 2 4 2 1 3 2 1 0
+  UNCOVERED 2 3 3 2 1 3 3 0 0
+  UNCOVERED 2 4 3 3 1 2 3 0 0
+  UNCOVERED 1 3 4 3 1 3 1 1 0
+  UNCOVERED 2 3 2 2 1 0 2 2 2
+  UNCOVERED 1 3 4 2 0 0 2 2 2
+  UNCOVERED 1 5 1 3 2 2 2 1 0
+  UNCOVERED 1 4 3 3 0 3 1 2 0
+  UNCOVERED 1 2 3 2 1 0 2 2 2
+  UNCOVERED 1 4 3 1 1 0 2 2 2
+  UNCOVERED 2 3 2 2 0 1 3 2 1
+  UNCOVERED 2 3 3 2 0 0 1 1 4
+  UNCOVERED 1 0 4 3 2 2 1 1 1
+  UNCOVERED 2 3 3 2 1 3 2 0 1
+  UNCOVERED 1 3 3 5 0 2 2 0 1
+  UNCOVERED 1 4 3 2 2 2 1 1 1
+  UNCOVERED 2 2 3 2 0 1 3 2 1
+M 121 pool 80 sets 300500200 maxima 68400 | A: covered 37700 (plain 37617: 10705/25933/940/37/2; pieces 83: 83/0/0/0/0) uncovered 30700 | B: lines 0 (with pieces 0) frontier DIFF missing 68400 notmax 0 dupvec 0 invalid 0  | 47.3 s
+  M 121 distinct 464279 maxima 68400 klines_used_pool 61350 plain 10705 25933 940 37 2 (empty 0) pieces 83 0 0 0 0 (t0 0) uncovered 30700
+  SRC plain 34492 3061 15 0 49 0 0 0 pieces 82 1 0 0 0 0 0 0
+  UNCOVERED 5 1 1 4 3 2 0 1 1
+  UNCOVERED 3 6 1 1 4 1 2 1 0
+  UNCOVERED 3 2 1 2 2 1 2 0 3
+  UNCOVERED 1 2 2 4 3 1 3 0 0
+  UNCOVERED 4 1 4 0 3 1 1 3 0
+  UNCOVERED 3 3 2 1 2 2 1 3 0
+  UNCOVERED 3 2 3 1 4 0 2 0 2
+  UNCOVERED 2 0 3 4 3 1 2 1 0
+  UNCOVERED 2 1 3 2 3 1 3 1 0
+  UNCOVERED 1 3 3 3 5 1 0 0 1
+  UNCOVERED 4 1 2 2 2 2 3 0 1
+  UNCOVERED 2 2 6 3 3 1 0 0 1
+  UNCOVERED 1 2 2 2 2 1 3 0 2
+  UNCOVERED 4 2 1 2 2 1 2 3 0
+  UNCOVERED 1 2 3 2 3 2 2 1 0
+  UNCOVERED 1 3 3 3 5 0 2 0 0
+  UNCOVERED 4 1 3 1 3 0 2 1 2
+  UNCOVERED 3 2 3 4 3 1 0 2 0
+  UNCOVERED 2 1 3 2 3 1 1 2 1
+  UNCOVERED 3 2 3 1 5 0 1 0 2
+  UNCOVERED 2 2 4 2 5 0 0 2 0
+  UNCOVERED 1 3 3 1 2 1 2 2 1
+  UNCOVERED 1 2 3 2 3 3 2 0 0
+  UNCOVERED 2 4 3 0 3 1 0 2 2
+  UNCOVERED 2 1 4 1 5 1 1 1 0
+  UNCOVERED 5 1 1 3 5 1 2 0 0
+  UNCOVERED 2 0 3 4 3 1 1 1 1
+  UNCOVERED 3 3 2 1 4 0 0 2 2
+  UNCOVERED 2 3 2 2 3 2 2 1 0
+  UNCOVERED 4 0 1 5 3 2 1 1 0
+  UNCOVERED 1 2 2 2 2 1 1 2 2
+  UNCOVERED 2 4 2 4 2 1 2 1 0
+  UNCOVERED 3 1 4 2 2 3 0 1 1
+  UNCOVERED 2 0 2 5 4 1 1 0 1
+  UNCOVERED 3 2 2 2 5 1 0 0 2
+  UNCOVERED 2 4 1 2 4 0 2 1 1
+  UNCOVERED 2 3 2 1 4 0 0 1 3
+  UNCOVERED 4 0 4 1 3 1 2 1 1
+  UNCOVERED 1 0 2 5 3 2 1 0 1
+  UNCOVERED 6 2 2 1 3 1 2 2 0
+  UNCOVERED 4 1 1 3 3 2 1 2 0
+  UNCOVERED 2 4 3 0 3 1 2 0 2
+  UNCOVERED 3 1 3 1 3 1 0 1 3
+  UNCOVERED 2 3 3 0 3 0 0 2 3
+  UNCOVERED 2 4 1 5 4 1 0 1 0
+  UNCOVERED 3 1 2 4 4 0 2 1 0
+  UNCOVERED 5 3 2 1 5 1 0 2 0
+  UNCOVERED 5 1 3 1 5 0 0 2 1
+  UNCOVERED 4 2 2 2 4 3 1 0 0
+  UNCOVERED 1 5 2 1 3 2 2 0 1
+M 123 pool 27 sets 296010 maxima 14475 | A: covered 13381 (plain 13379: 8230/4599/544/6/0; pieces 2: 2/0/0/0/0) uncovered 1094 | B: lines 0 (with pieces 0) frontier DIFF missing 14475 notmax 0 dupvec 0 invalid 0  | 3.3 s
+  M 123 distinct 32132 maxima 14475 klines_used_pool 61351 plain 8230 4599 544 6 0 (empty 0) pieces 2 0 0 0 0 (t0 0) uncovered 1094
+  SRC plain 11706 1634 19 0 20 0 0 0 pieces 1 1 0 0 0 0 0 0
+  UNCOVERED 2 2 0 5 3 1 2 0 1
+  UNCOVERED 1 2 1 6 3 1 1 0 1
+  UNCOVERED 1 3 0 5 3 2 1 0 1
+  UNCOVERED 2 2 0 5 3 1 1 1 1
+  UNCOVERED 1 3 0 6 3 1 1 0 1
+  UNCOVERED 1 3 0 5 4 1 1 0 1
+  UNCOVERED 2 1 1 5 4 1 1 0 1
+  UNCOVERED 2 4 0 4 4 0 1 1 1
+  UNCOVERED 1 5 0 4 4 1 1 0 1
+  UNCOVERED 2 3 1 4 5 0 1 0 1
+  UNCOVERED 2 4 0 4 3 2 0 1 1
+  UNCOVERED 2 4 0 4 3 1 2 0 1
+  UNCOVERED 2 4 0 4 2 3 1 0 1
+  UNCOVERED 1 5 0 4 3 2 1 0 1
+  UNCOVERED 2 4 0 4 4 1 0 1 1
+  UNCOVERED 3 2 1 4 4 0 1 1 1
+  UNCOVERED 2 3 1 4 4 2 0 0 1
+  UNCOVERED 1 4 1 5 4 1 0 0 1
+  UNCOVERED 2 4 0 4 2 2 2 0 1
+  UNCOVERED 2 4 0 4 5 1 0 0 1
+  UNCOVERED 2 3 1 4 3 2 1 0 1
+  UNCOVERED 3 2 1 4 4 1 0 1 1
+  UNCOVERED 2 4 0 4 4 0 2 0 1
+  UNCOVERED 4 1 0 5 3 2 1 0 1
+  UNCOVERED 1 4 1 5 4 0 1 0 1
+  UNCOVERED 2 4 0 4 3 2 1 0 1
+  UNCOVERED 3 3 0 4 2 1 2 1 1
+  UNCOVERED 2 3 1 4 4 1 1 0 1
+  UNCOVERED 2 4 0 4 5 0 1 0 1
+  UNCOVERED 4 1 0 5 4 1 1 0 1
+  UNCOVERED 3 2 0 6 3 1 1 0 1
+  UNCOVERED 3 2 1 4 4 0 2 0 1
+  UNCOVERED 1 5 0 4 4 2 0 0 1
+  UNCOVERED 2 4 0 4 3 1 1 1 1
+  UNCOVERED 2 4 0 4 2 2 1 1 1
+  UNCOVERED 3 2 1 4 3 1 1 1 1
+  UNCOVERED 1 5 0 5 4 1 0 0 1
+  UNCOVERED 2 3 1 4 5 1 0 0 1
+  UNCOVERED 3 3 0 4 3 0 2 1 1
+  UNCOVERED 2 4 0 4 3 3 0 0 1
+  UNCOVERED 1 5 0 5 4 0 1 0 1
+  UNCOVERED 3 2 1 4 3 2 1 0 1
+  UNCOVERED 3 4 0 5 4 1 0 0 1
+  UNCOVERED 3 2 1 4 5 1 0 0 1
+  UNCOVERED 3 3 0 3 4 2 1 0 1
+  UNCOVERED 3 2 1 4 3 1 2 0 1
+  UNCOVERED 3 4 0 5 4 0 1 0 1
+  UNCOVERED 1 7 0 4 4 0 1 0 1
+  UNCOVERED 3 5 0 2 5 2 0 0 1
+  UNCOVERED 3 4 0 6 4 0 0 0 1
+# total 83.0 s
+
+real	1m23.127s
+user	1m21.882s
+sys	0m0.269s

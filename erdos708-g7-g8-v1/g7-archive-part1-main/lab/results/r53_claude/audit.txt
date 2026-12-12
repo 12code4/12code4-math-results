@@ -1,0 +1,11 @@
+# ST-low: 146 non-ST M (55 prime), 170 ST-form; non-ST in [125,264]: 62
+# Entry 202 (raw logs): 109 settled ST-form M, 61 open; consistency failures 0
+OPEN202 125 128 130 132 133 135 136 138 140 143 144 145 147 152 153 154 155 156 160 161 162 165 168 169 170 171 174 175 176 180 182 184 186 187 189 190 192 195 196 198 203 204 207 208 209 210 216 217 221 224 228 231 234 240 243 246 248 253 256 260 264
+# Entry 207: 61 survivor files; 61 M with log lines; M lines per M: {1: 61}
+# Entry 207 M list == Entry 202 open list: True
+# Entry 207 per-M failures (lines / verdict / gzip / count / hist / dups / shape / H>=10): 0
+# Entry 207 totals {'H7': 277251, 'H8': 1020004, 'H9': 316554, 'leaves': 31203209, 'stage>=1': 10753, 'surv': 1613809, 'zeroM': 6}
+# Entry 207 M without survivors: 145 155 174 186 217 246
+# Entry 207 verdicts: {'SETTLED': 61}
+# coverage of [125, 440] by ST-low / Entry 202 / Entry 207: M covered k times: {1: 316} -> every M covered exactly once: True
+# split: 146 non-ST + 109 Entry 202 + 61 Entry 207 = 316

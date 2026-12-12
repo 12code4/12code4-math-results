@@ -1,0 +1,19 @@
+$ python3 src/n5_branches_check.py --t3p --m21 --pl3 --gain --c2plus --r3p --abstract --abstract2 --sanity --r5sc 200
+[t3p] T3' at (3,3), all triples in (M/3,M], 12<=M<=120: failures {12: [(6, 8, 12), (6, 9, 12)], 13: [(6, 8, 12), (6, 9, 12)], 14: [(6, 8, 12), (6, 9, 12)], 15: [(6, 8, 12)], 16: [(8, 12, 16)], 17: [(8, 12, 16)], 18: [(8, 12, 16), (9, 12, 18)], 19: [(8, 12, 16), (9, 12, 18)], 20: [(9, 12, 18)], 21: [(9, 12, 18)], 22: [(9, 12, 18)], 23: [(9, 12, 18)]}
+[m21] contexts checked 4824; failures [] (total 0)
+[pl3] (2,2,0)/P1-P4 class at (3,3), 12<=M<=140: failures {}
+[pl3] P5 class at (3,3), 12<=M<=140: failures {}
+[gain] PL3 gain inequalities, profiles P0-P4: failures []
+[c2plus] C2+ at (2,4): 11577351 sets (all 4-subsets for M<=40, containing M for 41<=M<=220); failures [] (total 0)
+[r3p] R3' class at (2,4), 12<=M<=220: 15911142 cases, failures [] (total 0)
+[abstract sc] XMIN=111: nodes 181692, infeasible patterns 1, orbits 1 [{'r02': 2, 'r03': 'BIG', 'r12': 'BIG', 'r13': 3}] (20.1s)
+[abstract half] XMIN=111: nodes 358488, infeasible patterns 0, orbits 0 [] (25.5s)
+[abstract r3p] XMIN=111: nodes 214902, infeasible patterns 0, orbits 0 [] (31.9s)
+[abstract2 sc] big patterns 28, nodes 470238, orbits 1 [{'r02': 2, 'r03': 'BIG', 'r12': 'BIG', 'r13': 3}] (51.4s)
+[abstract2 half] big patterns 65, nodes 285210, orbits 0 [] (18.8s)
+[abstract2 r3p] big patterns 65, nodes 213385, orbits 0 [] (27.5s)
+[sanity] real core sets 221<=M<=260 satisfy the abstract constraints: {'sc': (563, 0), 'half': (600, 0), 'r3p': (89, 0)}
+[r5sc] SC 5-sets, 40<=M<=200: 6042 sets; plain (1,5) failures 0 (non-K4-e: []); Tops(2..6) failures 56 (non-K4-e: [(45, (24, 30, 36, 40, 45), 'other')]) [16.5s]
+total 221.1s
+[exit 0, 221 s]
+

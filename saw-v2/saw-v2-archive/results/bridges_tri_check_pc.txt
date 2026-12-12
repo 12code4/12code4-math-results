@@ -1,0 +1,11 @@
+l=1 b TM==brute: True; a (R)==brute(definition): True  b=[2, 4, 4, 4, 4, 4, 4, 4, 4]
+      a=[2, 4, 4, 4, 4, 4, 4, 4, 4]
+l=2 b TM==brute: True; a (R)==brute(definition): True  b=[0, 4, 16, 36, 72, 156, 352, 796, 1776]
+      a=[0, 0, 0, 4, 24, 92, 272, 700, 1664]
+l=3 b TM==brute: True; a (R)==brute(definition): True  b=[0, 0, 8, 48, 160, 432, 1140, 3092, 8584]
+      a=[0, 0, 0, 0, 0, 0, 20, 228, 1480]
+l=4 b TM==brute: True; a (R)==brute(definition): True  b=[0, 0, 0, 16, 128, 560, 1888, 5808, 17584]
+      a=[0, 0, 0, 0, 0, 0, 0, 0, 0]
+l=5 b TM==brute: True; a (R)==brute(definition): True  b=[0, 0, 0, 0, 32, 320, 1728, 6976, 24592]
+      a=[0, 0, 0, 0, 0, 0, 0, 0, 0]
+ALL OK (brute 0.2s, total 0.2s)

@@ -1,0 +1,35 @@
+[488_B3x3_lower_0.6542313] n=12 |NC|=208012 covers=1961256 realised: P 199004, P or Q 199004
+[488_B3x3_lower_0.6542313] direction lower K=96: nodes with W<0: 157170, W>0: 41833; deficit 1.307809e+28, surplus 1.314217e+28 (units 2^-K); maxflow 1.307809e+28; phases 57
+[488_B3x3_lower_0.6542313] RESULT: VERIFIED (source saturated); flow re-check: nonneg yes, constraint violations 0
+[CONTROL_488_B3x3_lower_0.6542314] n=12 |NC|=208012 covers=1961256 realised: P 199004, P or Q 199004
+[CONTROL_488_B3x3_lower_0.6542314] direction lower K=96: nodes with W<0: 157170, W>0: 41833; deficit 1.307806e+28, surplus 1.314214e+28 (units 2^-K); maxflow 1.307805e+28; phases 57
+[CONTROL_488_B3x3_lower_0.6542314] RESULT: NOT VERIFIED; min-cut up-set |U|=55192 (up-set: yes), sum_U W = -1.227843e+22 * 2^-K, rigorous upper bound w(U) <= -1.549756e-07
+[488_B4x3_lower_0.6542656] n=14 |NC|=2674440 covers=30421755 realised: P 2521038, P or Q 2521038
+[488_B4x3_lower_0.6542656] direction lower K=96: nodes with W<0: 2056945, W>0: 464092; deficit 1.396274e+28, surplus 1.399199e+28 (units 2^-K); maxflow 1.396274e+28; phases 45
+[488_B4x3_lower_0.6542656] RESULT: VERIFIED (source saturated); flow re-check: nonneg yes, constraint violations 0
+[CONTROL_488_B4x3_lower_0.6542657] n=14 |NC|=2674440 covers=30421755 realised: P 2521038, P or Q 2521038
+[CONTROL_488_B4x3_lower_0.6542657] direction lower K=96: nodes with W<0: 2056946, W>0: 464091; deficit 1.396271e+28, surplus 1.399196e+28 (units 2^-K); maxflow 1.396270e+28; phases 46
+[CONTROL_488_B4x3_lower_0.6542657] RESULT: NOT VERIFIED; min-cut up-set |U|=1396652 (up-set: yes), sum_U W = -8.878498e+21 * 2^-K, rigorous upper bound w(U) <= -1.120624e-07
+[488_B4x3_upper_0.6849781] n=14 |NC|=2674440 covers=30421755 realised: P 2521038, P or Q 2521038
+[488_B4x3_upper_0.6849781] direction upper K=96: nodes with W<0: 589548, W>0: 1931489; deficit 1.400283e+28, surplus 1.401915e+28 (units 2^-K); maxflow 1.400283e+28; phases 45
+[488_B4x3_upper_0.6849781] RESULT: VERIFIED (source saturated); flow re-check: nonneg yes, constraint violations 0
+[CONTROL_488_B4x3_upper_0.6849780] n=14 |NC|=2674440 covers=30421755 realised: P 2521038, P or Q 2521038
+[CONTROL_488_B4x3_upper_0.6849780] direction upper K=96: nodes with W<0: 589547, W>0: 1931490; deficit 1.400281e+28, surplus 1.401913e+28 (units 2^-K); maxflow 1.400280e+28; phases 54
+[CONTROL_488_B4x3_upper_0.6849780] RESULT: NOT VERIFIED; min-cut up-set |U|=2205200 (up-set: yes), sum_U W = -7.630832e+21 * 2^-K, rigorous upper bound w(U) <= -9.631464e-08
+ALLDONE
+[4612_F_lower_0.6830313] n=12 |NC|=208012 covers=1961256 realised: P 196634, P or Q 196634
+[4612_F_lower_0.6830313] direction lower K=96: nodes with W<0: 167591, W>0: 29042; deficit 2.228660e+28, surplus 2.230654e+28 (units 2^-K); maxflow 2.228660e+28; phases 64
+[4612_F_lower_0.6830313] RESULT: VERIFIED (source saturated); flow re-check: nonneg yes, constraint violations 0
+[CONTROL_4612_F_lower_0.6830314] n=12 |NC|=208012 covers=1961256 realised: P 196634, P or Q 196634
+[CONTROL_4612_F_lower_0.6830314] direction lower K=96: nodes with W<0: 167591, W>0: 29042; deficit 2.228658e+28, surplus 2.230652e+28 (units 2^-K); maxflow 2.228657e+28; phases 65
+[CONTROL_4612_F_lower_0.6830314] RESULT: NOT VERIFIED; min-cut up-set |U|=195996 (up-set: yes), sum_U W = -1.004916e+21 * 2^-K, rigorous upper bound w(U) <= -1.268383e-08
+[4612_F_upper_0.7079776] n=12 |NC|=208012 covers=1961256 realised: P 196634, P or Q 196634
+[4612_F_upper_0.7079776] direction upper K=96: nodes with W<0: 60424, W>0: 136209; deficit 2.691760e+28, surplus 2.694100e+28 (units 2^-K); maxflow 2.691760e+28; phases 121
+[4612_F_upper_0.7079776] RESULT: VERIFIED (source saturated); flow re-check: nonneg yes, constraint violations 0
+[CONTROL_4612_F_upper_0.7079775] n=12 |NC|=208012 covers=1961256 realised: P 196634, P or Q 196634
+[CONTROL_4612_F_upper_0.7079775] direction upper K=96: nodes with W<0: 60424, W>0: 136209; deficit 2.691759e+28, surplus 2.694098e+28 (units 2^-K); maxflow 2.691756e+28; phases 124
+[CONTROL_4612_F_upper_0.7079775] RESULT: NOT VERIFIED; min-cut up-set |U|=26592 (up-set: yes), sum_U W = -2.119208e+22 * 2^-K, rigorous upper bound w(U) <= -2.674817e-07
+[ORIENT_B_4612_F_upper_0.7079776] n=12 |NC|=208012 covers=1961256 realised: P 196634, P or Q 196634
+[ORIENT_B_4612_F_upper_0.7079776] direction upper K=96: nodes with W<0: 60425, W>0: 136208; deficit 2.691760e+28, surplus 2.694100e+28 (units 2^-K); maxflow 2.691676e+28; phases 103
+[ORIENT_B_4612_F_upper_0.7079776] RESULT: NOT VERIFIED; min-cut up-set |U|=14565 (up-set: yes), sum_U W = -8.382903e+23 * 2^-K, rigorous upper bound w(U) <= -1.058071e-05
+ALLDONE4612

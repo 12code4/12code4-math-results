@@ -1,0 +1,5 @@
+bb22 K=5 q=109/25 B=18 {'nodes': 1719235, 'pruned': 728439, 'infeasible': 964834, 'fulldepth': 0, 'unresolved': 0}
+
+real	0m56.580s
+user	0m56.386s
+sys	0m0.072s

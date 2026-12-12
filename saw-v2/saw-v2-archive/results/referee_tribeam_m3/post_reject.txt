@@ -1,0 +1,8 @@
+case a (python3):     assert l == L, 'only the top span may be lower-only'            ^^^^^^ AssertionError: only the top span may be lower-only 
+case a (python3 -O):     Alo[l] = Blo[l] - sum(Ahi[l - k] * Bhi[k] for k in range(1, l))                           ~~~^^^^^^^ KeyError: 5 
+case b (python3):     assert l == L, 'only the top span may be lower-only'            ^^^^^^ AssertionError: only the top span may be lower-only 
+case b (python3 -O):     Alo[l] = Blo[l] - sum(Ahi[l - k] * Bhi[k] for k in range(1, l))                           ~~~^^^^^^^ KeyError: 5 
+case c (python3):   File "/home/user/wt-ref-tribeam/problems/saw-connective/src/bridges_tri_post.py", line 55, in certify     raise ValueError(f'L={L}: span {l} missing') ValueError: L=11: span 5 missing 
+case c (python3 -O):   File "/home/user/wt-ref-tribeam/problems/saw-connective/src/bridges_tri_post.py", line 55, in certify     raise ValueError(f'L={L}: span {l} missing') ValueError: L=11: span 5 missing 
+case d (python3): L=11  sumAlo=1.000000008927320 ok=True  mu(tri) >= 4.114827631  vs Jensen 4.118935: below by -4.107e-03        x_c=0x1.f1b6541eafa27p-3  A_L^lo=4.646963e-03  max rel width (certified spans) 8.90e-14  theta: 2:0.4232 3:0.5420 4:0.6225 5:0.6801 6:0.7233 7:0.7569
+case d (python3 -O): L=11  sumAlo=1.000000008927320 ok=True  mu(tri) >= 4.114827631  vs Jensen 4.118935: below by -4.107e-03        x_c=0x1.f1b6541eafa27p-3  A_L^lo=4.646963e-03  max rel width (certified spans) 8.90e-14  theta: 2:0.4232 3:0.5420 4:0.6225 5:0.6801 6:0.7233 7:0.7569

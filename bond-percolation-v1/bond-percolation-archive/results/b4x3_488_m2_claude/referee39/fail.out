@@ -1,0 +1,9 @@
+input fail.txt: upper bound, n = 14, 12 units, K = 58
+gluing: 2521038 final states, error bound d = 1174, gamma_d = 6.364e-17 (10.5s)
+NC(14) = 2674440 partitions, 30421755 covers (C(2n,n-2) = 30421755) (15.8s)
+realised partitions 2521038 of NC(14); sum P - 1 = -2.331e-18, sum Q - 1 = -8.224e-17
+weights: source total (sum of -W over W<0) = 50941929833269728, sink capacity = 51001288285966115
+network: 2674442 nodes, 65881546 arcs (17.5s)
+max-flow: 50941902067280897 of 50941929833269728 (48 phases, 149.6s)
+RESULT: NOT VERIFIED -- an up-set U with sum_U W = -27765988831 < 0 exists (residual cut)
+peak RSS 1.39 GB

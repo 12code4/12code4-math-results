@@ -1,0 +1,6 @@
+2x2: sectors 0..2 certified (rest by complement); top sector p=2; rho <= 60.91366458960194 (8572836160859459/140737488355328); W <= 2.7936930148
+2x4: sectors 0..4 certified (rest by complement); top sector p=4; rho <= 2401.331645109694 (5280584131889159/2199023255552); W <= 2.6457969899
+2x6: sectors 0..6 certified (rest by complement); top sector p=6; rho <= 105338.13232642219 (7238781333819259/68719476736); W <= 2.6214935963
+2x8: sectors 0..8 certified (rest by complement); top sector p=8; rho <= 4727353.163291406 (1268989202061171/268435456); W <= 2.6131457171
+4x4: sectors 0..8 certified (rest by complement); top sector p=8; rho <= 3244638.9814207368 (870976144533051/268435456); W <= 2.5523950803
+4x5: sectors 0..10 certified (rest by complement); top sector p=10; rho <= 129145254.64936258 (8666791330509441/67108864); W <= 2.5442156672

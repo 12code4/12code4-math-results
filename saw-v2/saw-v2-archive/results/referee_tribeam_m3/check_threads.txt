@@ -1,0 +1,2 @@
+L=9 identical: 4 lines
+L=10 identical: 4 lines

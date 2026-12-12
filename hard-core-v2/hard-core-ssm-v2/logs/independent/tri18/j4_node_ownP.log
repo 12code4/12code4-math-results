@@ -1,0 +1,12 @@
+node_iv lam=29/20 q=69/40 P=[298285201626, 328729429297, 335339934613, 335697427972, 335697427972]
+  P nondecreasing: True
+  mode 0 (alpha(1), exact integer check of closed form) vs P_1=298285201626: PASS  alpha(1)~0.271288810496 T=0.271288810496
+  mode 1 (sup Psi^(1) on [0,1]^2) vs P_2=328729429297: PASS  T=0.298977674262 boxes=579 min width=2^-16.0 0.2s
+  mode 2 (sup Psi^(2) on [0,1]^2) vs P_3=335339934613: PASS  T=0.304989893823 boxes=719 min width=2^-17.0 0.2s
+  mode 3 (sup Psi^(3) on [0,1]^2) vs P_4=335697427972: PASS  T=0.305315032139 boxes=941 min width=2^-17.0 0.3s
+  mode 4 (sup Psi^(4) on [0,1]^2) vs P_5=335697427972: PASS  T=0.305315032139 boxes=251 min width=2^-17.0 0.1s
+NODE_IV PASS
+
+real	0m0.867s
+user	0m0.863s
+sys	0m0.004s

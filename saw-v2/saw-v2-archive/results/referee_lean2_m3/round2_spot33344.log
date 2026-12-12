@@ -1,0 +1,4 @@
+3-3-3-4-4: classes ['0', '1'], W <= 10: 20 nonzero (i,W,j) keys, series BR == LSER == SER: 20/20; STRUCT mismatches 0; lean_cert == eval_cert bit for bit: 20/20
+(a) wall=57s
+(b) x=0x1.3365905a7f62ap-2: SUMMARY x=0.3001921229586936: 20 keys, 0 failures; two-sided test has teeth (brute width < bracket width) on 0 keys wall=72s
+(b) x=0x1p-7: SUMMARY x=0.0078125: 20 keys, 0 failures; two-sided test has teeth (brute width < bracket width) on 16 keys wall=65s

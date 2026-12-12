@@ -1,0 +1,22 @@
+# cmpdp: 1613809 input lines, 1613809 output lines, 5261 differing (H, stage) lines; max H 9; histogram {'H7@s0': 277247, 'H7@s1': 7, 'H8@s0': 1009551, 'H8@s1': 10401, 'H9@s0': 313334, 'H9@s1': 3269}
+# M with max H per M: {9: 55}
+DIFF in: 125 27 72 88 90 99 110 125 H 8 stage 0   out: 125 27 72 88 90 99 110 125 H 9 stage 0
+DIFF in: 125 27 72 90 96 108 120 125 H 8 stage 0   out: 125 27 72 90 96 108 120 125 H 9 stage 0
+DIFF in: 125 27 84 96 105 112 120 125 H 8 stage 0   out: 125 27 84 96 105 112 120 125 H 9 stage 0
+DIFF in: 125 33 72 88 90 99 120 125 H 8 stage 0   out: 125 33 72 88 90 99 120 125 H 9 stage 0
+DIFF in: 125 35 63 77 90 99 110 125 H 8 stage 0   out: 125 35 63 77 90 99 110 125 H 9 stage 0
+DIFF in: 125 35 63 84 90 108 120 125 H 8 stage 0   out: 125 35 63 84 90 108 120 125 H 9 stage 0
+DIFF in: 125 35 80 84 96 112 120 125 H 8 stage 0   out: 125 35 80 84 96 112 120 125 H 9 stage 0
+DIFF in: 125 36 84 96 105 112 120 125 H 8 stage 0   out: 125 36 84 96 105 112 120 125 H 9 stage 0
+DIFF in: 125 39 72 90 104 117 120 125 H 8 stage 0   out: 125 39 72 90 104 117 120 125 H 9 stage 0
+DIFF in: 125 44 63 70 77 90 99 125 H 8 stage 0   out: 125 44 63 70 77 90 99 125 H 9 stage 0
+DIFF in: 125 45 70 80 84 96 112 125 H 8 stage 0   out: 125 45 70 80 84 96 112 125 H 9 stage 0
+DIFF in: 125 45 70 84 96 112 120 125 H 8 stage 0   out: 125 45 70 84 96 112 120 125 H 9 stage 0
+DIFF in: 125 45 80 84 96 105 112 125 H 8 stage 0   out: 125 45 80 84 96 105 112 125 H 9 stage 0
+DIFF in: 125 48 54 72 80 96 120 125 H 8 stage 0   out: 125 48 54 72 80 96 120 125 H 9 stage 0
+DIFF in: 125 48 63 70 77 99 110 125 H 8 stage 0   out: 125 48 63 70 77 99 110 125 H 9 stage 0
+DIFF in: 125 48 63 70 84 90 108 125 H 8 stage 0   out: 125 48 63 70 84 90 108 125 H 9 stage 0
+DIFF in: 125 48 72 80 90 96 120 125 H 9 stage 0   out: 125 48 72 80 90 96 120 125 H 8 stage 1
+DIFF in: 125 49 63 70 84 90 108 125 H 8 stage 0   out: 125 49 63 70 84 90 108 125 H 9 stage 0
+DIFF in: 125 49 63 70 84 108 120 125 H 8 stage 0   out: 125 49 63 70 84 108 120 125 H 9 stage 0
+DIFF in: 125 49 63 77 90 99 110 125 H 8 stage 0   out: 125 49 63 77 90 99 110 125 H 9 stage 0

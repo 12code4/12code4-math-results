@@ -1,0 +1,4 @@
+M 85 residue 518523 distinctP 31006 Vlines 12515 invalid 0 uncovered 0
+M 86 residue 377 distinctP 215 Vlines 208 invalid 0 uncovered 0
+M 87 residue 72612 distinctP 9719 Vlines 4473 invalid 0 uncovered 0
+M 88 residue 817805 distinctP 47784 Vlines 20054 invalid 0 uncovered 0

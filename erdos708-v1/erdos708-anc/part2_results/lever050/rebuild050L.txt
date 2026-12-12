@@ -1,0 +1,4 @@
+new thresholds: 197 n (400..596); out of [Mlo, Mhi+1]: none
+lines in 1067600, out 607472, bit-32 cleared 460128, lines dropped 460128
+sha256 1a82c6903d44fa79ff4a98c7e32e4848d36de77535a7f21722390b7d41335756
+IDENTICAL

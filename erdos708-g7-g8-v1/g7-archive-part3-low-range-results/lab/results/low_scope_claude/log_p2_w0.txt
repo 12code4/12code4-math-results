@@ -1,0 +1,6 @@
+# p2 invocation Sat Nov 28 04:13:34 2026 cap 5400 tlim 300 ledger_before 58.0 M=360,343,300,252
+M 360 G=343 DONE |C|=194 |Z|=64 leaves=46293 kills=nf0:15,nf2:453,nf2p:43841,prune_p:21695,prune_sum:120602 surv=1984 | zv H7@s0:134,H8@s0:1326,H8@s1:3,H9@s0:510,H9@s1:11 | search 1.24 dp 33.84 | SETTLED
+M 343 G=343 DONE |C|=188 |Z|=89 leaves=201645 kills=nf0:1163,nf2:3544,nf2p:190676,prune_p:51362,prune_sum:325754 surv=6262 | zv H7@s0:1444,H8@s0:4401,H9@s0:417 | search 3.01 dp 40.94 | SETTLED
+M 300 G=- DONE |C|=165 |Z|=93 leaves=471064 kills=nf0:2024,nf2:6961,nf2p:447527,prune_p:94277,prune_sum:668396 surv=14552 | zv H7@s0:944,H8@s0:9828,H8@s1:14,H9@s0:3685,H9@s1:81 | search 6.57 dp 163.24 | SETTLED
+M 252 G=245 DONE |C|=138 |Z|=80 leaves=610593 kills=nf0:5350,nf2:19672,nf2p:549287,prune_p:110039,prune_sum:506612 surv=36284 | zv H7@s0:3196,H8@s0:20884,H8@s1:74,H9@s0:7471,H9@s1:67 | search 8.74 dp 291.27 | INCOMPLETE_DP(31692/36284)
+# end Sat Nov 28 04:24:16 2026 cpu 548.9

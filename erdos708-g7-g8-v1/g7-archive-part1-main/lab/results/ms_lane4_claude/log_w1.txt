@@ -1,0 +1,1342 @@
+# worker 1 start Sat Nov 28 03:20:47 2026 cap 10200 tlim 600 ledger 35.0
+M 3478 open NOSEED |C|=936 |Z|=162 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3431 open NOSEED |C|=929 |Z|=159 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3422 open NOSEED |C|=924 |Z|=157 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3403 open NOSEED |C|=921 |Z|=155 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3364 open NOSEED |C|=914 |Z|=152 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3362 open NOSEED |C|=913 |Z|=151 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3358 open NOSEED |C|=912 |Z|=150 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3337 open NOSEED |C|=909 |Z|=149 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3335 open DONE |C|=907 |Z|=158 seeds=10 leaves=682017 surv=15 | nf2p 682002 nf02 0 | zv H9@s0:15 | search 3.11 dp 0.05 | MS
+M 3317 open DONE |C|=903 |Z|=157 seeds=10 leaves=555015 surv=0 | nf2p 555015 nf02 0 | zv - | search 2.53 dp 0.00 | MS
+M 3243 open NOSEED |C|=876 |Z|=142 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3233 open NOSEED |C|=873 |Z|=140 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3193 open DONE |C|=863 |Z|=146 seeds=9 leaves=217854 surv=0 | nf2p 217854 nf02 0 | zv - | search 0.96 dp 0.00 | MS
+M 3127 open NOSEED |C|=835 |Z|=129 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3082 open NOSEED |C|=827 |Z|=127 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3074 open NOSEED |C|=825 |Z|=126 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3071 open NOSEED |C|=823 |Z|=125 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3053 open NOSEED |C|=822 |Z|=124 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3034 open NOSEED |C|=818 |Z|=123 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3013 open DONE |C|=815 |Z|=130 seeds=8 leaves=95942 surv=0 | nf2p 95942 nf02 0 | zv - | search 0.44 dp 0.00 | MS
+M 3007 open DONE |C|=813 |Z|=129 seeds=8 leaves=71610 surv=0 | nf2p 71610 nf02 0 | zv - | search 0.28 dp 0.00 | MS
+M 2923 open NOSEED |C|=798 |Z|=116 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2921 open DONE |C|=797 |Z|=123 seeds=8 leaves=26670 surv=0 | nf2p 26670 nf02 0 | zv - | search 0.13 dp 0.00 | MS
+M 2829 open NOSEED |C|=778 |Z|=108 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2809 open DONE |C|=774 |Z|=107 seeds=1 leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2806 open NOSEED |C|=773 |Z|=105 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2773 open NOSEED |C|=767 |Z|=104 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2759 open DONE |C|=752 |Z|=111 seeds=8 leaves=95942 surv=0 | nf2p 95942 nf02 0 | zv - | search 0.43 dp 0.00 | MS
+M 2501 open NOSEED |C|=775 |Z|=133 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2491 open DONE |C|=772 |Z|=133 seeds=2 leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2479 open NOSEED |C|=767 |Z|=129 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2461 open DONE |C|=765 |Z|=135 seeds=7 leaves=1472772 surv=0 | nf2p 1472772 nf02 0 | zv - | search 6.46 dp 0.00 | MS
+M 2438 open NOSEED |C|=747 |Z|=125 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2419 open NOSEED |C|=742 |Z|=124 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2407 open DONE |C|=739 |Z|=128 seeds=6 leaves=675962 surv=0 | nf2p 675962 nf02 0 | zv - | search 2.46 dp 0.00 | MS
+M 2337 open NOSEED |C|=726 |Z|=118 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2318 open NOSEED |C|=719 |Z|=116 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2291 open DONE |C|=702 |Z|=120 seeds=6 leaves=811558 surv=0 | nf2p 811558 nf02 0 | zv - | search 2.99 dp 0.00 | MS
+M 2257 open NOSEED |C|=696 |Z|=111 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2242 open NOSEED |C|=693 |Z|=110 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2231 open DONE |C|=690 |Z|=115 seeds=6 leaves=559181 surv=0 | nf2p 559181 nf02 0 | zv - | search 2.33 dp 0.00 | MS
+M 2183 open NOSEED |C|=678 |Z|=104 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2173 open DONE |C|=675 |Z|=105 seeds=2 leaves=7 surv=0 | nf2p 7 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2166 open NOSEED |C|=674 |Z|=102 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2162 open NOSEED |C|=673 |Z|=101 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2147 open DONE |C|=670 |Z|=105 seeds=5 leaves=221397 surv=0 | nf2p 221397 nf02 0 | zv - | search 0.99 dp 0.00 | MS
+M 2021 open DONE |C|=726 |Z|=210 seeds=71 leaves=378 surv=0 | nf2p 378 nf02 0 | zv - | search 0.12 dp 0.00 | MS
+M 2014 open NOSEED |C|=724 |Z|=138 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2006 open DONE |C|=722 |Z|=143 seeds=6 leaves=6241185 surv=11 | nf2p 6241159 nf02 15 | zv H8@s0:11 | search 29.14 dp 0.04 | MS
+M 1943 open DONE |C|=705 |Z|=135 seeds=5 leaves=3335773 surv=0 | nf2p 3335773 nf02 0 | zv - | search 14.19 dp 0.00 | MS
+M 1891 open DONE |C|=690 |Z|=128 seeds=5 leaves=1917719 surv=0 | nf2p 1917719 nf02 0 | zv - | search 8.15 dp 0.00 | MS
+M 1805 open DONE |C|=653 |Z|=127 seeds=13 leaves=1917719 surv=1 | nf2p 1917714 nf02 4 | zv H8@s0:1 | search 9.48 dp 0.01 | MS
+M 1802 open DONE |C|=652 |Z|=118 seeds=5 leaves=1653113 surv=4 | nf2p 1653105 nf02 4 | zv H8@s0:4 | search 8.21 dp 0.02 | MS
+M 1541 open DONE |C|=560 |Z|=87 seeds=4 leaves=363545 surv=0 | nf2p 363545 nf02 0 | zv - | search 1.68 dp 0.00 | MS
+M 3474 other NOSTRUCT
+M 3473 other DONE |C|=934 |Z|=171 seeds=10 leaves=682017 surv=0 | nf2p 682017 nf02 0 | zv - | search 2.90 dp 0.00 | MS
+M 3472 other DONE |C|=933 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 3471 other NOSTRUCT
+M 3470 other NOSTRUCT
+M 3469 other NOSTRUCT
+M 3468 other NOSTRUCT
+M 3467 other NOSTRUCT
+M 3466 other NOSTRUCT
+M 3465 other NOSTRUCT
+M 3464 other NOSTRUCT
+M 3463 other NOSTRUCT
+M 3462 other NOSTRUCT
+M 3461 other NOSTRUCT
+M 3460 other NOSTRUCT
+M 3459 other NOSTRUCT
+M 3458 other NOSTRUCT
+M 3457 other NOSTRUCT
+M 3456 other DONE |C|=933 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 3455 other NOSTRUCT
+M 3454 other NOSTRUCT
+M 3453 other NOSTRUCT
+M 3452 other NOSTRUCT
+M 3451 other NOSTRUCT
+M 3450 other DONE |C|=932 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 3449 other NOSTRUCT
+M 3448 other NOSTRUCT
+M 3447 other NOSTRUCT
+M 3446 other NOSTRUCT
+M 3445 other NOSTRUCT
+M 3444 other DONE |C|=931 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3443 other NOSTRUCT
+M 3442 other NOSTRUCT
+M 3440 other DONE |C|=930 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3439 other NOSTRUCT
+M 3438 other NOSTRUCT
+M 3437 other NOSTRUCT
+M 3436 other NOSTRUCT
+M 3435 other NOSTRUCT
+M 3434 other NOSTRUCT
+M 3433 other NOSTRUCT
+M 3432 other NOSTRUCT
+M 3430 other DONE |C|=928 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 3429 other DONE |C|=928 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3428 other NOSTRUCT
+M 3427 other DONE |C|=927 |Z|=168 seeds=10 leaves=555015 surv=0 | nf2p 555015 nf02 0 | zv - | search 2.38 dp 0.00 | MS
+M 3424 other DONE |C|=925 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3423 other NOSTRUCT
+M 3421 other NOSTRUCT
+M 3420 other NOSTRUCT
+M 3419 other NOSTRUCT
+M 3418 other NOSTRUCT
+M 3417 other NOSTRUCT
+M 3416 other DONE |C|=923 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3415 other NOSTRUCT
+M 3414 other NOSTRUCT
+M 3413 other NOSTRUCT
+M 3412 other NOSTRUCT
+M 3411 other NOSTRUCT
+M 3410 other NOSTRUCT
+M 3409 other NOSTRUCT
+M 3408 other DONE |C|=923 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 3407 other NOSTRUCT
+M 3406 other NOSTRUCT
+M 3405 other NOSTRUCT
+M 3402 other DONE |C|=920 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.11 dp 0.00 | MS
+M 3401 other NOSTRUCT
+M 3400 other NOSTRUCT
+M 3399 other NOSTRUCT
+M 3398 other NOSTRUCT
+M 3396 other NOSTRUCT
+M 3395 other DONE |C|=919 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3394 other NOSTRUCT
+M 3393 other NOSTRUCT
+M 3392 other DONE |C|=919 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3391 other NOSTRUCT
+M 3390 other DONE |C|=918 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3389 other NOSTRUCT
+M 3388 other NOSTRUCT
+M 3387 other NOSTRUCT
+M 3386 other NOSTRUCT
+M 3385 other NOSTRUCT
+M 3384 other DONE |C|=917 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3383 other NOSTRUCT
+M 3382 other NOSTRUCT
+M 3381 other DONE |C|=916 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3380 other NOSTRUCT
+M 3378 other NOSTRUCT
+M 3377 other NOSTRUCT
+M 3376 other NOSTRUCT
+M 3375 other DONE |C|=915 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 3374 other NOSTRUCT
+M 3373 other NOSTRUCT
+M 3372 other NOSTRUCT
+M 3371 other NOSTRUCT
+M 3370 other NOSTRUCT
+M 3369 other NOSTRUCT
+M 3368 other NOSTRUCT
+M 3367 other NOSTRUCT
+M 3366 other NOSTRUCT
+M 3365 other NOSTRUCT
+M 3363 other NOSTRUCT
+M 3361 other NOSTRUCT
+M 3360 other DONE |C|=912 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.10 dp 0.00 | MS
+M 3347 other NOSTRUCT
+M 3346 other NOSTRUCT
+M 3345 other NOSTRUCT
+M 3344 other NOSTRUCT
+M 3343 other NOSTRUCT
+M 3342 other NOSTRUCT
+M 3341 other NOSTRUCT
+M 3340 other NOSTRUCT
+M 3339 other DONE |C|=909 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3334 other NOSTRUCT
+M 3333 other NOSTRUCT
+M 3332 other NOSTRUCT
+M 3331 other NOSTRUCT
+M 3330 other DONE |C|=906 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 3320 other DONE |C|=904 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3316 other NOSTRUCT
+M 3315 other NOSTRUCT
+M 3314 other NOSTRUCT
+M 3313 other NOSTRUCT
+M 3312 other DONE |C|=902 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3299 other NOSTRUCT
+M 3295 other NOSTRUCT
+M 3294 other DONE |C|=900 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3291 other NOSTRUCT
+M 3289 other NOSTRUCT
+M 3288 other DONE |C|=898 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3287 other NOSTRUCT
+M 3285 other DONE |C|=896 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3281 other NOSTRUCT
+M 3279 other NOSTRUCT
+M 3278 other NOSTRUCT
+M 3276 other NOSTRUCT
+M 3275 other DONE |C|=893 |Z|=28 seeds=M leaves=376740 surv=0 | nf2p 376740 nf02 0 | zv - | search 1.69 dp 0.00 | MS
+M 3179 other NOSTRUCT
+M 3178 other NOSTRUCT
+M 3177 other NOSTRUCT
+M 3176 other NOSTRUCT
+M 3175 other DONE |C|=859 |Z|=25 seeds=M leaves=177100 surv=0 | nf2p 177100 nf02 0 | zv - | search 0.78 dp 0.00 | MS
+M 3124 other NOSTRUCT
+M 3123 other NOSTRUCT
+M 3122 other NOSTRUCT
+M 3121 other NOSTRUCT
+M 3120 other NOSTRUCT
+M 3119 other NOSTRUCT
+M 3118 other NOSTRUCT
+M 3117 other NOSTRUCT
+M 3116 other NOSTRUCT
+M 3115 other DONE |C|=833 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3114 other NOSTRUCT
+M 3113 other NOSTRUCT
+M 3112 other NOSTRUCT
+M 3111 other NOSTRUCT
+M 3110 other NOSTRUCT
+M 3109 other NOSTRUCT
+M 3108 other DONE |C|=833 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3107 other NOSTRUCT
+M 3106 other NOSTRUCT
+M 3105 other DONE |C|=833 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3104 other DONE |C|=832 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3102 other NOSTRUCT
+M 3101 other NOSTRUCT
+M 3100 other DONE |C|=830 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3099 other NOSTRUCT
+M 3098 other NOSTRUCT
+M 3097 other NOSTRUCT
+M 3096 other DONE |C|=829 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3095 other NOSTRUCT
+M 3094 other NOSTRUCT
+M 3093 other NOSTRUCT
+M 3092 other NOSTRUCT
+M 3091 other NOSTRUCT
+M 3090 other DONE |C|=828 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3089 other NOSTRUCT
+M 3088 other NOSTRUCT
+M 3087 other DONE |C|=827 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 3070 other NOSTRUCT
+M 3069 other NOSTRUCT
+M 3068 other NOSTRUCT
+M 3067 other NOSTRUCT
+M 3066 other DONE |C|=822 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3065 other NOSTRUCT
+M 3064 other NOSTRUCT
+M 3063 other NOSTRUCT
+M 3062 other NOSTRUCT
+M 3061 other NOSTRUCT
+M 3060 other NOSTRUCT
+M 3059 other NOSTRUCT
+M 3058 other NOSTRUCT
+M 3057 other NOSTRUCT
+M 3056 other NOSTRUCT
+M 3055 other NOSTRUCT
+M 3054 other NOSTRUCT
+M 3052 other DONE |C|=821 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3051 other DONE |C|=821 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3050 other DONE |C|=820 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3049 other NOSTRUCT
+M 3048 other DONE |C|=819 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 3044 other NOSTRUCT
+M 3043 other NOSTRUCT
+M 3042 other NOSTRUCT
+M 3041 other NOSTRUCT
+M 3040 other NOSTRUCT
+M 3039 other NOSTRUCT
+M 3038 other DONE |C|=818 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 3029 other NOSTRUCT
+M 3028 other NOSTRUCT
+M 3027 other NOSTRUCT
+M 3026 other NOSTRUCT
+M 3025 other NOSTRUCT
+M 3024 other DONE |C|=816 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.11 dp 0.00 | MS
+M 2999 other NOSTRUCT
+M 2998 other NOSTRUCT
+M 2997 other DONE |C|=811 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2996 other DONE |C|=810 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2995 other NOSTRUCT
+M 2991 other NOSTRUCT
+M 2988 other DONE |C|=809 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2986 other NOSTRUCT
+M 2985 other NOSTRUCT
+M 2984 other NOSTRUCT
+M 2983 other NOSTRUCT
+M 2982 other DONE |C|=807 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2981 other NOSTRUCT
+M 2980 other NOSTRUCT
+M 2979 other NOSTRUCT
+M 2978 other NOSTRUCT
+M 2977 other NOSTRUCT
+M 2976 other DONE |C|=807 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2975 other NOSTRUCT
+M 2974 other NOSTRUCT
+M 2973 other NOSTRUCT
+M 2972 other NOSTRUCT
+M 2971 other NOSTRUCT
+M 2970 other NOSTRUCT
+M 2969 other NOSTRUCT
+M 2968 other DONE |C|=806 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2966 other NOSTRUCT
+M 2965 other NOSTRUCT
+M 2964 other NOSTRUCT
+M 2963 other NOSTRUCT
+M 2962 other NOSTRUCT
+M 2961 other DONE |C|=805 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2960 other DONE |C|=805 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2959 other NOSTRUCT
+M 2958 other NOSTRUCT
+M 2957 other NOSTRUCT
+M 2956 other NOSTRUCT
+M 2955 other NOSTRUCT
+M 2954 other NOSTRUCT
+M 2953 other NOSTRUCT
+M 2952 other DONE |C|=804 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2951 other NOSTRUCT
+M 2950 other DONE |C|=803 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2949 other NOSTRUCT
+M 2948 other NOSTRUCT
+M 2947 other NOSTRUCT
+M 2946 other NOSTRUCT
+M 2945 other NOSTRUCT
+M 2944 other DONE |C|=802 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2943 other DONE |C|=801 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2942 other NOSTRUCT
+M 2941 other NOSTRUCT
+M 2940 other DONE |C|=800 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 2919 other DONE |C|=795 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2915 other NOSTRUCT
+M 2913 other NOSTRUCT
+M 2912 other NOSTRUCT
+M 2910 other DONE |C|=792 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2909 other NOSTRUCT
+M 2908 other NOSTRUCT
+M 2907 other NOSTRUCT
+M 2906 other NOSTRUCT
+M 2905 other DONE |C|=791 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2904 other NOSTRUCT
+M 2903 other NOSTRUCT
+M 2902 other NOSTRUCT
+M 2901 other NOSTRUCT
+M 2900 other DONE |C|=791 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2899 other NOSTRUCT
+M 2898 other DONE |C|=790 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2890 other NOSTRUCT
+M 2888 other NOSTRUCT
+M 2887 other NOSTRUCT
+M 2886 other NOSTRUCT
+M 2885 other NOSTRUCT
+M 2884 other DONE |C|=789 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2879 other NOSTRUCT
+M 2878 other NOSTRUCT
+M 2877 other DONE |C|=786 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2876 other NOSTRUCT
+M 2875 other DONE |C|=786 |Z|=22 seeds=M leaves=74613 surv=0 | nf2p 74613 nf02 0 | zv - | search 0.34 dp 0.00 | MS
+M 2824 other NOSTRUCT
+M 2823 other NOSTRUCT
+M 2822 other NOSTRUCT
+M 2821 other NOSTRUCT
+M 2820 other DONE |C|=776 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2819 other NOSTRUCT
+M 2818 other NOSTRUCT
+M 2817 other NOSTRUCT
+M 2816 other NOSTRUCT
+M 2815 other NOSTRUCT
+M 2814 other DONE |C|=775 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2812 other NOSTRUCT
+M 2811 other NOSTRUCT
+M 2810 other NOSTRUCT
+M 2808 other NOSTRUCT
+M 2807 other NOSTRUCT
+M 2805 other NOSTRUCT
+M 2804 other NOSTRUCT
+M 2803 other NOSTRUCT
+M 2802 other NOSTRUCT
+M 2801 other NOSTRUCT
+M 2800 other DONE |C|=772 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 2799 other NOSTRUCT
+M 2798 other NOSTRUCT
+M 2797 other NOSTRUCT
+M 2796 other NOSTRUCT
+M 2795 other NOSTRUCT
+M 2794 other NOSTRUCT
+M 2793 other NOSTRUCT
+M 2792 other NOSTRUCT
+M 2791 other NOSTRUCT
+M 2790 other DONE |C|=772 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2789 other NOSTRUCT
+M 2788 other NOSTRUCT
+M 2787 other NOSTRUCT
+M 2786 other NOSTRUCT
+M 2785 other NOSTRUCT
+M 2784 other DONE |C|=771 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2783 other NOSTRUCT
+M 2782 other NOSTRUCT
+M 2781 other DONE |C|=770 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2780 other DONE |C|=769 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2778 other NOSTRUCT
+M 2777 other NOSTRUCT
+M 2776 other NOSTRUCT
+M 2775 other DONE |C|=768 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2764 other NOSTRUCT
+M 2763 other NOSTRUCT
+M 2762 other NOSTRUCT
+M 2761 other NOSTRUCT
+M 2760 other DONE |C|=753 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2750 other NOSTRUCT
+M 2749 other NOSTRUCT
+M 2748 other NOSTRUCT
+M 2746 other NOSTRUCT
+M 2745 other DONE |C|=749 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2743 other NOSTRUCT
+M 2742 other NOSTRUCT
+M 2741 other NOSTRUCT
+M 2740 other DONE |C|=748 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2739 other NOSTRUCT
+M 2737 other NOSTRUCT
+M 2736 other NOSTRUCT
+M 2735 other NOSTRUCT
+M 2734 other NOSTRUCT
+M 2733 other NOSTRUCT
+M 2732 other NOSTRUCT
+M 2731 other NOSTRUCT
+M 2730 other NOSTRUCT
+M 2729 other NOSTRUCT
+M 2728 other NOSTRUCT
+M 2727 other DONE |C|=746 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2725 other DONE |C|=744 |Z|=22 seeds=M leaves=74613 surv=0 | nf2p 74613 nf02 0 | zv - | search 0.33 dp 0.00 | MS
+M 2674 other NOSTRUCT
+M 2673 other NOSTRUCT
+M 2672 other NOSTRUCT
+M 2671 other NOSTRUCT
+M 2670 other DONE |C|=723 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2669 other NOSTRUCT
+M 2667 other DONE |C|=721 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2665 other NOSTRUCT
+M 2664 other DONE |C|=720 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2663 other NOSTRUCT
+M 2662 other NOSTRUCT
+M 2661 other NOSTRUCT
+M 2660 other NOSTRUCT
+M 2659 other NOSTRUCT
+M 2658 other NOSTRUCT
+M 2657 other NOSTRUCT
+M 2656 other DONE |C|=719 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2655 other DONE |C|=718 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2654 other NOSTRUCT
+M 2653 other NOSTRUCT
+M 2652 other NOSTRUCT
+M 2651 other NOSTRUCT
+M 2650 other DONE |C|=717 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2649 other NOSTRUCT
+M 2648 other NOSTRUCT
+M 2647 other NOSTRUCT
+M 2646 other DONE |C|=716 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 2626 other NOSTRUCT
+M 2625 other DONE |C|=713 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 2598 other NOSTRUCT
+M 2597 other DONE |C|=706 |Z|=4 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2596 other NOSTRUCT
+M 2595 other NOSTRUCT
+M 2594 other NOSTRUCT
+M 2593 other NOSTRUCT
+M 2592 other DONE |C|=706 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 2580 other DONE |C|=704 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2579 other NOSTRUCT
+M 2578 other NOSTRUCT
+M 2577 other NOSTRUCT
+M 2576 other DONE |C|=703 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2575 other DONE |C|=703 |Z|=17 seeds=M leaves=12376 surv=0 | nf2p 12376 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 2559 other NOSTRUCT
+M 2558 other NOSTRUCT
+M 2557 other NOSTRUCT
+M 2556 other DONE |C|=699 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2555 other DONE |C|=698 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2554 other NOSTRUCT
+M 2553 other NOSEED |C|=698 |Z|=88 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2552 other NOSTRUCT
+M 2551 other NOSTRUCT
+M 2550 other NOSTRUCT
+M 2549 other NOSTRUCT
+M 2548 other NOSTRUCT
+M 2547 other NOSTRUCT
+M 2546 other NOSTRUCT
+M 2545 other NOSTRUCT
+M 2544 other DONE |C|=697 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2539 other NOSTRUCT
+M 2538 other DONE |C|=694 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2527 other NOSTRUCT
+M 2526 other NOSTRUCT
+M 2525 other DONE |C|=779 |Z|=34 seeds=M leaves=1344904 surv=5 | nf2p 1344899 nf02 0 | zv H9@s0:5 | search 5.65 dp 0.02 | MS
+M 2424 other DONE |C|=743 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2423 other NOSTRUCT
+M 2422 other NOSTRUCT
+M 2421 other NOSTRUCT
+M 2420 other NOSTRUCT
+M 2418 other NOSTRUCT
+M 2417 other NOSTRUCT
+M 2416 other NOSTRUCT
+M 2415 other DONE |C|=741 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2414 other NOSTRUCT
+M 2413 other DONE |C|=741 |Z|=129 seeds=6 leaves=811558 surv=0 | nf2p 811558 nf02 0 | zv - | search 3.95 dp 0.00 | MS
+M 2374 other NOSTRUCT
+M 2373 other DONE |C|=733 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2372 other NOSTRUCT
+M 2371 other NOSTRUCT
+M 2370 other DONE |C|=733 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2368 other DONE |C|=731 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2367 other NOSTRUCT
+M 2366 other NOSTRUCT
+M 2365 other NOSTRUCT
+M 2364 other NOSTRUCT
+M 2363 other NOSTRUCT
+M 2362 other NOSTRUCT
+M 2361 other NOSTRUCT
+M 2360 other DONE |C|=730 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2359 other NOSTRUCT
+M 2358 other NOSTRUCT
+M 2357 other NOSTRUCT
+M 2356 other NOSEED |C|=729 |Z|=119 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2355 other NOSTRUCT
+M 2354 other NOSTRUCT
+M 2353 other NOSTRUCT
+M 2352 other DONE |C|=728 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 2351 other NOSTRUCT
+M 2350 other DONE |C|=728 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2349 other DONE |C|=727 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2348 other NOSTRUCT
+M 2347 other NOSTRUCT
+M 2346 other NOSTRUCT
+M 2345 other DONE |C|=726 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2344 other NOSTRUCT
+M 2343 other NOSTRUCT
+M 2342 other NOSTRUCT
+M 2341 other NOSTRUCT
+M 2340 other NOSTRUCT
+M 2339 other NOSTRUCT
+M 2338 other NOSTRUCT
+M 2336 other DONE |C|=725 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2335 other NOSTRUCT
+M 2334 other NOSTRUCT
+M 2333 other NOSTRUCT
+M 2332 other NOSTRUCT
+M 2331 other DONE |C|=724 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2330 other NOSTRUCT
+M 2329 other NOSTRUCT
+M 2328 other DONE |C|=724 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2327 other NOSTRUCT
+M 2326 other NOSTRUCT
+M 2325 other DONE |C|=723 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2324 other DONE |C|=722 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2323 other DONE |C|=722 |Z|=123 seeds=6 leaves=968164 surv=0 | nf2p 968164 nf02 0 | zv - | search 3.93 dp 0.00 | MS
+M 2224 other NOSTRUCT
+M 2223 other NOSTRUCT
+M 2222 other NOSTRUCT
+M 2221 other NOSTRUCT
+M 2220 other DONE |C|=688 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2219 other NOSTRUCT
+M 2218 other NOSTRUCT
+M 2217 other NOSTRUCT
+M 2216 other NOSTRUCT
+M 2215 other NOSTRUCT
+M 2214 other DONE |C|=687 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2213 other NOSTRUCT
+M 2212 other DONE |C|=686 |Z|=1 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2211 other NOSTRUCT
+M 2210 other NOSTRUCT
+M 2209 other DONE |C|=686 |Z|=179 seeds=71 leaves=27 surv=0 | nf2p 27 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 2208 other DONE |C|=685 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2207 other NOSTRUCT
+M 2206 other NOSTRUCT
+M 2205 other DONE |C|=684 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 2203 other NOSTRUCT
+M 2202 other NOSTRUCT
+M 2200 other NOSTRUCT
+M 2199 other NOSTRUCT
+M 2198 other NOSTRUCT
+M 2197 other NOSTRUCT
+M 2196 other DONE |C|=682 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2195 other NOSTRUCT
+M 2194 other NOSTRUCT
+M 2193 other NOSTRUCT
+M 2192 other NOSTRUCT
+M 2191 other NOSTRUCT
+M 2190 other DONE |C|=681 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2189 other NOSTRUCT
+M 2188 other NOSTRUCT
+M 2187 other DONE |C|=680 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 2186 other NOSTRUCT
+M 2184 other NOSTRUCT
+M 2182 other NOSTRUCT
+M 2181 other NOSTRUCT
+M 2180 other DONE |C|=677 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2179 other NOSTRUCT
+M 2178 other NOSTRUCT
+M 2177 other NOSTRUCT
+M 2176 other NOSTRUCT
+M 2175 other DONE |C|=676 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2174 other NOSTRUCT
+M 2172 other NOSTRUCT
+M 2171 other NOSTRUCT
+M 2170 other DONE |C|=674 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2169 other NOSTRUCT
+M 2168 other NOSTRUCT
+M 2167 other NOSTRUCT
+M 2165 other NOSTRUCT
+M 2164 other NOSTRUCT
+M 2163 other DONE |C|=673 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2161 other NOSTRUCT
+M 2160 other DONE |C|=672 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 2159 other NOSTRUCT
+M 2158 other NOSTRUCT
+M 2157 other NOSTRUCT
+M 2156 other NOSTRUCT
+M 2155 other NOSTRUCT
+M 2154 other NOSTRUCT
+M 2153 other NOSTRUCT
+M 2152 other NOSTRUCT
+M 2151 other NOSTRUCT
+M 2150 other DONE |C|=671 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2149 other NOSTRUCT
+M 2148 other NOSTRUCT
+M 2145 other NOSTRUCT
+M 2144 other DONE |C|=668 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2143 other NOSTRUCT
+M 2142 other NOSTRUCT
+M 2141 other NOSTRUCT
+M 2140 other DONE |C|=667 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2138 other NOSTRUCT
+M 2137 other NOSTRUCT
+M 2136 other DONE |C|=665 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2135 other DONE |C|=664 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2134 other NOSTRUCT
+M 2133 other DONE |C|=664 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2132 other NOSTRUCT
+M 2131 other NOSTRUCT
+M 2130 other DONE |C|=663 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2129 other NOSTRUCT
+M 2128 other DONE |C|=662 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2127 other NOSTRUCT
+M 2126 other NOSTRUCT
+M 2125 other NOSTRUCT
+M 2124 other DONE |C|=662 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2123 other NOSTRUCT
+M 2122 other NOSTRUCT
+M 2121 other DONE |C|=661 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2120 other DONE |C|=661 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2119 other NOSTRUCT
+M 2118 other NOSTRUCT
+M 2117 other DONE |C|=660 |Z|=103 seeds=6 leaves=559181 surv=0 | nf2p 559181 nf02 0 | zv - | search 2.36 dp 0.00 | MS
+M 2074 other NOSTRUCT
+M 2073 other NOSTRUCT
+M 2072 other DONE |C|=653 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2071 other DONE |C|=653 |Z|=98 seeds=5 leaves=275793 surv=0 | nf2p 275793 nf02 0 | zv - | search 1.29 dp 0.00 | MS
+M 2058 other DONE |C|=648 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 2057 other NOSTRUCT
+M 2056 other NOSTRUCT
+M 2055 other NOSTRUCT
+M 2054 other NOSTRUCT
+M 2053 other NOSTRUCT
+M 2052 other DONE |C|=648 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2051 other NOSTRUCT
+M 2050 other DONE |C|=647 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2049 other NOSTRUCT
+M 2048 other DONE |C|=646 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 2047 other DONE |C|=645 |Z|=97 seeds=6 leaves=559181 surv=0 | nf2p 559181 nf02 0 | zv - | search 2.36 dp 0.00 | MS
+M 2032 other NOSTRUCT
+M 2031 other NOSTRUCT
+M 2030 other DONE |C|=642 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2029 other NOSTRUCT
+M 2028 other NOSTRUCT
+M 2027 other NOSTRUCT
+M 2026 other NOSTRUCT
+M 2025 other DONE |C|=642 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 2024 other NOSTRUCT
+M 2023 other NOSTRUCT
+M 2022 other NOSTRUCT
+M 2020 other DONE |C|=725 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2019 other NOSTRUCT
+M 2018 other NOSTRUCT
+M 2017 other NOSTRUCT
+M 2016 other DONE |C|=724 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 2015 other NOSTRUCT
+M 2013 other NOSTRUCT
+M 2012 other NOSTRUCT
+M 2011 other NOSTRUCT
+M 2010 other DONE |C|=723 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 2009 other DONE |C|=722 |Z|=10 seeds=M leaves=210 surv=0 | nf2p 210 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 2008 other NOSTRUCT
+M 2007 other NOSTRUCT
+M 2005 other NOSTRUCT
+M 2004 other NOSTRUCT
+M 2003 other NOSTRUCT
+M 2002 other NOSTRUCT
+M 2000 other DONE |C|=720 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 1999 other NOSTRUCT
+M 1998 other DONE |C|=719 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1997 other NOSTRUCT
+M 1996 other NOSTRUCT
+M 1995 other DONE |C|=718 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1994 other NOSTRUCT
+M 1993 other NOSTRUCT
+M 1992 other DONE |C|=718 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1991 other NOSTRUCT
+M 1990 other NOSTRUCT
+M 1989 other NOSTRUCT
+M 1988 other DONE |C|=717 |Z|=4 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1987 other NOSTRUCT
+M 1986 other NOSTRUCT
+M 1985 other NOSTRUCT
+M 1984 other DONE |C|=717 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1983 other NOSTRUCT
+M 1982 other NOSTRUCT
+M 1981 other NOSTRUCT
+M 1980 other NOSTRUCT
+M 1979 other NOSTRUCT
+M 1977 other NOSTRUCT
+M 1976 other NOSTRUCT
+M 1975 other DONE |C|=715 |Z|=46 seeds=M leaves=9366819 surv=10 | nf2p 9366809 nf02 0 | zv H9@s0:10 | search 39.76 dp 0.04 | MS
+M 1852 other NOSTRUCT
+M 1851 other NOSTRUCT
+M 1850 other DONE |C|=679 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1849 other DONE |C|=678 |Z|=189 seeds=70 leaves=7 surv=0 | nf2p 7 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 1848 other NOSTRUCT
+M 1847 other NOSTRUCT
+M 1846 other NOSTRUCT
+M 1845 other DONE |C|=677 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1844 other NOSTRUCT
+M 1842 other NOSTRUCT
+M 1841 other NOSTRUCT
+M 1840 other DONE |C|=675 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1839 other NOSTRUCT
+M 1838 other NOSTRUCT
+M 1837 other NOSTRUCT
+M 1836 other DONE |C|=674 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1835 other NOSTRUCT
+M 1834 other NOSTRUCT
+M 1833 other NOSTRUCT
+M 1832 other NOSTRUCT
+M 1831 other NOSTRUCT
+M 1830 other DONE |C|=673 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1829 other DONE |C|=672 |Z|=123 seeds=6 leaves=3771670 surv=0 | nf2p 3771670 nf02 0 | zv - | search 15.97 dp 0.00 | MS
+M 1824 other DONE |C|=658 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1823 other NOSTRUCT
+M 1822 other NOSTRUCT
+M 1821 other NOSTRUCT
+M 1820 other NOSTRUCT
+M 1819 other DONE |C|=657 |Z|=121 seeds=5 leaves=2548596 surv=0 | nf2p 2548596 nf02 0 | zv - | search 11.92 dp 0.00 | MS
+M 1818 other DONE |C|=656 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1817 other DONE |C|=655 |Z|=120 seeds=5 leaves=2215220 surv=0 | nf2p 2215220 nf02 0 | zv - | search 10.08 dp 0.00 | MS
+M 1774 other NOSTRUCT
+M 1773 other NOSTRUCT
+M 1772 other NOSTRUCT
+M 1771 other NOSTRUCT
+M 1770 other DONE |C|=645 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1768 other NOSTRUCT
+M 1767 other NOSEED |C|=643 |Z|=109 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1766 other NOSTRUCT
+M 1765 other NOSTRUCT
+M 1764 other DONE |C|=642 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 1762 other NOSTRUCT
+M 1761 other NOSTRUCT
+M 1760 other NOSTRUCT
+M 1759 other NOSTRUCT
+M 1758 other NOSTRUCT
+M 1757 other NOSTRUCT
+M 1756 other NOSTRUCT
+M 1755 other NOSTRUCT
+M 1754 other NOSTRUCT
+M 1753 other NOSTRUCT
+M 1752 other DONE |C|=641 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1751 other DONE |C|=640 |Z|=120 seeds=13 leaves=886933 surv=0 | nf2p 886933 nf02 0 | zv - | search 3.60 dp 0.00 | MS
+M 1716 other NOSTRUCT
+M 1715 other DONE |C|=629 |Z|=10 seeds=M leaves=210 surv=0 | nf2p 210 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 1714 other NOSTRUCT
+M 1713 other NOSTRUCT
+M 1712 other DONE |C|=629 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1711 other DONE |C|=628 |Z|=106 seeds=4 leaves=632548 surv=0 | nf2p 632548 nf02 0 | zv - | search 2.61 dp 0.00 | MS
+M 1690 other NOSTRUCT
+M 1689 other NOSTRUCT
+M 1688 other NOSTRUCT
+M 1687 other NOSTRUCT
+M 1686 other NOSTRUCT
+M 1685 other NOSTRUCT
+M 1684 other NOSTRUCT
+M 1683 other NOSTRUCT
+M 1682 other NOSEED |C|=609 |Z|=99 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1681 other DONE |C|=608 |Z|=164 seeds=66 leaves=203 surv=0 | nf2p 203 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 1680 other DONE |C|=607 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 1679 other DONE |C|=607 |Z|=101 seeds=4 leaves=440271 surv=0 | nf2p 440271 nf02 0 | zv - | search 2.09 dp 0.00 | MS
+M 1674 other DONE |C|=605 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1673 other NOSTRUCT
+M 1672 other NOSTRUCT
+M 1671 other NOSTRUCT
+M 1670 other NOSTRUCT
+M 1669 other NOSTRUCT
+M 1668 other NOSTRUCT
+M 1667 other NOSTRUCT
+M 1666 other DONE |C|=604 |Z|=3 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1665 other DONE |C|=604 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1664 other NOSTRUCT
+M 1663 other NOSTRUCT
+M 1662 other NOSTRUCT
+M 1661 other NOSTRUCT
+M 1660 other DONE |C|=603 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1659 other DONE |C|=602 |Z|=3 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1658 other NOSTRUCT
+M 1657 other NOSTRUCT
+M 1656 other DONE |C|=602 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1655 other NOSTRUCT
+M 1654 other NOSTRUCT
+M 1653 other NOSEED |C|=601 |Z|=96 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1652 other DONE |C|=600 |Z|=3 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1651 other NOSTRUCT
+M 1650 other NOSTRUCT
+M 1649 other DONE |C|=600 |Z|=107 seeds=12 leaves=244979 surv=0 | nf2p 244979 nf02 0 | zv - | search 1.14 dp 0.00 | MS
+M 1642 other NOSTRUCT
+M 1641 other NOSTRUCT
+M 1640 other DONE |C|=596 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1639 other NOSTRUCT
+M 1638 other NOSTRUCT
+M 1637 other NOSTRUCT
+M 1636 other NOSTRUCT
+M 1635 other NOSTRUCT
+M 1634 other NOSEED |C|=584 |Z|=93 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1633 other DONE |C|=583 |Z|=96 seeds=4 leaves=751129 surv=0 | nf2p 751129 nf02 0 | zv - | search 3.49 dp 0.00 | MS
+M 1632 other DONE |C|=582 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1631 other NOSTRUCT
+M 1630 other NOSTRUCT
+M 1629 other NOSTRUCT
+M 1628 other NOSTRUCT
+M 1627 other NOSTRUCT
+M 1626 other NOSTRUCT
+M 1625 other NOSTRUCT
+M 1624 other DONE |C|=581 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1623 other NOSTRUCT
+M 1622 other NOSTRUCT
+M 1621 other NOSTRUCT
+M 1620 other DONE |C|=581 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 1614 other NOSTRUCT
+M 1613 other NOSTRUCT
+M 1612 other NOSTRUCT
+M 1611 other NOSTRUCT
+M 1610 other DONE |C|=578 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1609 other NOSTRUCT
+M 1608 other DONE |C|=578 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1607 other NOSTRUCT
+M 1606 other NOSTRUCT
+M 1605 other NOSTRUCT
+M 1604 other NOSTRUCT
+M 1603 other NOSTRUCT
+M 1602 other DONE |C|=577 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1601 other NOSTRUCT
+M 1600 other DONE |C|=576 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 1599 other NOSTRUCT
+M 1598 other DONE |C|=575 |Z|=94 seeds=4 leaves=529452 surv=0 | nf2p 529452 nf02 0 | zv - | search 2.50 dp 0.00 | MS
+M 1597 other NOSTRUCT
+M 1596 other DONE |C|=574 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 1595 other NOSTRUCT
+M 1594 other NOSTRUCT
+M 1593 other DONE |C|=574 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1592 other NOSTRUCT
+M 1591 other DONE |C|=573 |Z|=149 seeds=60 leaves=6259 surv=0 | nf2p 6259 nf02 0 | zv - | search 0.09 dp 0.00 | MS
+M 1589 other NOSTRUCT
+M 1588 other NOSTRUCT
+M 1587 other NOSEED |C|=571 |Z|=88 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1581 other NOSEED |C|=570 |Z|=87 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1579 other NOSTRUCT
+M 1578 other NOSTRUCT
+M 1577 other DONE |C|=568 |Z|=98 seeds=12 leaves=440279 surv=0 | nf2p 440279 nf02 0 | zv - | search 1.78 dp 0.00 | MS
+M 1524 other NOSTRUCT
+M 1523 other NOSTRUCT
+M 1522 other NOSTRUCT
+M 1521 other NOSTRUCT
+M 1520 other DONE |C|=554 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1519 other DONE |C|=553 |Z|=16 seeds=M leaves=3381 surv=0 | nf2p 3381 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 1518 other NOSTRUCT
+M 1517 other DONE |C|=553 |Z|=144 seeds=63 leaves=1866 surv=0 | nf2p 1866 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 1512 other DONE |C|=540 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 1511 other NOSTRUCT
+M 1510 other NOSTRUCT
+M 1509 other NOSTRUCT
+M 1508 other NOSTRUCT
+M 1507 other NOSTRUCT
+M 1506 other NOSTRUCT
+M 1505 other DONE |C|=540 |Z|=11 seeds=M leaves=462 surv=0 | nf2p 462 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1504 other DONE |C|=540 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1503 other NOSTRUCT
+M 1502 other NOSTRUCT
+M 1501 other DONE |C|=539 |Z|=90 seeds=11 leaves=632760 surv=0 | nf2p 632760 nf02 0 | zv - | search 3.02 dp 0.00 | MS
+M 1474 other NOSTRUCT
+M 1473 other NOSTRUCT
+M 1472 other DONE |C|=531 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1471 other NOSTRUCT
+M 1470 other DONE |C|=530 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 1469 other NOSTRUCT
+M 1468 other NOSTRUCT
+M 1467 other NOSTRUCT
+M 1466 other NOSTRUCT
+M 1465 other NOSTRUCT
+M 1464 other DONE |C|=530 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1463 other NOSTRUCT
+M 1462 other DONE |C|=529 |Z|=80 seeds=3 leaves=431172 surv=0 | nf2p 431172 nf02 0 | zv - | search 1.83 dp 0.00 | MS
+M 1461 other NOSTRUCT
+M 1460 other DONE |C|=528 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1459 other NOSTRUCT
+M 1458 other DONE |C|=527 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 1457 other DONE |C|=516 |Z|=136 seeds=60 leaves=360770 surv=0 | nf2p 360770 nf02 0 | zv - | search 1.62 dp 0.00 | MS
+M 1444 other NOSEED |C|=512 |Z|=74 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1443 other NOSTRUCT
+M 1442 other NOSTRUCT
+M 1441 other NOSTRUCT
+M 1440 other DONE |C|=511 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 1439 other NOSTRUCT
+M 1438 other NOSTRUCT
+M 1437 other NOSTRUCT
+M 1436 other NOSTRUCT
+M 1435 other DONE |C|=510 |Z|=11 seeds=M leaves=462 surv=0 | nf2p 462 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1434 other NOSTRUCT
+M 1433 other NOSTRUCT
+M 1432 other NOSTRUCT
+M 1431 other DONE |C|=510 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1430 other NOSTRUCT
+M 1429 other NOSTRUCT
+M 1428 other DONE |C|=509 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 1427 other NOSTRUCT
+M 1426 other NOSEED |C|=509 |Z|=73 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1425 other DONE |C|=508 |Z|=6 seeds=M leaves=1 surv=0 | nf2p 1 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1424 other DONE |C|=507 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1423 other NOSTRUCT
+M 1422 other DONE |C|=506 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1421 other DONE |C|=505 |Z|=12 seeds=M leaves=588 surv=0 | nf2p 588 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1420 other DONE |C|=505 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1419 other NOSTRUCT
+M 1418 other NOSTRUCT
+M 1417 other NOSTRUCT
+M 1416 other DONE |C|=504 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1415 other NOSTRUCT
+M 1414 other NOSTRUCT
+M 1413 other NOSTRUCT
+M 1412 other NOSTRUCT
+M 1411 other DONE |C|=503 |Z|=82 seeds=10 leaves=1041811 surv=0 | nf2p 1041811 nf02 0 | zv - | search 4.57 dp 0.00 | MS
+M 1393 other NOSTRUCT
+M 1392 other DONE |C|=497 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1391 other NOSTRUCT
+M 1390 other NOSTRUCT
+M 1389 other NOSTRUCT
+M 1388 other NOSTRUCT
+M 1387 other DONE |C|=496 |Z|=79 seeds=11 leaves=633477 surv=0 | nf2p 633477 nf02 0 | zv - | search 2.70 dp 0.00 | MS
+M 1368 other DONE |C|=491 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1367 other NOSTRUCT
+M 1366 other NOSTRUCT
+M 1365 other NOSTRUCT
+M 1364 other NOSTRUCT
+M 1363 other DONE |C|=490 |Z|=129 seeds=63 leaves=447761 surv=0 | nf2p 447761 nf02 0 | zv - | search 1.95 dp 0.00 | MS
+M 1362 other NOSTRUCT
+M 1361 other NOSTRUCT
+M 1360 other DONE |C|=489 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1359 other NOSTRUCT
+M 1358 other DONE |C|=488 |Z|=9 seeds=M leaves=84 surv=0 | nf2p 84 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1357 other DONE |C|=488 |Z|=69 seeds=4 leaves=363545 surv=0 | nf2p 363545 nf02 0 | zv - | search 1.43 dp 0.00 | MS
+M 1348 other NOSTRUCT
+M 1347 other NOSTRUCT
+M 1346 other NOSTRUCT
+M 1345 other NOSTRUCT
+M 1344 other DONE |C|=475 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 1343 other DONE |C|=475 |Z|=74 seeds=11 leaves=242354 surv=0 | nf2p 242354 nf02 0 | zv - | search 1.02 dp 0.00 | MS
+M 1332 other DONE |C|=470 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1331 other NOSTRUCT
+M 1330 other DONE |C|=469 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1329 other NOSTRUCT
+M 1328 other DONE |C|=469 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1327 other NOSTRUCT
+M 1326 other NOSTRUCT
+M 1325 other DONE |C|=468 |Z|=28 seeds=M leaves=230257 surv=0 | nf2p 230257 nf02 0 | zv - | search 1.05 dp 0.00 | MS
+M 1272 other DONE |C|=456 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1271 other DONE |C|=455 |Z|=114 seeds=57 leaves=448943 surv=0 | nf2p 448943 nf02 0 | zv - | search 1.90 dp 0.00 | MS
+M 1257 other NOSTRUCT
+M 1256 other NOSTRUCT
+M 1255 other NOSTRUCT
+M 1254 other NOSTRUCT
+M 1253 other NOSTRUCT
+M 1252 other NOSTRUCT
+M 1251 other NOSTRUCT
+M 1250 other DONE |C|=451 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1249 other NOSTRUCT
+M 1248 other NOSTRUCT
+M 1247 other DONE |C|=450 |Z|=112 seeds=57 leaves=303282 surv=0 | nf2p 303282 nf02 0 | zv - | search 1.31 dp 0.00 | MS
+M 1240 other DONE |C|=446 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1239 other DONE |C|=445 |Z|=7 seeds=M leaves=7 surv=0 | nf2p 7 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1238 other NOSTRUCT
+M 1237 other NOSTRUCT
+M 1236 other NOSTRUCT
+M 1235 other NOSTRUCT
+M 1234 other NOSTRUCT
+M 1233 other NOSTRUCT
+M 1232 other NOSTRUCT
+M 1231 other NOSTRUCT
+M 1230 other DONE |C|=445 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1229 other NOSTRUCT
+M 1228 other NOSTRUCT
+M 1227 other NOSTRUCT
+M 1226 other NOSTRUCT
+M 1225 other DONE |C|=444 |Z|=15 seeds=M leaves=5005 surv=0 | nf2p 5005 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 1224 other DONE |C|=444 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1223 other NOSTRUCT
+M 1222 other NOSTRUCT
+M 1221 other NOSTRUCT
+M 1220 other DONE |C|=443 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1219 other DONE |C|=442 |Z|=60 seeds=7 leaves=246897 surv=0 | nf2p 246897 nf02 0 | zv - | search 1.09 dp 0.00 | MS
+M 1206 other DONE |C|=438 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1205 other NOSTRUCT
+M 1204 other DONE |C|=437 |Z|=10 seeds=M leaves=29 surv=0 | nf2p 29 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1203 other NOSTRUCT
+M 1202 other NOSTRUCT
+M 1201 other NOSTRUCT
+M 1200 other DONE |C|=437 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 1199 other NOSTRUCT
+M 1198 other NOSTRUCT
+M 1197 other DONE |C|=436 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1196 other NOSTRUCT
+M 1195 other NOSTRUCT
+M 1194 other NOSTRUCT
+M 1193 other NOSTRUCT
+M 1192 other NOSTRUCT
+M 1191 other NOSTRUCT
+M 1190 other DONE |C|=436 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1189 other DONE |C|=436 |Z|=104 seeds=53 leaves=175578 surv=0 | nf2p 175578 nf02 0 | zv - | search 0.77 dp 0.00 | MS
+M 1174 other NOSTRUCT
+M 1173 other NOSEED |C|=501 |Z|=88 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1172 other NOSTRUCT
+M 1171 other NOSTRUCT
+M 1170 other DONE |C|=500 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1169 other NOSTRUCT
+M 1168 other DONE |C|=499 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1167 other NOSTRUCT
+M 1166 other NOSTRUCT
+M 1165 other NOSTRUCT
+M 1164 other NOSTRUCT
+M 1163 other NOSTRUCT
+M 1162 other DONE |C|=498 |Z|=8 seeds=M leaves=1 surv=0 | nf2p 1 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1161 other DONE |C|=498 |Z|=3 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1160 other DONE |C|=497 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1159 other DONE |C|=496 |Z|=118 seeds=31 leaves=2699691 surv=0 | nf2p 2699691 nf02 0 | zv - | search 11.70 dp 0.00 | MS
+M 1158 other NOSTRUCT
+M 1157 other DONE |C|=495 |Z|=95 seeds=9 leaves=2374880 surv=0 | nf2p 2374880 nf02 0 | zv - | search 10.77 dp 0.00 | MS
+M 1156 other DONE |C|=494 |Z|=86 seeds=1 leaves=658008 surv=1 | nf2p 658003 nf02 4 | zv H8@s0:1 | search 3.11 dp 0.01 | MS
+M 1155 other NOSTRUCT
+M 1154 other NOSTRUCT
+M 1153 other NOSTRUCT
+M 1152 other DONE |C|=493 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 1151 other NOSTRUCT
+M 1150 other DONE |C|=492 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1149 other NOSTRUCT
+M 1148 other DONE |C|=491 |Z|=8 seeds=M leaves=28 surv=0 | nf2p 28 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1147 other DONE |C|=491 |Z|=138 seeds=54 leaves=1988777 surv=1 | nf2p 1988776 nf02 0 | zv H9@s0:1 | search 9.64 dp 0.01 | MS
+M 1138 other NOSTRUCT
+M 1137 other NOSTRUCT
+M 1136 other DONE |C|=488 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1135 other NOSTRUCT
+M 1134 other DONE |C|=487 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 1133 other NOSTRUCT
+M 1132 other NOSTRUCT
+M 1131 other NOSEED |C|=477 |Z|=82 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1130 other NOSTRUCT
+M 1129 other NOSTRUCT
+M 1128 other DONE |C|=476 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1127 other DONE |C|=475 |Z|=20 seeds=M leaves=4650 surv=3 | nf2p 4647 nf02 0 | zv H8@s0:1,H9@s0:2 | search 0.04 dp 0.01 | MS
+M 1126 other NOSTRUCT
+M 1125 other DONE |C|=475 |Z|=1 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 1124 other NOSTRUCT
+M 1123 other NOSTRUCT
+M 1122 other NOSTRUCT
+M 1121 other DONE |C|=474 |Z|=110 seeds=29 leaves=1525510 surv=0 | nf2p 1525510 nf02 0 | zv - | search 7.43 dp 0.00 | MS
+M 1104 other DONE |C|=468 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1103 other NOSTRUCT
+M 1102 other NOSEED |C|=467 |Z|=78 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1101 other NOSTRUCT
+M 1100 other NOSTRUCT
+M 1099 other NOSTRUCT
+M 1098 other DONE |C|=466 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1097 other NOSTRUCT
+M 1096 other NOSTRUCT
+M 1095 other DONE |C|=465 |Z|=19 seeds=M leaves=27132 surv=0 | nf2p 27132 nf02 0 | zv - | search 0.16 dp 0.00 | MS
+M 1094 other NOSTRUCT
+M 1093 other NOSTRUCT
+M 1092 other DONE |C|=464 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 1091 other NOSTRUCT
+M 1090 other NOSTRUCT
+M 1089 other NOSTRUCT
+M 1088 other DONE |C|=464 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 1087 other NOSTRUCT
+M 1086 other NOSTRUCT
+M 1085 other DONE |C|=463 |Z|=20 seeds=M leaves=7548 surv=2 | nf2p 7546 nf02 0 | zv H8@s0:2 | search 0.06 dp 0.01 | MS
+M 1084 other NOSTRUCT
+M 1083 other DONE |C|=463 |Z|=102 seeds=25 leaves=24129 surv=0 | nf2p 24129 nf02 0 | zv - | search 0.14 dp 0.00 | MS
+M 1082 other NOSTRUCT
+M 1081 other DONE |C|=462 |Z|=129 seeds=53 leaves=3274938 surv=0 | nf2p 3274938 nf02 0 | zv - | search 14.83 dp 0.00 | MS
+M 1078 other NOSTRUCT
+M 1077 other NOSTRUCT
+M 1076 other NOSTRUCT
+M 1075 other DONE |C|=459 |Z|=82 seeds=M leaves=5265421 surv=0 | nf2p 5265418 nf02 3 | zv - | search 23.50 dp 0.00 | MS
+M 1036 other DONE |C|=446 |Z|=12 seeds=M leaves=287 surv=0 | nf2p 287 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1035 other DONE |C|=446 |Z|=5 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1034 other NOSTRUCT
+M 1033 other NOSTRUCT
+M 1032 other DONE |C|=445 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1031 other NOSTRUCT
+M 1030 other NOSTRUCT
+M 1029 other DONE |C|=444 |Z|=19 seeds=M leaves=17381 surv=0 | nf2p 17381 nf02 0 | zv - | search 0.08 dp 0.00 | MS
+M 1028 other NOSTRUCT
+M 1027 other DONE |C|=444 |Z|=79 seeds=10 leaves=991002 surv=0 | nf2p 991002 nf02 0 | zv - | search 3.70 dp 0.00 | MS
+M 1026 other DONE |C|=443 |Z|=5 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 1025 other DONE |C|=442 |Z|=74 seeds=M leaves=1964452 surv=0 | nf2p 1964452 nf02 0 | zv - | search 9.11 dp 0.00 | MS
+M 1006 other NOSTRUCT
+M 1005 other DONE |C|=437 |Z|=17 seeds=M leaves=12376 surv=0 | nf2p 12376 nf02 0 | zv - | search 0.06 dp 0.00 | MS
+M 1004 other NOSTRUCT
+M 1003 other DONE |C|=436 |Z|=92 seeds=26 leaves=1742461 surv=0 | nf2p 1742461 nf02 0 | zv - | search 7.86 dp 0.00 | MS
+M 988 other NOSEED |C|=430 |Z|=64 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 987 other DONE |C|=429 |Z|=16 seeds=M leaves=5467 surv=0 | nf2p 5467 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 985 other NOSTRUCT
+M 984 other DONE |C|=419 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 983 other NOSTRUCT
+M 982 other NOSTRUCT
+M 981 other NOSTRUCT
+M 980 other DONE |C|=418 |Z|=3 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 979 other NOSTRUCT
+M 978 other NOSTRUCT
+M 977 other NOSTRUCT
+M 976 other DONE |C|=418 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 975 other DONE |C|=417 |Z|=14 seeds=M leaves=3003 surv=0 | nf2p 3003 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 974 other NOSTRUCT
+M 973 other NOSTRUCT
+M 972 other DONE |C|=416 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 971 other NOSTRUCT
+M 970 other NOSTRUCT
+M 969 other DONE |C|=415 |Z|=85 seeds=23 leaves=22127 surv=0 | nf2p 22127 nf02 0 | zv - | search 0.11 dp 0.00 | MS
+M 968 other NOSTRUCT
+M 967 other NOSTRUCT
+M 966 other DONE |C|=414 |Z|=8 seeds=M leaves=28 surv=0 | nf2p 28 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 965 other NOSTRUCT
+M 964 other NOSTRUCT
+M 963 other NOSTRUCT
+M 962 other DONE |C|=414 |Z|=64 seeds=3 leaves=1137521 surv=6 | nf2p 1137511 nf02 4 | zv H8@s0:6 | search 5.02 dp 0.03 | MS
+M 961 other DONE |C|=413 |Z|=166 seeds=106 leaves=1018497 surv=11 | nf2p 1018444 nf02 42 | zv H8@s0:10,H9@s0:1 | search 4.63 dp 0.04 | MS
+M 942 other NOSTRUCT
+M 941 other NOSTRUCT
+M 940 other DONE |C|=405 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 939 other NOSTRUCT
+M 938 other DONE |C|=404 |Z|=9 seeds=M leaves=29 surv=0 | nf2p 29 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 937 other NOSTRUCT
+M 936 other DONE |C|=404 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 935 other NOSTRUCT
+M 934 other NOSTRUCT
+M 933 other NOSTRUCT
+M 932 other NOSTRUCT
+M 931 other DONE |C|=403 |Z|=37 seeds=M leaves=828934 surv=0 | nf2p 828934 nf02 0 | zv - | search 3.57 dp 0.00 | MS
+M 930 other DONE |C|=403 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 929 other NOSTRUCT
+M 928 other DONE |C|=402 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 927 other NOSTRUCT
+M 926 other NOSTRUCT
+M 925 other DONE |C|=401 |Z|=72 seeds=M leaves=1449074 surv=0 | nf2p 1449074 nf02 0 | zv - | search 6.18 dp 0.00 | MS
+M 899 other DONE |C|=393 |Z|=157 seeds=102 leaves=674221 surv=15 | nf2p 674188 nf02 18 | zv H8@s0:6,H9@s0:6,H9@s1:3 | search 3.08 dp 0.17 | MS
+M 873 other NOSTRUCT
+M 872 other NOSTRUCT
+M 871 other DONE |C|=376 |Z|=69 seeds=19 leaves=370464 surv=0 | nf2p 370464 nf02 0 | zv - | search 1.43 dp 0.00 | MS
+M 850 other DONE |C|=368 |Z|=7 seeds=M leaves=7 surv=0 | nf2p 7 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 849 other NOSTRUCT
+M 848 other DONE |C|=367 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 847 other NOSTRUCT
+M 846 other DONE |C|=432 |Z|=9 seeds=M leaves=84 surv=0 | nf2p 84 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 845 other DONE |C|=431 |Z|=104 seeds=20 leaves=3932382 surv=73 | nf2p 3932280 nf02 29 | zv H7@s0:2,H8@s0:67,H9@s0:4 | search 16.84 dp 0.30 | MS
+M 825 other DONE |C|=425 |Z|=30 seeds=M leaves=540800 surv=0 | nf2p 540800 nf02 0 | zv - | search 2.37 dp 0.00 | MS
+M 816 other DONE |C|=422 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 815 other NOSTRUCT
+M 814 other DONE |C|=421 |Z|=84 seeds=4 leaves=2414123 surv=0 | nf2p 2414099 nf02 24 | zv - | search 11.07 dp 0.00 | MS
+M 813 other NOSTRUCT
+M 812 other DONE |C|=420 |Z|=25 seeds=M leaves=80905 surv=0 | nf2p 80905 nf02 0 | zv - | search 0.30 dp 0.00 | MS
+M 811 other NOSTRUCT
+M 810 other DONE |C|=420 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 809 other NOSTRUCT
+M 808 other NOSTRUCT
+M 807 other NOSTRUCT
+M 806 other DONE |C|=419 |Z|=91 seeds=12 leaves=2156858 surv=18 | nf2p 2156760 nf02 80 | zv H7@s0:1,H8@s0:16,H9@s0:1 | search 9.79 dp 0.08 | MS
+M 802 other NOSTRUCT
+M 801 other NOSTRUCT
+M 800 other DONE |C|=416 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 799 other DONE |C|=415 |Z|=152 seeds=75 leaves=7969653 surv=8 | nf2p 7969645 nf02 0 | zv H8@s0:6,H9@s0:2 | search 35.42 dp 0.03 | MS
+M 792 other DONE |C|=412 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 791 other NOSTRUCT
+M 790 other NOSTRUCT
+M 789 other NOSTRUCT
+M 788 other NOSTRUCT
+M 787 other NOSTRUCT
+M 786 other NOSTRUCT
+M 785 other NOSTRUCT
+M 784 other DONE |C|=411 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 783 other DONE |C|=411 |Z|=15 seeds=M leaves=3465 surv=0 | nf2p 3465 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 782 other DONE |C|=410 |Z|=120 seeds=45 leaves=5786505 surv=2 | nf2p 5786439 nf02 64 | zv H9@s0:2 | search 26.91 dp 0.01 | MS
+M 780 other DONE |C|=408 |Z|=1 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 779 other DONE |C|=407 |Z|=149 seeds=76 leaves=4782050 surv=0 | nf2p 4782050 nf02 0 | zv - | search 21.47 dp 0.00 | MS
+M 774 other DONE |C|=405 |Z|=18 seeds=M leaves=13663 surv=2 | nf2p 13661 nf02 0 | zv H8@s0:2 | search 0.07 dp 0.01 | MS
+M 773 other NOSTRUCT
+M 772 other NOSTRUCT
+M 771 other NOSTRUCT
+M 770 other DONE |C|=404 |Z|=6 seeds=M leaves=1 surv=0 | nf2p 1 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 769 other NOSTRUCT
+M 768 other DONE |C|=404 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 767 other DONE |C|=403 |Z|=116 seeds=44 leaves=3688170 surv=1 | nf2p 3688169 nf02 0 | zv H9@s0:1 | search 16.76 dp 0.01 | MS
+M 766 other NOSTRUCT
+M 765 other DONE |C|=402 |Z|=16 seeds=M leaves=8008 surv=0 | nf2p 8008 nf02 0 | zv - | search 0.05 dp 0.00 | MS
+M 764 other NOSTRUCT
+M 763 other NOSTRUCT
+M 762 other NOSTRUCT
+M 761 other NOSTRUCT
+M 760 other DONE |C|=392 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 759 other DONE |C|=391 |Z|=87 seeds=16 leaves=3947483 surv=72 | nf2p 3946907 nf02 504 | zv H7@s0:25,H8@s0:39,H9@s0:8 | search 17.79 dp 0.22 | MS
+M 758 other NOSTRUCT
+M 757 other NOSTRUCT
+M 756 other DONE |C|=390 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 755 other NOSTRUCT
+M 754 other DONE |C|=390 |Z|=82 seeds=12 leaves=3051613 surv=64 | nf2p 3051229 nf02 320 | zv H7@s0:7,H8@s0:47,H9@s0:10 | search 13.44 dp 0.24 | MS
+M 736 other DONE |C|=381 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 735 other DONE |C|=380 |Z|=20 seeds=M leaves=21749 surv=0 | nf2p 21749 nf02 0 | zv - | search 0.12 dp 0.00 | MS
+M 734 other NOSTRUCT
+M 733 other NOSTRUCT
+M 732 other DONE |C|=380 |Z|=24 seeds=M leaves=1100 surv=0 | nf2p 1100 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 731 other DONE |C|=379 |Z|=133 seeds=67 leaves=3261025 surv=7 | nf2p 3261018 nf02 0 | zv H8@s0:5,H9@s0:2 | search 14.12 dp 0.02 | MS
+M 725 other DONE |C|=376 |Z|=125 seeds=M leaves=6245405 surv=64 | nf2p 6245116 nf02 225 | zv H7@s0:4,H8@s0:40,H8@s1:2,H9@s0:18 | search 26.25 dp 0.33 | MS
+M 702 other DONE |C|=358 |Z|=12 seeds=M leaves=468 surv=0 | nf2p 468 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 701 other NOSTRUCT
+M 700 other DONE |C|=357 |Z|=5 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 699 other NOSTRUCT
+M 698 other NOSTRUCT
+M 697 other DONE |C|=357 |Z|=123 seeds=63 leaves=1260650 surv=4 | nf2p 1260646 nf02 0 | zv H8@s0:3,H9@s0:1 | search 5.86 dp 0.01 | MS
+M 688 other DONE |C|=353 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 687 other NOSTRUCT
+M 686 other DONE |C|=352 |Z|=31 seeds=M leaves=207871 surv=18 | nf2p 207849 nf02 4 | zv H7@s0:11,H8@s0:7 | search 0.95 dp 0.07 | MS
+M 685 other NOSTRUCT
+M 684 other DONE |C|=352 |Z|=11 seeds=M leaves=266 surv=0 | nf2p 266 nf02 0 | zv - | search 0.02 dp 0.00 | MS
+M 683 other NOSTRUCT
+M 682 other DONE |C|=351 |Z|=72 seeds=14 leaves=553388 surv=0 | nf2p 553379 nf02 9 | zv - | search 2.60 dp 0.00 | MS
+M 681 other NOSTRUCT
+M 680 other DONE |C|=350 |Z|=2 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 679 other NOSTRUCT
+M 678 other NOSTRUCT
+M 677 other NOSTRUCT
+M 676 other DONE |C|=349 |Z|=86 seeds=29 leaves=646801 surv=0 | nf2p 646775 nf02 26 | zv - | search 2.81 dp 0.00 | MS
+M 675 other DONE |C|=348 |Z|=19 seeds=M leaves=13069 surv=0 | nf2p 13069 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 674 other NOSTRUCT
+M 673 other NOSTRUCT
+M 672 other DONE |C|=347 |Z|=0 seeds=M leaves=0 surv=0 | nf2p 0 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 671 other DONE |C|=347 |Z|=90 seeds=34 leaves=1309322 surv=0 | nf2p 1309322 nf02 0 | zv - | search 5.74 dp 0.00 | MS
+M 666 other DONE |C|=344 |Z|=24 seeds=M leaves=81648 surv=12 | nf2p 81636 nf02 0 | zv H8@s0:11,H9@s0:1 | search 0.35 dp 0.06 | MS
+M 665 other DONE |C|=343 |Z|=44 seeds=M leaves=712267 surv=172 | nf2p 712095 nf02 0 | zv H7@s0:43,H8@s0:114,H9@s0:15 | search 3.20 dp 0.51 | MS
+M 662 other NOSTRUCT
+M 661 other NOSTRUCT
+M 660 other DONE |C|=342 |Z|=7 seeds=M leaves=7 surv=0 | nf2p 7 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 659 other NOSTRUCT
+M 658 other DONE |C|=341 |Z|=32 seeds=M leaves=204196 surv=0 | nf2p 204196 nf02 0 | zv - | search 0.83 dp 0.00 | MS
+M 650 other DONE |C|=340 |Z|=25 seeds=M leaves=95122 surv=0 | nf2p 95122 nf02 0 | zv - | search 0.45 dp 0.00 | MS
+M 649 other DONE |C|=339 |Z|=90 seeds=37 leaves=3097628 surv=0 | nf2p 3097628 nf02 0 | zv - | search 14.70 dp 0.00 | MS
+M 644 other DONE |C|=335 |Z|=27 seeds=M leaves=129327 surv=0 | nf2p 129327 nf02 0 | zv - | search 0.54 dp 0.00 | MS
+M 643 other NOSTRUCT
+M 642 other NOSTRUCT
+M 641 other NOSTRUCT
+M 640 other DONE |C|=327 |Z|=7 seeds=M leaves=7 surv=0 | nf2p 7 nf02 0 | zv - | search 0.04 dp 0.00 | MS
+M 639 other NOSTRUCT
+M 638 other DONE |C|=326 |Z|=66 seeds=15 leaves=1592390 surv=5 | nf2p 1592298 nf02 87 | zv H7@s0:3,H8@s0:2 | search 6.88 dp 0.02 | MS
+M 628 other NOSTRUCT
+M 627 other DONE |C|=323 |Z|=81 seeds=32 leaves=1617208 surv=64 | nf2p 1616747 nf02 397 | zv H7@s0:21,H8@s0:35,H9@s0:8 | search 6.93 dp 0.24 | MS
+M 626 other NOSTRUCT
+M 625 other DONE |C|=322 |Z|=130 seeds=M leaves=3432405 surv=66 | nf2p 3432192 nf02 147 | zv H7@s0:13,H8@s0:41,H8@s1:1,H9@s0:11 | search 15.67 dp 0.34 | MS
+M 614 other NOSTRUCT
+M 613 other NOSTRUCT
+M 612 other DONE |C|=317 |Z|=11 seeds=M leaves=462 surv=0 | nf2p 462 nf02 0 | zv - | search 0.01 dp 0.00 | MS
+M 611 other DONE |C|=316 |Z|=150 seeds=102 leaves=7616589 surv=11 | nf2p 7616575 nf02 3 | zv H8@s0:9,H9@s0:2 | search 35.66 dp 0.08 | MS
+M 604 other NOSTRUCT
+M 603 other NOSTRUCT
+M 602 other DONE |C|=312 |Z|=49 seeds=M leaves=3865701 surv=7 | nf2p 3865694 nf02 0 | zv H7@s0:1,H8@s0:5,H9@s0:1 | search 16.47 dp 0.04 | MS
+M 597 other NOSTRUCT
+M 596 other NOSTRUCT
+M 595 other DONE |C|=310 |Z|=53 seeds=M leaves=4599750 surv=65 | nf2p 4599685 nf02 0 | zv H7@s0:52,H8@s0:12,H9@s0:1 | search 20.73 dp 0.27 | MS
+M 589 other DONE |C|=307 |Z|=152 seeds=107 leaves=7589858 surv=19 | nf2p 7589722 nf02 117 | zv H8@s0:11,H9@s0:8 | search 36.57 dp 0.06 | MS
+M 577 other NOSTRUCT
+M 576 other DONE |C|=302 |Z|=6 seeds=M leaves=1 surv=0 | nf2p 1 nf02 0 | zv - | search 0.03 dp 0.00 | MS
+M 575 other DONE |C|=301 |Z|=128 seeds=M leaves=4506512 surv=166 | nf2p 4505737 nf02 609 | zv H8@s0:54,H9@s0:109,H9@s1:3 | search 20.60 dp 0.68 | MS
+M 573 other NOSTRUCT
+M 572 other DONE |C|=300 |Z|=75 seeds=33 leaves=1651402 surv=11 | nf2p 1651391 nf02 0 | zv H7@s0:1,H8@s0:8,H9@s0:2 | search 7.96 dp 0.07 | MS
+M 563 other NOSTRUCT
+M 562 other NOSTRUCT
+M 561 other DONE |C|=297 |Z|=82 seeds=41 leaves=5608588 surv=121 | nf2p 5608267 nf02 200 | zv H8@s0:59,H9@s0:62 | search 26.91 dp 0.51 | MS
+M 558 other DONE |C|=295 |Z|=45 seeds=M leaves=2574262 surv=161 | nf2p 2574101 nf02 0 | zv H7@s0:7,H8@s0:104,H8@s1:1,H9@s0:49 | search 11.92 dp 1.12 | MS
+M 554 other NOSTRUCT
+M 553 other NOSTRUCT
+M 552 other DONE |C|=293 |Z|=22 seeds=M leaves=62832 surv=10 | nf2p 62817 nf02 5 | zv H8@s0:6,H9@s0:4 | search 0.29 dp 0.10 | MS
+M 551 other DONE |C|=292 |Z|=139 seeds=100 leaves=5000779 surv=12 | nf2p 5000700 nf02 67 | zv H8@s0:3,H9@s0:9 | search 23.08 dp 0.04 | MS
+M 538 other NOSTRUCT
+M 537 other NOSTRUCT
+M 536 other NOSTRUCT
+M 535 other NOSTRUCT
+M 534 other NOSTRUCT
+M 533 other DONE |C|=287 |Z|=153 seeds=115 leaves=22372394 surv=57 | nf2p 22372337 nf02 0 | zv H8@s0:38,H9@s0:19 | search 105.51 dp 0.33 | MS
+M 528 other DONE |C|=276 |Z|=21 seeds=M leaves=41433 surv=2 | nf2p 41429 nf02 2 | zv H7@s0:1,H9@s0:1 | search 0.22 dp 0.03 | MS
+M 527 other DONE |C|=275 |Z|=137 seeds=101 leaves=16155865 surv=4 | nf2p 16155860 nf02 1 | zv H8@s0:4 | search 71.80 dp 0.02 | MS
+M 516 other DONE |C|=271 |Z|=89 seeds=M leaves=3208690 surv=86 | nf2p 3208597 nf02 7 | zv H7@s0:3,H8@s0:45,H9@s0:38 | search 13.56 dp 0.68 | MS
+M 515 other NOSTRUCT
+M 514 other NOSTRUCT
+M 513 other DONE |C|=270 |Z|=46 seeds=M leaves=1673466 surv=1 | nf2p 1673458 nf02 7 | zv H8@s0:1 | search 7.48 dp 0.01 | MS
+M 512 other DONE |C|=269 |Z|=29 seeds=M leaves=268926 surv=3 | nf2p 268922 nf02 1 | zv H8@s0:2,H9@s0:1 | search 1.28 dp 0.04 | MS
+M 511 other NOSTRUCT
+M 510 other DONE |C|=268 |Z|=49 seeds=M leaves=1394838 surv=46 | nf2p 1394783 nf02 9 | zv H7@s0:1,H8@s0:28,H9@s0:16,H9@s1:1 | search 6.14 dp 1.20 | MS
+M 509 other NOSTRUCT
+M 508 other NOSTRUCT
+M 507 other DONE |C|=267 |Z|=136 seeds=102 leaves=12926699 surv=333 | nf2p 12926165 nf02 201 | zv H7@s0:59,H8@s0:220,H9@s0:54 | search 55.06 dp 1.61 | MS
+M 505 other NOSTRUCT
+M 504 other DONE |C|=265 |Z|=15 seeds=M leaves=5005 surv=0 | nf2p 5005 nf02 0 | zv - | search 0.07 dp 0.00 | MS
+M 503 other NOSTRUCT
+M 502 other NOSTRUCT
+M 501 other NOSTRUCT
+M 500 other DONE |C|=265 |Z|=60 seeds=M leaves=2325310 surv=49 | nf2p 2325250 nf02 11 | zv H7@s0:8,H8@s0:24,H9@s0:17 | search 9.23 dp 0.57 | MS
+M 499 other NOSTRUCT
+M 498 other NOSTRUCT
+M 497 other NOSTRUCT
+M 496 other DONE |C|=257 |Z|=42 seeds=M leaves=1121255 surv=0 | nf2p 1121255 nf02 0 | zv - | search 4.93 dp 0.00 | MS
+M 495 other DONE |C|=256 |Z|=52 seeds=M leaves=3606390 surv=229 | nf2p 3606160 nf02 1 | zv H7@s0:37,H8@s0:145,H9@s0:46,H9@s1:1 | search 15.61 dp 1.35 | MS
+M 493 other DONE |C|=254 |Z|=125 seeds=94 leaves=10534217 surv=8 | nf2p 10534208 nf02 1 | zv H7@s0:2,H8@s0:5,H9@s0:1 | search 45.56 dp 0.06 | MS
+M 492 other DONE |C|=253 |Z|=93 seeds=M leaves=2763660 surv=57 | nf2p 2763591 nf02 12 | zv H7@s0:6,H8@s0:34,H9@s0:17 | search 11.54 dp 0.44 | MS
+M 485 other NOSTRUCT
+M 484 other DONE |C|=251 |Z|=110 seeds=80 leaves=8373910 surv=152 | nf2p 8373618 nf02 140 | zv H7@s0:58,H8@s0:82,H9@s0:12 | search 35.66 dp 0.72 | MS
+M 480 other DONE |C|=249 |Z|=38 seeds=M leaves=904946 surv=4 | nf2p 904942 nf02 0 | zv H8@s0:1,H9@s0:3 | search 3.85 dp 0.17 | MS
+M 479 other NOSTRUCT
+M 478 other NOSTRUCT
+M 477 other DONE |C|=248 |Z|=61 seeds=M leaves=3448581 surv=0 | nf2p 3448581 nf02 0 | zv - | search 14.64 dp 0.00 | MS
+M 476 other DONE |C|=247 |Z|=64 seeds=M leaves=3415246 surv=205 | nf2p 3415032 nf02 9 | zv H7@s0:141,H8@s0:60,H9@s0:4 | search 13.81 dp 0.83 | MS
+M 474 other NOSTRUCT
+M 473 other DONE |C|=246 |Z|=112 seeds=84 leaves=6630457 surv=2 | nf2p 6630452 nf02 3 | zv H7@s0:1,H8@s0:1 | search 28.11 dp 0.03 | MS
+M 464 other DONE |C|=242 |Z|=46 seeds=M leaves=1178433 surv=0 | nf2p 1178433 nf02 0 | zv - | search 5.08 dp 0.00 | MS
+M 463 other NOSTRUCT
+M 462 other DONE |C|=241 |Z|=62 seeds=M leaves=2569946 surv=110 | nf2p 2569836 nf02 0 | zv H7@s0:30,H8@s0:72,H9@s0:7,H9@s1:1 | search 10.88 dp 0.93 | MS
+M 459 other DONE |C|=240 |Z|=59 seeds=M leaves=2762693 surv=95 | nf2p 2762572 nf02 26 | zv H7@s0:2,H8@s0:30,H8@s1:1,H9@s0:61,H9@s1:1 | search 11.63 dp 1.57 | MS
+M 455 other DONE |C|=238 |Z|=68 seeds=M leaves=4560477 surv=22 | nf2p 4560430 nf02 25 | zv H7@s0:6,H8@s0:13,H9@s0:3 | search 19.14 dp 0.24 | MS
+M 450 other DONE |C|=237 |Z|=49 seeds=M leaves=3061245 surv=103 | nf2p 3061075 nf02 67 | zv H7@s0:3,H8@s0:73,H9@s0:26,H9@s1:1 | search 13.25 dp 1.91 | MS
+M 449 other NOSTRUCT
+M 448 other DONE |C|=236 |Z|=42 seeds=M leaves=3165584 surv=52 | nf2p 3165522 nf02 10 | zv H7@s0:10,H8@s0:35,H9@s0:7 | search 13.29 dp 0.68 | MS
+# worker 1 end Sat Nov 28 04:02:35 2026 totals {'MS': 472, 'NOSTRUCT': 868} cpu 1392.4

@@ -1,0 +1,21 @@
+d=4 k=6: rebuilt 710 states, 4850 (state,step) pairs; stored 710 states
+state sets identical: True
+stored (src, e) pairs not matching my (allowed step, dst): 0
+states whose (dst -> total mult) differ from rebuild: 0
+merged transitions (mult>1): 526 ; of these, groups not equal to the stabiliser orbit of e: 0
+states whose weight keys != allowed steps: 0
+ALL OK
+d=5 k=6: rebuilt 736 states, 6503 (state,step) pairs; stored 736 states
+state sets identical: True
+stored (src, e) pairs not matching my (allowed step, dst): 0
+states whose (dst -> total mult) differ from rebuild: 0
+merged transitions (mult>1): 710 ; of these, groups not equal to the stabiliser orbit of e: 0
+states whose weight keys != allowed steps: 0
+ALL OK
+d=6 k=6: rebuilt 737 states, 7986 (state,step) pairs; stored 737 states
+state sets identical: True
+stored (src, e) pairs not matching my (allowed step, dst): 0
+states whose (dst -> total mult) differ from rebuild: 0
+merged transitions (mult>1): 736 ; of these, groups not equal to the stabiliser orbit of e: 0
+states whose weight keys != allowed steps: 0
+ALL OK

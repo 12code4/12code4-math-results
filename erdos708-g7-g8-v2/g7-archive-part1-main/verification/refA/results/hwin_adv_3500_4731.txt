@@ -1,0 +1,23 @@
+H M 3565 n 7 max_h 7 at_x 0 capsreduced 1 ls 400
+H M 3565 n 7 max_h 7 at_x 0 capsreduced 1 ls 400
+H M 3565 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3565 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3565 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3565 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3625 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3683 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3683 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3683 n 7 max_h 7 at_x 0 capsreduced 2 ls 400
+H M 3683 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3683 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+H M 3683 n 7 max_h 7 at_x 0 capsreduced 0 ls 400
+# sets 21 windows/set 1 max-h histogram: 7:21
+runtime 639 s (400 CRT local-search restarts per set)

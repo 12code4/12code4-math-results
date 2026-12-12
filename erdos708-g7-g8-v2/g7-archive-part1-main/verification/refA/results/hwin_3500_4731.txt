@@ -1,0 +1,23 @@
+H M 3565 n 7 max_h 7 at_x 0
+H M 3565 n 7 max_h 7 at_x 0
+H M 3565 n 7 max_h 7 at_x 0
+H M 3565 n 7 max_h 7 at_x 0
+H M 3565 n 7 max_h 7 at_x 0
+H M 3565 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3625 n 7 max_h 7 at_x 0
+H M 3683 n 7 max_h 7 at_x 0
+H M 3683 n 7 max_h 7 at_x 0
+H M 3683 n 7 max_h 7 at_x 0
+H M 3683 n 7 max_h 7 at_x 0
+H M 3683 n 7 max_h 7 at_x 0
+H M 3683 n 7 max_h 7 at_x 0
+# sets 21 windows/set 2000 max-h histogram: 7:21
+runtime 55 s

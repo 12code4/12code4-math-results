@@ -1,0 +1,3 @@
+L = 13 certificate, spans 2..12 at x_c (CERT fields): 11 lines vs 11 lines: IDENTICAL
+L = 13 certificate, LOW 13 13 (exact lower pass, beam off): 1 lines vs 1 lines: IDENTICAL
+CHECK OK

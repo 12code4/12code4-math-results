@@ -1,0 +1,47 @@
+# commit 367863ca2fed4d2c9bbf13e9b4c3a0662a2cd8fc ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           3           0           3           6
+--- zd 3 k=16 policy=1
+lattice Z^3 policy_alt 1 k 16 states 12994574 transitions 53163332 build_cpu 38.3s
+policy round 0: lam 4.731908554500, switched 22940940
+policy round 1: lam 4.728965450498, switched 3093860
+policy round 2: lam 4.728720767036, switched 477248
+policy round 3: lam 4.728716014204, switched 73911
+policy round 4: lam 4.728715962621, switched 16079
+policy round 5: lam 4.728715961199, switched 5627
+policy round 6: lam 4.728715961105, switched 2419
+policy round 7: lam 4.728715961097, switched 1097
+policy round 8: lam 4.728715961096, switched 504
+policy round 9: lam 4.728715961096, switched 150
+policy round 10: lam 4.728715961096, switched 12
+policy round 11: lam 4.728715961096, switched 0
+reachable states 12994574
+certified mu <= 101428243367/21449426060 = 4.7287159612 (rounded up)
+--- zd 3 k=16 policy=2
+lattice Z^3 policy_alt 2 k 16 states 12994574 transitions 53163332 build_cpu 36.0s
+policy round 0: lam 4.731908554500, switched 19353237
+policy round 1: lam 4.729489855606, switched 2148790
+policy round 2: lam 4.729306362553, switched 217179
+policy round 3: lam 4.729304259666, switched 13277
+policy round 4: lam 4.729304252736, switched 1070
+policy round 5: lam 4.729304252659, switched 121
+policy round 6: lam 4.729304252656, switched 1
+policy round 7: lam 4.729304252656, switched 0
+reachable states 12994574
+certified mu <= 96716415156/20450453172 = 4.7293042528 (rounded up)
+--- zd 4 k=14 policy=1
+lattice Z^4 policy_alt 1 k 14 states 4512528 transitions 26768405 build_cpu 16.5s
+reachable states 4512528
+certified mu <= 1305778888905/191965700951 = 6.8021468546 (rounded up)
+--- zd 5 k=14 policy=1
+lattice Z^5 policy_alt 1 k 14 states 8159687 transitions 60194899 build_cpu 38.2s
+reachable states 8159687
+certified mu <= 7057478828778/797351447033 = 8.8511519670 (rounded up)
+--- zd 6 k=14 policy=1
+lattice Z^6 policy_alt 1 k 14 states 9140101 transitions 73820109 build_cpu 46.1s
+reachable states 9140101
+certified mu <= 5596635152928/514230107267 = 10.8835229090 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:43.13
+	Maximum resident set size (kbytes): 938408

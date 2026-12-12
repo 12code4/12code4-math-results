@@ -1,0 +1,31 @@
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0 threads=1
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.334f79b3e410ap-2 0.3001078620955161
+CERT 0 1 1 0x1.1d6d67981314fp-1 0x1.1d6d679813168p-1 0x1.f4947a3265786p-44 0x1.334f79b3e411fp-2
+# i=0 W=1 states=6 edges=7 rows=25 theta=0.300108 (0.0s)
+CERT 0 2 0 0x1.9b8c44b4ffda6p-1 0x1.9b8c44b4ffde7p-1 0x1.870a5f34bdf3bp-45 0x1.1f3785c1a046ep-1
+# i=0 W=2 states=29 edges=48 rows=53 theta=0.560970 (0.0s)
+CERT 0 3 1 0x1.e2d486ac606ddp-2 0x1.e2d486ac60732p-2 0x1.02d688a4c44bap-45 0x1.338a84ec966b5p-1
+# i=0 W=3 states=106 edges=177 rows=60 theta=0.600666 (0.0s)
+CERT 0 4 0 0x1.7781018a59b82p-1 0x1.7781018a59bfbp-1 0x1.a7463da7a405ep-46 0x1.65a95c2a599a4p-1
+# i=0 W=4 states=436 edges=792 rows=86 theta=0.698558 (0.0s)
+CERT 0 5 1 0x1.beb9e12fb44ccp-2 0x1.beb9e12fb456bp-2 0x1.d9c8acd514254p-47 0x1.7091abb55573fp-1
+# i=0 W=5 states=1432 edges=2552 rows=94 theta=0.719861 (0.0s)
+CERT 0 6 0 0x1.65e7b8fc776b8p-1 0x1.65e7b8fc77783p-1 0x1.302fdd49d3199p-46 0x1.8bf5ea71339fp-1
+# i=0 W=6 states=5502 edges=10352 rows=120 theta=0.773361 (0.0s)
+CERT 0 7 1 0x1.acb0bb3a46daap-2 0x1.acb0bb3a46eaep-2 0x1.7730f84f8c606p-47 0x1.928c37ea38c0fp-1
+# i=0 W=7 states=17563 edges=32452 rows=128 theta=0.786226 (0.0s)
+CERT 0 8 0 0x1.5d329884a67b6p-1 0x1.5d329884a68f6p-1 0x1.e87929a230c82p-47 0x1.a3c266c7aedf2p-1
+# i=0 W=8 states=65616 edges=126080 rows=155 theta=0.819843 (0.1s)
+CERT 0 9 1 0x1.a4025244bd22ep-2 0x1.a4025244bd3dbp-2 0x1.06c6d279287e2p-47 0x1.a82553da9a76p-1
+# i=0 W=9 states=208389 edges=394144 rows=164 theta=0.828410 (0.3s)
+CERT 0 10 0 0x1.59e367c5ea3fcp-1 0x1.59e367c5ea6p-1 0x1.6a9fe4bbb9f12p-47 0x1.b3f76449db8bp-1
+# i=0 W=10 states=768615 edges=1498013 rows=192 theta=0.851497 (1.3s)
+CERT 0 11 1 0x1.a13dab21aa852p-2 0x1.a13dab21aab3fp-2 0x1.a5113164d5fbbp-48 0x1.b7184a41c60c4p-1
+# i=0 W=11 states=2443412 edges=4697254 rows=201 theta=0.857607 (4.2s)
+CERT 0 12 0 0x1.5a5c43ed282c7p-1 0x1.5a5c43ed2864dp-1 0x1.5c39460f66a4ep-47 0x1.bfb93fa1dff5bp-1
+# i=0 W=12 states=8952516 edges=17629237 rows=229 theta=0.874460 (19.3s)
+CERT 0 13 1 0x1.a2bb493b498e7p-2 0x1.a2bb493b49e37p-2 0x1.751576111de4cp-48 0x1.c2119c430996bp-1
+# i=0 W=13 states=28525832 edges=55499535 rows=239 theta=0.879041 (74.2s)
+# i=0 W=14 top span skipped (--topskip): no LOW line, lower bound 0
+# total 99.5s

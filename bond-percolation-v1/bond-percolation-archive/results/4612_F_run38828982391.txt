@@ -1,0 +1,116 @@
+# (4,6,12) bond, region F (n=12, 6 units), law4612.py + C gluing server (glue_region.c); graph pieces (free h1,h2,r,y; b dependent).
+# GitHub Actions run 38828982391 (c-run.yml, label perc-4612F-1), ubuntu-latest, 2 cores, 7 GB; commit 62244da (wip/perc-4612-upper).
+# build='echo build-in-run'; run='bash problems/percolation-pc/src/run_4612F.sh 3600' (gcc -O2 closure_flow.c, glue_region.c; venv requirements.txt + scipy).
+# Wall 28:50, peak RSS 0.62 GB; F_lower 1325 s and F_upper 1713 s in parallel. Search range: p in [0.55,0.85], pattern search from the
+# Entry-7 AB optima, step 0.02, 3 rounds. The LP part crashed (bug fixed in 7e8310b), re-run as run 38830249369. "EXIT CODE 1" below = that crash.
+# Certificates: exact laws by residues mod 62-bit primes + CRT (sum = denominator asserted), W = floor(2^58 w), integer max-flow verified in Python ints.
+# RESULT: 0.6830165 <= p_c(4,6,12 bond) <= 0.7092212  [verified, exact certificates]
+# commit 62244da3c06330522693c936975812f5f6b18d05 ref wip/perc-4612-upper
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           1           4           0           2           6
+== validation
+law4612.py --validate --cglue ./glue_region (python 3.12.3, numpy 2.5.4)
+  [crit] law reference with graph pieces == G6(h,b,r,y) crit (5 random rational points, exact)
+  [law] AB region: law-piece reference with graph pieces == bond-graph reference law, and lattice laws agree (exact, 1430 partitions)
+  [law] B-piece table sums to 1 exactly; 89 realised partitions of the 6 corners
+  validation done in 0.4s
+  [cglue] (4,6,12) AB law region: C == Python (partitions, float and exact laws)
+  [cglue] 488t B3x2 (6 units, 14806 partitions): C == Python (partitions, float, exact)
+  [cglue] 3122 R2 (2 units, 9333 partitions): C == Python (partitions, float, exact)
+  C gluing validation done in 1.7s
+== start parallel runs Fri Oct 16 00:21:28 UTC 2026
+== done Fri Oct 16 00:50:01 UTC 2026
+======== LP_AB.txt
+lp4612.py --kinds upper --piece graph:0.69634716,0 --search 2 --step 0.04 --budget 1500 --certify --cbin ./closure_flow --xout lp_AB_laws.txt (python 3.12.3, numpy 2.5.4)
+4612lp:AB: n=8, A-law over 132 cyclic-NC(6) partitions, B pieces 105 parts, realised 1064 of NC(8)=1430, 8008 covers
+  max-flow backend c
+Traceback (most recent call last):
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 394, in <module>
+    main()
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 340, in main
+    pb = bound(lp, kind, [0, 0, 0] + law)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 243, in bound
+    if not good(b):
+           ^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 239, in good
+    v, _ = lp.solve(kind, p, piece)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 216, in solve
+    P = reg.G_float(p - pshift)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/law4612.py", line 348, in G_float
+    if self.gcheb is not None and self.gcheb[0] <= p <= self.gcheb[1]:
+       ^^^^^^^^^^
+AttributeError: 'LPRegion' object has no attribute 'gcheb'
+lp4612.py --kinds lower --piece graph:0.678327193,0.820898436 --search 2 --step 0.04 --budget 1500 --certify --cbin ./closure_flow --xout lp_AB_laws.txt (python 3.12.3, numpy 2.5.4)
+4612lp:AB: n=8, A-law over 132 cyclic-NC(6) partitions, B pieces 105 parts, realised 1064 of NC(8)=1430, 8008 covers
+  max-flow backend c
+Traceback (most recent call last):
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 394, in <module>
+    main()
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 340, in main
+    pb = bound(lp, kind, [0, 0, 0] + law)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 249, in bound
+    if not good(a):
+           ^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 239, in good
+    v, _ = lp.solve(kind, p, piece)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/lp4612.py", line 220, in solve
+    P = reg.G_float(p + pshift)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/math-lab/math-lab/problems/percolation-pc/src/law4612.py", line 348, in G_float
+    if self.gcheb is not None and self.gcheb[0] <= p <= self.gcheb[1]:
+       ^^^^^^^^^^
+AttributeError: 'LPRegion' object has no attribute 'gcheb'
+======== F_lower.txt
+law4612.py --region F --mode graph --kinds lower --start 0.671191407,0.671191407,0.678327193,0.820898436 --step 0.02 --rounds 3 --budget 3600 --certify --cbin ./closure_flow --cglue ./glue_region (python 3.12.3, numpy 2.5.4)
+    glue_region: stage 1: 129 states x 105 parts -> 1050 states, 8 live tips
+    glue_region: stage 2: 1050 states x 129 parts -> 11624 states, 10 live tips
+    glue_region: stage 3: 11624 states x 105 parts -> 94856 states, 12 live tips
+    glue_region: stage 4: 94856 states x 129 parts -> 1065524 states, 14 live tips
+    glue_region: stage 5: 1065524 states x 105 parts -> 196634 states, 12 live tips
+    glue_region: built, 196634 final states
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.07s); gluing 12.36s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (3.12s)
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.07s); gluing 12.36s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (3.12s)
+  lattice law cached by Chebyshev interpolation on [0.55, 0.85] (8.7s; max abs error at a test point 2.72e-16; search only, certificates use exact laws)
+  all 1961256 arcs verified finer->coarser; region digest 1dd1567ff4e8e32252132142b596092d
+  max-flow backend: c
+  4612law:F best lower: free=0.669941407,0.693691407,0.649577193,0.770898436 p=0.683016561
+  CERT lower bound p* = 1366033/2000000 = 0.6830165000  [reference params 669941407/1000000000, 693691407/1000000000, 34584493031/50000000000, 96613075897286091173341359/125000000000000000000000000, 23665838774691277951658641/250000000000000000000000000, 13037406144494002701658641/250000000000000000000000000, 13037406144494002701658641/250000000000000000000000000; crit = -2.631e-12 (exp. decay)]  K=58  VERIFIED  (flow sha256[:16] 9d0bbe1b68b1df59, W sha256[:16] 0d66148c7e1283ea, 32.7s)
+total runtime 1324.9s
+======== F_upper.txt
+law4612.py --region F --mode graph --kinds upper --start 0.730664,0.730664,0.69634716,0 --step 0.02 --rounds 3 --budget 3600 --certify --cbin ./closure_flow --cglue ./glue_region (python 3.12.3, numpy 2.5.4)
+    glue_region: stage 1: 129 states x 105 parts -> 1050 states, 8 live tips
+    glue_region: stage 2: 1050 states x 129 parts -> 11624 states, 10 live tips
+    glue_region: stage 3: 11624 states x 105 parts -> 94856 states, 12 live tips
+    glue_region: stage 4: 94856 states x 129 parts -> 1065524 states, 14 live tips
+    glue_region: stage 5: 1065524 states x 105 parts -> 196634 states, 12 live tips
+    glue_region: built, 196634 final states
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.04s); gluing 12.52s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (3.12s)
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.04s); gluing 12.52s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (3.12s)
+  lattice law cached by Chebyshev interpolation on [0.55, 0.85] (8.7s; max abs error at a test point 2.72e-16; search only, certificates use exact laws)
+  all 1961256 arcs verified finer->coarser; region digest 1dd1567ff4e8e32252132142b596092d
+  max-flow backend: c
+  4612law:F best upper: free=0.713164,0.724414,0.71509716,0.09125 p=0.709221193
+  CERT upper bound p* = 1773053/2500000 = 0.7092212000  [reference params 178291/250000, 362207/500000, 351945754417/500000000000, 137136314846563407/250000000000000000, 3703364288452993/500000000000000000, 92571278093420193/500000000000000000, 92571278093420193/500000000000000000; crit = +3.346e-12 (percolates)]  K=58  VERIFIED  (flow sha256[:16] f13b6789effca87f, W sha256[:16] d57dc0ddbf6b8470, 20.8s)
+total runtime 1712.9s
+======== search traces (F)
+  4612law:F upper free=0.713164,0.724414,0.71509716,0.09125 p=0.709221193 flows=2 cuts=49 13.9s
+  4612law:F upper free=0.714414,0.724414,0.71509716,0.09125 p=0.709221608 flows=1 cuts=48 7.0s
+  4612law:F upper free=0.711914,0.724414,0.71509716,0.09125 p=0.709221863 flows=2 cuts=51 15.3s
+  4612law:F upper free=0.715664,0.724414,0.71509716,0.09125 p=0.709222058 flows=1 cuts=48 6.7s
+  4612law:F upper free=0.716914,0.724414,0.71509716,0.09125 p=0.709222844 flows=1 cuts=47 6.6s
+  4612law:F lower free=0.669941407,0.693691407,0.649577193,0.770898436 p=0.683016561 flows=1 cuts=48 11.3s
+  4612law:F lower free=0.668691407,0.693691407,0.649577193,0.770898436 p=0.683016377 flows=1 cuts=48 9.4s
+  4612law:F lower free=0.669941407,0.693691407,0.649577193,0.769648436 p=0.683015658 flows=1 cuts=49 10.6s
+  4612law:F lower free=0.669941407,0.693691407,0.649577193,0.772148436 p=0.683015224 flows=1 cuts=49 11.3s
+  4612law:F lower free=0.668691407,0.692441407,0.649577193,0.770898436 p=0.683006863 flows=1 cuts=48 8.1s
+======== certified A-laws (exact)
+EXIT CODE 1
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 28:49.59
+	Maximum resident set size (kbytes): 618740

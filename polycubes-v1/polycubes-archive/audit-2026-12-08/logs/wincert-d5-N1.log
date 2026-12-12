@@ -1,0 +1,15 @@
+window-n1-cert-d5.json.gz: d=5 rule=N1 types=16244 x=10000/196531 1/x=19.65310000 U_den=1152921504606846976
+root types: mine=1024 cert=1024 identical=True all in cert=True
+  0/16244 types, 0s, transitions memo 0
+  2000/16244 types, 42s, transitions memo 96
+  4000/16244 types, 125s, transitions memo 63
+  6000/16244 types, 273s, transitions memo 320
+  8000/16244 types, 437s, transitions memo 58
+  10000/16244 types, 709s, transitions memo 190
+  12000/16244 types, 886s, transitions memo 133
+  14000/16244 types, 1226s, transitions memo 74
+  16000/16244 types, 1775s, transitions memo 288
+inequality x*Phi(U) <= U: failures=0, U<=0 entries=0, max ratio=0.999999500000 at (124, (1015, 1019, 979, 995, 835))
+closure: reachable types=16244, reachable but not in cert=0, missing lookups during check=0; cert types not reachable=0
+1/x = 196531/10000 = 19.6531000000; time 2034s
+VERDICT: PASS

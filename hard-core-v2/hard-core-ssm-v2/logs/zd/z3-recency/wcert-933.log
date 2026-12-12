@@ -1,0 +1,8 @@
+dump d16r.bin: states 3854007 transitions 14298669, states by degree: 0:11212 1:101284 2:380986 3:914670 4:1519561 5:926293 6:1
+weighted float rho 0.999278287051
+refine_passes 1
+max_i (A M x)_i / x_i ~ 0.999278287075 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS
+
+real	0m2.147s
+user	0m7.184s
+sys	0m0.090s

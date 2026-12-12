@@ -1,0 +1,3 @@
+# indep4 B4x3 decomposition cross-check, 2026-12-07 05:24:23 UTC, cloud container, 4 cores
+B4x3 lattice p=0.6849781: unit cells/column order vs bond cells/row order mod [4611686018427387847, 4611686018427387817]: 2521038 vs 2521038 partitions, identical: True (50 s)
+B4x3 reference (B4x3 upper params): unit cells/column order vs bond cells/row order mod [4611686018427387847, 4611686018427387817]: 1333219 vs 1333219 partitions, identical: True (26 s)

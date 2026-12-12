@@ -1,0 +1,18 @@
+6.6.6      N= 2 classes= 2 deg=3 girth=6 dirs= 4 config=6.6.6 planar_patch_ok=True  c_n(n<=14) == ref: True
+           c_n: [3, 6, 12, 24, 48, 90, 174, 336, 648, 1218, 2328, 4416, 8388, 15780]
+3.12.12    N= 3 classes= 6 deg=3 girth=3 dirs= 8 config=3.12.12 planar_patch_ok=True  c_n(n<=14) == ref: True
+           c_n: [3, 6, 10, 18, 32, 56, 100, 176, 312, 552, 976, 1724, 3018, 5240]
+4.8.8      N= 3 classes= 4 deg=3 girth=4 dirs= 8 config=4.8.8 planar_patch_ok=True  c_n(n<=14) == ref: True
+           c_n: [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724]
+4.6.12     N= 5 classes=12 deg=3 girth=4 dirs= 8 config=4.6.12 planar_patch_ok=True  c_n(n<=14) == ref: True
+           c_n: [3, 6, 12, 22, 42, 78, 146, 264, 490, 894, 1646, 3012, 5528, 10086]
+3.6.3.6    N= 2 classes= 3 deg=4 girth=3 dirs= 6 config=3.6.3.6 planar_patch_ok=True  c_n(n<=11) == ref: True
+           c_n: [4, 12, 32, 88, 240, 652, 1744, 4616, 12208, 32328, 85408]
+3.4.6.4    N= 4 classes= 6 deg=4 girth=3 dirs=12 config=3.4.6.4 planar_patch_ok=True  c_n(n<=11) == ref: True
+           c_n: [4, 12, 34, 94, 252, 680, 1826, 4858, 12928, 34226, 90298]
+3.3.3.4.4  N= 2 classes= 2 deg=5 girth=3 dirs= 6 config=3.3.3.4.4 planar_patch_ok=True  c_n(n<=9) == ref: True
+           c_n: [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766]
+3.3.4.3.4  N= 3 classes= 4 deg=5 girth=3 dirs=12 config=3.3.4.3.4 planar_patch_ok=True  c_n(n<=9) == ref: True
+           c_n: [5, 20, 74, 270, 970, 3440, 12148, 42652, 149100]
+3.3.3.3.6  N= 3 classes= 6 deg=5 girth=3 dirs=12 config=3.3.3.3.6 planar_patch_ok=True  c_n(n<=9) == ref: True
+           c_n: [5, 20, 72, 252, 874, 3016, 10372, 35538, 121284]

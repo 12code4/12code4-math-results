@@ -1,0 +1,41 @@
+own degrees [5, 5, 5, 5, 5, 5] vertex types [[3, 3, 3, 3, 6], [3, 3, 3, 3, 6], [6, 3, 3, 3, 3], [3, 6, 3, 3, 3], [3, 3, 6, 3, 3], [3, 3, 3, 6, 3]]
+own c_n per class [(5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538)]
+own lattice 33336: vertex types from true angles [[3, 3, 3, 3, 6], [3, 3, 3, 3, 6], [6, 3, 3, 3, 3], [3, 6, 3, 3, 3], [3, 3, 6, 3, 3], [3, 3, 3, 6, 3]]
+own automaton 33336 k 6 policy 3 dmax 5 states 1332 transitions 4080
+policy round 0: lam 3.455495261906 switched 828
+policy round 1: lam 3.443580357049 switched 282
+policy round 2: lam 3.443058135316 switched 162
+policy round 3: lam 3.443027105377 switched 78
+policy round 4: lam 3.443026480414 switched 42
+policy round 5: lam 3.443026448004 switched 0
+reachable states 1332
+float_lam 3.443026448004
+emulated certificate (refine_passes 1): mu <= 936792046655/272083895027 = 3.4430264481 (rounded up)
+independent CW bracket: 3.443026448004 <= rho <= 3.4430264481
+own degrees [5, 5, 5, 5, 5, 5] vertex types [[3, 3, 3, 3, 6], [3, 3, 3, 3, 6], [6, 3, 3, 3, 3], [3, 6, 3, 3, 3], [3, 3, 6, 3, 3], [3, 3, 3, 6, 3]]
+own c_n per class [(5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538)]
+own lattice 33336: vertex types from true angles [[3, 3, 3, 3, 6], [3, 3, 3, 3, 6], [6, 3, 3, 3, 3], [3, 6, 3, 3, 3], [3, 3, 6, 3, 3], [3, 3, 3, 6, 3]]
+own automaton 33336 k 8 policy 3 dmax 5 states 8238 transitions 24684
+policy round 0: lam 3.428499097472 switched 6156
+policy round 1: lam 3.417431710986 switched 3480
+policy round 2: lam 3.415727784872 switched 588
+policy round 3: lam 3.415671200758 switched 42
+policy round 4: lam 3.415669834876 switched 0
+reachable states 8238
+float_lam 3.415669834876
+emulated certificate (refine_passes 1): mu <= 163141431001/47762646534 = 3.4156698349 (rounded up)
+independent CW bracket: 3.415669834876 <= rho <= 3.4156698349
+own degrees [5, 5, 5, 5, 5, 5] vertex types [[3, 3, 3, 3, 6], [3, 3, 3, 3, 6], [6, 3, 3, 3, 3], [3, 6, 3, 3, 3], [3, 3, 6, 3, 3], [3, 3, 3, 6, 3]]
+own c_n per class [(5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538), (5, 20, 72, 252, 874, 3016, 10372, 35538)]
+own lattice 33336: vertex types from true angles [[3, 3, 3, 3, 6], [3, 3, 3, 3, 6], [6, 3, 3, 3, 3], [3, 6, 3, 3, 3], [3, 3, 6, 3, 3], [3, 3, 3, 6, 3]]
+own automaton 33336 k 10 policy 3 dmax 5 states 67452 transitions 197868
+policy round 0: lam 3.405313737442 switched 74604
+policy round 1: lam 3.389557293004 switched 26760
+policy round 2: lam 3.387526965673 switched 5064
+policy round 3: lam 3.387456755160 switched 546
+policy round 4: lam 3.387456314052 switched 48
+policy round 5: lam 3.387456295506 switched 0
+reachable states 67452
+float_lam 3.387456295506
+emulated certificate (refine_passes 1): mu <= 109004821086/32178960133 = 3.3874562956 (rounded up)
+independent CW bracket: 3.387456295506 <= rho <= 3.3874562956

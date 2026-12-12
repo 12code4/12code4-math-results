@@ -1,0 +1,6 @@
+# c = 0: 2 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c0.txt
+# c = 1: 55 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c1.txt
+# c = 2: 1030 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c2.txt
+# c = 3: 12815 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c3.txt
+# c = 4: 86790 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c4.txt
+# enum cpu 74.3 s

@@ -1,0 +1,15 @@
+ownP 348117076283 382592742431 389320810307 389320810307
+# 3-3-3-4-4.lat: N=2 classes=2 deg=5 maxstep=2 rank=0321; ccw order per class: [24130] [14203]
+autom 3-3-3-4-4.lat R=0321 K=20: states=97004868 (roots 2) edges=220712874 build=206.2s edge-into-root=0 max-nonroot-deg=4 deg-hist: 8012726 18041892 26779540 27570940 16599768 2
+  P/2^40: 0.316610636476 0.347966072178 0.354085214264 0.354085214264
+  weighted Perron float bracket [0.999917888482, 0.999917888482] its=480 time 235.5s
+  refine 0: max ratio 1.4163408571 exact failures 916624 raised 943680
+  refine 1: max ratio 2.0877964331 exact failures 497286 raised 546494
+  refine 2: max ratio 2.4357625052 exact failures 117658 raised 134734
+  refine 3: max ratio 2.0877964331 exact failures 20312 raised 25624
+  refine 4: max ratio 1.5830531824 exact failures 1718 raised 3528
+  refine 5: max ratio 1.5830531824 exact failures 134 raised 344
+  refine 6: max ratio 1.3918642887 exact failures 2 raised 8
+  refine 7: max ratio 0.9999178895 exact failures 0 raised 0
+  WCERT 3-3-3-4-4.lat R=0321 K=20 P=348117076283,382592742431,389320810307,389320810307: PASS failures=0 non-root states=97004866 max ratio=0.999917889 (state 28581090 deg 3) xmax=2^40.00 time=455.4s
+  maxrss 7352 MB

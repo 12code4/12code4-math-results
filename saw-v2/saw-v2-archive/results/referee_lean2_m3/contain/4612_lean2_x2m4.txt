@@ -1,0 +1,415 @@
+# bridges_per: problems/saw-connective/src/lattices/4-6-12.lat N=5 C=12 h=1x+1y off=0,0,0,0,0,0,0,0,0,0,0,0 s=1x+-1y starts=0,1,2,3,4,5,6,7,8,9,10,11 threads=1
+# LEAN2: spans 1 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=0 W=4): 34 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 2 3 4 5 6 7 8 9 10 11 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=0 W=4): 245 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 34 strict dn<up, 0 order violations
+XC 0x1p-4 0.0625
+# lean2 i=0 W=1 sweeps=2 states=3 maxstage=1 moves=2 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=3 sweeps=2 states=9 maxstage=3 moves=8 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=4 sweeps=3 states=55 maxstage=10 moves=63 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=5 sweeps=3 states=166 maxstage=40 moves=216 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=6 sweeps=3 states=120 maxstage=24 moves=152 rows=2 theta=0.007843 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=8 sweeps=3 states=156 maxstage=24 moves=194 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=9 sweeps=3 states=648 maxstage=96 moves=816 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=0 W=10 sweeps=3 states=1565 maxstage=228 moves=2085 rows=3 theta=0.000013 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=0 W=11 sweep 0: |S0| 1 -> 33, states 449, maxstage 77 (0.0s, rss=3MB)
+#   lean i=0 W=11 sweep 1: |S0| 33 -> 33, states 1168, maxstage 132 (0.3s, rss=3MB)
+#   lean i=0 W=11 sweep 2 (final): |S0| 33 -> 33, states 1168, maxstage 132 (0.3s, rss=3MB)
+# lean i=0 W=11 K=0 cap=0 sweeps=3 closed=1 states=1168 maxstage=132 moves=1564 dropped_moves=0 pruned=0 rows=201 (build 0.3s, total 0.3s, rss=3MB)
+# lean2 i=1 W=1 sweeps=2 states=3 maxstage=1 moves=2 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=3 sweeps=2 states=9 maxstage=3 moves=8 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=4 sweeps=3 states=55 maxstage=10 moves=63 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=5 sweeps=3 states=171 maxstage=40 moves=221 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=6 sweeps=3 states=120 maxstage=24 moves=152 rows=2 theta=0.007843 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=8 sweeps=3 states=150 maxstage=24 moves=188 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=9 sweeps=3 states=648 maxstage=96 moves=816 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+# lean2 i=1 W=10 sweeps=3 states=1553 maxstage=228 moves=2073 rows=3 theta=0.000013 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=1 W=11 sweep 0: |S0| 1 -> 33, states 476, maxstage 77 (0.0s, rss=3MB)
+#   lean i=1 W=11 sweep 1: |S0| 33 -> 33, states 1168, maxstage 132 (0.0s, rss=3MB)
+#   lean i=1 W=11 sweep 2 (final): |S0| 33 -> 33, states 1168, maxstage 132 (0.0s, rss=3MB)
+# lean i=1 W=11 K=0 cap=0 sweeps=3 closed=1 states=1168 maxstage=132 moves=1564 dropped_moves=0 pruned=0 rows=201 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 1 0 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 2 1 1 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 2 1 8 0x1p-12 0x1p-12 0x0p+0 0x0p+0
+CERT 2 1 11 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+# lean2 i=2 W=1 sweeps=2 states=10 maxstage=4 moves=13 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 2 6 0x1.010001010001p-12 0x1.010001010001p-12 0x1.0001p-44 0x1p-24
+CERT 2 2 7 0x1.000001000001p-15 0x1.000001000001p-15 0x1p-63 0x1p-24
+# lean2 i=2 W=2 sweeps=3 states=28 maxstage=4 moves=34 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 4 3 0x1.808001820081p-19 0x1.8080018200811p-19 0x1.0201020402p-44 0x1.01p-24
+CERT 2 4 4 0x1.030001040301p-16 0x1.0300010403011p-16 0x1.818081008p-47 0x1.01p-24
+# lean2 i=2 W=4 sweeps=3 states=44 maxstage=8 moves=57 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 5 2 0x1.8101830505058p-23 0x1.810183050505bp-23 0x1.01820204c3c34p-46 0x1.027e007f443dp-23
+CERT 2 5 5 0x1.030303080c0bp-20 0x1.030303080c0b2p-20 0x1.828203c204c22p-50 0x1.027e007f443dp-23
+CERT 2 5 9 0x1.0601020e0e05p-24 0x1.0601020e0e052p-24 0x1.418081e2e081ap-53 0x1.027e007f443dp-23
+CERT 2 5 10 0x1.010002040202p-26 0x1.0100020402022p-26 0x1.0302010782023p-50 0x1.027e007f443dp-23
+# lean2 i=2 W=5 sweeps=3 states=208 maxstage=16 moves=265 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 6 0 0x1.070f17367ef5dp-24 0x1.070f17367ef6p-24 0x1.14e9c5c1addd3p-67 0x1.7f76660e03db3p-22
+CERT 2 6 1 0x1.02848993ebdb9p-26 0x1.02848993ebdbep-26 0x1.cdd877698ed27p-73 0x1.7f76660e03db3p-22
+CERT 2 6 8 0x1.0609112b5ba8dp-27 0x1.0609112b5ba9p-27 0x1.189637490828ep-71 0x1.7f76660e03db3p-22
+CERT 2 6 11 0x1.0183474edf5fap-29 0x1.0183474edf5ffp-29 0x1.880eb821e514cp-68 0x1.7f76660e03db3p-22
+# lean2 i=2 W=6 sweeps=3 states=663 maxstage=97 moves=891 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 7 6 0x1.43058cdf8b21ap-33 0x1.43058cdf8b22p-33 0x1.ce3734c514d42p-72 0x1.bf5aad48d07ccp-22
+CERT 2 7 7 0x1.0a0f1f54c4b1ap-31 0x1.0a0f1f54c4b1dp-31 0x1.18cbae14ea9a8p-74 0x1.bf5aad48d07ccp-22
+# lean2 i=2 W=7 sweeps=3 states=511 maxstage=61 moves=687 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 9 3 0x1.0f1b358954231p-35 0x1.0f1b358954234p-35 0x1.8c95442d6c515p-78 0x1.bf982baa3dcf9p-22
+CERT 2 9 4 0x1.858954b6452e4p-37 0x1.858954b6452eap-37 0x1.d2df5845029p-76 0x1.bf982baa3dcf9p-22
+# lean2 i=2 W=9 sweeps=3 states=661 maxstage=61 moves=864 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 2 10 2 0x1.0f214cbed76b5p-39 0x1.0f214cbed76b9p-39 0x1.9d6630cf57359p-77 0x1.0a4e70db4707dp-17
+CERT 2 10 5 0x1.85cd1d0afa6f9p-41 0x1.85cd1d0afa7p-41 0x1.0dc7e3d5997bep-73 0x1.0a4e70db4707dp-17
+CERT 2 10 9 0x1.c95023e3b3ad8p-45 0x1.c95023e3b3adfp-45 0x1.da6199fbf7e5ap-84 0x1.0a4e70db4707dp-17
+CERT 2 10 10 0x1.15315bf273c61p-43 0x1.15315bf273c65p-43 0x1.9003c05a29f12p-73 0x1.0a4e70db4707dp-17
+# lean2 i=2 W=10 sweeps=4 states=2778 maxstage=258 moves=3683 rows=4 theta=0.000008 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=2 W=11 sweep 0: |S0| 1 -> 105, states 2578, maxstage 534 (0.0s, rss=3MB)
+#   lean i=2 W=11 sweep 1: |S0| 105 -> 105, states 7145, maxstage 667 (0.0s, rss=3MB)
+#   lean i=2 W=11 sweep 2 (final): |S0| 105 -> 105, states 7145, maxstage 667 (0.0s, rss=3MB)
+# lean i=2 W=11 K=0 cap=0 sweeps=3 closed=1 states=7145 maxstage=667 moves=9739 dropped_moves=0 pruned=0 rows=7 (build 0.0s, total 0.0s, rss=3MB)
+LOW 2 11 0 0x1.cba49e80b5f57p-45
+LOW 2 11 1 0x1.1654ea75926d7p-43
+LOW 2 11 8 0x1.c9db0786d0d77p-48
+LOW 2 11 11 0x1.153fb0e30a342p-46
+CERT 3 1 2 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 3 1 5 0x1p-16 0x1p-16 0x1p-16 0x0p+0
+CERT 3 1 9 0x1p-12 0x1p-12 0x0p+0 0x0p+0
+CERT 3 1 10 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+# lean2 i=3 W=1 sweeps=3 states=11 maxstage=4 moves=14 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 2 0 0x1.0302040c08101p-12 0x1.0302040c08101p-12 0x1.010202p-41 0x1p-22
+CERT 3 2 1 0x1.0102060408181p-8 0x1.0102060408181p-8 0x1.0302p-45 0x1p-22
+CERT 3 2 8 0x1.0201040804081p-15 0x1.0201040804082p-15 0x1.0201040804p-38 0x1p-22
+CERT 3 2 11 0x1.00020402081p-11 0x1.0002040208101p-11 0x1.0201p-48 0x1p-22
+# lean2 i=3 W=2 sweeps=3 states=88 maxstage=16 moves=121 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 3 6 0x1.01040609192aap-15 0x1.01040609192abp-15 0x1.460aa944a1804p-45 0x1.4080400000002p-22
+CERT 3 3 7 0x1.010185088bd92p-18 0x1.010185088bd94p-18 0x1.030898251f513p-42 0x1.4080400000002p-22
+# lean2 i=3 W=3 sweeps=3 states=87 maxstage=10 moves=120 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 5 3 0x1.8183880e9d7dep-22 0x1.8183880e9d7e1p-22 0x1.4717845ba79ccp-61 0x1.40c0c04000005p-22
+CERT 3 5 4 0x1.030609142f529p-19 0x1.030609142f52bp-19 0x1.5140ca0ca3c77p-65 0x1.40c0c04000005p-22
+# lean2 i=3 W=5 sweeps=3 states=131 maxstage=17 moves=175 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 6 2 0x1.82050c96aea9bp-26 0x1.82050c96aeaa1p-26 0x1.87659a6b74e96p-64 0x1.4ba4d4fa3efeep-22
+CERT 3 6 5 0x1.03090d1f4b87p-23 0x1.03090d1f4b873p-23 0x1.569dc5bd7a9afp-69 0x1.4ba4d4fa3efeep-22
+CERT 3 6 9 0x1.0609112b5ba8dp-27 0x1.0609112b5ba9p-27 0x1.189637490828ep-71 0x1.4ba4d4fa3efeep-22
+CERT 3 6 10 0x1.0183474edf5fap-29 0x1.0183474edf5fdp-29 0x1.880eb821e5149p-68 0x1.4ba4d4fa3efeep-22
+# lean2 i=3 W=6 sweeps=3 states=552 maxstage=41 moves=735 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 7 0 0x1.071732814ee83p-27 0x1.071732814ee86p-27 0x1.e6968ea5b701fp-70 0x1.3cf93efae6155p-21
+CERT 3 7 1 0x1.03085631ba88cp-29 0x1.03085631ba893p-29 0x1.8bacee248998dp-68 0x1.3cf93efae6155p-21
+CERT 3 7 8 0x1.06112464fb1bep-30 0x1.06112464fb1c1p-30 0x1.5c37189aeeccep-73 0x1.3cf93efae6155p-21
+CERT 3 7 11 0x1.020690a4dc99ap-32 0x1.020690a4dc9a1p-32 0x1.14e15d1784a9fp-65 0x1.3cf93efae6155p-21
+# lean2 i=3 W=7 sweeps=3 states=1730 maxstage=216 moves=2371 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 8 6 0x1.438adb0476966p-36 0x1.438adb047696dp-36 0x1.1790f06e3b44ep-69 0x1.5c516095179a1p-21
+CERT 3 8 7 0x1.0a193fb3c6509p-34 0x1.0a193fb3c650cp-34 0x1.2eded2d793e42p-73 0x1.5c516095179a1p-21
+# lean2 i=3 W=8 sweeps=3 states=1211 maxstage=143 moves=1655 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 3 10 3 0x1.0f276b20e97c2p-38 0x1.0f276b20e97c5p-38 0x1.233b4e4204afp-76 0x1.5c6b62485b66bp-21
+CERT 3 10 4 0x1.86112af2f193bp-40 0x1.86112af2f1942p-40 0x1.18c26edb1f388p-73 0x1.5c6b62485b66bp-21
+# lean2 i=3 W=10 sweeps=3 states=1361 maxstage=143 moves=1825 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=3 W=11 sweep 0: |S0| 1 -> 246, states 2427, maxstage 521 (0.0s, rss=3MB)
+#   lean i=3 W=11 sweep 1: |S0| 246 -> 258, states 6177, maxstage 605 (0.0s, rss=3MB)
+#   lean i=3 W=11 sweep 2: |S0| 258 -> 258, states 6334, maxstage 605 (0.0s, rss=3MB)
+#   lean i=3 W=11 sweep 3 (final): |S0| 258 -> 258, states 6334, maxstage 605 (0.0s, rss=3MB)
+# lean i=3 W=11 K=0 cap=0 sweeps=4 closed=1 states=6334 maxstage=605 moves=8439 dropped_moves=0 pruned=0 rows=7 (build 0.0s, total 0.0s, rss=3MB)
+LOW 3 11 2 0x1.0f2d8475d1fbp-42
+LOW 3 11 5 0x1.8654f655951b7p-44
+LOW 3 11 9 0x1.c9db0786d0d7ap-48
+LOW 3 11 10 0x1.153fb0e30a343p-46
+CERT 4 1 2 0x1p-16 0x1p-16 0x1p-16 0x0p+0
+CERT 4 1 5 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 4 1 9 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 4 1 10 0x1p-12 0x1p-12 0x1p-12 0x0p+0
+# lean2 i=4 W=1 sweeps=3 states=11 maxstage=4 moves=14 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 2 0 0x1.0102060408181p-8 0x1.0102060408181p-8 0x1.0302p-45 0x1p-22
+CERT 4 2 1 0x1.0302040c08101p-12 0x1.0302040c08101p-12 0x1.010202p-41 0x1p-22
+CERT 4 2 8 0x1.00020402081p-11 0x1.0002040208101p-11 0x1.0201p-48 0x1p-22
+CERT 4 2 11 0x1.0201040804081p-15 0x1.0201040804082p-15 0x1.0201040804p-38 0x1p-22
+# lean2 i=4 W=2 sweeps=3 states=87 maxstage=17 moves=122 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 3 6 0x1.010185088bde2p-18 0x1.010185088bde5p-18 0x1.46ce162fd41edp-57 0x1.4080400000003p-22
+CERT 4 3 7 0x1.01040609192abp-15 0x1.01040609192aep-15 0x1.4b3bcad634b67p-68 0x1.4080400000003p-22
+# lean2 i=4 W=3 sweeps=3 states=92 maxstage=10 moves=128 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 5 3 0x1.030609142f529p-19 0x1.030609142f52cp-19 0x1.4d74772b9d2dep-65 0x1.40c0c04000005p-22
+CERT 4 5 4 0x1.8183880e9d7dep-22 0x1.8183880e9d7e2p-22 0x1.45cfc3a439047p-60 0x1.40c0c04000005p-22
+# lean2 i=4 W=5 sweeps=3 states=142 maxstage=20 moves=190 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 6 2 0x1.03090d1f4b87p-23 0x1.03090d1f4b873p-23 0x1.569dc5bd7a9bp-69 0x1.7f76660e03db1p-22
+CERT 4 6 5 0x1.82050c96aea9bp-26 0x1.82050c96aeaa2p-26 0x1.87659a6b74e96p-64 0x1.7f76660e03db1p-22
+CERT 4 6 9 0x1.0183474edf5fap-29 0x1.0183474edf5ffp-29 0x1.880eb821e514ap-68 0x1.7f76660e03db1p-22
+CERT 4 6 10 0x1.0609112b5ba8dp-27 0x1.0609112b5ba9p-27 0x1.189637490828fp-71 0x1.7f76660e03db1p-22
+# lean2 i=4 W=6 sweeps=3 states=552 maxstage=41 moves=745 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 7 0 0x1.03085631ba88dp-29 0x1.03085631ba895p-29 0x1.10c270a9c06dap-61 0x1.3cf93efae6155p-21
+CERT 4 7 1 0x1.071732814ee82p-27 0x1.071732814ee86p-27 0x1.1df5813dcba19p-71 0x1.3cf93efae6155p-21
+CERT 4 7 8 0x1.020690a4dc99ap-32 0x1.020690a4dc9a2p-32 0x1.14e15d1784aap-65 0x1.3cf93efae6155p-21
+CERT 4 7 11 0x1.06112464fb1bep-30 0x1.06112464fb1c1p-30 0x1.5c37189aeecd2p-73 0x1.3cf93efae6155p-21
+# lean2 i=4 W=7 sweeps=3 states=1740 maxstage=233 moves=2393 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 8 6 0x1.0a193fb3c6509p-34 0x1.0a193fb3c650cp-34 0x1.2eded2d793e45p-73 0x1.5c516095179a1p-21
+CERT 4 8 7 0x1.438adb0476966p-36 0x1.438adb047696ep-36 0x1.1790f06e3b45p-69 0x1.5c516095179a1p-21
+# lean2 i=4 W=8 sweeps=3 states=1242 maxstage=152 moves=1718 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 4 10 3 0x1.86112af2f193ap-40 0x1.86112af2f1943p-40 0x1.18c26edb1f389p-73 0x1.5c6ed571dc20fp-21
+CERT 4 10 4 0x1.0f276b20e97c2p-38 0x1.0f276b20e97c5p-38 0x1.233b4e4204aefp-76 0x1.5c6ed571dc20fp-21
+# lean2 i=4 W=10 sweeps=3 states=1417 maxstage=152 moves=1911 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=4 W=11 sweep 0: |S0| 1 -> 254, states 2389, maxstage 557 (0.0s, rss=3MB)
+#   lean i=4 W=11 sweep 1: |S0| 254 -> 267, states 6361, maxstage 646 (0.0s, rss=3MB)
+#   lean i=4 W=11 sweep 2: |S0| 267 -> 267, states 6512, maxstage 646 (0.0s, rss=3MB)
+#   lean i=4 W=11 sweep 3 (final): |S0| 267 -> 267, states 6512, maxstage 646 (0.0s, rss=3MB)
+# lean i=4 W=11 K=0 cap=0 sweeps=4 closed=1 states=6512 maxstage=646 moves=8757 dropped_moves=0 pruned=0 rows=8 (build 0.0s, total 0.0s, rss=3MB)
+LOW 4 11 2 0x1.8654f655951b7p-44
+LOW 4 11 5 0x1.0f2d8475d1fbp-42
+LOW 4 11 9 0x1.153fb0e30a342p-46
+LOW 4 11 10 0x1.c9db0786d0d78p-48
+CERT 5 1 0 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 5 1 1 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 5 1 8 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 5 1 11 0x1p-12 0x1p-12 0x0p+0 0x0p+0
+# lean2 i=5 W=1 sweeps=2 states=11 maxstage=4 moves=14 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 2 6 0x1.0000010000008p-15 0x1.0000010000008p-15 0x1.000001p-40 0x1p-24
+CERT 5 2 7 0x1.010001010001p-12 0x1.0100010100011p-12 0x1.01p-60 0x1p-24
+# lean2 i=5 W=2 sweeps=3 states=28 maxstage=4 moves=34 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 4 3 0x1.030001040301p-16 0x1.0300010403011p-16 0x1.01008181808p-47 0x1.01p-24
+CERT 5 4 4 0x1.8080018200808p-19 0x1.8080018200809p-19 0x1.01808081008p-43 0x1.01p-24
+# lean2 i=5 W=4 sweeps=3 states=44 maxstage=8 moves=57 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 5 2 0x1.030303080c0bp-20 0x1.030303080c0b2p-20 0x1.828203c204c24p-50 0x1.01ff00008000dp-23
+CERT 5 5 5 0x1.8101830505058p-23 0x1.810183050505ap-23 0x1.01820204c3c33p-46 0x1.01ff00008000dp-23
+CERT 5 5 9 0x1.010002040202p-26 0x1.0100020402022p-26 0x1.0302010782023p-50 0x1.01ff00008000dp-23
+CERT 5 5 10 0x1.0601020e0e05p-24 0x1.0601020e0e052p-24 0x1.418081e2e081bp-53 0x1.01ff00008000dp-23
+# lean2 i=5 W=5 sweeps=3 states=208 maxstage=16 moves=265 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 6 0 0x1.02848993ebdbap-26 0x1.02848993ebdbep-26 0x1.85a0a361863cfp-64 0x1.7f76660e03db3p-22
+CERT 5 6 1 0x1.070f17367ef5ep-24 0x1.070f17367ef61p-24 0x1.1aa983120dd29p-75 0x1.7f76660e03db3p-22
+CERT 5 6 8 0x1.0183474edf5fap-29 0x1.0183474edf5fep-29 0x1.880eb821e5149p-68 0x1.7f76660e03db3p-22
+CERT 5 6 11 0x1.0609112b5ba8dp-27 0x1.0609112b5ba9p-27 0x1.189637490829p-71 0x1.7f76660e03db3p-22
+# lean2 i=5 W=6 sweeps=3 states=635 maxstage=97 moves=853 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 7 6 0x1.0a0f1f54c4b1ap-31 0x1.0a0f1f54c4b1ep-31 0x1.18cbae14ea9a7p-74 0x1.bf5aad48d07ccp-22
+CERT 5 7 7 0x1.43058cdf8b21ap-33 0x1.43058cdf8b21fp-33 0x1.ce3734c514d3dp-72 0x1.bf5aad48d07ccp-22
+# lean2 i=5 W=7 sweeps=3 states=511 maxstage=61 moves=687 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 9 3 0x1.858954b6452e4p-37 0x1.858954b6452eap-37 0x1.d2df584502902p-76 0x1.bf982baa3dcf9p-22
+CERT 5 9 4 0x1.0f1b358954231p-35 0x1.0f1b358954234p-35 0x1.8c95442d6c515p-78 0x1.bf982baa3dcf9p-22
+# lean2 i=5 W=9 sweeps=3 states=661 maxstage=61 moves=864 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 5 10 2 0x1.85cd1d0afa6f8p-41 0x1.85cd1d0afa7p-41 0x1.0b34d09ace41cp-94 0x1.fb416239e969cp-22
+CERT 5 10 5 0x1.0f214cbed76b5p-39 0x1.0f214cbed76bap-39 0x1.875d83f06a3c5p-98 0x1.fb416239e969cp-22
+CERT 5 10 9 0x1.15315bf273c64p-43 0x1.15315bf273c68p-43 0x1.a2eeee6f7cd2ap-107 0x1.fb416239e969cp-22
+CERT 5 10 10 0x1.c95023e3b3ad7p-45 0x1.c95023e3b3adfp-45 0x1.0876cbceeae4ap-90 0x1.fb416239e969cp-22
+# lean2 i=5 W=10 sweeps=4 states=2778 maxstage=258 moves=3683 rows=5 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=5 W=11 sweep 0: |S0| 1 -> 105, states 2353, maxstage 534 (0.0s, rss=3MB)
+#   lean i=5 W=11 sweep 1: |S0| 105 -> 105, states 7220, maxstage 667 (0.0s, rss=3MB)
+#   lean i=5 W=11 sweep 2 (final): |S0| 105 -> 105, states 7220, maxstage 667 (0.0s, rss=3MB)
+# lean i=5 W=11 K=0 cap=0 sweeps=3 closed=1 states=7220 maxstage=667 moves=9844 dropped_moves=0 pruned=0 rows=7 (build 0.0s, total 0.0s, rss=3MB)
+LOW 5 11 0 0x1.1654ea75926d7p-43
+LOW 5 11 1 0x1.cba49e80b5f58p-45
+LOW 5 11 8 0x1.153fb0e30a342p-46
+LOW 5 11 11 0x1.c9db0786d0d78p-48
+CERT 6 2 3 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 6 2 4 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+# lean2 i=6 W=2 sweeps=2 states=3 maxstage=1 moves=4 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 3 2 0x1.01000101p-12 0x1.0100010100001p-12 0x1.00000001p-36 0x1p-24
+CERT 6 3 5 0x1.000101000101p-8 0x1.000101000101p-8 0x1.01p-48 0x1p-24
+CERT 6 3 9 0x1.010001010001p-12 0x1.010001010001p-12 0x1.0001p-44 0x1p-24
+CERT 6 3 10 0x1.0000010000008p-15 0x1.0000010000008p-15 0x1.000001p-40 0x1p-24
+# lean2 i=6 W=3 sweeps=3 states=42 maxstage=6 moves=54 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 4 0 0x1.0205090c21415p-12 0x1.0205090c21417p-12 0x1.9a182e48aeb67p-64 0x1.4080400000002p-22
+CERT 6 4 1 0x1.0202060c9228cp-15 0x1.0202060c9228fp-15 0x1.46dd64092fc3bp-62 0x1.4080400000002p-22
+CERT 6 4 8 0x1.01040609192abp-15 0x1.01040609192adp-15 0x1.9830aa6d16826p-67 0x1.4080400000002p-22
+CERT 6 4 11 0x1.010185088bde2p-18 0x1.010185088bde5p-18 0x1.46ce162fd41edp-57 0x1.4080400000002p-22
+# lean2 i=6 W=4 sweeps=3 states=155 maxstage=24 moves=217 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 5 6 0x1.8183899228d5ap-22 0x1.8183899228d5dp-22 0x1.8a850ca26eeafp-61 0x1.7688499c2769cp-22
+CERT 6 5 7 0x1.03060a183e72dp-19 0x1.03060a183e73p-19 0x1.929008d719b8fp-65 0x1.7688499c2769cp-22
+# lean2 i=6 W=5 sweeps=3 states=140 maxstage=20 moves=191 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 7 3 0x1.0609112c6ae2dp-23 0x1.0609112c6ae3p-23 0x1.8ecf86cfb3884p-68 0x1.76c013731c8cep-22
+CERT 6 7 4 0x1.0183475027d4bp-25 0x1.0183475027d4fp-25 0x1.8c5bf5709f107p-65 0x1.76c013731c8cep-22
+# lean2 i=6 W=7 sweeps=3 states=190 maxstage=20 moves=253 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 8 2 0x1.060d18409b49dp-27 0x1.060d18409b4ap-27 0x1.4bb986f4f844ep-71 0x1.c036f53c25b57p-22
+CERT 6 8 5 0x1.01c4ca9739805p-29 0x1.01c4ca9739809p-29 0x1.0cb3afe7a25b5p-62 0x1.c036f53c25b57p-22
+CERT 6 8 9 0x1.43058cdf8b21ap-33 0x1.43058cdf8b21ep-33 0x1.900242cd05a99p-73 0x1.c036f53c25b57p-22
+CERT 6 8 10 0x1.0a0f1f54c4b1ap-31 0x1.0a0f1f54c4b1dp-31 0x1.8f93a58436804p-69 0x1.c036f53c25b57p-22
+# lean2 i=6 W=8 sweeps=4 states=820 maxstage=82 moves=1085 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 9 0 0x1.44ce2419af916p-33 0x1.44ce2419af91cp-33 0x1.145f3efc1e265p-65 0x1.6009a6e249effp-21
+CERT 6 9 1 0x1.0b2354e759c83p-31 0x1.0b2354e759c86p-31 0x1.1d2fa6baa9392p-69 0x1.6009a6e249effp-21
+CERT 6 9 8 0x1.438adb0476936p-36 0x1.438adb047693ep-36 0x1.13e1853fc43b4p-62 0x1.6009a6e249effp-21
+CERT 6 9 11 0x1.0a193fb3c650ap-34 0x1.0a193fb3c650dp-34 0x1.db083e645ea92p-72 0x1.6009a6e249effp-21
+# lean2 i=6 W=9 sweeps=3 states=2203 maxstage=237 moves=3002 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 6 10 6 0x1.0f276c31295b1p-38 0x1.0f276c31295b4p-38 0x1.162cf5f0a91d2p-69 0x1.60fc1466a3253p-21
+CERT 6 10 7 0x1.86112c7ad14f6p-40 0x1.86112c7ad14fep-40 0x1.13f1a7f4c1098p-66 0x1.60fc1466a3253p-21
+# lean2 i=6 W=10 sweeps=3 states=1729 maxstage=154 moves=2362 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 2 3 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 7 2 4 0x1p-8 0x1p-8 0x1p-8 0x0p+0
+# lean2 i=7 W=2 sweeps=3 states=4 maxstage=2 moves=5 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 3 2 0x1.000101000101p-8 0x1.000101000101p-8 0x1.01p-48 0x1p-24
+CERT 7 3 5 0x1.01000101p-12 0x1.0100010100001p-12 0x1.00000001p-36 0x1p-24
+CERT 7 3 9 0x1.0000010000008p-15 0x1.0000010000008p-15 0x1.000001p-40 0x1p-24
+CERT 7 3 10 0x1.010001010001p-12 0x1.010001010001p-12 0x1.0001p-44 0x1p-24
+# lean2 i=7 W=3 sweeps=3 states=42 maxstage=6 moves=55 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 4 0 0x1.0202060c9228bp-15 0x1.0202060c9228ep-15 0x1.44e7aa1aa5828p-53 0x1.4080400000002p-22
+CERT 7 4 1 0x1.0205090c21414p-12 0x1.0205090c21417p-12 0x1.54c74085e47ap-66 0x1.4080400000002p-22
+CERT 7 4 8 0x1.010185088bde2p-18 0x1.010185088bde5p-18 0x1.46ce162fd41edp-57 0x1.4080400000002p-22
+CERT 7 4 11 0x1.01040609192abp-15 0x1.01040609192adp-15 0x1.9830aa6d16826p-67 0x1.4080400000002p-22
+# lean2 i=7 W=4 sweeps=4 states=169 maxstage=37 moves=240 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 5 6 0x1.03060a183e72dp-19 0x1.03060a183e73p-19 0x1.929008d719b8ep-65 0x1.76876da0c6d7dp-22
+CERT 7 5 7 0x1.8183899228d5ap-22 0x1.8183899228d5dp-22 0x1.8a850ca26eebp-61 0x1.76876da0c6d7dp-22
+# lean2 i=7 W=5 sweeps=3 states=143 maxstage=23 moves=199 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 7 3 0x1.0183475027d4bp-25 0x1.0183475027d4fp-25 0x1.8c5bf5709f105p-65 0x1.76bf36ed3c78p-22
+CERT 7 7 4 0x1.0609112c6ae2dp-23 0x1.0609112c6ae3p-23 0x1.8ecf86cfb3883p-68 0x1.76bf36ed3c78p-22
+# lean2 i=7 W=7 sweeps=3 states=193 maxstage=23 moves=261 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 8 2 0x1.01c4ca9739805p-29 0x1.01c4ca9739809p-29 0x1.0cb3afe7a25b7p-62 0x1.c036f53c25b57p-22
+CERT 7 8 5 0x1.060d18409b49dp-27 0x1.060d18409b4ap-27 0x1.4bb986f4f844ep-71 0x1.c036f53c25b57p-22
+CERT 7 8 9 0x1.0a0f1f54c4b1ap-31 0x1.0a0f1f54c4b1dp-31 0x1.4bd52e472c0f2p-75 0x1.c036f53c25b57p-22
+CERT 7 8 10 0x1.43058cdf8b1e1p-33 0x1.43058cdf8b1e6p-33 0x1.099e0a0b7a896p-58 0x1.c036f53c25b57p-22
+# lean2 i=7 W=8 sweeps=4 states=834 maxstage=96 moves=1118 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 9 0 0x1.0b2354e759c83p-31 0x1.0b2354e759c86p-31 0x1.1d2fa6baa939p-69 0x1.6009a6e249effp-21
+CERT 7 9 1 0x1.44ce2419af916p-33 0x1.44ce2419af91cp-33 0x1.145f3efc1e263p-65 0x1.6009a6e249effp-21
+CERT 7 9 8 0x1.0a193fb3c650ap-34 0x1.0a193fb3c650dp-34 0x1.db083e645ea93p-72 0x1.6009a6e249effp-21
+CERT 7 9 11 0x1.438adb0476937p-36 0x1.438adb047693ep-36 0x1.13e1853fc43afp-62 0x1.6009a6e249effp-21
+# lean2 i=7 W=9 sweeps=4 states=2300 maxstage=243 moves=3171 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 7 10 6 0x1.86112c7ad1524p-40 0x1.86112c7ad152ep-40 0x1.25b2ed04562f7p-81 0x1.785b3e9e88d61p-21
+CERT 7 10 7 0x1.0f276c31295b1p-38 0x1.0f276c31295b5p-38 0x1.7fc22b58444e1p-91 0x1.785b3e9e88d61p-21
+# lean2 i=7 W=10 sweeps=4 states=1748 maxstage=154 moves=2408 rows=5 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 1 6 0x1p-8 0x1p-8 0x1p-8 0x0p+0
+CERT 8 1 7 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+# lean2 i=8 W=1 sweeps=3 states=4 maxstage=2 moves=5 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 3 3 0x1.01p-8 0x1.01p-8 0x1p-16 0x0p+0
+CERT 8 3 4 0x1p-11 0x1p-11 0x1p-11 0x0p+0
+# lean2 i=8 W=3 sweeps=3 states=14 maxstage=5 moves=17 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 4 2 0x1.010201020303p-12 0x1.0102010203031p-12 0x1.03030201p-44 0x1.01p-24
+CERT 8 4 5 0x1.0080810181008p-15 0x1.0080810181009p-15 0x1.0100808081008p-39 0x1.01p-24
+CERT 8 4 9 0x1.8080018200808p-19 0x1.8080018200809p-19 0x1.01808081008p-43 0x1.01p-24
+CERT 8 4 10 0x1.030001040301p-16 0x1.0300010403011p-16 0x1.818081008p-47 0x1.01p-24
+# lean2 i=8 W=4 sweeps=3 states=79 maxstage=16 moves=104 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 5 0 0x1.83048a94295a1p-19 0x1.83048a94295a5p-19 0x1.43e8a34d15293p-56 0x1.40c0c04000003p-22
+CERT 8 5 1 0x1.04090d19407bcp-16 0x1.04090d19407bfp-16 0x1.f7efb0bde3934p-69 0x1.40c0c04000003p-22
+CERT 8 5 8 0x1.8183880e9d7dep-22 0x1.8183880e9d7e2p-22 0x1.45cfc3a439049p-60 0x1.40c0c04000003p-22
+CERT 8 5 11 0x1.030609142f529p-19 0x1.030609142f52bp-19 0x1.5140ca0ca3c7ap-65 0x1.40c0c04000003p-22
+# lean2 i=8 W=5 sweeps=4 states=295 maxstage=80 moves=410 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 6 6 0x1.0609112c6ae2dp-23 0x1.0609112c6ae3p-23 0x1.2a4083512ca86p-67 0x1.76bfa2f025179p-22
+CERT 8 6 7 0x1.0183475027d4cp-25 0x1.0183475027d5p-25 0x1.89b82df954164p-64 0x1.76bfa2f025179p-22
+# lean2 i=8 W=6 sweeps=4 states=224 maxstage=52 moves=304 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 8 3 0x1.43058b9c88624p-29 0x1.43058b9c88629p-29 0x1.8c50a7787ad82p-68 0x1.76f765634fc9cp-22
+CERT 8 8 4 0x1.0a0f1e4ab7afbp-27 0x1.0a0f1e4ab7afep-27 0x1.ef71b5b07e175p-71 0x1.76f765634fc9cp-22
+# lean2 i=8 W=8 sweeps=4 states=274 maxstage=52 moves=366 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 9 2 0x1.434810a8a66aap-33 0x1.434810a8a66bp-33 0x1.0b301ae08cfffp-65 0x1.c077196627d38p-22
+CERT 8 9 5 0x1.0a142b6c04627p-31 0x1.0a142b6c0462bp-31 0x1.1e450aff85b2dp-70 0x1.c077196627d38p-22
+CERT 8 9 9 0x1.0f1b358954232p-35 0x1.0f1b358954235p-35 0x1.7c0332264e323p-78 0x1.c077196627d38p-22
+CERT 8 9 10 0x1.858954b645271p-37 0x1.858954b645277p-37 0x1.081a08c68c0dp-61 0x1.c077196627d38p-22
+# lean2 i=8 W=9 sweeps=4 states=1225 maxstage=216 moves=1613 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 8 10 0 0x1.10368d78d2e9p-35 0x1.10368d78d2e93p-35 0x1.a234af9c338a3p-72 0x1.6029b899ec3b1p-21
+CERT 8 10 1 0x1.8796f95510f5cp-37 0x1.8796f95510f64p-37 0x1.125b6ddf352f9p-68 0x1.6029b899ec3b1p-21
+CERT 8 10 8 0x1.0f276b20e97c2p-38 0x1.0f276b20e97c5p-38 0x1.1d810698c3444p-70 0x1.6029b899ec3b1p-21
+CERT 8 10 11 0x1.86112af2f18dep-40 0x1.86112af2f18e7p-40 0x1.1154709632d17p-65 0x1.6029b899ec3b1p-21
+# lean2 i=8 W=10 sweeps=4 states=3059 maxstage=543 moves=4180 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=8 W=11 sweep 0: |S0| 1 -> 124, states 974, maxstage 256 (0.0s, rss=3MB)
+#   lean i=8 W=11 sweep 1: |S0| 124 -> 145, states 2351, maxstage 323 (0.0s, rss=3MB)
+#   lean i=8 W=11 sweep 2: |S0| 145 -> 145, states 2413, maxstage 323 (0.0s, rss=3MB)
+#   lean i=8 W=11 sweep 3 (final): |S0| 145 -> 145, states 2413, maxstage 323 (0.0s, rss=3MB)
+# lean i=8 W=11 K=0 cap=0 sweeps=4 closed=1 states=2413 maxstage=323 moves=3290 dropped_moves=0 pruned=0 rows=8 (build 0.0s, total 0.0s, rss=3MB)
+LOW 8 11 6 0x1.c9db0788e9667p-44
+LOW 8 11 7 0x1.153fb0e42c173p-42
+CERT 9 1 0 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 9 1 1 0x1p-12 0x1p-12 0x0p+0 0x0p+0
+CERT 9 1 8 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 9 1 11 0x1p-16 0x1p-16 0x0p+0 0x0p+0
+# lean2 i=9 W=1 sweeps=2 states=11 maxstage=4 moves=14 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 2 6 0x1.01000101p-12 0x1.0100010100001p-12 0x1.00000001p-36 0x1p-24
+CERT 9 2 7 0x1.000101000101p-8 0x1.0001010001011p-8 0x1.0001p-56 0x1p-24
+# lean2 i=9 W=2 sweeps=3 states=28 maxstage=4 moves=34 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 4 3 0x1.010201020303p-12 0x1.0102010203031p-12 0x1.020202020201p-44 0x1.01p-24
+CERT 9 4 4 0x1.0080810181008p-15 0x1.0080810181009p-15 0x1.0100808081008p-39 0x1.01p-24
+# lean2 i=9 W=4 sweeps=3 states=44 maxstage=8 moves=57 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 5 2 0x1.010403050a0dp-16 0x1.010403050a0d2p-16 0x1.050507820607cp-47 0x1.01fe810000be2p-23
+CERT 9 5 5 0x1.010103040405p-19 0x1.0101030404053p-19 0x1.0101020306824p-42 0x1.01fe810000be2p-23
+CERT 9 5 9 0x1.8101830505058p-23 0x1.810183050505bp-23 0x1.01820204c3c33p-46 0x1.01fe810000be2p-23
+CERT 9 5 10 0x1.030303080c0bp-20 0x1.030303080c0b2p-20 0x1.828203c204c23p-50 0x1.01fe810000be2p-23
+# lean2 i=9 W=5 sweeps=3 states=208 maxstage=16 moves=265 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 6 0 0x1.8386909fc014p-23 0x1.8386909fc0147p-23 0x1.84fc707964678p-60 0x1.7f76660e03db3p-22
+CERT 9 6 1 0x1.040c142765c57p-20 0x1.040c142765c5ap-20 0x1.509c1d757857bp-72 0x1.7f76660e03db3p-22
+CERT 9 6 8 0x1.82050c96aea9bp-26 0x1.82050c96aeaa1p-26 0x1.87659a6b74e97p-64 0x1.7f76660e03db3p-22
+CERT 9 6 11 0x1.03090d1f4b87p-23 0x1.03090d1f4b873p-23 0x1.569dc5bd7a9b2p-69 0x1.7f76660e03db3p-22
+# lean2 i=9 W=6 sweeps=3 states=651 maxstage=97 moves=875 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 7 6 0x1.060d18409b49dp-27 0x1.060d18409b4ap-27 0x1.4cad592374ap-71 0x1.bf5aad48d07ccp-22
+CERT 9 7 7 0x1.01c4ca9739805p-29 0x1.01c4ca973980ap-29 0x1.cba23d41863e9p-68 0x1.bf5aad48d07ccp-22
+# lean2 i=9 W=7 sweeps=3 states=511 maxstage=61 moves=687 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 9 3 0x1.434810a8a66aap-33 0x1.434810a8a66b1p-33 0x1.ce7fe28c91e19p-72 0x1.bf982baa3dcf9p-22
+CERT 9 9 4 0x1.0a142b6c04627p-31 0x1.0a142b6c0462ap-31 0x1.196a03605919bp-74 0x1.bf982baa3dcf9p-22
+# lean2 i=9 W=9 sweeps=3 states=661 maxstage=61 moves=864 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 9 10 2 0x1.438a96f84f8f1p-37 0x1.438a96f84f8fap-37 0x1.0ab8a7e778a5dp-90 0x1.fb416239e969cp-22
+CERT 9 10 5 0x1.0a1939976a59p-35 0x1.0a1939976a594p-35 0x1.f6c0436631943p-96 0x1.fb416239e969cp-22
+CERT 9 10 9 0x1.0f214cbed76b5p-39 0x1.0f214cbed76b9p-39 0x1.4b2e54f31132bp-103 0x1.fb416239e969cp-22
+CERT 9 10 10 0x1.85cd1d0afa6f8p-41 0x1.85cd1d0afa701p-41 0x1.08023171f98a9p-86 0x1.fb416239e969cp-22
+# lean2 i=9 W=10 sweeps=4 states=2778 maxstage=258 moves=3683 rows=5 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=9 W=11 sweep 0: |S0| 1 -> 105, states 2043, maxstage 534 (0.0s, rss=3MB)
+#   lean i=9 W=11 sweep 1: |S0| 105 -> 105, states 7206, maxstage 667 (0.0s, rss=3MB)
+#   lean i=9 W=11 sweep 2 (final): |S0| 105 -> 105, states 7206, maxstage 667 (0.0s, rss=3MB)
+# lean i=9 W=11 K=0 cap=0 sweeps=3 closed=1 states=7206 maxstage=667 moves=9823 dropped_moves=0 pruned=0 rows=7 (build 0.0s, total 0.0s, rss=3MB)
+LOW 9 11 0 0x1.103cace60528p-39
+LOW 9 11 1 0x1.87db0881d21p-41
+LOW 9 11 8 0x1.0f2d8475d1fafp-42
+LOW 9 11 11 0x1.8654f655951b7p-44
+CERT 10 1 0 0x1p-12 0x1p-12 0x0p+0 0x0p+0
+CERT 10 1 1 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+CERT 10 1 8 0x1p-16 0x1p-16 0x0p+0 0x0p+0
+CERT 10 1 11 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+# lean2 i=10 W=1 sweeps=2 states=11 maxstage=4 moves=14 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 2 6 0x1.000101000101p-8 0x1.000101000101p-8 0x1.01p-48 0x1p-24
+CERT 10 2 7 0x1.010001010001p-12 0x1.0100010100011p-12 0x1.01p-60 0x1p-24
+# lean2 i=10 W=2 sweeps=3 states=28 maxstage=4 moves=35 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 4 3 0x1.008081018101p-15 0x1.0080810181011p-15 0x1.010102030301p-40 0x1.01p-24
+CERT 10 4 4 0x1.010201020303p-12 0x1.0102010203031p-12 0x1.03030201p-44 0x1.01p-24
+# lean2 i=10 W=4 sweeps=3 states=48 maxstage=8 moves=61 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 5 2 0x1.010103040405p-19 0x1.0101030404053p-19 0x1.0101020306825p-42 0x1.817e00c2fe7b7p-23
+CERT 10 5 5 0x1.010403050a0dp-16 0x1.010403050a0d2p-16 0x1.050507820607ap-47 0x1.817e00c2fe7b7p-23
+CERT 10 5 9 0x1.030303080c0bp-20 0x1.030303080c0b2p-20 0x1.828203c204c22p-50 0x1.817e00c2fe7b7p-23
+CERT 10 5 10 0x1.8101830505058p-23 0x1.810183050505ap-23 0x1.01820204c3c33p-46 0x1.817e00c2fe7b7p-23
+# lean2 i=10 W=5 sweeps=3 states=208 maxstage=16 moves=265 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 6 0 0x1.040c142765c57p-20 0x1.040c142765c5ap-20 0x1.4cb9775ab1b2ap-65 0x1.7f76660e03db3p-22
+CERT 10 6 1 0x1.8386909fc013fp-23 0x1.8386909fc0147p-23 0x1.cb3ba9d4b02ap-69 0x1.7f76660e03db3p-22
+CERT 10 6 8 0x1.03090d1f4b87p-23 0x1.03090d1f4b873p-23 0x1.569dc5bd7a9b1p-69 0x1.7f76660e03db3p-22
+CERT 10 6 11 0x1.82050c96aea9bp-26 0x1.82050c96aeaa3p-26 0x1.87659a6b74e98p-64 0x1.7f76660e03db3p-22
+# lean2 i=10 W=6 sweeps=3 states=663 maxstage=97 moves=893 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 7 6 0x1.01c4ca9739805p-29 0x1.01c4ca973980bp-29 0x1.cba23d41863eap-68 0x1.bf5aad48d07ccp-22
+CERT 10 7 7 0x1.060d18409b49dp-27 0x1.060d18409b4ap-27 0x1.4cad592374ap-71 0x1.bf5aad48d07ccp-22
+# lean2 i=10 W=7 sweeps=3 states=511 maxstage=61 moves=687 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 9 3 0x1.0a142b6c04627p-31 0x1.0a142b6c0462ap-31 0x1.196a03605919bp-74 0x1.bf982baa3dcf9p-22
+CERT 10 9 4 0x1.434810a8a66abp-33 0x1.434810a8a66b1p-33 0x1.ce7fe28c91e18p-72 0x1.bf982baa3dcf9p-22
+# lean2 i=10 W=9 sweeps=3 states=661 maxstage=61 moves=864 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 10 10 2 0x1.0a1939976a59p-35 0x1.0a1939976a593p-35 0x1.227766551a223p-74 0x1.0a4e70db4707dp-17
+CERT 10 10 5 0x1.438a96f84f8f2p-37 0x1.438a96f84f8f9p-37 0x1.0d3845889fbe1p-69 0x1.0a4e70db4707dp-17
+CERT 10 10 9 0x1.85cd1d0afa6f9p-41 0x1.85cd1d0afa7p-41 0x1.d3b061c161438p-80 0x1.0a4e70db4707dp-17
+CERT 10 10 10 0x1.0f214cbed76b5p-39 0x1.0f214cbed76b8p-39 0x1.0edf188a72d41p-70 0x1.0a4e70db4707dp-17
+# lean2 i=10 W=10 sweeps=4 states=2778 maxstage=258 moves=3683 rows=4 theta=0.000008 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=10 W=11 sweep 0: |S0| 1 -> 105, states 2609, maxstage 534 (0.0s, rss=3MB)
+#   lean i=10 W=11 sweep 1: |S0| 105 -> 105, states 7040, maxstage 667 (0.0s, rss=3MB)
+#   lean i=10 W=11 sweep 2 (final): |S0| 105 -> 105, states 7040, maxstage 667 (0.0s, rss=3MB)
+# lean i=10 W=11 K=0 cap=0 sweeps=3 closed=1 states=7040 maxstage=667 moves=9593 dropped_moves=0 pruned=0 rows=7 (build 0.0s, total 0.0s, rss=3MB)
+LOW 10 11 0 0x1.87db0881d2101p-41
+LOW 10 11 1 0x1.103cace60528p-39
+LOW 10 11 8 0x1.8654f655951b6p-44
+LOW 10 11 11 0x1.0f2d8475d1fafp-42
+CERT 11 1 6 0x1p-4 0x1p-4 0x0p+0 0x0p+0
+CERT 11 1 7 0x1p-8 0x1p-8 0x0p+0 0x0p+0
+# lean2 i=11 W=1 sweeps=2 states=4 maxstage=2 moves=5 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 3 3 0x1p-11 0x1p-11 0x1p-12 0x0p+0
+CERT 11 3 4 0x1.01p-8 0x1.01p-8 0x1p-16 0x0p+0
+# lean2 i=11 W=3 sweeps=3 states=11 maxstage=3 moves=14 rows=2 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 4 2 0x1.0080810181008p-15 0x1.0080810181009p-15 0x1.0100808081008p-39 0x1.01p-24
+CERT 11 4 5 0x1.010201020303p-12 0x1.0102010203031p-12 0x1.03030201p-44 0x1.01p-24
+CERT 11 4 9 0x1.030001040301p-16 0x1.0300010403011p-16 0x1.818081008p-47 0x1.01p-24
+CERT 11 4 10 0x1.8080018200808p-19 0x1.8080018200809p-19 0x1.01808081008p-43 0x1.01p-24
+# lean2 i=11 W=4 sweeps=3 states=72 maxstage=12 moves=96 rows=3 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 5 0 0x1.04090d19407bdp-16 0x1.04090d19407cp-16 0x1.4907be1f27806p-61 0x1.40c0c04000003p-22
+CERT 11 5 1 0x1.83048a94295a1p-19 0x1.83048a94295a5p-19 0x1.47ca3cf2b1549p-65 0x1.40c0c04000003p-22
+CERT 11 5 8 0x1.030609142f529p-19 0x1.030609142f52bp-19 0x1.5140ca0ca3c77p-65 0x1.40c0c04000003p-22
+CERT 11 5 11 0x1.8183880e9d7dep-22 0x1.8183880e9d7e2p-22 0x1.45cfc3a439047p-60 0x1.40c0c04000003p-22
+# lean2 i=11 W=5 sweeps=3 states=260 maxstage=48 moves=361 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 6 6 0x1.0183475027d4cp-25 0x1.0183475027d5p-25 0x1.89b82df95416p-64 0x1.76be5f644b35fp-22
+CERT 11 6 7 0x1.0609112c6ae2dp-23 0x1.0609112c6ae3p-23 0x1.2a4083512ca82p-67 0x1.76be5f644b35fp-22
+# lean2 i=11 W=6 sweeps=3 states=220 maxstage=40 moves=294 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 8 3 0x1.0a0f1e4ab7afbp-27 0x1.0a0f1e4ab7afep-27 0x1.ef71b5b07e174p-71 0x1.76f61fbec8cd1p-22
+CERT 11 8 4 0x1.43058b9c88624p-29 0x1.43058b9c88629p-29 0x1.8c50a7787ad7bp-68 0x1.76f61fbec8cd1p-22
+# lean2 i=11 W=8 sweeps=3 states=270 maxstage=40 moves=356 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 9 2 0x1.0a142b6c04627p-31 0x1.0a142b6c0462bp-31 0x1.1e450aff85b2dp-70 0x1.c077196627d38p-22
+CERT 11 9 5 0x1.434810a8a66aap-33 0x1.434810a8a66bp-33 0x1.0b301ae08cff9p-65 0x1.c077196627d38p-22
+CERT 11 9 9 0x1.858954b6452e5p-37 0x1.858954b6452ebp-37 0x1.90f919c912a0fp-76 0x1.c077196627d38p-22
+CERT 11 9 10 0x1.0f1b358954231p-35 0x1.0f1b358954234p-35 0x1.0cc8bc44451a2p-66 0x1.c077196627d38p-22
+# lean2 i=11 W=9 sweeps=4 states=1230 maxstage=164 moves=1606 rows=4 theta=0.000000 (build 0.0s, total 0.0s, rss=3MB)
+CERT 11 10 0 0x1.8796f95510f5bp-37 0x1.8796f95510f64p-37 0x1.125b6ddf352f7p-68 0x1.6029b899ec3b1p-21
+CERT 11 10 1 0x1.10368d78d2e9p-35 0x1.10368d78d2e93p-35 0x1.a234af9c338a1p-72 0x1.6029b899ec3b1p-21
+CERT 11 10 8 0x1.86112af2f18ddp-40 0x1.86112af2f18e7p-40 0x1.1154709632d14p-65 0x1.6029b899ec3b1p-21
+CERT 11 10 11 0x1.0f276b20e97c2p-38 0x1.0f276b20e97c5p-38 0x1.1d810698c343ep-70 0x1.6029b899ec3b1p-21
+# lean2 i=11 W=10 sweeps=3 states=2869 maxstage=420 moves=3862 rows=4 theta=0.000001 (build 0.0s, total 0.0s, rss=3MB)
+#   lean i=11 W=11 sweep 0: |S0| 1 -> 126, states 1287, maxstage 252 (0.0s, rss=3MB)
+#   lean i=11 W=11 sweep 1: |S0| 126 -> 126, states 2485, maxstage 252 (0.0s, rss=3MB)
+#   lean i=11 W=11 sweep 2 (final): |S0| 126 -> 126, states 2485, maxstage 252 (0.0s, rss=3MB)
+# lean i=11 W=11 K=0 cap=0 sweeps=3 closed=1 states=2485 maxstage=252 moves=3342 dropped_moves=0 pruned=0 rows=8 (build 0.0s, total 0.0s, rss=3MB)
+LOW 11 11 6 0x1.153fb0e42c173p-42
+LOW 11 11 7 0x1.c9db0788e9669p-44
+# total 0.5s

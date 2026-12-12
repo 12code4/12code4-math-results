@@ -1,0 +1,5 @@
+# 4×6 cross-section: W ≤ 2.5399989357 (Theorem (cover); all blocks p = 0..12, 13..24 by complement)
+
+- Lead, program A (`src/ice_sec.c`, FE_UPWARD Collatz–Wielandt), driver `drive46.sh`: top block p = 12 resumed from the Dec 4 checkpoint, 5 iterations (~260 s each, 4 threads), stop at gap 3.6e-11. CW_UPPER = 0x1.35f1f9918de6ep+32 = 2726306937335607/2^19 ≈ 5200017809.5543041; CW lower (round to nearest) ≈ 5200017809.5280619, relative gap ≈ 5e-12. Lower blocks with early stop below 0.99999·top: largest p = 11, 4946479217.42. Outputs `out_p*.txt`, logs `log_p*.txt`, `drive46.log`.
+- Checker, program D (`check4/tw.c`, exact __int128, written 2026-12-04 without reading program A): `check4/out46c/` (p*.cand, p*.log, FINAL.txt). Max over p = 0..12 = 21252097788089701962096725/4086927884947242 ≈ 5200017809.5542893 (p = 12), D = 2.5399989357. About 1 min for p = 12 on 2 threads.
+- Vectors (doubles, colex, 75 MB) are not in git: `/mnt/project-files/ice-z3/run46c/v_p*.bin`, hashes in `SHA256SUMS` here. Regenerate with `drive46.sh` (from ones for p < 12; p = 12 from the Dec 4 checkpoint or from ones with more iterations).

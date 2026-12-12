@@ -1,0 +1,5 @@
+partial Entry 202 M 240: 19514 old lines, 28770 new sets, old not in new 0, (H, stage) differ 0
+partial Entry 202 M 264: 15462 old lines, 23246 new sets, old not in new 0, (H, stage) differ 0
+pre-pass vs run survivor counts: 61 M compared, 0 differ
+# cmp low2_allsurv.txt n=400 seed=20261128 mismatches 0 cpu 9.8
+# child cpu 12.38 s

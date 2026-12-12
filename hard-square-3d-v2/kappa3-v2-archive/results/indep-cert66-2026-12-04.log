@@ -1,0 +1,11 @@
+vector: hs3/v66.bin  sha256 ce319d05be92c2ce49432bc51f515f7e36b00dd55ffed1236ecc3b12171abbed
+code:   tubecheck.c sha256 946275f43f1574d9b905a473abb78239d1951837c0fc1153fb1c8b9f4ce36f2c  commit 8d8e1ff
+machine: vm 4 cores; threads 3; started 2026-12-04T18:17:36Z
+a=6 B=6 q=18 states=34012224 threads=3
+CERT a=6 B=6 q=18 states=34012224
+R_upper (>= max_s (M M^T v)_s / v_s >= lambda_max(M M^T)) = 225400842408.44232  hex 0x1.a3d77f454389ep+37
+R_UPPER_HEX 0x1.a3d77f454389ep+37
+argmax state index 13516018
+kappa3 <= R^(1/72) ~ 1.437738617456 (float display; use kappa_bound.py for a rigorous decimal)
+runtime: 19 s
+kappa_3 <= 1.437738617457   (exact check: d^72 >= R = 225400842408.44232)

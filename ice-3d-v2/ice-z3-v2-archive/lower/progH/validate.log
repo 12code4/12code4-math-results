@@ -1,0 +1,16 @@
+a(2,2) x=free y=free: states 16, sweep==brute: True, symmetric: True, rho=630.990492320059; N=2: tr(T^N)=473088 brute3d=473088 OK; N=3: tr(T^N)=262005760 (too large for brute3d, skipped)  [0.2s]
+a(2,3) x=free y=free: states 64, sweep==brute: True, symmetric: True, rho=7955.241261662488; N=2: tr(T^N)=82547712 brute3d=82547712 OK; N=3: tr(T^N)=538759024640 (too large for brute3d, skipped)  [86.7s]
+a(3,2) x=free y=free: states 64, sweep==brute: True, symmetric: True, rho=7955.241261662481; N=2: tr(T^N)=82547712 brute3d=82547712 OK  [96.6s]
+a(1,2) x=free y=free: states 4, sweep==brute: True, symmetric: True, rho=50.083189157585; N=2: tr(T^N)=2720 brute3d=2720 OK; N=3: tr(T^N)=127872 brute3d=127872 OK  [0.0s]
+a(1,3) x=free y=free: states 8, sweep==brute: True, symmetric: True, rho=250.856829340986; N=2: tr(T^N)=71168 brute3d=71168 OK; N=3: tr(T^N)=16229376 brute3d=16229376 OK  [2.1s]
+a(3,3) x=free y=free: states 512, sweep==brute: True, symmetric: True, rho=252699.042581482878; N=2: tr(T^N)=96557127680 (too large for brute3d, skipped)  [13.7s]
+B(2,2) x=free y=per: states 16, sweep==brute: True, symmetric: True, rho=174.583750427163; N=2: tr(T^N)=39744 brute3d=39744 OK; N=3: tr(T^N)=5826752 brute3d=5826752 OK  [2.2s]
+B(2,3) x=free y=per: states 64, sweep==brute: True, symmetric: True, rho=2057.620826683756; N=2: tr(T^N)=5826752 brute3d=5826752 OK; N=3: tr(T^N)=9622452224 (too large for brute3d, skipped)  [9.4s]
+B(2,4) x=free y=per: states 256, sweep==brute: True, symmetric: True, rho=25482.148025484737; N=2: tr(T^N)=961235456 (too large for brute3d, skipped)  [1.0s]
+T(2,2) x=per y=per: states 16, sweep==brute: True, symmetric: True, rho=60.913664589602; N=2: tr(T^N)=9600 brute3d=9600 OK; N=3: tr(T^N)=443520 brute3d=443520 OK  [0.1s]
+T(2,3) x=per y=per: states 64, sweep==brute: True, symmetric: True, rho=371.772981397964; N=2: tr(T^N)=443520 brute3d=443520 OK  [0.3s]
+T(3,2) x=per y=per: states 64, sweep==brute: True, symmetric: True, rho=371.772981397964; N=2: tr(T^N)=443520 brute3d=443520 OK  [0.4s]
+A(2,3) == relabeled A(3,2): True
+A(2,4) == relabeled A(4,2): True
+A(3,4) == relabeled A(4,3): True
+ALL OK

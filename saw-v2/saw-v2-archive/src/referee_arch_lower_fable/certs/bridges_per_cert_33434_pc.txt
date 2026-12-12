@@ -1,0 +1,180 @@
+# Certified lower bound for mu(3^2.4.3.4 (snub square)) by multi-class irreducible bridges (bridges_per.c, Theorem M of notes/arch-lower-opus.md)
+# lattice src/lattices/3-3-4-3-4.lat; height/sweep "1 0 0 1|-" (h = a x + b y on the integer embedding, s = c x + d y, offsets 0); top span Wmax = 13
+# previous best rigorous lower bound: Alm 2005 (Table 1) 3.285284
+# machine: owner's PC (Windows 11, Ryzen 7 5800X3D), PC switch OFF => short local runs (<= 26 s each, 4 OpenMP threads)
+# build: gcc -O2 -Wall -static -fopenmp -frounding-math -o bper.exe problems/saw-connective/src/bridges_per.c -lm  (WinLibs gcc 16.2)
+# code: branch wip/arch-saw-lower, commit ebd4aa6 (binary built from this tree)
+# driver: python bridges_per_pipeline.py bper.exe lattices 3-3-4-3-4 22 PREFIX --force "1 0 0 1|-" --wstart 4
+# post-processing: bridges_per_post.py post (exact rationals); re-check with: python src/bridges_per_post.py post THIS_FILE
+#
+# pipeline log (each span is an independent certified run; runtime per span):
+#   CERTRUN 3-3-4-3-4 W=4 time=0.0s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5608695813831569 = 3.211869409116 >= 3.211869409
+#   CERTRUN 3-3-4-3-4 W=5 time=0.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5548190140252471 = 3.246896384965 >= 3.246896384
+#   CERTRUN 3-3-4-3-4 W=6 time=0.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5486239897873061 = 3.283560114910 >= 3.283560114
+#   CERTRUN 3-3-4-3-4 W=7 time=0.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5467294440018663 = 3.294938421026 >= 3.294938421
+#   CERTRUN 3-3-4-3-4 W=8 time=0.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5450807657654825 = 3.304904454697 >= 3.304904454
+#   CERTRUN 3-3-4-3-4 W=9 time=0.4s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5428193562556171 = 3.318672833214 >= 3.318672833
+#   CERTRUN 3-3-4-3-4 W=10 time=0.9s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5420014673742449 = 3.323680763588 >= 3.323680763
+#   CERTRUN 3-3-4-3-4 W=11 time=1.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 4503599627370496/1353153560583095 = 3.328225087351 >= 3.328225087
+#   CERTRUN 3-3-4-3-4 W=12 time=4.9s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 18014398509481984/5401295763108953 = 3.335199422428 >= 3.335199422
+#   CERTRUN 3-3-4-3-4 W=13 time=10.7s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/2698424973208965 = 3.337946892787 >= 3.337946892
+#   CERTRUN 3-3-4-3-4 stop: next predicted 23s, elapsed 20s, budget 22s
+#
+# raw output of the top run (W = 13) without the CERT/LOW lines (they are in the certificate below):
+#   # command: <local scratch path> lattices\3-3-4-3-4.lat 1 0 0 1 --run 13 3.3407788904896 --newton 8 --eps 1e-9
+#   # bridges_per: lattices\3-3-4-3-4.lat N=3 C=4 h=1x+0y off=0,0,0,0 s=0x+1y starts=0,1,2,3 threads=4
+#   # rounding self-test (4 threads): 45 strict dn<up, 0 order violations
+#   DUAL 0 1 states=12 edges=14 (0.0s) j1:0.358250235791 j2:0.196834825245
+#   DUAL 0 3 states=61 edges=98 (0.0s) j0:0.264161992319 j3:0.20853976182
+#   DUAL 0 4 states=319 edges=548 (0.0s) j1:0.243690362009 j2:0.200689750472
+#   DUAL 0 6 states=1170 edges=2063 (0.0s) j0:0.234950564027 j3:0.194437258422
+#   DUAL 0 7 states=4861 edges=8719 (0.0s) j1:0.230274168046 j2:0.190680709281
+#   DUAL 0 9 states=16308 edges=29708 (0.0s) j0:0.227966255728 j3:0.188786260984
+#   DUAL 0 10 states=63268 edges=116106 (0.0s) j1:0.227363651508 j2:0.188290918304
+#   DUAL 0 12 states=206239 edges=382548 (0.1s) j0:0.228105462792 j3:0.188906725346
+#   DUAL 0 13 states=778102 edges=1448103 (0.4s) j1:0.229972618022 j2:0.190453775893
+#   DUAL 1 2 states=12 edges=14 (0.0s) j0:0.358250235791 j3:0.196834825245
+#   DUAL 1 3 states=79 edges=127 (0.0s) j1:0.264161992319 j2:0.20853976182
+#   DUAL 1 5 states=304 edges=517 (0.0s) j0:0.243690362009 j3:0.200689750472
+#   DUAL 1 6 states=1320 edges=2305 (0.0s) j1:0.234950564027 j2:0.194437258422
+#   DUAL 1 8 states=4540 edges=8146 (0.0s) j0:0.230274168046 j3:0.190680709281
+#   DUAL 1 9 states=17809 edges=32164 (0.0s) j1:0.227966255728 j2:0.188786260984
+#   DUAL 1 11 states=58818 edges=108300 (0.0s) j0:0.227363651508 j3:0.188290918304
+#   DUAL 1 12 states=221575 edges=408238 (0.1s) j1:0.228105462792 j2:0.188906725346
+#   DUAL 2 2 states=12 edges=15 (0.0s) j0:0.555085061037 j3:0.555085061037
+#   DUAL 2 3 states=73 edges=120 (0.0s) j1:0.559801520816 j2:0.47270175414
+#   DUAL 2 5 states=308 edges=530 (0.0s) j0:0.535532142698 j3:0.444380112481
+#   DUAL 2 6 states=1391 edges=2468 (0.0s) j1:0.518418117309 j2:0.429387822449
+#   DUAL 2 8 states=4939 edges=8916 (0.0s) j0:0.508314976531 j3:0.420954877328
+#   DUAL 2 9 states=19699 edges=36007 (0.0s) j1:0.503238619494 j2:0.416752516713
+#   DUAL 2 11 states=65885 edges=121699 (0.0s) j0:0.501907504265 j3:0.415654569812
+#   DUAL 2 12 states=250928 edges=466306 (0.1s) j1:0.503543484472 j2:0.417012188138
+#   DUAL 3 1 states=12 edges=15 (0.0s) j1:0.555085061037 j2:0.555085061037
+#   DUAL 3 3 states=63 edges=105 (0.0s) j0:0.559801520816 j3:0.47270175414
+#   DUAL 3 4 states=320 edges=567 (0.0s) j1:0.535532142698 j2:0.444380112481
+#   DUAL 3 6 states=1192 edges=2144 (0.0s) j0:0.518418117309 j3:0.429387822449
+#   DUAL 3 7 states=4872 edges=8903 (0.0s) j1:0.508314976531 j2:0.420954877328
+#   DUAL 3 9 states=16518 edges=30466 (0.0s) j0:0.503238619494 j3:0.416752516713
+#   DUAL 3 10 states=63366 edges=117796 (0.0s) j1:0.501907504265 j2:0.415654569812
+#   DUAL 3 12 states=208251 edges=389656 (0.1s) j0:0.503543484472 j3:0.417012188138
+#   DUAL 3 13 states=778972 edges=1463875 (0.4s) j1:0.507664155193 j2:0.420426393916
+#   NEWTON 0 x=0.29933139330075426 rho=0.995768301248090 drho=16.49996587 -> x=0.29958786042221308 (1/x=3.337918961705)
+#   NEWTON 1 x=0.29958786042221308 rho=1.000042194414740 drho=16.83112318 -> x=0.29958535349416693 (1/x=3.337946893387)
+#   NEWTON 2 x=0.29958535349416693 rho=1.000000004135282 drho=16.8278243 -> x=0.29958535324842617 (1/x=3.337946896125)
+#   NEWTON 3 x=0.29958535324842617 rho=1.000000000000002 drho=16.82782398 -> x=0.29958535324842606 (1/x=3.337946896125)
+#   XC 0x1.32c680bf65b0ap-2 0.29958535354801141
+#   # i=0 W=1 states=12 edges=14 rows=13 theta=0.089751 (0.0s)
+#   # i=0 W=3 states=61 edges=98 rows=21 theta=0.224848 (0.0s)
+#   # i=0 W=4 states=319 edges=548 rows=30 theta=0.346439 (0.0s)
+#   # i=0 W=6 states=1170 edges=2063 rows=38 theta=0.441421 (0.0s)
+#   # i=0 W=7 states=4861 edges=8719 rows=47 theta=0.515591 (0.0s)
+#   # i=0 W=9 states=16308 edges=29708 rows=56 theta=0.574505 (0.0s)
+#   # i=0 W=10 states=63268 edges=116106 rows=65 theta=0.622257 (0.1s)
+#   # i=0 W=12 states=206239 edges=382548 rows=75 theta=0.661690 (0.3s)
+#   # i=0 W=13 states=778102 edges=1448103 rows=97 theta=0.000000 (0.5s)
+#   # i=1 W=2 states=12 edges=14 rows=13 theta=0.089751 (0.0s)
+#   # i=1 W=3 states=79 edges=127 rows=21 theta=0.224848 (0.0s)
+#   # i=1 W=5 states=304 edges=517 rows=30 theta=0.346439 (0.0s)
+#   # i=1 W=6 states=1320 edges=2305 rows=38 theta=0.441421 (0.0s)
+#   # i=1 W=8 states=4540 edges=8146 rows=47 theta=0.515591 (0.0s)
+#   # i=1 W=9 states=17809 edges=32164 rows=56 theta=0.574505 (0.0s)
+#   # i=1 W=11 states=58818 edges=108300 rows=65 theta=0.622257 (0.1s)
+#   # i=1 W=12 states=221575 edges=408238 rows=75 theta=0.661690 (0.3s)
+#   # i=2 W=2 states=12 edges=15 rows=13 theta=0.089751 (0.0s)
+#   # i=2 W=3 states=73 edges=120 rows=21 theta=0.224848 (0.0s)
+#   # i=2 W=5 states=308 edges=530 rows=30 theta=0.346439 (0.0s)
+#   # i=2 W=6 states=1391 edges=2468 rows=38 theta=0.441421 (0.0s)
+#   # i=2 W=8 states=4939 edges=8916 rows=47 theta=0.515591 (0.0s)
+#   # i=2 W=9 states=19699 edges=36007 rows=56 theta=0.574505 (0.0s)
+#   # i=2 W=11 states=65885 edges=121699 rows=65 theta=0.622257 (0.1s)
+#   # i=2 W=12 states=250928 edges=466306 rows=75 theta=0.661690 (0.3s)
+#   # i=3 W=1 states=12 edges=15 rows=13 theta=0.089751 (0.0s)
+#   # i=3 W=3 states=63 edges=105 rows=21 theta=0.224848 (0.0s)
+#   # i=3 W=4 states=320 edges=567 rows=30 theta=0.346439 (0.0s)
+#   # i=3 W=6 states=1192 edges=2144 rows=38 theta=0.441421 (0.0s)
+#   # i=3 W=7 states=4872 edges=8903 rows=47 theta=0.515591 (0.0s)
+#   # i=3 W=9 states=16518 edges=30466 rows=56 theta=0.574505 (0.0s)
+#   # i=3 W=10 states=63366 edges=117796 rows=65 theta=0.622257 (0.1s)
+#   # i=3 W=12 states=208251 edges=389656 rows=75 theta=0.661690 (0.3s)
+#   # i=3 W=13 states=778972 edges=1463875 rows=97 theta=0.000000 (0.5s)
+#   # total 10.7s
+#
+# certificate:
+# Certificate (bridges_per_post.py): rho(sum_W A_W^lo(x_c)) >= 1 => mu >= 1/x_c
+# source <local scratch path> x_c = 0x1.32c680bf65b0ap-2
+# bridges_per: lattices\3-3-4-3-4.lat N=3 C=4 h=1x+0y off=0,0,0,0 s=0x+1y starts=0,1,2,3 threads=4
+XC 0x1.32c680bf65b0ap-2 0.29958535354801141
+CERT 0 1 1 0x1.6f45a83875f08p-2 0x1.6f45a83875f14p-2 0x1.709db38c17ae7p-43 0x1.6f9f25b4f7ed2p-4
+CERT 0 1 2 0x1.93de98aefdc44p-3 0x1.93de98aefdc52p-3 0x1.b9ba53f8c4847p-45 0x1.6f9f25b4f7ed2p-4
+CERT 0 3 0 0x1.0f56ae5ae4fd2p-2 0x1.0f56ae5ae4feap-2 0x1.efb5e6cb96389p-45 0x1.cc7d54ad0648fp-3
+CERT 0 3 3 0x1.ac98d0e29952bp-3 0x1.ac98d0e29954bp-3 0x1.32a79e378eb68p-45 0x1.cc7d54ad0648fp-3
+CERT 0 4 1 0x1.f5b14b10962f7p-3 0x1.f5b14b109632cp-3 0x1.44a5f81aa8a6cp-46 0x1.62c1006963505p-2
+CERT 0 4 2 0x1.9d4e2a8b00ea8p-3 0x1.9d4e2a8b00edbp-3 0x1.ed4ed8218124ap-47 0x1.62c1006963505p-2
+CERT 0 6 0 0x1.e4d11bed13a0ap-3 0x1.e4d11bed13a63p-3 0x1.9e5b2237a42cp-46 0x1.c403d8b921c0ep-2
+CERT 0 6 3 0x1.9158ba268eef6p-3 0x1.9158ba268ef4p-3 0x1.3b4fb81281333p-46 0x1.c403d8b921c0ep-2
+CERT 0 7 1 0x1.dc5acef8dd947p-3 0x1.dc5acef8dd9bcp-3 0x1.1e7d2c60c7986p-46 0x1.07fb8cb9031dcp-1
+CERT 0 7 2 0x1.8a934753ed6ap-3 0x1.8a934753ed709p-3 0x1.c4ed3595d0532p-47 0x1.07fb8cb9031dcp-1
+CERT 0 9 0 0x1.d8d8794f919f2p-3 0x1.d8d8794f91aa2p-3 0x1.dbc3c26982f0cp-47 0x1.262591d67e651p-1
+CERT 0 9 3 0x1.87b4008b3f509p-3 0x1.87b4008b3f59ap-3 0x1.79468c3f8b1cdp-47 0x1.262591d67e651p-1
+CERT 0 10 1 0x1.d8f1abd3ddf2ep-3 0x1.d8f1abd3de00cp-3 0x1.dd8a475c390b1p-47 0x1.3e986c09e2143p-1
+CERT 0 10 2 0x1.87cadbb8af1c5p-3 0x1.87cadbb8af287p-3 0x1.803788d835155p-47 0x1.3e986c09e2143p-1
+CERT 0 12 0 0x1.dbecd6e0129c5p-3 0x1.dbecd6e012b2p-3 0x1.57478fe0d657p-47 0x1.52c90f1e7100bp-1
+CERT 0 12 3 0x1.8a43e0e943ccfp-3 0x1.8a43e0e943de2p-3 0x1.14cdb26725a51p-47 0x1.52c90f1e7100bp-1
+LOW 0 13 1 0x1.e15b3ca2195aap-3
+LOW 0 13 2 0x1.8ec41fc0ed24fp-3
+CERT 1 2 0 0x1.6f45a83875f08p-2 0x1.6f45a83875f14p-2 0x1.709db38c17ae7p-43 0x1.6f9f25b4f7ed2p-4
+CERT 1 2 3 0x1.93de98aefdc44p-3 0x1.93de98aefdc52p-3 0x1.b9ba53f8c4847p-45 0x1.6f9f25b4f7ed2p-4
+CERT 1 3 1 0x1.0f56ae5ae4fd3p-2 0x1.0f56ae5ae4febp-2 0x1.ef1f7ff92d278p-45 0x1.cc7d54ad0648ap-3
+CERT 1 3 2 0x1.ac98d0e2994f2p-3 0x1.ac98d0e299511p-3 0x1.62cb2d1ae3a39p-45 0x1.cc7d54ad0648ap-3
+CERT 1 5 0 0x1.f5b14b1096307p-3 0x1.f5b14b109634p-3 0x1.34f9883072006p-46 0x1.62c10069634f2p-2
+CERT 1 5 3 0x1.9d4e2a8b00ec1p-3 0x1.9d4e2a8b00ef9p-3 0x1.be298776fdbe2p-47 0x1.62c10069634f2p-2
+CERT 1 6 1 0x1.e4d11bed13a01p-3 0x1.e4d11bed13a51p-3 0x1.a5e800ef78632p-46 0x1.c403d8b921c1ep-2
+CERT 1 6 2 0x1.9158ba268eee6p-3 0x1.9158ba268ef31p-3 0x1.48093d204e57ap-46 0x1.c403d8b921c1ep-2
+CERT 1 8 0 0x1.dc5acef8dd953p-3 0x1.dc5acef8dd9dbp-3 0x1.15fe5bfcaaa2ap-46 0x1.07fb8cb9031ddp-1
+CERT 1 8 3 0x1.8a934753ed6b1p-3 0x1.8a934753ed723p-3 0x1.b22a6587f5be9p-47 0x1.07fb8cb9031ddp-1
+CERT 1 9 1 0x1.d8d8794f919eep-3 0x1.d8d8794f91a98p-3 0x1.e210af8de0857p-47 0x1.262591d67e652p-1
+CERT 1 9 2 0x1.87b4008b3f4f8p-3 0x1.87b4008b3f58cp-3 0x1.80ef0c01e8779p-47 0x1.262591d67e652p-1
+CERT 1 11 0 0x1.d8f1abd3ddf27p-3 0x1.d8f1abd3de03p-3 0x1.d47681a1be543p-47 0x1.3e986c09e2162p-1
+CERT 1 11 3 0x1.87cadbb8af1c9p-3 0x1.87cadbb8af2a5p-3 0x1.772928262a397p-47 0x1.3e986c09e2162p-1
+CERT 1 12 1 0x1.dbecd6e0129c3p-3 0x1.dbecd6e012b0ap-3 0x1.5a7786e26601dp-47 0x1.52c90f1e7100ep-1
+CERT 1 12 2 0x1.8a43e0e943ccap-3 0x1.8a43e0e943de1p-3 0x1.183ce1c000894p-47 0x1.52c90f1e7100ep-1
+CERT 2 2 0 0x1.1c9a7a47fa5b6p-1 0x1.1c9a7a47fa5c3p-1 0x1.03c2b5e626c2cp-41 0x1.6f9f25b4f7ed2p-4
+CERT 2 2 3 0x1.1c9a7a47fa6d7p-1 0x1.1c9a7a47fa6e5p-1 0x1.374828a95abeap-43 0x1.6f9f25b4f7ed2p-4
+CERT 2 3 1 0x1.1f7d866a7f61cp-1 0x1.1f7d866a7f637p-1 0x1.5281aa5925564p-43 0x1.cc7d54ad0648fp-3
+CERT 2 3 2 0x1.e5a316cc31a5bp-2 0x1.e5a316cc31a7bp-2 0x1.9e404b79f4fap-44 0x1.cc7d54ad0648fp-3
+CERT 2 5 0 0x1.139658046c41fp-1 0x1.139658046c44dp-1 0x1.6670f3da296dap-45 0x1.62c1006963507p-2
+CERT 2 5 3 0x1.c97fbacdcb8eep-2 0x1.c97fbacdcb928p-2 0x1.fcf9ff8842047p-46 0x1.62c1006963507p-2
+CERT 2 6 1 0x1.0b643b02594acp-1 0x1.0b643b02594eap-1 0x1.eaea8d9a18f63p-45 0x1.c403d8b921c3p-2
+CERT 2 6 2 0x1.bb14eb09d1477p-2 0x1.bb14eb09d14c7p-2 0x1.72b1560fb754cp-45 0x1.c403d8b921c3p-2
+CERT 2 8 0 0x1.06d5bcfd694d6p-1 0x1.06d5bcfd69536p-1 0x1.39681c2dc9f4dp-45 0x1.07fb8cb903203p-1
+CERT 2 8 3 0x1.b3770b2665808p-2 0x1.b3770b2665887p-2 0x1.e75d71d7d2f5bp-46 0x1.07fb8cb903203p-1
+CERT 2 9 1 0x1.04e8728383f17p-1 0x1.04e8728383f91p-1 0x1.100153cdd996ep-45 0x1.262591d67e678p-1
+CERT 2 9 2 0x1.b0463ced68779p-2 0x1.b0463ced68816p-2 0x1.ae88c526a6fdp-46 0x1.262591d67e678p-1
+CERT 2 11 0 0x1.04f6398b7d383p-1 0x1.04f6398b7d43cp-1 0x1.059dce1041cccp-45 0x1.3e986c09e219bp-1
+CERT 2 11 3 0x1.b05e43c646883p-2 0x1.b05e43c646973p-2 0x1.a25f8241538eap-46 0x1.3e986c09e219bp-1
+CERT 2 12 1 0x1.069b1c71a926cp-1 0x1.069b1c71a9342p-1 0x1.830b1fcb8e3c3p-46 0x1.52c90f1e7104fp-1
+CERT 2 12 2 0x1.b3185be4ab345p-2 0x1.b3185be4ab476p-2 0x1.37f00744b81dap-46 0x1.52c90f1e7104fp-1
+CERT 3 1 1 0x1.1c9a7a47fa5b6p-1 0x1.1c9a7a47fa5c3p-1 0x1.03c2b5e626c2cp-41 0x1.6f9f25b4f7ed2p-4
+CERT 3 1 2 0x1.1c9a7a47fa6d7p-1 0x1.1c9a7a47fa6e5p-1 0x1.374828a95abe9p-43 0x1.6f9f25b4f7ed2p-4
+CERT 3 3 0 0x1.1f7d866a7f67bp-1 0x1.1f7d866a7f695p-1 0x1.02c223494419ap-43 0x1.cc7d54ad0649p-3
+CERT 3 3 3 0x1.e5a316cc31adp-2 0x1.e5a316cc31af1p-2 0x1.39d23bfd033c3p-44 0x1.cc7d54ad0649p-3
+CERT 3 4 1 0x1.139658046c421p-1 0x1.139658046c44cp-1 0x1.651aa0d4962fdp-45 0x1.62c1006963505p-2
+CERT 3 4 2 0x1.c97fbacdcb8ebp-2 0x1.c97fbacdcb92p-2 0x1.03d3f3a84170fp-45 0x1.62c1006963505p-2
+CERT 3 6 0 0x1.0b643b02594dp-1 0x1.0b643b025950ep-1 0x1.bda09527d2b52p-45 0x1.c403d8b921c02p-2
+CERT 3 6 3 0x1.bb14eb09d14adp-2 0x1.bb14eb09d15p-2 0x1.51444fb6b1fb8p-45 0x1.c403d8b921c02p-2
+CERT 3 7 1 0x1.06d5bcfd694dcp-1 0x1.06d5bcfd6952fp-1 0x1.3896df5c5ff0cp-45 0x1.07fb8cb9031dcp-1
+CERT 3 7 2 0x1.b3770b266580ep-2 0x1.b3770b2665879p-2 0x1.e9135ca57891p-46 0x1.07fb8cb9031dcp-1
+CERT 3 9 0 0x1.04e8728383f25p-1 0x1.04e8728383f9dp-1 0x1.02acc02c53a8p-45 0x1.262591d67e657p-1
+CERT 3 9 3 0x1.b0463ced6878fp-2 0x1.b0463ced6882fp-2 0x1.9990cbed545ecp-46 0x1.262591d67e657p-1
+CERT 3 10 1 0x1.04f6398b7d39ap-1 0x1.04f6398b7d42dp-1 0x1.0526ff7e439f9p-45 0x1.3e986c09e2143p-1
+CERT 3 10 2 0x1.b05e43c64689p-2 0x1.b05e43c64695cp-2 0x1.a2b0d861328fcp-46 0x1.3e986c09e2143p-1
+CERT 3 12 0 0x1.069b1c71a9276p-1 0x1.069b1c71a9354p-1 0x1.7741a93363b5ep-46 0x1.52c90f1e71016p-1
+CERT 3 12 3 0x1.b3185be4ab358p-2 0x1.b3185be4ab486p-2 0x1.2e62b0957e702p-46 0x1.52c90f1e71016p-1
+LOW 3 13 1 0x1.099a27fa04ed6p-1
+LOW 3 13 2 0x1.b80fae3183402p-2
+# rational Perron certificate vector v (At^lo v >= v):
+V 0 5629679501816089/36028797018963968
+V 1 5603234270777333/36028797018963968
+V 2 6185040782948553/18014398509481984
+V 3 388306302514795/1125899906842624
+# result: CERTIFIED mu >= 3.337946892

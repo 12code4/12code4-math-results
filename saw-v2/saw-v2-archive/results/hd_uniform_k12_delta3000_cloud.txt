@@ -1,0 +1,43 @@
+k=12: 203276 states, u_max = 6, 1470928 G entries  (15s)
+M(q) = qF + G matches build_zd at d = 7  (69s)
+fresh map: unique fixed point ((0, 1), (1, 1), (2, 1), (3, 1), (4, 1), (5, 1)), max depth 6
+eigenvalue expansion  lambda = q + (-1)/q^0 + (-1)/q^1 + (-3)/q^2 + (-16)/q^3 + (-102)/q^4 + (-729)/q^5 + (32699)/q^6
+using C = l_6 + delta = 35699
+uniform certificate valid for all d >= 32 (exact; monotone in t)  (71s)
+same vector, exact: holds for d in [7, 32] except [31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7]  (78s)
+  d=  2: states    1907  certified rho <= 2.7112523387  Lambda(d) = 9.9177246094  OK
+  d=  3: states   46562  certified rho <= 4.7475250923  Lambda(d) = 5.2686256859  OK
+  d=  4: states  149407  certified rho <= 6.8096952141  Lambda(d) = 6.8859062195  OK
+  d=  5: states  198063  certified rho <= 8.8553051527  Lambda(d) = 8.8722090000  OK
+  d=  6: states  203276  certified rho <= 10.8857511026  Lambda(d) = 10.8906809280  OK
+  d=  7: states  203276  certified rho <= 12.9064240068  Lambda(d) = 12.9081649918  OK
+  d=  8: states  203276  certified rho <= 14.9210432866  Lambda(d) = 14.9217512012  OK
+  d=  9: states  203276  certified rho <= 16.9318131531  Lambda(d) = 16.9321338411  OK
+  d= 10: states  203276  certified rho <= 18.9400342680  Lambda(d) = 18.9401924844  OK
+  d= 11: states  203276  certified rho <= 20.9464988231  Lambda(d) = 20.9465824649  OK
+  d= 12: states  203276  certified rho <= 22.9517085958  Lambda(d) = 22.9517554086  OK
+  d= 13: states  203276  certified rho <= 24.9559937742  Lambda(d) = 24.9560212587  OK
+  d= 14: states  203276  certified rho <= 26.9595792900  Lambda(d) = 26.9595960972  OK
+  d= 15: states  203276  certified rho <= 28.9626231402  Lambda(d) = 28.9626337846  OK
+  d= 16: states  203276  certified rho <= 30.9652393278  Lambda(d) = 30.9652462779  OK
+  d= 17: states  203276  certified rho <= 32.9675120717  Lambda(d) = 32.9675167326  OK
+  d= 18: states  203276  certified rho <= 34.9695048868  Lambda(d) = 34.9695080873  OK
+  d= 19: states  203276  certified rho <= 36.9712665544  Lambda(d) = 36.9712687988  OK
+  d= 20: states  203276  certified rho <= 38.9728351487  Lambda(d) = 38.9728367527  OK
+  d= 21: states  203276  certified rho <= 40.9742408167  Lambda(d) = 40.9742419826  OK
+  d= 22: states  203276  certified rho <= 42.9755077367  Lambda(d) = 42.9755085973  OK
+  d= 23: states  203276  certified rho <= 44.9766555246  Lambda(d) = 44.9766561689  OK
+  d= 24: states  203276  certified rho <= 46.9777002620  Lambda(d) = 46.9777007504  OK
+  d= 25: states  203276  certified rho <= 48.9786552572  Lambda(d) = 48.9786556319  OK
+  d= 26: states  203276  certified rho <= 50.9795316191  Lambda(d) = 50.9795319096  OK
+  d= 27: states  203276  certified rho <= 52.9803386932  Lambda(d) = 52.9803389208  OK
+  d= 28: states  203276  certified rho <= 54.9810843989  Lambda(d) = 54.9810845788  OK
+  d= 29: states  203276  certified rho <= 56.9817754913  Lambda(d) = 56.9817756347  OK
+  d= 30: states  203276  certified rho <= 58.9824177680  Lambda(d) = 58.9824178832  OK
+  d= 31: states  203276  certified rho <= 60.9830162329  Lambda(d) = 60.9830163262  OK
+largest d where the formula fails: None
+total 227s
+
+real	3m47.194s
+user	3m42.736s
+sys	0m2.604s

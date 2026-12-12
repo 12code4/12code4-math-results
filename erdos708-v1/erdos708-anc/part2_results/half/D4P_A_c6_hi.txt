@@ -1,0 +1,4 @@
+  ... n=1473331 blocks=3000 last_fail=None 261s
+  ... n=10863249 blocks=6000 last_fail=None 518s
+  ... n=80107435 blocks=9000 last_fail=None 778s
+D4P(k<=n+3) checker A  c=2021/4200  n in [200001, 83856531] (n-blocks of width <= n/500 above 3000): last failing n = None (row holds on [200001, 83856531]); blocks 9067; 784 s

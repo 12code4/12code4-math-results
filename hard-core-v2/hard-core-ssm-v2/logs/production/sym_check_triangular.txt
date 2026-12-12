@@ -1,0 +1,9 @@
+j=1 target 0.298983690565: PASS; best value found [0.298977673989, 0.298977673989]; boxes 1437012; all boxes below target
+j=2 target 0.304996042725: PASS; best value found [0.304989893547, 0.304989893547]; boxes 2034316; all boxes below target
+j=3 target 0.305321199273: PASS; best value found [0.305315031863, 0.305315031863]; boxes 3390568; all boxes below target
+j=4 target 0.305321199273: PASS; best value found [0.305314425246, 0.305314425246]; boxes 38976; all boxes below target
+ALL PASS
+
+real	15m7.553s
+user	15m5.305s
+sys	0m0.424s

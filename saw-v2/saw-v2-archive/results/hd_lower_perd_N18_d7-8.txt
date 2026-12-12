@@ -1,0 +1,8 @@
+# loops to length 18: 129.7s
+d=7: mu >= 12.900228180828  C(d) <= 35.773872  [max TT2; tail R_N=2.045e-04; C(0): exact m<=681, Bessel tail 2.01e-07]
+d=8: mu >= 14.917935178157  C(d) <= 32.137511  [max TT2; tail R_N=6.848e-05; C(0): exact m<=303, Bessel tail 1.46e-07]
+# max C(d) over these d: 35.773872 at d=7  (147.5s)
+
+real	2m28.045s
+user	2m25.137s
+sys	0m2.237s

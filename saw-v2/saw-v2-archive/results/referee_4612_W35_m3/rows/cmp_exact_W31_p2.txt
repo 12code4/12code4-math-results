@@ -1,0 +1,13 @@
+class  0: 0 lines (spans -..-), 0 bit-identical to the committed file
+class  1: 0 lines (spans -..-), 0 bit-identical to the committed file
+class 10: 76 lines (spans 1..31), 76 bit-identical to the committed file
+class 11: 74 lines (spans 1..31), 74 bit-identical to the committed file
+class  2: 76 lines (spans 1..31), 76 bit-identical to the committed file
+class  3: 76 lines (spans 1..31), 76 bit-identical to the committed file
+class  4: 76 lines (spans 1..31), 76 bit-identical to the committed file
+class  5: 76 lines (spans 1..31), 76 bit-identical to the committed file
+class  6: 72 lines (spans 2..30), 72 bit-identical to the committed file
+class  7: 72 lines (spans 2..30), 72 bit-identical to the committed file
+class  8: 74 lines (spans 1..31), 74 bit-identical to the committed file
+class  9: 76 lines (spans 1..31), 76 bit-identical to the committed file
+>>> 748/748 lines bit-identical

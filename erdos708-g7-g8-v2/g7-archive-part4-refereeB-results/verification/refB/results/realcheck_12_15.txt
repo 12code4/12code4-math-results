@@ -1,0 +1,8 @@
+# realcheck M=12..15 ctrl=0 sets 3312 windows 260299913
+# exact max h histogram: 5:78 6:1659 7:1546 8:29
+# variant 0 ZV+base(all,T<=4)            violations(H < exact) 0  tight(H = exact) 2724
+# variant 1 nobase(all,T<=4)             violations(H < exact) 0  tight(H = exact) 2724
+# variant 2 nobase ZV-chain only         violations(H < exact) 0  tight(H = exact) 1133
+# variant 3 nobase ZV+PV(T<=4)           violations(H < exact) 0  tight(H = exact) 2724
+# variant 4 nobase ZK+W'(T<=4) [ZI]      violations(H < exact) 0  tight(H = exact) 861
+# variant 5 base ZK+W'(T<=3) [ZI]        violations(H < exact) 0  tight(H = exact) 879

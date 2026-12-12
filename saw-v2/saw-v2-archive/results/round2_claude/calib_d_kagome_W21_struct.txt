@@ -1,0 +1,7 @@
+## (d) bper kagome36 1 1 1 -1 --threads 1 --starts 0,1 --wmin 21 --struct 21
+# bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=0,1 threads=1
+STRUCT i=0 W=21 P=32 D=17 slots=16 states=64919405 maxstage=6607452 edges=98948740 (43.97s)
+STRUCT i=1 W=21 P=32 D=16 slots=16 states=65025488 maxstage=6607452 edges=98775875 (44.15s)
+# total 88.2s
+## rtime wall=88.2s user=82.5s maxrss=2891MB rc=0
+## all calibrations done 2026-11-26T11:36:03Z

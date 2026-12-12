@@ -1,0 +1,12 @@
+M=113 not feasible
+M=114 |GS|=47 states=77073 maxT=25 OK worst-demand={2: 36, 3: 8, 5: 5, 7: 1, 'large': 9}
+M=115 not feasible
+M=116 not feasible
+M=117 |GS|=39 states=58743 maxT=25 OK worst-demand={2: 25, 3: 20, 5: 5, 7: 3, 'large': 6}
+M=118 not feasible
+M=119 not feasible
+M=120 |GS|=39 states=58649 maxT=26 OK worst-demand={2: 21, 3: 20, 5: 13, 7: 1, 'large': 3}
+M=121 not feasible
+M=122 not feasible
+M=123 not feasible
+n=15 max T over listed M = 26 (2n = 30) time=5s

@@ -1,0 +1,1 @@
+# smooth M in [10000, 1000000] seed 3: {'H7': 899, 'M_tried': 36, 'leaves': 42339, 'sets': 899, 'stage0': 899}  (110.0 s)

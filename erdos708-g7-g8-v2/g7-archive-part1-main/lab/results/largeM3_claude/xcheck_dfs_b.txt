@@ -1,0 +1,13 @@
+DFS M 4843 beta 2 |Z| 221 cliques(with beta<=1) 5544 survivors 0
+DFS M 4867 beta 2 |Z| 223 cliques(with beta<=1) 2772 survivors 0
+DFS M 5017 beta 2 |Z| 232 cliques(with beta<=1) 5082 survivors 0
+DFS M 5053 beta 2 |Z| 237 cliques(with beta<=1) 8712 survivors 0
+DFS M 5363 beta 2 |Z| 264 cliques(with beta<=1) 0 survivors 0
+XSURV 3565 [2575, 2369, 2461, 2675, 3193, 3317, 3565]
+XSURV 3565 [2575, 2369, 2507, 2725, 3193, 3379, 3565]
+XSURV 3565 [2575, 2369, 2599, 2825, 3193, 3503, 3565]
+XSURV 3565 [2675, 2461, 2507, 2725, 3317, 3379, 3565]
+XSURV 3565 [2675, 2461, 2599, 2825, 3317, 3503, 3565]
+XSURV 3565 [2725, 2507, 2599, 2825, 3379, 3503, 3565]
+DFS M 3565 beta 2 |Z| 178 cliques(with beta<=1) 555015 survivors 6
+# dfs cpu 7.4

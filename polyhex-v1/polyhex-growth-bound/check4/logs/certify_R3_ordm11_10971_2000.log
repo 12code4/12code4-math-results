@@ -1,0 +1,9 @@
+  level 0: 1105498 edges (0s)
+  level 1: 4347515 edges (2s)
+  level 2: 4750298 edges (4s)
+  level 3: 1077904 edges (4s)
+  level 4: 2724929 edges (5s)
+  level 5: 4390601 edges (8s)
+variables 317952, violated 0, worst ratio Phi_v(x0,y)/y_v = 0.9999978582 (var 168358), y_root = 8.549994
+CERTIFICATE VALID: lambda <= 10971/2000
+exit 0 secs 12

@@ -1,0 +1,35 @@
+# Controls and tests (referee R35).
+# machine: cloud container 2, 4 cores, shared (1 core used); code commit 21852c2 (src/refg7m_f3cover_m2_claude.{py,c}; R29 stage 1 src/refg7m_pool_m2_claude.py + src/refg7m_enum_m2_claude.c, unchanged); gcc -O2; 2026-11-27 UTC.
+## 1. absorption search of the C checker vs a brute force (src/refg7m_f3cover_test_m2_claude.py, seed 35, 30,000 random cases):
+cases 30000 absorbable 5710 mismatches 0
+## 2. Theorem-F2-only control (same source, gcc -DNOPIECES): uncovered without pieces equals the "pieces" column of f3cover_99_124.txt
+NOPIECES M=99: 174 uncovered; M=117: 758; M=124: 190
+## 3. weaker K set (strip/main only) at M = 99: 25,993 uncovered (the checker does reject)
+## 4. without the 2,617 K lines with M0 = 119 (from the aborted M = 119 chunks, in prod0): M=120 0 uncovered, M=122 0, M=124 850 uncovered
+##    => the claim at M = 124 needs some M0 = 119 K lines (they are in klines_99_124.ref, i.e. in the 30,839-line re-decide set).
+# refs of authors F/G lines by M0 of the named K line (and -1 = empty core)
+99 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 20961  empty: 0  P0 hist {11: 29328, 13: 19323, 17: 712, 19: 9, 23: 3}
+100 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 14268  empty: 0  P0 hist {11: 44878, 13: 6663, 17: 498}
+102 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 19977  empty: 0  P0 hist {11: 29790, 13: 14060, 17: 3664, 19: 60, 23: 2}
+104 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 29396  empty: 0  P0 hist {11: 29184, 13: 18206, 17: 5402, 19: 23, 23: 3}
+105 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 22040  empty: 0  P0 hist {11: 44907, 13: 7619, 17: 823, 19: 39, 23: 2}
+106 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 3  empty: 0  P0 hist {11: 210}
+108 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 25094  empty: 0  P0 hist {11: 46724, 13: 7875, 17: 411}
+110 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 37040  empty: 0  P0 hist {11: 33451, 13: 20569, 17: 997, 19: 31, 23: 3}
+111 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 2693  empty: 0  P0 hist {11: 6834, 13: 605, 17: 4}
+112 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 27351  empty: 0  P0 hist {11: 45111, 13: 6641, 17: 528, 19: 14}
+114 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 32348  empty: 0  P0 hist {11: 36111, 13: 12133, 17: 3805, 19: 172, 23: 15}
+115 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 26511  empty: 0  P0 hist {11: 27813, 13: 9587, 17: 2668, 19: 251, 23: 22}
+116 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 16397  empty: 0  P0 hist {11: 23287, 13: 5782, 17: 973, 19: 42, 23: 3}
+117 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 50210  empty: 0  P0 hist {11: 34188, 13: 15264, 17: 10452, 19: 152, 23: 60}
+118 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 1  empty: 0  P0 hist {11: 1}
+120 refs M0=119: 381  M0>=99 (cheap or front2 M0=99): 51759  empty: 0  P0 hist {11: 56192, 13: 8117, 17: 2968, 19: 210, 23: 4}
+122 refs M0=119: 0  M0>=99 (cheap or front2 M0=99): 7  empty: 0  P0 hist {11: 3, 13: 4}
+124 refs M0=119: 1061  M0>=99 (cheap or front2 M0=99): 32664  empty: 0  P0 hist {11: 25592, 13: 12781, 17: 3707, 19: 365, 23: 53}
+# corruption test on 2000 random valid G lines (a: first m doubled, b: pieces dropped, c: M-1):
+  a_room (t+j)pm > M 2000
+  b_None 206
+  b_gamma not <= K core 1794
+  c_M0 > M 184
+  c_None 1516
+  c_room (t+j)pm > M 300

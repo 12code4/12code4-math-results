@@ -1,0 +1,6 @@
+base | post -O: POST ALL OK | mine -O: CERT CHECK OK
+a_lowonly5 | post -O: ValueError: certificate check failed: 'only the top span may be lower-only' | mine -O: CHECK FAILED: span 5 < L = 14 is lower-only: not admissible (Theorem B)
+b_theta1 | post -O: ValueError: certificate check failed: (14, 13, 'theta >= 1') | mine -O: CHECK FAILED: span 13: theta = 1.0 not in [0, 1)
+c_low_down | post -O: POST FAILURE | mine -O: CERT CHECK: sum < 1
+d_missing7 | post -O: ValueError: L=14: span 7 missing | mine -O: CHECK FAILED: L = 14: span 7 missing in the XC block
+e_dup9 | post -O: POST ALL OK | mine -O: CHECK FAILED: span 9 given twice in block L=14

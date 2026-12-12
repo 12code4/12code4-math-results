@@ -1,0 +1,66 @@
+# check_tri14.py (python3 -I -O), 2026-11-27T04:53:00Z, worktree base 6e3d3a4
+## cert
+L=14  x_c = 2183912306126033/9007199254740992  1/x_c = 9007199254740992/2183912306126033
+      1/x_c = 4.124341087082637...   floor9: mu(tri) >= 4.124341087
+      sum A_l^lo = 1.00000005671892026562...  (>= 1: True);  margin 5.671892e-08
+      lower-only spans: [14]
+      max rel width of the two-sided spans: 1.214e-13; theta range 0.4219..0.8602
+      A_1 = B_1 = 0.795344002445320741  A_L^lo = 3.113454630e-03  min A_l^lo = 3.113e-03
+      top span lower-only: B_L^lo = 5.939524077667633e-01; it may be lower by 5.672e-08 (relative 9.549e-08) and still certify; without span L the sum is 0.996886602 (< 1: the top span is load-bearing: True)
+CERT CHECK OK
+## audit
+ok   no FATAL line
+ok   rounding self-test: rounding self-test (2 threads): scalar ok; kernel: 18034 strict dn<up, 0 order violations
+ok   beam self-test: beam rounding self-test (2 threads): K=0 (up-dn)/dn 2.07e-14, K=300 (up-dn)/dn 1.64e-14, K=300/K=0 0.608858, |beam-k_pass|/k_pass 0.00e+00: ok
+ok   header: bridges_tri.c threads=2 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+ok   beam parameters: BEAMINFO L=14 K=20000000 brtol=1e-11 eps=1e-08 BB=32768 NPART=1024 seed=9e3779b97f4a7c15
+ok   26 builds, each "closure in N frontier rows"
+ok   STRUCT S and nnz equal to notes/tri-lower-opus.md §2 for l = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] (each 2x); invalid=0 (computed only for l <= 12)
+ok   XC block: CERT for l = 2..13, LOW only for l = 14
+ok   top span LOW is the beam pass: K=20000000 maxD=29758358 maxE=49956105 pruned=18569395600
+ok   every CERT line has zerolo=0 (no upper-pass state with a zero lower value)
+ok   1 XC attempt(s); XC = last XCTRY; LOW = last LOWTRY value
+ok   beam dual pass and beam lower pass both 190 rows = LOW rows
+ok   C-side CSUM 1.0000000567172065 <= exact 1.0000000567189202 (directed rounding is conservative)
+AUDIT OK
+## compare
+COMPARE results/bridges_tri_cert_L14_beam.txt: 44 fields equal to the log (results/bridges_tri_L14_beam_run_cloud.txt) and to this checker; decimals are floors
+## cert without -O
+CERT CHECK OK
+## all: committed Actions log 38782852774 (L = 1..13, refereed Entry 14)
+L= 1  blocks=1  sumAlo-1=+6.438e-13  ok=True  mu(tri) >= 3.561552812  lower-only=[]
+L= 2  blocks=1  sumAlo-1=+8.638e-13  ok=True  mu(tri) >= 3.878966169  lower-only=[]
+L= 3  blocks=1  sumAlo-1=+1.024e-12  ok=True  mu(tri) >= 3.980194246  lower-only=[]
+L= 4  blocks=1  sumAlo-1=+1.138e-12  ok=True  mu(tri) >= 4.029110137  lower-only=[]
+L= 5  blocks=1  sumAlo-1=+1.203e-12  ok=True  mu(tri) >= 4.057549746  lower-only=[]
+L= 6  blocks=1  sumAlo-1=+1.180e-12  ok=True  mu(tri) >= 4.075969911  lower-only=[]
+L= 7  blocks=1  sumAlo-1=+1.043e-12  ok=True  mu(tri) >= 4.088781310  lower-only=[]
+L= 8  blocks=1  sumAlo-1=+7.201e-13  ok=True  mu(tri) >= 4.098155542  lower-only=[]
+L= 9  blocks=2  sumAlo-1=+1.949e-12  ok=True  mu(tri) >= 4.105281008  lower-only=[]
+L=10  blocks=2  sumAlo-1=+9.232e-13  ok=True  mu(tri) >= 4.110860329  lower-only=[]
+L=11  blocks=1  sumAlo-1=+5.135e-08  ok=True  mu(tri) >= 4.115334222  lower-only=[11]
+L=12  blocks=1  sumAlo-1=+5.381e-08  ok=True  mu(tri) >= 4.118992549  lower-only=[12]
+L=13  blocks=1  sumAlo-1=+5.619e-08  ok=True  mu(tri) >= 4.122033198  lower-only=[13]
+## all: my --bounds 10, 1 thread
+L= 1  blocks=1  sumAlo-1=+6.438e-13  ok=True  mu(tri) >= 3.561552812  lower-only=[]
+L= 2  blocks=1  sumAlo-1=+8.638e-13  ok=True  mu(tri) >= 3.878966169  lower-only=[]
+L= 3  blocks=1  sumAlo-1=+1.024e-12  ok=True  mu(tri) >= 3.980194246  lower-only=[]
+L= 4  blocks=1  sumAlo-1=+1.138e-12  ok=True  mu(tri) >= 4.029110137  lower-only=[]
+L= 5  blocks=1  sumAlo-1=+1.203e-12  ok=True  mu(tri) >= 4.057549746  lower-only=[]
+L= 6  blocks=1  sumAlo-1=+1.179e-12  ok=True  mu(tri) >= 4.075969911  lower-only=[]
+L= 7  blocks=1  sumAlo-1=+1.043e-12  ok=True  mu(tri) >= 4.088781310  lower-only=[]
+L= 8  blocks=1  sumAlo-1=+7.195e-13  ok=True  mu(tri) >= 4.098155542  lower-only=[]
+L= 9  blocks=2  sumAlo-1=+1.948e-12  ok=True  mu(tri) >= 4.105281008  lower-only=[]
+L=10  blocks=2  sumAlo-1=+9.210e-13  ok=True  mu(tri) >= 4.110860329  lower-only=[]
+## all: run10_t1
+L=10  blocks=1  sumAlo-1=+4.879e-08  ok=True  mu(tri) >= 4.110860288  lower-only=[10]
+## all: brun10_K0_t1
+L=10  blocks=1  sumAlo-1=+4.879e-08  ok=True  mu(tri) >= 4.110860288  lower-only=[10]
+## all: brun10_K187441_t1
+L=10  blocks=1  sumAlo-1=+1.242e-07  ok=True  mu(tri) >= 4.109657450  lower-only=[10]
+## all: tri_beam/brun11_K0, brun11_K688357 (Entry 32)
+L=11  blocks=1  sumAlo-1=+5.135e-08  ok=True  mu(tri) >= 4.115334222  lower-only=[11]
+L=11  blocks=1  sumAlo-1=+8.927e-09  ok=True  mu(tri) >= 4.114827631  lower-only=[11]
+## rerun of spans 2..10 at x_c (1 thread)
+max |ulp| difference: 1
+L=14 re-certified with the re-run spans substituted: sumAlo-1 = 5.671889e-08 (run: 5.671892e-08), ok=True, difference -2.54e-14

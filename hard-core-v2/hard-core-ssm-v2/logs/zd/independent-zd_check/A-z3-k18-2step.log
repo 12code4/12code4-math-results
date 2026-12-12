@@ -1,0 +1,12 @@
+d=3 K=18 ranks="3 0 1 2 2 2  1 0 0 0 0 0 0"
+states (incl. root) = 66127553
+transitions with multiplicity = 248395585
+distinct (state,target) pairs = 248308550
+degree histogram (non-root): 0:156785 1:1423003 2:6013465 3:15831051 4:26063747 5:16639501 6:0  root deg 6
+build cpu seconds = 199.9
+a_n: 6 30 150 702 3222 14406 64638 286830 1274094 5623494 24836574 109252542 480794238 2110009182
+dump written: out/z3-k18-2step.dump
+
+real	3m25.828s
+user	3m21.135s
+sys	0m3.046s

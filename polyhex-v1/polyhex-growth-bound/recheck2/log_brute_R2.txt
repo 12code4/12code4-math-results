@@ -1,0 +1,14 @@
+Redelmeier counts n=1..11: [1, 3, 11, 44, 186, 814, 3652, 16689, 77359, 362671, 1716033]  match A001207: True  (0.9s)
+n=1: (P,root) pairs=1 = n*A(n)=1: True; distinct trees=1
+n=2: (P,root) pairs=6 = n*A(n)=6: True; distinct trees=6
+n=3: (P,root) pairs=33 = n*A(n)=33: True; distinct trees=33
+n=4: (P,root) pairs=176 = n*A(n)=176: True; distinct trees=176
+n=5: (P,root) pairs=930 = n*A(n)=930: True; distinct trees=930
+n=6: (P,root) pairs=4884 = n*A(n)=4884: True; distinct trees=4884
+n=7: (P,root) pairs=25564 = n*A(n)=25564: True; distinct trees=25564
+n=8: (P,root) pairs=133512 = n*A(n)=133512: True; distinct trees=133512
+failures: 0   (15.0s)
+
+real	0m16.147s
+user	0m15.934s
+sys	0m0.076s

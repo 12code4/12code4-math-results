@@ -1,0 +1,5 @@
+DFS M 4805 beta 2 |Z| 216 cliques(with beta<=1) 3024 survivors 0
+DFS M 5125 beta 1 |Z| 5 cliques(with beta<=1) 0 survivors 0
+DFS M 5177 beta 2 |Z| 248 cliques(with beta<=1) 11 survivors 0
+DFS M 5375 beta 1 |Z| 5 cliques(with beta<=1) 0 survivors 0
+# dfs cpu 1.9

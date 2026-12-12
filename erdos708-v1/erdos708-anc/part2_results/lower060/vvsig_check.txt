@@ -1,0 +1,9 @@
+spanning-path construction: 200131 shapes; generator file: 200131 shapes; identical sets: True
+value mismatches against the file: 0
+  max R, sigma < 29/8: 11/25 (lemma value 11/25) OK
+  max R, sigma < 19/4: 16/29 (lemma value 16/29) OK
+  max R, sigma < 31/6: 12/19 (lemma value 12/19) OK
+  max R, sigma < None: 20/31 (lemma value 20/31) OK
+  max R2: 9/31 (lemma value 9/31) OK
+  non-connected (component bound): R <= 11/25 <= 11/25: True; R2 <= R/2 <= 11/50 <= 9/31: True
+ALL CHECKS PASS

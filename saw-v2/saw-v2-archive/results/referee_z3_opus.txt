@@ -1,0 +1,50 @@
+# Referee of Entries 15-16 (Hoelder-automaton loop-erasure lower bound), independent re-implementation.
+# Code: src/referee_z3_opus.py (does NOT import z3_lower.py / z3_certify.py). Owner's PC, Python 3.13, mpmath 1.3.0, numpy 2.1.2.
+# Base commit 56e4e53 (main), 2026-10-15. Total PC time ~50 s, each run < 20 s.
+# Green function: mpmath dps 30, Gauss-Legendre panels (u in [0,1], v = log u in [0,14]) + 8-term asymptotic tail;
+#   node doubling (24 vs 48 nodes, VMAX 14 vs 15) agrees to 1e-31; C(0) - Watson = -4e-31. NOT interval-certified;
+#   enters the interval layer as [c - 1e-18, c + 1e-18].
+# Edge Green function: own Fourier/Sherman-Morrison derivation; defining relation G = I + zBG residual 2e-31.
+# Taboo: Schur complement over ALL 2d|A| head-in-A states (z3_lower uses the 'entering' subset).
+# Interval layer (cert3): mpmath.iv (dps 30) preconditioned Gaussian elimination, exact Fraction Collatz-Wielandt, iv final formula.
+
+## python referee_z3_opus.py hss 7 x      (d = 3, HSS Table 2 worst-case (2~,k) rows)
+d=3 Green: 31 keys, C(0) = 1.516386059151978018156, Watson-C(0) = -3.94e-31
+  C (1, 0, 0) 0.516386059151978
+  C (1, 1, 0) 0.3311486021264239
+  C (2, 1, 0) 0.2155896208409405
+  C (5, 0, 0) 0.09660645200363898
+relation G = I + zBG: max residual 1.97e-31
+  HSS (2~,1) worst case: 5/max = 4.539419527      (HSS Table 2: 4.539 419)
+  HSS (2~,2) worst case: 5/max = 4.552467545      (HSS: 4.552 467)
+  HSS (2~,3) worst case: 5/max = 4.557994057      (HSS: 4.557 994)
+
+## python referee_z3_opus.py cert3 3 51   (d = 3 window k = 3, UNLUMPED automaton)
+k=3: 187 unlumped states, 912 transitions, 30 weight orbits, max weight width 6.37e-18 [2.8s]
+  p=51: lambda_p <= 335.509689555859 (exact CW); mu >= 4.59658508027  [2.9s]
+  (z3_certify: lambda <= 335.509689591414, reported 4.596585080)
+
+## python referee_z3_opus.py cert3 4 38   (d = 3 window k = 4, UNLUMPED automaton)
+k=4: 913 unlumped states, 4446 transitions, 116 weight orbits, max weight width 8.13e-18 [18.5s]
+  p=38: lambda_p <= 102.462328741091 (exact CW); mu >= 4.60809593462  [18.7s]
+  (z3_certify: lambda <= 102.462328745107, reported 4.608095935 -- see rounding finding below)
+
+## python referee_z3_opus.py float 4 6 43 (d = 4 window k = 6, lumped by brute-force min over the 384-element group; float64)
+d=4: C(0) = 1.239467121848482  [1.3s]
+  710 lumped states, 4850 transitions [5.9s]
+  p=43.0: lambda_p ~ 30.521781992017; bound ~ 6.7588306911; lambda_1 = 7.090980; rho_count = 6.851216 [16.8s]
+  (z3_certify: 710 states; lambda <= 30.521782097532 (Arb, wider d=4 tail ball), float 30.521782002731)
+
+## Rounding check of the reported certified values (mpmath, from the printed exact-CW lambda +- 5e-13)
+# z3_certify.py prints the Arb lower end with f'{lo:.9f}', i.e. ROUND-TO-NEAREST, not truncation.
+d p    reported        recomputed certified value      status
+3 51   4.596585080     4.596585080257                  ok
+3 38   4.608095935     4.6080959346201                 reported > certified (by 3.8e-10)
+4 43   6.758830691     6.7588306905487                 reported > certified (by 4.5e-10)
+5 74   8.834528015     8.8345280151198                 ok
+6 109  10.876800459    10.876800458556                 reported > certified (by 4.4e-10)
+3 16   4.630774640     4.6307746396922                 reported > certified
+3 14   4.634077405     4.6340774045074                 reported > certified
+3 13   4.636530135     4.636530135244                  ok   (k = 10)
+3 13   4.638898934     4.6388989338181                 reported > certified (by 1.8e-10)   (k = 11)
+# Correctly truncated: mu(Z^3) >= 4.638898933, mu(Z^4) >= 6.758830690, mu(Z^5) >= 8.834528015, mu(Z^6) >= 10.876800458.

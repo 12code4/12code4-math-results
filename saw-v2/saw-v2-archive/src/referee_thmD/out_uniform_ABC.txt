@@ -1,0 +1,30 @@
+k=6 states=25 delta=3
+Lambda: q -1/q^0 -1/q^1 -3/q^2 +11/q^3 [last +delta -> 14]
+crude uniform threshold d0 = 5
+ at d0: max bound -0.143  min lower x 0.7788
+time 0.0
+k=8 states=289 delta=3
+Lambda: q -1/q^0 -1/q^1 -3/q^2 -16/q^3 +146/q^4 [last +delta -> 149]
+crude uniform threshold d0 = 48
+ at d0: max bound -0.05305159741958963  min lower x 0.9683125577100511
+time 0.1
+k=8 states=289 delta=10
+Lambda: q -1/q^0 -1/q^1 -3/q^2 -16/q^3 +146/q^4 [last +delta -> 156]
+crude uniform threshold d0 = 16
+ at d0: max bound -0.4460557699203491  min lower x 0.9022464454174042
+time 0.1
+k=8 states=289 delta=50
+Lambda: q -1/q^0 -1/q^1 -3/q^2 -16/q^3 +146/q^4 [last +delta -> 196]
+crude uniform threshold d0 = 5
+ at d0: max bound -6.80032  min lower x 0.65507
+time 0.1
+k=10 states=6192 delta=30
+Lambda: q -1/q^0 -1/q^1 -3/q^2 -16/q^3 -102/q^4 +2101/q^5 [last +delta -> 2131]
+crude uniform threshold d0 = 83
+ at d0: max bound -0.2929705694457399  min lower x 0.9756845641658886
+time 2.2
+k=10 states=6192 delta=300
+Lambda: q -1/q^0 -1/q^1 -3/q^2 -16/q^3 -102/q^4 +2101/q^5 [last +delta -> 2401]
+crude uniform threshold d0 = 11
+ at d0: max bound -25.561444627788713  min lower x 0.8051863670655428
+time 2.5

@@ -1,0 +1,14 @@
+ref lattice src/lattices/3-3-3-3-6.lat k 14 policy 3 dmax 5 states 5115240 transitions 13883148
+policy round 0: lam 3.370637029999 switched 5812356
+policy round 1: lam 3.362152364140 switched 2613642
+policy round 2: lam 3.360444060842 switched 820602
+policy round 3: lam 3.360328015744 switched 145350
+policy round 4: lam 3.360323145400 switched 17718
+policy round 5: lam 3.360323013383 switched 1656
+policy round 6: lam 3.360323011760 switched 342
+policy round 7: lam 3.360323011746 switched 0
+reachable states 5115240
+refine_passes 2
+min x on reachable 1 (must be > 0)
+float_lam 3.360323011746
+certified mu <= 3135655368/933141057 = 3.3603230128 (rounded up)

@@ -1,0 +1,10 @@
+# GitHub Actions c-run run 38679748374 (ubuntu-latest, 2 cores, 7 GB), branch wip/z3-lower commit fba0fd6, 2026-10-15.
+# run: z3_lower.py auto --mode window --k 11 (float64, float Collatz-Wielandt; NOT interval-certified)
+# commit fba0fd667ae83a51a263fa3db6f9cae5ee55a010 ref wip/z3-lower
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           1           3           0           3           6
+d=3 mode=window k=11: states=1117894 transitions=5280759 weights 2322.8s; worst-case 4.245957; Hoelder bound 4.638940 (p=12.094, lam_1=5.096915, rho_count=4.747525) [3504.6s]
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 58:25.94
+	Maximum resident set size (kbytes): 2608940

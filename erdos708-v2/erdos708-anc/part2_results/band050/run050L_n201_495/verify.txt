@@ -1,0 +1,2 @@
+list 050L (n in [201, 495]): blocks 59, output lines 552404 (work list 552404), bad 0
+points 552404 S 72409954404562 F 13092128331 C 1403167363294 X 0; points with C>0 552404; max nodes/n^2 2498.85 at (495 122515); slowest 9.039 s at (476 114070); summed time 799590 s

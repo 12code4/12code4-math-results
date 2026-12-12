@@ -1,0 +1,36 @@
+d=2: 46 types, 219 DP slots, 724 transitions (build 0.0s)
+  bisection (Newton fixed point exists): x_c in [0.216918159660, 0.216918159672] -> growth in [4.610033579, 4.610033579]
+    x=0.216918137969  1-rho=2.737e-04
+    x=0.216918152801  1-rho=1.540e-04
+    x=0.216918157491  1-rho=8.670e-05
+    x=0.216918158974  1-rho=4.897e-05
+    x=0.216918159443  1-rho=2.792e-05
+  extrapolated x_c = 0.2169181596691, growth estimate 1/x_c = 4.610033579
+  DP vs explicit enumeration of Phi at a test point (46 of 46 types, those with <= 200000 child-set tuples): max rel diff 1.10e-15
+  exact check at x = 100000/461004 (1/x = 4.61004): PASS; all U>0: True; max_i xPhi_i/U_i = 0.999999303620 (0.0s)
+  total GF at x <= 4.143761; certified lambda_2 <= 4.61004; total 1s
+  saved /home/user/math-lab/problems/polycubes/results/window-check-cert-d2.json.gz
+d=3: 894 types, 22739 DP slots, 171004 transitions (build 0.4s)
+  bisection (Newton fixed point exists): x_c in [0.107968471974, 0.107968471989] -> growth in [9.261963067, 9.261963069]
+    x=0.107968461177  1-rho=3.264e-04
+    x=0.107968468560  1-rho=1.836e-04
+    x=0.107968470894  1-rho=1.034e-04
+    x=0.107968471633  1-rho=5.838e-05
+    x=0.107968471866  1-rho=3.325e-05
+  extrapolated x_c = 0.1079684719782, growth estimate 1/x_c = 9.261963068
+  DP vs explicit enumeration of Phi at a test point (893 of 894 types, those with <= 200000 child-set tuples): max rel diff 1.72e-14
+  exact check at x = 100000/926197 (1/x = 9.26197): PASS; all U>0: True; max_i xPhi_i/U_i = 0.999999625815 (0.2s)
+  total GF at x <= 0.940460; certified lambda_3 <= 9.26197; total 577s
+  saved /home/user/math-lab/problems/polycubes/results/window-check-cert-d3.json.gz
+../../results/window-check-cert-d3.json.gz: d=3, 894 types, closure OK, x*Phi(U) <= U OK (max ratio 0.999999625815), x = 100000/926197 (1/x = 9.26197000), total GF(x) <= 0.940460, 239.0s
+--- series check: recursion vs direct BFS-process enumeration of window-grammar trees
+d=2: types=46 slots=219 transitions=724 build=0.0s
+recursion series: [1, 4, 18, 76, 315, 1300, 5372, 22280, 92838, 388744, 1635614] 0.1s
+direct count    : [1, 4, 18, 76, 315, 1300, 5372, 22280, 92838, 388744, 1635614] 61.3s
+d=3: types=894 slots=22739 transitions=171004 build=0.5s
+recursion series: [1, 6, 45, 344, 2670, 21018, 167598] 4.3s
+direct count    : [1, 6, 45, 344, 2670, 21018, 167598] 8.8s
+--- brute force (task 1)
+d=2 N=9 counts=[1, 2, 6, 19, 63, 216, 760, 2725, 9910] total=13702 nonroot_nodes_checked=104318 violations_rule(a)=0 violations_lemma(b)=0 time=2.5s
+d=3 N=7 counts=[1, 3, 15, 86, 534, 3481, 23502] total=27622 nonroot_nodes_checked=160844 violations_rule(a)=0 violations_lemma(b)=0 time=5.4s
+d=4 N=6 counts=[1, 4, 28, 234, 2162, 21272] total=23701 nonroot_nodes_checked=115770 violations_rule(a)=0 violations_lemma(b)=0 time=5.7s

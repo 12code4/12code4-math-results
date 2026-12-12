@@ -1,0 +1,3 @@
+REPRO 3-3-3-3-6_W17_p2 class 0: 35 XC/CERT/LOW lines recomputed, 35 committed: IDENT (rc=0, 355 s); closed=1 states=53584601 dropped_moves=0 rss=555MB
+REPRO 3-3-3-4-4_W14_p2 class 1: 15 XC/CERT/LOW lines recomputed, 15 committed: IDENT (rc=0, 1208 s); closed=1 states=97448450 dropped_moves=0 rss=1171MB
+## heavy.sh done 2026-11-27T19:38:13Z

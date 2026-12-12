@@ -1,0 +1,48 @@
+2026-12-04T22:20:08Z rc 0 436 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-sweep 1/2 600 848
+2026-12-04T22:20:25Z rc 0 17 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-fail 1/2 839
+2026-12-04T22:20:58Z rc 0 33 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-fail 1/2 839
+2026-12-04T22:22:51Z rc 0 113 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-pass 1/2 840
+2026-12-04T22:37:35Z rc 0 884 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-sample 1/2 840 848 3000 5
+2026-12-04T22:37:35Z EVE3 d4p200 DONE
+2026-12-04T23:09:29Z rc 0 20 s :: vvs_fine.py 4 200 700 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt
+2026-12-04T23:11:57Z rc 0 148 s :: vvs_fine_check.py /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt 90
+2026-12-04T23:19:54Z rc 0 477 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt A-sweep 1/2 550 848
+2026-12-04T23:19:54Z EVE3 vvs75 d4p75 DONE
+2026-12-04T23:21:09Z rc 0 75 s :: hs3g.py 1/2 1501 4607
+2026-12-04T23:34:17Z rc 0 788 s :: hs3g_b.py 1/2 1501 4607
+2026-12-04T23:34:17Z EVE3 hs2gap DONE
+2026-12-04T23:38:12Z rc 0 15 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt A-fail 1/2 779
+2026-12-04T23:38:42Z rc 0 30 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-fail 1/2 779
+2026-12-04T23:40:23Z rc 0 101 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-pass 1/2 780
+2026-12-04T23:42:03Z rc 0 100 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-atA-range 1/2 780 789
+2026-12-04T23:43:47Z rc 0 104 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-atA-range 1/2 790 799
+2026-12-04T23:45:28Z rc 0 101 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-atA-range 1/2 800 809
+2026-12-04T23:47:06Z rc 0 98 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-atA-range 1/2 810 819
+2026-12-04T23:48:42Z rc 0 96 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-atA-range 1/2 820 829
+2026-12-04T23:50:18Z rc 0 96 s :: dqpf.py 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt B-atA-range 1/2 830 839
+2026-12-04T23:50:18Z EVE3B cert DONE
+2026-12-04T23:51:40Z rc 0 61 s :: scan3.py D4P1 51/100 300 1200 10
+2026-12-04T23:53:21Z rc 0 101 s :: scan3.py D4P3 51/100 300 1200 10 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt
+2026-12-04T23:53:24Z rc 0 3 s :: scan3.py D3Y 51/100 150 800 5
+2026-12-04T23:53:42Z rc 0 18 s :: scan3.py D3P3 51/100 150 800 5
+2026-12-04T23:53:59Z rc 0 17 s :: scan3.py D2P3 51/100 100 600 5
+2026-12-04T23:54:02Z rc 0 3 s :: scan3.py X6C 51/100 60 700 1
+2026-12-04T23:55:12Z rc 0 70 s :: scan3.py D4P1 13/25 300 1200 10
+2026-12-04T23:56:45Z rc 0 93 s :: scan3.py D4P3 13/25 300 1200 10 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt
+2026-12-04T23:56:48Z rc 0 3 s :: scan3.py D3Y 13/25 150 800 5
+2026-12-04T23:57:07Z rc 0 19 s :: scan3.py D3P3 13/25 150 800 5
+2026-12-04T23:57:23Z rc 0 16 s :: scan3.py D2P3 13/25 100 600 5
+2026-12-04T23:57:26Z rc 0 3 s :: scan3.py X6C 13/25 60 700 1
+2026-12-04T23:58:29Z rc 0 63 s :: scan3.py D4P1 53/100 300 1200 10
+2026-12-04T23:59:58Z rc 0 89 s :: scan3.py D4P3 53/100 300 1200 10 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt
+2026-12-05T00:00:00Z rc 0 2 s :: scan3.py D3Y 53/100 150 800 5
+2026-12-05T00:00:17Z rc 0 17 s :: scan3.py D3P3 53/100 150 800 5
+2026-12-05T00:00:33Z rc 0 16 s :: scan3.py D2P3 53/100 100 600 5
+2026-12-05T00:00:36Z rc 0 3 s :: scan3.py X6C 53/100 60 700 1
+2026-12-05T00:01:38Z rc 0 62 s :: scan3.py D4P1 27/50 300 1200 10
+2026-12-05T00:03:11Z rc 0 93 s :: scan3.py D4P3 27/50 300 1200 10 200 /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt
+2026-12-05T00:03:11Z rc 0 0 s :: scan3.py D3Y 27/50 150 800 5
+2026-12-05T00:03:28Z rc 0 17 s :: scan3.py D3P3 27/50 150 800 5
+2026-12-05T00:03:43Z rc 0 15 s :: scan3.py D2P3 27/50 100 600 5
+2026-12-05T00:03:46Z rc 0 3 s :: scan3.py X6C 27/50 60 700 1
+2026-12-05T00:03:46Z EVE3 scan DONE

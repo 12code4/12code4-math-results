@@ -1,0 +1,2 @@
+D1L checker B every n  c=11/20  n in [474, 16115]: certified PASS 15642 of 15642; not certified: none; 254 s
+  point from n=474: (T, lam)=(79/50, 0)

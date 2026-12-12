@@ -1,0 +1,8 @@
+c0 # SUMMARY types 2 sigma1 7 root_fail 1 stage0_H9=1
+c1 # SUMMARY types 55 sigma1 7 root_fail 1 stage0_H7=6 stage0_H8=25 stage0_H9=23
+c2 # SUMMARY types 1030 sigma1 7 root_fail 0 stage0_H7=387 stage0_H8=528 stage0_H9=115
+c3 # SUMMARY types 12815 sigma1 7 root_fail 0 stage0_H7=5280 stage0_H8=6561 stage0_H9=941 stage1_H7=6 stage1_H8=18 stage1_H9=9
+c4 # SUMMARY types 86790 sigma1 7 root_fail 0 stage0_H7=26529 stage0_H8=52538 stage0_H9=7566 stage1_H8=118 stage1_H9=39
+c5 # SUMMARY types 303002 sigma1 7 root_fail 0 stage0_H7=50772 stage0_H8=199619 stage0_H9=51659 stage1_H7=15 stage1_H8=839 stage1_H9=98
+c6 # SUMMARY types 500385 sigma1 7 root_fail 2 stage0_H7=26108 stage0_H8=302494 stage0_H9=165399 stage1_H7=1 stage1_H8=5168 stage1_H9=1213
+c7 # SUMMARY types 316075 sigma1 7 root_fail 1 stage0_H7=2910 stage0_H8=105651 stage0_H9=190405 stage1_H8=5801 stage1_H9=11305 stage2_H9=2

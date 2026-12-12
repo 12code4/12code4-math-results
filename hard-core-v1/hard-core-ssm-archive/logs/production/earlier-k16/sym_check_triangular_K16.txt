@@ -1,0 +1,10 @@
++ python3 -I <archive>/code/production/ssm/sym_check.py 1443/1000 4297/2500 328418935448/1099511627776 334489580206/1099511627776 334489580206/1099511627776 334489580206/1099511627776
+j=1 target 0.298695281752: PASS; best value found [0.29868927108, 0.29868927108]; boxes 1442680; all boxes below target
+j=2 target 0.304216500996: PASS; best value found [0.304210367674, 0.304210367674]; boxes 2045444; all boxes below target
+j=3 target 0.304216500996: PASS; best value found [0.304209769873, 0.304209769873]; boxes 2336112; all boxes below target
+j=4 target 0.304216500996: PASS; best value found [0.304206639755, 0.304206639755]; boxes 33044; all boxes below target
+ALL PASS
+
+real	13m24.531s
+user	13m20.683s
+sys	0m0.497s

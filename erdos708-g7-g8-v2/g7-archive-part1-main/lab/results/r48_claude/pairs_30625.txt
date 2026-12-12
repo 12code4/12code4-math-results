@@ -1,0 +1,2 @@
+PAIRS M 30625 STform 4027 beta<=1 3041 pairs 12243066 not_packable 0 (first -1 -1) construction_fail 0 (packable anyway 0; first -1 -1)
+# pairs cpu 27.9

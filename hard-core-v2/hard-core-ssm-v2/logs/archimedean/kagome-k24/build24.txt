@@ -1,0 +1,6 @@
+kill_rank 021 lattice kagome36.lat k 24 policy 0 dmax 3 classes 3 bits 2 states 37960467 transitions 72916314
+dumped
+
+real	0m55.119s
+user	0m54.137s
+sys	0m0.948s

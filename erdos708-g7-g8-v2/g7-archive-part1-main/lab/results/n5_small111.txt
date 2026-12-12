@@ -1,0 +1,349 @@
+Erdős Problem #708 — Task J2: Independent 111-Set Check
+======================================================
+Date: 2026-10-14
+Agent: Gemini
+Runtime: 233.93 seconds (4 worker processes)
+Python Version: 3.12.13
+Method: Exact DP over capped valuation vectors, deduplicated by window key
+Scope: 111 uncertified 5-element sets with 11 <= max(A) <= 14
+Overall Max h: 5 (Expected <= 5)
+
+Summary of Worst-Case h Distribution:
+  h = 4: 12 sets (10.81%)
+  h = 5: 99 sets (89.19%)
+
+Detailed Results for All 111 Sets:
+----------------------------------
+  1. A = [2, 3, 6, 10, 12] (max(A) = 12): max h = 4
+     Worst window I = [1, 12], Period P = 4320, Unique keys = 907
+     Witness B = [6, 8, 9, 10]
+  2. A = [2, 4, 6, 10, 12] (max(A) = 12): max h = 4
+     Worst window I = [1, 12], Period P = 5760, Unique keys = 711
+     Witness B = [6, 8, 10, 12]
+  3. A = [2, 5, 6, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 7200, Unique keys = 1289
+     Witness B = [3, 5, 6, 8, 10]
+  4. A = [2, 6, 7, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 10080, Unique keys = 3074
+     Witness B = [4, 5, 7, 8, 9]
+  5. A = [2, 6, 8, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 11520, Unique keys = 874
+     Witness B = [4, 5, 6, 8, 12]
+  6. A = [2, 6, 9, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 12960, Unique keys = 1429
+     Witness B = [3, 6, 8, 9, 10]
+  7. A = [2, 6, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 15840, Unique keys = 3708
+     Witness B = [4, 5, 8, 9, 11]
+  8. A = [3, 4, 6, 10, 12] (max(A) = 12): max h = 4
+     Worst window I = [1, 12], Period P = 8640, Unique keys = 1291
+     Witness B = [8, 9, 10, 12]
+  9. A = [3, 5, 6, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 10800, Unique keys = 1750
+     Witness B = [4, 5, 6, 9, 10]
+ 10. A = [3, 6, 7, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 15120, Unique keys = 4156
+     Witness B = [5, 6, 7, 8, 9]
+ 11. A = [3, 6, 8, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 17280, Unique keys = 1675
+     Witness B = [4, 6, 8, 9, 10]
+ 12. A = [3, 6, 9, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 19440, Unique keys = 1125
+     Witness B = [3, 6, 9, 10, 12]
+ 13. A = [3, 6, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 23760, Unique keys = 5022
+     Witness B = [5, 6, 8, 9, 11]
+ 14. A = [4, 5, 6, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 14400, Unique keys = 1835
+     Witness B = [4, 5, 8, 9, 10]
+ 15. A = [4, 6, 7, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 20160, Unique keys = 4381
+     Witness B = [4, 7, 8, 9, 10]
+ 16. A = [4, 6, 8, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 23040, Unique keys = 1037
+     Witness B = [4, 6, 8, 10, 12]
+ 17. A = [4, 6, 9, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 25920, Unique keys = 2034
+     Witness B = [5, 6, 8, 9, 12]
+ 18. A = [4, 6, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 31680, Unique keys = 5283
+     Witness B = [4, 8, 9, 10, 11]
+ 19. A = [5, 6, 7, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 25200, Unique keys = 5947
+     Witness B = [5, 7, 8, 9, 10]
+ 20. A = [5, 6, 8, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 28800, Unique keys = 2381
+     Witness B = [5, 6, 8, 10, 12]
+ 21. A = [5, 6, 9, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 32400, Unique keys = 2757
+     Witness B = [5, 6, 9, 10, 12]
+ 22. A = [5, 6, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 39600, Unique keys = 7204
+     Witness B = [5, 8, 9, 10, 11]
+ 23. A = [6, 7, 8, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 40320, Unique keys = 5688
+     Witness B = [6, 7, 8, 10, 12]
+ 24. A = [6, 7, 9, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 45360, Unique keys = 6545
+     Witness B = [6, 7, 9, 10, 12]
+ 25. A = [6, 7, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 55440, Unique keys = 17467
+     Witness B = [7, 8, 9, 10, 11]
+ 26. A = [6, 8, 9, 10, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 51840, Unique keys = 2639
+     Witness B = [6, 8, 9, 10, 12]
+ 27. A = [6, 8, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 63360, Unique keys = 6858
+     Witness B = [6, 8, 10, 11, 12]
+ 28. A = [6, 9, 10, 11, 12] (max(A) = 12): max h = 5
+     Worst window I = [1, 12], Period P = 71280, Unique keys = 7911
+     Witness B = [6, 9, 10, 11, 12]
+ 29. A = [2, 6, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 18720, Unique keys = 5662
+     Witness B = [4, 5, 8, 9, 13]
+ 30. A = [3, 6, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 28080, Unique keys = 7713
+     Witness B = [5, 6, 8, 9, 13]
+ 31. A = [4, 6, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 37440, Unique keys = 8186
+     Witness B = [4, 8, 9, 10, 13]
+ 32. A = [5, 6, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 46800, Unique keys = 11088
+     Witness B = [5, 8, 9, 10, 13]
+ 33. A = [6, 7, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 65520, Unique keys = 23617
+     Witness B = [7, 8, 9, 10, 13]
+ 34. A = [6, 8, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 74880, Unique keys = 10710
+     Witness B = [6, 8, 10, 12, 13]
+ 35. A = [6, 9, 10, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 84240, Unique keys = 12288
+     Witness B = [6, 9, 10, 12, 13]
+ 36. A = [6, 10, 11, 12, 13] (max(A) = 13): max h = 5
+     Worst window I = [1, 13], Period P = 102960, Unique keys = 30567
+     Witness B = [8, 9, 10, 11, 13]
+ 37. A = [2, 3, 6, 10, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 5040, Unique keys = 2070
+     Witness B = [7, 8, 9, 10]
+ 38. A = [2, 3, 6, 12, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 6048, Unique keys = 1670
+     Witness B = [7, 8, 9, 12]
+ 39. A = [2, 3, 10, 12, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 10080, Unique keys = 3864
+     Witness B = [8, 9, 10, 14]
+ 40. A = [2, 4, 6, 12, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 8064, Unique keys = 1266
+     Witness B = [6, 8, 12, 14]
+ 41. A = [2, 5, 6, 12, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 10080, Unique keys = 3864
+     Witness B = [8, 9, 10, 14]
+ 42. A = [2, 6, 7, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 14112, Unique keys = 1974
+     Witness B = [3, 6, 7, 8, 14]
+ 43. A = [2, 6, 8, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 16128, Unique keys = 1570
+     Witness B = [4, 6, 7, 8, 12]
+ 44. A = [2, 6, 9, 10, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 15120, Unique keys = 5272
+     Witness B = [9, 10, 12, 14]
+ 45. A = [2, 6, 9, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 18144, Unique keys = 2682
+     Witness B = [4, 6, 7, 9, 12]
+ 46. A = [2, 6, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 20160, Unique keys = 5658
+     Witness B = [4, 7, 8, 9, 10]
+ 47. A = [2, 6, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 22176, Unique keys = 6510
+     Witness B = [4, 7, 8, 9, 11]
+ 48. A = [2, 6, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 26208, Unique keys = 6579
+     Witness B = [4, 7, 8, 9, 13]
+ 49. A = [2, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 30240, Unique keys = 9842
+     Witness B = [6, 7, 8, 9, 10]
+ 50. A = [3, 4, 6, 10, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 10080, Unique keys = 3864
+     Witness B = [8, 9, 10, 14]
+ 51. A = [3, 4, 6, 12, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 12096, Unique keys = 2442
+     Witness B = [8, 9, 12, 14]
+ 52. A = [3, 4, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 20160, Unique keys = 5658
+     Witness B = [4, 7, 8, 9, 10]
+ 53. A = [3, 5, 6, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 12600, Unique keys = 4058
+     Witness B = [4, 5, 7, 9, 10]
+ 54. A = [3, 5, 6, 12, 14] (max(A) = 14): max h = 4
+     Worst window I = [1, 14], Period P = 15120, Unique keys = 5272
+     Witness B = [9, 10, 12, 14]
+ 55. A = [3, 5, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 25200, Unique keys = 7671
+     Witness B = [5, 7, 8, 9, 10]
+ 56. A = [3, 6, 7, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 17640, Unique keys = 3288
+     Witness B = [4, 5, 7, 9, 14]
+ 57. A = [3, 6, 7, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 21168, Unique keys = 2694
+     Witness B = [4, 6, 7, 9, 14]
+ 58. A = [3, 6, 8, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 20160, Unique keys = 5658
+     Witness B = [4, 7, 8, 9, 10]
+ 59. A = [3, 6, 8, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 24192, Unique keys = 3214
+     Witness B = [4, 7, 8, 9, 12]
+ 60. A = [3, 6, 9, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 22680, Unique keys = 4488
+     Witness B = [5, 6, 7, 9, 12]
+ 61. A = [3, 6, 9, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 27216, Unique keys = 1986
+     Witness B = [3, 6, 9, 12, 14]
+ 62. A = [3, 6, 10, 11, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 27720, Unique keys = 11117
+     Witness B = [5, 7, 8, 9, 11]
+ 63. A = [3, 6, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 30240, Unique keys = 9842
+     Witness B = [6, 7, 8, 9, 10]
+ 64. A = [3, 6, 10, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 32760, Unique keys = 11742
+     Witness B = [5, 7, 8, 9, 13]
+ 65. A = [3, 6, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 33264, Unique keys = 8904
+     Witness B = [6, 7, 8, 9, 11]
+ 66. A = [3, 6, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 39312, Unique keys = 9015
+     Witness B = [6, 7, 8, 9, 13]
+ 67. A = [3, 7, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 35280, Unique keys = 6210
+     Witness B = [5, 7, 8, 9, 14]
+ 68. A = [3, 8, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 40320, Unique keys = 7452
+     Witness B = [6, 7, 8, 10, 12]
+ 69. A = [3, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 45360, Unique keys = 8474
+     Witness B = [6, 7, 9, 10, 12]
+ 70. A = [3, 10, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 55440, Unique keys = 21269
+     Witness B = [7, 8, 9, 10, 11]
+ 71. A = [3, 10, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 65520, Unique keys = 22372
+     Witness B = [7, 8, 9, 10, 13]
+ 72. A = [4, 5, 6, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 20160, Unique keys = 5658
+     Witness B = [4, 7, 8, 9, 10]
+ 73. A = [4, 6, 7, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 28224, Unique keys = 2886
+     Witness B = [4, 7, 8, 9, 14]
+ 74. A = [4, 6, 8, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 32256, Unique keys = 1874
+     Witness B = [4, 6, 8, 12, 14]
+ 75. A = [4, 6, 9, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 30240, Unique keys = 9842
+     Witness B = [6, 7, 8, 9, 10]
+ 76. A = [4, 6, 9, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 36288, Unique keys = 3922
+     Witness B = [6, 7, 8, 9, 12]
+ 77. A = [4, 6, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 40320, Unique keys = 7452
+     Witness B = [6, 7, 8, 10, 12]
+ 78. A = [4, 6, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 44352, Unique keys = 9523
+     Witness B = [6, 7, 8, 11, 12]
+ 79. A = [4, 6, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 52416, Unique keys = 9625
+     Witness B = [6, 7, 8, 12, 13]
+ 80. A = [4, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 60480, Unique keys = 14412
+     Witness B = [7, 8, 9, 10, 12]
+ 81. A = [5, 6, 7, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 35280, Unique keys = 6210
+     Witness B = [5, 7, 8, 9, 14]
+ 82. A = [5, 6, 8, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 40320, Unique keys = 7452
+     Witness B = [6, 7, 8, 10, 12]
+ 83. A = [5, 6, 9, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 37800, Unique keys = 10342
+     Witness B = [5, 7, 9, 10, 12]
+ 84. A = [5, 6, 9, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 45360, Unique keys = 8474
+     Witness B = [6, 7, 9, 10, 12]
+ 85. A = [5, 6, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 50400, Unique keys = 14321
+     Witness B = [5, 8, 9, 10, 14]
+ 86. A = [5, 6, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 55440, Unique keys = 21269
+     Witness B = [7, 8, 9, 10, 11]
+ 87. A = [5, 6, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 65520, Unique keys = 22372
+     Witness B = [7, 8, 9, 10, 13]
+ 88. A = [5, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 75600, Unique keys = 19548
+     Witness B = [5, 9, 10, 12, 14]
+ 89. A = [6, 7, 8, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 56448, Unique keys = 3798
+     Witness B = [6, 7, 8, 12, 14]
+ 90. A = [6, 7, 9, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 52920, Unique keys = 8376
+     Witness B = [6, 7, 9, 10, 14]
+ 91. A = [6, 7, 9, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 63504, Unique keys = 4326
+     Witness B = [6, 7, 9, 12, 14]
+ 92. A = [6, 7, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 70560, Unique keys = 11592
+     Witness B = [7, 8, 9, 10, 14]
+ 93. A = [6, 7, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 77616, Unique keys = 10491
+     Witness B = [7, 8, 9, 11, 14]
+ 94. A = [6, 7, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 91728, Unique keys = 10599
+     Witness B = [7, 8, 9, 13, 14]
+ 95. A = [6, 8, 9, 10, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 60480, Unique keys = 14412
+     Witness B = [7, 8, 9, 10, 12]
+ 96. A = [6, 8, 9, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 72576, Unique keys = 5162
+     Witness B = [6, 8, 9, 12, 14]
+ 97. A = [6, 8, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 80640, Unique keys = 9246
+     Witness B = [6, 8, 10, 12, 14]
+ 98. A = [6, 8, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 88704, Unique keys = 12536
+     Witness B = [6, 8, 11, 12, 14]
+ 99. A = [6, 8, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 104832, Unique keys = 12671
+     Witness B = [6, 8, 12, 13, 14]
+100. A = [6, 9, 10, 11, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 83160, Unique keys = 28398
+     Witness B = [7, 9, 10, 11, 12]
+101. A = [6, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 90720, Unique keys = 15820
+     Witness B = [6, 9, 10, 12, 14]
+102. A = [6, 9, 10, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 98280, Unique keys = 29956
+     Witness B = [7, 9, 10, 12, 13]
+103. A = [6, 9, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 99792, Unique keys = 14311
+     Witness B = [6, 9, 11, 12, 14]
+104. A = [6, 9, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 117936, Unique keys = 14497
+     Witness B = [6, 9, 12, 13, 14]
+105. A = [6, 10, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 110880, Unique keys = 39739
+     Witness B = [8, 9, 10, 11, 14]
+106. A = [6, 10, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 131040, Unique keys = 41790
+     Witness B = [8, 9, 10, 13, 14]
+107. A = [6, 11, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 144144, Unique keys = 36304
+     Witness B = [8, 9, 11, 13, 14]
+108. A = [7, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 105840, Unique keys = 15816
+     Witness B = [7, 9, 10, 12, 14]
+109. A = [8, 9, 10, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 120960, Unique keys = 18982
+     Witness B = [8, 9, 10, 12, 14]
+110. A = [9, 10, 11, 12, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 166320, Unique keys = 54320
+     Witness B = [9, 10, 11, 12, 14]
+111. A = [9, 10, 12, 13, 14] (max(A) = 14): max h = 5
+     Worst window I = [1, 14], Period P = 196560, Unique keys = 57069
+     Witness B = [9, 10, 12, 13, 14]

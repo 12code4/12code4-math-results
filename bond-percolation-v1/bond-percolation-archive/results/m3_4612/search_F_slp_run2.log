@@ -1,0 +1,26 @@
+fcore_m3.py --region F --engine /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/bin/fcore_engine_m3 --p0 0.708979 --r1 0.01 --dpmax 2e-4 --budget 5400 --save /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/F_inc2.json (python 3.13.18, numpy 2.5.3)
+    fcore_engine_m3: stage 1: 132 states x 105 parts -> 1064 states, 8 live tips, 11 bits
+    fcore_engine_m3: stage 2: 1064 states x 132 parts -> 12168 states, 10 live tips, 14 bits
+    fcore_engine_m3: stage 3: 12168 states x 105 parts -> 98016 states, 12 live tips, 17 bits
+    fcore_engine_m3: stage 4: 98016 states x 132 parts -> 1134864 states, 14 live tips, 21 bits
+    fcore_engine_m3: stage 5: 1134864 states x 105 parts -> 197726 states, 12 live tips, 18 bits
+    fcore_engine_m3: built, 197726 final states
+F: n=12, 6 units (3 cores on 132 cyclic-NC(6) partitions); engine build 23.4s; realised 197726 of NC(12)=208012; 1961256 covers verified finer->coarser (3.0s)
+  start: crit(x0) = 2.548e-12, p0 = 0.708979000
+  start point true-feasible at p0 (float check)
+  it 10: p^=0.708890246 violated -4.33e-05 (new cut); inc p=0.708979000; cuts=10 r1=0.01 flows=11 (85s)
+  it 16: p^=0.708897434 violated -1.84e-06 (known cut); inc p=0.708979000; cuts=15 r1=0.005 flows=17 (154s)
+  it 20: NEW incumbent p=0.708911592 (gain 6.74e-05) crit=1.00e-09 |dx|1=5.00e-03 r1=0.01 cuts=18 flows=21 adj=36 (204s)
+  it 26: p^=0.708892320 violated -6.55e-07 (known cut); inc p=0.708911592; cuts=23 r1=0.005 flows=27 (281s)
+  it 27: p^=0.708898868 violated -3.71e-07 (known cut); inc p=0.708911592; cuts=23 r1=0.0025 flows=28 (297s)
+  it 28: p^=0.708903940 violated -1.39e-07 (known cut); inc p=0.708911592; cuts=23 r1=0.00125 flows=29 (313s)
+  it 29: p^=0.708907333 violated -3.45e-08 (known cut); inc p=0.708911592; cuts=23 r1=0.000625 flows=30 (332s)
+  it 30: p^=0.708909087 violated -1.67e-05 (new cut); inc p=0.708911592; cuts=24 r1=0.000625 flows=31 (345s)
+  it 31: NEW incumbent p=0.708909231 (gain 2.36e-06) crit=1.00e-09 |dx|1=6.25e-04 r1=0.00125 cuts=24 flows=32 adj=66 (363s)
+  it 32: p^=0.708905769 violated -3.30e-08 (known cut); inc p=0.708909231; cuts=24 r1=0.000625 flows=33 (374s)
+  it 33: p^=0.708907357 violated -8.74e-09 (known cut); inc p=0.708909231; cuts=24 r1=0.000313 flows=34 (389s)
+  it 34: p^=0.708908206 violated -2.27e-09 (known cut); inc p=0.708909231; cuts=24 r1=0.000156 flows=35 (402s)
+  it 35: NEW incumbent p=0.708908678 (gain 5.52e-07) crit=1.00e-09 |dx|1=1.56e-04 r1=0.000313 cuts=24 flows=36 adj=90 (420s)
+  it 36: p^=0.708907812 violated -2.22e-09 (known cut); inc p=0.708908678; cuts=24 r1=0.000156 flows=37 (438s)
+  it 37: NEW incumbent p=0.708908232 (gain 4.47e-07) crit=1.46e-09 |dx|1=1.51e-04 r1=0.000313 cuts=24 flows=38 adj=114 (461s)
+  it 38: p^=0.708907432 violated -2.21e-09 (known cut); inc p=0.708908232; cuts=24 r1=0.000156 flows=39 (472s)

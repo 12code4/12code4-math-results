@@ -1,0 +1,185 @@
+# Referee 2, 2026-12-07. Code: problems/polycubes/src/referee2/ (run_all.sh). Refereed tree: commit 7e25c9d5 (claude/jolly-hypatia-spefkb).
+# Machine: Claude Code cloud container, 4 cores, Python 3.13.18, python-flint 0.9.0, sympy 1.14.0. No PC job.
+
+## brute force (Redelmeier; BFS assertions (a)-(d))
+d=2 nmax=12 mutant=None counts=[1, 2, 6, 19, 63, 216, 760, 2725, 9910, 36446, 135268, 505861]
+  order std: failures 0
+  order split: failures 0
+  order rev: failures 0
+  order rand1: failures 0
+
+real	0m59.637s
+user	0m59.248s
+sys	0m0.027s
+d=3 nmax=9 mutant=None counts=[1, 3, 15, 86, 534, 3481, 23502, 162913, 1152870]
+  order std: failures 0
+  order rand2: failures 0
+
+real	0m48.531s
+user	0m48.234s
+sys	0m0.023s
+d=4 nmax=7 mutant=None counts=[1, 4, 28, 234, 2162, 21272, 218740]
+  order std: failures 0
+  order split: failures 0
+  order rand3: failures 0
+
+real	0m11.502s
+user	0m11.341s
+sys	0m0.000s
+d=5 nmax=6 mutant=None counts=[1, 5, 45, 495, 6095, 80617]
+  order std: failures 0
+  order rand4: failures 0
+
+real	0m2.641s
+user	0m2.635s
+sys	0m0.000s
+d=6 nmax=6 mutant=None counts=[1, 6, 66, 901, 13881, 231008]
+  order std: failures 0
+  order rand5: failures 0
+
+real	0m7.457s
+user	0m7.419s
+sys	0m0.004s
+d=7 nmax=5 mutant=None counts=[1, 7, 91, 1484, 27468]
+  order std: failures 0
+  order rand6: failures 0
+
+real	0m0.780s
+user	0m0.776s
+sys	0m0.004s
+d=8 nmax=5 mutant=None counts=[1, 8, 120, 2276, 49204]
+  order std: failures 0
+  order rand7: failures 0
+
+real	0m1.397s
+user	0m1.384s
+sys	0m0.000s
+
+## mutation controls (wrong extra exclusions; detector = child outside S(v) only)
+d=2 nmax=7 mutant=later_sibs counts=[1, 2, 6, 19, 63, 216, 760]
+  order std: failures 241 first (7, ('child-outside-S', 164, 2))
+d=3 nmax=5 mutant=later_sibs counts=[1, 3, 15, 86, 534]
+  order std: failures 51 first (5, ('child-outside-S', 1112, 4))
+d=2 nmax=7 mutant=plus_f counts=[1, 2, 6, 19, 63, 216, 760]
+  order std: failures 439 first (7, ('child-outside-S', 165, 2))
+d=3 nmax=5 mutant=plus_f counts=[1, 3, 15, 86, 534]
+  order std: failures 128 first (5, ('child-outside-S', 1113, 4))
+d=2 nmax=7 mutant=ggp counts=[1, 2, 6, 19, 63, 216, 760]
+  order std: failures 128 first (7, ('child-outside-S', 181, 3))
+d=3 nmax=5 mutant=ggp counts=[1, 3, 15, 86, 534]
+  order std: failures 17 first (5, ('child-outside-S', 1125, 5))
+
+## grammar-tree counts and truncated supersolution test
+d=2 N=40 order=std reachable non-root types: 14
+g_d(n) = [1, 4, 18, 76, 315, 1304, 5424, 22700, 95608, 405160, 1726814, 7398638, 31852890, 137737940, 597997483, 2605771714, 11392806427, 49964664796, 219748845688, 969005934692, 4283288575662, 18975923813358, 84243140211903, 374722940899360, 1669837333932179, 7453761204852176, 33324842818795975, 149214171737039518, 669056828706313887, 3003943786822533892, 13504056156616263255, 60778598659601654180, 273856997446017476504, 1235260363161900562650, 5577394355464581793825, 25206977126258167190422, 114026732575468723313145, 516262314557558933908814, 2339346808261255320953357, 10608720667060985839845864]
+1/x = F_d/(Wq) = 5.336101
+max over types of T^(<=N)(x) / (B q^|S|) = 0.746114  (must be <= 1)
+T_root^(<=N)(x) = 0.890401; ratios g(n+1)/g(n): [4.0, 4.5, 4.2222, 4.1447, 4.1397, 4.1595, 4.1851, 4.2118, 4.2377, 4.2621, 4.2846, 4.3052, 4.3242, 4.3416, 4.3575, 4.3721, 4.3856, 4.3981, 4.4096, 4.4203, 4.4302, 4.4395, 4.4481, 4.4562, 4.4638, 4.4709, 4.4776, 4.4839, 4.4898, 4.4954, 4.5008, 4.5058, 4.5106, 4.5152, 4.5195, 4.5236, 4.5276, 4.5313, 4.5349]
+
+real	0m0.083s
+user	0m0.079s
+sys	0m0.004s
+d=2 N=20 order=split reachable non-root types: 15
+g_d(n) = [1, 4, 18, 76, 315, 1304, 5424, 22700, 95607, 405146, 1726695, 7397825, 31847963, 137710202, 597848734, 2605000448, 11388903026, 49945259831, 219653673814, 968543999604]
+1/x = F_d/(Wq) = 5.336101
+max over types of T^(<=N)(x) / (B q^|S|) = 0.741248  (must be <= 1)
+T_root^(<=N)(x) = 0.876812; ratios g(n+1)/g(n): [4.0, 4.5, 4.2222, 4.1447, 4.1397, 4.1595, 4.1851, 4.2118, 4.2376, 4.2619, 4.2844, 4.305, 4.324, 4.3414, 4.3573, 4.3719, 4.3854, 4.3979, 4.4094]
+d=2 N=20 order=rev reachable non-root types: 14
+g_d(n) = [1, 4, 18, 76, 315, 1304, 5424, 22700, 95608, 405160, 1726814, 7398638, 31852890, 137737940, 597997483, 2605771714, 11392806427, 49964664796, 219748845688, 969005934692]
+1/x = F_d/(Wq) = 5.336101
+max over types of T^(<=N)(x) / (B q^|S|) = 0.741245  (must be <= 1)
+T_root^(<=N)(x) = 0.876829; ratios g(n+1)/g(n): [4.0, 4.5, 4.2222, 4.1447, 4.1397, 4.1595, 4.1851, 4.2118, 4.2377, 4.2621, 4.2846, 4.3052, 4.3242, 4.3416, 4.3575, 4.3721, 4.3856, 4.3981, 4.4096]
+d=3 N=18 order=std reachable non-root types: 66
+g_d(n) = [1, 6, 45, 344, 2670, 21078, 169066, 1375116, 11319788, 94151564, 790135055, 6682786592, 56908804949, 487549843078, 4199367820059, 36343500314652, 315890577058228, 2756339515450518]
+1/x = F_d/(Wq) = 9.864869
+max over types of T^(<=N)(x) / (B q^|S|) = 0.811795  (must be <= 1)
+T_root^(<=N)(x) = 0.402089; ratios g(n+1)/g(n): [6.0, 7.5, 7.6444, 7.7616, 7.8944, 8.021, 8.1336, 8.2319, 8.3174, 8.3922, 8.4578, 8.5157, 8.5672, 8.6132, 8.6545, 8.6918, 8.7256]
+
+real	0m0.186s
+user	0m0.182s
+sys	0m0.000s
+d=3 N=12 order=split reachable non-root types: 69
+g_d(n) = [1, 6, 45, 344, 2670, 21078, 169066, 1375116, 11319779, 94151273, 790129460, 6682702205]
+1/x = F_d/(Wq) = 9.864869
+max over types of T^(<=N)(x) / (B q^|S|) = 0.795048  (must be <= 1)
+T_root^(<=N)(x) = 0.372228; ratios g(n+1)/g(n): [6.0, 7.5, 7.6444, 7.7616, 7.8944, 8.021, 8.1336, 8.2319, 8.3174, 8.3921, 8.4577]
+d=4 N=10 order=std reachable non-root types: 278
+g_d(n) = [1, 8, 84, 936, 10810, 128352, 1558172, 19259592, 241607685, 3068601688]
+1/x = F_d/(Wq) = 14.803956
+max over types of T^(<=N)(x) / (B q^|S|) = 0.847189  (must be <= 1)
+T_root^(<=N)(x) = 0.208321; ratios g(n+1)/g(n): [8.0, 10.5, 11.1429, 11.5491, 11.8735, 12.1398, 12.3604, 12.5448, 12.7008]
+
+real	0m0.534s
+user	0m0.530s
+sys	0m0.000s
+d=5 N=7 order=std reachable non-root types: 1130
+g_d(n) = [1, 10, 135, 1980, 30475, 485462, 7938005]
+1/x = F_d/(Wq) = 19.945097
+max over types of T^(<=N)(x) / (B q^|S|) = 0.873922  (must be <= 1)
+T_root^(<=N)(x) = 0.128491; ratios g(n+1)/g(n): [10.0, 13.5, 14.6667, 15.3914, 15.9298, 16.3514]
+
+real	0m2.393s
+user	0m2.380s
+sys	0m0.004s
+
+## certificates
+d= 2: q>=1 True; max (P,r) ratio = 0.999999999558 at (0, 0) (<=1: True); 1/x = 4.701912; K = [2.91895 +/- 3.55e-6]; K<3: True; type-level max ratio over 14 types = 0.999999999558 (<=1: True)
+d= 3: q>=1 True; max (P,r) ratio = 0.999999999796 at (1, 0) (<=1: True); 1/x = 9.425874; K = [2.80551 +/- 2.26e-6]; K<3: True; type-level max ratio over 66 types = 0.999999999796 (<=1: True)
+d= 4: q>=1 True; max (P,r) ratio = 0.999999999874 at (2, 0) (<=1: True); 1/x = 14.504793; K = [2.68812 +/- 1.40e-6]; K<3: True; type-level max ratio over 278 types = 0.999999999874 (<=1: True)
+d= 5: q>=1 True; max (P,r) ratio = 0.999999999911 at (3, 0) (<=1: True); 1/x = 19.735432; K = [2.60260 +/- 2.08e-6]; K<3: True; type-level max ratio over 1130 types = 0.999999999911 (<=1: True)
+d= 6: q>=1 True; max (P,r) ratio = 0.999999999932 at (4, 0) (<=1: True); 1/x = 25.040112; K = [2.54091 +/- 1.84e-6]; K<3: True
+d= 7: q>=1 True; max (P,r) ratio = 0.999999999945 at (5, 0) (<=1: True); 1/x = 30.385562; K = [2.49513 +/- 1.79e-6]; K<3: True
+d= 8: q>=1 True; max (P,r) ratio = 0.999999999954 at (6, 0) (<=1: True); 1/x = 35.755613; K = [2.46008 +/- 9.50e-7]; K<3: True
+d= 9: q>=1 True; max (P,r) ratio = 0.999999999961 at (7, 0) (<=1: True); 1/x = 41.141572; K = [2.43249 +/- 3.05e-6]; K<3: True
+d=10: q>=1 True; max (P,r) ratio = 0.999999999966 at (8, 0) (<=1: True); 1/x = 46.538380; K = [2.41027 +/- 3.85e-6]; K<3: True
+d=11: q>=1 True; max (P,r) ratio = 0.999999999970 at (9, 0) (<=1: True); 1/x = 51.942906; K = [2.39200 +/- 6.42e-7]; K<3: True
+d=12: q>=1 True; max (P,r) ratio = 0.999999999973 at (10, 0) (<=1: True); 1/x = 57.353112; K = [2.37674 +/- 1.52e-6]; K<3: True
+
+## Steps 3-6
+A. exact F_d/(Wq), K_d = (F_d/(Wq) - (2d-3)e) 2d/e
+  d= 2  F/(Wq)=5.336101  K=[3.8521676 +/- 2.68e-8]  K<3:False  K<53/24+15/(2d) [5.9583]:True
+  d= 3  F/(Wq)=9.864869  K=[3.7744942 +/- 3.55e-8]  K<3:False  K<53/24+15/(2d) [4.7083]:True
+  d= 4  F/(Wq)=14.803956  K=[3.5685693 +/- 2.00e-8]  K<3:False  K<53/24+15/(2d) [4.0833]:True
+  d= 5  F/(Wq)=19.945097  K=[3.3739132 +/- 1.41e-8]  K<3:False  K<53/24+15/(2d) [3.7083]:True
+  d= 6  F/(Wq)=25.192312  K=[3.2128053 +/- 8.77e-9]  K<3:False  K<53/24+15/(2d) [3.4583]:True
+  d= 7  F/(Wq)=30.499729  K=[3.0831239 +/- 3.91e-8]  K<3:False  K<53/24+15/(2d) [3.2798]:True
+  d= 8  F/(Wq)=35.843726  K=[2.9787169 +/- 4.19e-9]  K<3:True  K<53/24+15/(2d) [3.1458]:True
+  d= 9  F/(Wq)=41.211250  K=[2.8938880 +/- 4.10e-8]  K<3:True  K<53/24+15/(2d) [3.0417]:True
+  d=10  F/(Wq)=46.594633  K=[2.8241493 +/- 4.73e-8]  K<3:True  K<53/24+15/(2d) [2.9583]:True
+  d=11  F/(Wq)=51.989131  K=[2.7661179 +/- 1.35e-8]  K<3:True  K<53/24+15/(2d) [2.8902]:True
+  d=12  F/(Wq)=57.391681  K=[2.7172664 +/- 9.41e-9]  K<3:True  K<53/24+15/(2d) [2.8333]:True
+  d=2: (Wq^-mu - (q-1))/s^3 = [4.8555545 +/- 1.29e-8]
+  d=3: (Wq^-mu - (q-1))/s^3 = [2.7508501 +/- 4.81e-8]
+  d=13: (Wq^-mu - (q-1))/s^3 = [0.60322871 +/- 2.48e-9]
+  d=100: (Wq^-mu - (q-1))/s^3 = [0.49322670 +/- 3.83e-9]
+  d=10000: (Wq^-mu - (q-1))/s^3 = [0.49990033 +/- 4.92e-9]
+  d=200000: (Wq^-mu - (q-1))/s^3 = [0.49999500 +/- 8.13e-10]
+B. Lemma C condition at s = 1/(2d), d = 2..200000: 0 failures/undecided
+
+real	0m1.157s
+user	0m1.116s
+sys	0m0.018s
+  d=13: K_d(direct) = [2.6756998 +/- 3.36e-8]  vs 53/24+15/(2d) = 2.785256
+  d=50: K_d(direct) = [2.3168799 +/- 3.98e-8]  vs 53/24+15/(2d) = 2.358333
+  d=199: K_d(direct) = [2.2340574 +/- 2.55e-8]  vs 53/24+15/(2d) = 2.246022
+  d=940: K_d(direct) = [2.2136800 +/- 3.65e-8]  vs 53/24+15/(2d) = 2.216312
+  d=2975: K_d(direct) = [2.2100168 +/- 3.00e-8]  vs 53/24+15/(2d) = 2.210854
+C. direct F_d/(Wq), d = 13..3000 (sparse above 200): Thm2 failures 0, Lemma T failures 0
+
+real	0m2.408s
+user	0m2.347s
+sys	0m0.048s
+D. Taylor coefficients of f: [1, -3, 53/24, 189/16, 162263/1440, -23385/16]
+E. circle |z|=1/26, 20000 arcs: M3 >= [14.87850058 +/- 1.61e-9],  M3 <= [14.93734493 +/- 1.45e-9];  certified M3 <= 15: True
+
+real	0m2.687s
+user	0m2.676s
+sys	0m0.000s
+
+## turn-rule-only probe (heuristic, floats)
+d=  5: turn-only rate = 20.72365;  (rate - 2de)/e = -2.3762
+d= 10: turn-only rate = 47.71789;  (rate - 2de)/e = -2.4456
+d= 20: turn-only rate = 102.00494;  (rate - 2de)/e = -2.4745
+d= 50: turn-only rate = 265.05918;  (rate - 2de)/e = -2.4902
+d=100: turn-only rate = 536.87382;  (rate - 2de)/e = -2.4952
+d=200: turn-only rate = 1080.52353;  (rate - 2de)/e = -2.4976

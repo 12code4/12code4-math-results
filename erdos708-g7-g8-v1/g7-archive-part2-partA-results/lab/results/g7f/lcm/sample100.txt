@@ -1,0 +1,3 @@
+M 100 gpool 4 opool 62 Gsets 16 nodes 2355109 cutL3 341133 cutUB 294933 allS 0 residue 1737339 ubnew 5208351 time 98.42
+M 100 distinctP 93212 maximalP 42356 stage1 100.4 prep 55.0
+sample 300 {'OK': 300} mean 0.6319 median 0.0579 p90 0.9384 max 58.6817 est_stage2 26764 s

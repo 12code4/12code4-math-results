@@ -1,0 +1,89 @@
+# commit 367863ca2fed4d2c9bbf13e9b4c3a0662a2cd8fc ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           3           0           3           6
+--- zd 2 k=8
+certified mu <= 1750470509818/637820063473 = 2.7444582102 (rounded up)
+lattice Z^2 policy_alt 1 k 8 states 74 transitions 174 build_cpu 0.0s
+policy round 0: lam 2.744458210180, switched 27
+policy round 1: lam 2.737428931603, switched 9
+policy round 2: lam 2.737184728412, switched 0
+reachable states 74
+certified mu <= 659377146778/240896107571 = 2.7371847285 (rounded up)
+--- zd 2 k=10
+certified mu <= 621393012124/228050952792 = 2.7247990176 (rounded up)
+lattice Z^2 policy_alt 1 k 10 states 364 transitions 846 build_cpu 0.0s
+policy round 0: lam 2.724799017564, switched 149
+policy round 1: lam 2.719223140119, switched 53
+policy round 2: lam 2.718596593464, switched 1
+policy round 3: lam 2.718596523188, switched 0
+reachable states 364
+certified mu <= 845023511496/310830792391 = 2.7185965232 (rounded up)
+--- zd 2 k=12
+certified mu <= 30198949473/11138376551 = 2.7112523387 (rounded up)
+lattice Z^2 policy_alt 1 k 12 states 1907 transitions 4364 build_cpu 0.0s
+policy round 0: lam 2.711252338668, switched 821
+policy round 1: lam 2.706178200437, switched 269
+policy round 2: lam 2.705812189232, switched 23
+policy round 3: lam 2.705810919853, switched 1
+policy round 4: lam 2.705810919418, switched 0
+reachable states 1907
+certified mu <= 28823721858/10652526254 = 2.7058109195 (rounded up)
+--- zd 2 k=14
+certified mu <= 29430452553/10894622378 = 2.7013742682 (rounded up)
+lattice Z^2 policy_alt 1 k 14 states 10397 transitions 23518 build_cpu 0.0s
+policy round 0: lam 2.701374267980, switched 4847
+policy round 1: lam 2.696942724549, switched 1548
+policy round 2: lam 2.696443639265, switched 184
+policy round 3: lam 2.696437752439, switched 13
+policy round 4: lam 2.696437703772, switched 0
+reachable states 10397
+certified mu <= 36906561766/13687155358 = 2.6964377039 (rounded up)
+--- zd 3 k=8
+certified mu <= 3087906760565/646280079121 = 4.7779698932 (rounded up)
+lattice Z^3 policy_alt 1 k 8 states 237 transitions 929 build_cpu 0.0s
+policy round 0: lam 4.777969893119, switched 239
+policy round 1: lam 4.772882593759, switched 41
+policy round 2: lam 4.772804181447, switched 0
+reachable states 237
+certified mu <= 3408746334722/714202008951 = 4.7728041815 (rounded up)
+--- zd 3 k=10
+certified mu <= 1726663065417/362756716710 = 4.7598376154 (rounded up)
+lattice Z^3 policy_alt 1 k 10 states 3084 transitions 12525 build_cpu 0.0s
+policy round 0: lam 4.759837615343, switched 3910
+policy round 1: lam 4.755775081958, switched 641
+policy round 2: lam 4.755512581341, switched 43
+policy round 3: lam 4.755511298725, switched 2
+policy round 4: lam 4.755511288348, switched 0
+reachable states 3084
+certified mu <= 2937617058046/617728963285 = 4.7555112884 (rounded up)
+--- zd 3 k=12
+certified mu <= 890328970132/187535390085 = 4.7475250924 (rounded up)
+lattice Z^3 policy_alt 1 k 12 states 46562 transitions 190653 build_cpu 0.0s
+policy round 0: lam 4.747525092340, switched 68228
+policy round 1: lam 4.743889311793, switched 10083
+policy round 2: lam 4.743680503409, switched 1117
+policy round 3: lam 4.743678070300, switched 129
+policy round 4: lam 4.743678045368, switched 19
+policy round 5: lam 4.743678044427, switched 9
+policy round 6: lam 4.743678044277, switched 0
+reachable states 46562
+certified mu <= 854885086751/180215663620 = 4.7436780443 (rounded up)
+--- zd 3 k=14
+certified mu <= 644474096102/136004286198 = 4.7386307750 (rounded up)
+lattice Z^3 policy_alt 1 k 14 states 759774 transitions 3112381 build_cpu 0.9s
+policy round 0: lam 4.738630774932, switched 1237957
+policy round 1: lam 4.735383997678, switched 173488
+policy round 2: lam 4.735152954518, switched 23462
+policy round 3: lam 4.735149167398, switched 3484
+policy round 4: lam 4.735149128827, switched 676
+policy round 5: lam 4.735149127691, switched 207
+policy round 6: lam 4.735149127606, switched 92
+policy round 7: lam 4.735149127595, switched 28
+policy round 8: lam 4.735149127594, switched 2
+policy round 9: lam 4.735149127594, switched 0
+reachable states 759774
+certified mu <= 137747944713/29090518799 = 4.7351491277 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.68
+	Maximum resident set size (kbytes): 55504

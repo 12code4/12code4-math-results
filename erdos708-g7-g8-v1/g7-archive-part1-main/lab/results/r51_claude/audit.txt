@@ -1,0 +1,7 @@
+# audit: 109 settled M (from log lines with verdict SETTLED), 61 ST-form M not settled
+# every ST-form M in [265, 440] settled: True
+# settled below 265: 126 150 200 220 222 225 230 232 238 242 245 247 250 252 255 259 261
+OPEN 125 128 130 132 133 135 136 138 140 143 144 145 147 152 153 154 155 156 160 161 162 165 168 169 170 171 174 175 176 180 182 184 186 187 189 190 192 195 196 198 203 204 207 208 209 210 216 217 221 224 228 231 234 240 243 246 248 253 256 260 264
+# per-M consistency failures (count / histogram / duplicates / max / H <= 9): 0
+# totals {'H7': 119170, 'H8': 562348, 'H9': 175298, 's0': 852630, 's1': 4186, 'surv': 856816}
+# non-SETTLED log verdicts: {'INCOMPLETE_DP': 1}

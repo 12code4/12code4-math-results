@@ -1,0 +1,1255 @@
+{
+ "meta": {
+  "harvested": "2026-12-07",
+  "method": "OpenAlex works?filter=cites:<id> for W3177510020 (G-P, CPC 2023), W3177926420 (G-P part II preprint), W2953448550 (B-S, Algorithmica 2022), W3116149600 (B-S, LATIN 2020), W1964063518 (BBR, Combinatorica 2010), W2596033460 (BBR, ENDM 2009); Semantic Scholar graph API /citations for arXiv:2107.06272 (= arXiv:1908.03426 = CPC DOI, one S2 record), arXiv:1906.11447, DOI:10.1016/j.endm.2009.07.076 (S2 record carrying the BBR citations). Merged by DOI or normalised title.",
+  "counts": {
+   "openalex_distinct": 55,
+   "total_distinct": 70
+  },
+  "seed_records_openalex": {
+   "GP1": [
+    {
+     "id": "https://openalex.org/W3177510020",
+     "title": "On the exponential growth rates of lattice animals and interfaces",
+     "publication_year": 2023,
+     "cited_by_count": 11,
+     "doi": "https://doi.org/10.1017/s0963548323000214",
+     "type": "article"
+    },
+    {
+     "id": "https://openalex.org/W3177926420",
+     "title": "On the exponential growth rates of lattice animals and interfaces II: new asymptotic bounds",
+     "publication_year": 2021,
+     "cited_by_count": 1,
+     "doi": "https://doi.org/10.48550/arxiv.2107.06272",
+     "type": "preprint"
+    }
+   ],
+   "BS": [
+    {
+     "id": "https://openalex.org/W2953448550",
+     "title": "Improved Upper Bounds on the Growth Constants of Polyominoes and Polycubes",
+     "publication_year": 2022,
+     "cited_by_count": 17,
+     "doi": "https://doi.org/10.1007/s00453-022-00948-6",
+     "type": "article"
+    },
+    {
+     "id": "https://openalex.org/W3116149600",
+     "title": "Improved Upper Bounds on the Growth Constants of Polyominoes and Polycubes",
+     "publication_year": 2020,
+     "cited_by_count": 13,
+     "doi": "https://doi.org/10.1007/978-3-030-61792-9_42",
+     "type": "conference-paper"
+    }
+   ],
+   "BBR": [
+    {
+     "id": "https://openalex.org/W1964063518",
+     "title": "Formulae and growth rates of high-dimensional polycubes",
+     "publication_year": 2010,
+     "cited_by_count": 35,
+     "doi": "https://doi.org/10.1007/s00493-010-2448-8",
+     "type": "article"
+    },
+    {
+     "id": "https://openalex.org/W2596033460",
+     "title": "Formulae and Growth Rates of High-Dimensional Polycubes",
+     "publication_year": 2009,
+     "cited_by_count": 1,
+     "doi": "https://doi.org/10.1016/j.endm.2009.07.076",
+     "type": "article"
+    }
+   ]
+  }
+ },
+ "citers": [
+  {
+   "year": 2026,
+   "title": "A short proof of an upper bound on the growth constant of polyiamonds",
+   "authors": [
+    "Vuong Bui"
+   ],
+   "venue": "Proceedings of the American Mathematical Society",
+   "id": "https://doi.org/10.1090/proc/17637",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "Advanced modeling approach to percolation on lattices: analysis of complex systems and their implications",
+   "authors": [
+    "Muhammad Imran Shahid"
+   ],
+   "venue": "Big Data and Information Analytics",
+   "id": "https://doi.org/10.3934/bdia.2026007",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "Boltzmann Brain-Death",
+   "authors": [
+    "Ira Wolfson"
+   ],
+   "venue": "PhilPapers (PhilPapers Foundation)",
+   "id": "https://doi.org/10.5281/zenodo.21964415",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "Compact Representation of Convex Polyominoes and Polycubes",
+   "authors": [
+    "Natan Melzer"
+   ],
+   "venue": "York University Digital Library (York University)",
+   "id": "W7225517935",
+   "cites": [
+    "B-S",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "On Boundedness of Zeros of the Independence Polynomial of Tori",
+   "authors": [
+    "David de Boer",
+    "Pjotr Buys",
+    "Han Peters",
+    "Guus Regts"
+   ],
+   "venue": "Simons symposia",
+   "id": "https://doi.org/10.1007/978-3-032-04048-0_13",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "Polycubes and polycube ideals",
+   "authors": [
+    "Ayesha Asloob Qureshı",
+    "Dharm Veer"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2610.12191",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2026,
+   "title": "Succinct Representation of Convex Polyominoes",
+   "authors": [
+    "Shahin Kamali",
+    "Natan Melzer"
+   ],
+   "venue": "Data Compression Conference",
+   "id": "https://doi.org/10.1109/DCC66757.2026.00049",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "A convolutional approach to bounding the number of polyominoes",
+   "authors": [
+    "Vuong Bui"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2511.00461",
+   "cites": [
+    "B-S",
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "Bounding Klarner’s constant from above using a simple recurrence",
+   "authors": [
+    "Vuong Bui"
+   ],
+   "venue": "Archiv der Mathematik",
+   "id": "https://doi.org/10.1007/s00013-024-02099-2",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "Existence and bounds of growth constants for restricted walks, surfaces, and generalisations",
+   "authors": [
+    "Sun Woo P. Kim",
+    "Gabriele Pinna"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2509.04568",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "Inverse Tiling of 2D Finite Domains",
+   "authors": [
+    "Rulin Chen",
+    "Xuyang Ma",
+    "Praveer Tewari",
+    "Chi‐Wing Fu",
+    "Peng Song"
+   ],
+   "venue": "SIGGRAPH Asia Conference Papers",
+   "id": "https://doi.org/10.1145/3757377.3763834",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "Near-Critical and Finite-Size Scaling for High-Dimensional Lattice Trees and Animals",
+   "authors": [
+    "Yucheng Liu",
+    "Gordon Slade"
+   ],
+   "venue": "Journal of Statistical Physics",
+   "id": "https://doi.org/10.1007/s10955-025-03414-z",
+   "cites": [
+    "BBR",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "The role of sequence information in minimal models of molecular assembly",
+   "authors": [
+    "Jeremy Guntoro",
+    "Thomas E. Ouldridge"
+   ],
+   "venue": "Journal of Physics Complexity",
+   "id": "https://doi.org/10.1088/2632-072x/adfa80",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2025,
+   "title": "Uniform Sampling of Fixed Size Polyominoes",
+   "authors": [
+    "David Coupier",
+    "Julien Gheysens",
+    "Nicolas Wicker"
+   ],
+   "venue": "Methodology And Computing In Applied Probability",
+   "id": "https://doi.org/10.1007/s11009-025-10236-9",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2024,
+   "title": "Counting Polyominoes, Revisited",
+   "authors": [
+    "Gill Barequet",
+    "Gil Ben-Shachar"
+   ],
+   "venue": "Algorithmica",
+   "id": "https://doi.org/10.1007/s00453-026-01392-6",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2024,
+   "title": "Self‐avoiding walks and polygons on hyperbolic graphs",
+   "authors": [
+    "Christoforos Panagiotis"
+   ],
+   "venue": "Journal of Graph Theory",
+   "id": "https://doi.org/10.1002/jgt.23087",
+   "cites": [
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2024,
+   "title": "Smooth squared, triangular, and hexagonal bargraphs",
+   "authors": [
+    "Toufik Mansour"
+   ],
+   "venue": "Applicable Analysis and Discrete Mathematics",
+   "id": "https://doi.org/10.2298/aadm220603003m",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "A novel method for the 3D inhomogeneous percolation on the Lattice with its application",
+   "authors": [
+    "Muhammad Imran Shahid",
+    "Neal N. Xiong",
+    "Jing-Li Ren"
+   ],
+   "venue": "Results in Physics",
+   "id": "https://doi.org/10.1016/j.rinp.2023.106275",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "An Asymptotic Lower Bound on the Number of Polyominoes",
+   "authors": [
+    "Vuong Bui"
+   ],
+   "venue": "Annals of Combinatorics",
+   "id": "https://doi.org/10.1007/s00026-023-00675-x",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "Analyticity Results in Bernoulli Percolation",
+   "authors": [
+    "Agelos Georgakopoulos",
+    "Christoforos Panagiotis"
+   ],
+   "venue": "Memoirs of the American Mathematical Society",
+   "id": "https://doi.org/10.1090/memo/1431",
+   "cites": [
+    "BBR",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "Closed-Loop Control of Magnetic Modular Cubes for 2D Self-Assembly",
+   "authors": [
+    "Yitong Lu",
+    "Anuruddha Bhattacharjee",
+    "Conlan C. Taylor",
+    "Julien Leclerc",
+    "Jason M. O’Kane",
+    "Min Jun Kim"
+   ],
+   "venue": "IEEE Robotics and Automation Letters",
+   "id": "https://doi.org/10.1109/lra.2023.3296008",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "Cluster expansion methods in rigorous statistical mechanics",
+   "authors": [
+    "Aldo Procacci"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2308.06380",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "Derivation of Kubo’s formula for disordered systems at zero temperature",
+   "authors": [
+    "Wojciech De Roeck",
+    "Alexander Elgart",
+    "Martin Fraas"
+   ],
+   "venue": "Inventiones mathematicae",
+   "id": "https://doi.org/10.1007/s00222-023-01227-z",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "Extremal $$\\varvec{\\{ p, q \\}}$$-Animals",
+   "authors": [
+    "Greg Malen",
+    "Érika Roldán",
+    "Rosemberg Toalá–Enríquez"
+   ],
+   "venue": "Annals of Combinatorics",
+   "id": "https://doi.org/10.1007/s00026-022-00631-1",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "On the exponential growth rates of lattice animals and interfaces",
+   "authors": [
+    "Agelos Georgakopoulos",
+    "Christoforos Panagiotis"
+   ],
+   "venue": "Combinatorics Probability Computing",
+   "id": "https://doi.org/10.1017/s0963548323000214",
+   "cites": [
+    "B-S",
+    "BBR",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "On the number and size of holes in the growing ball of first-passage percolation",
+   "authors": [
+    "Michael Damron",
+    "Julian Gold",
+    "Wai‐Kit Lam",
+    "Xiao Shen"
+   ],
+   "venue": "Transactions of the American Mathematical Society",
+   "id": "https://doi.org/10.1090/tran/9035",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2023,
+   "title": "Slightly supercritical percolation on nonamenable graphs II: growth and isoperimetry of infinite clusters",
+   "authors": [
+    "Tom Hutchcroft"
+   ],
+   "venue": "Probability Theory and Related Fields",
+   "id": "https://doi.org/10.1007/s00440-023-01240-6",
+   "cites": [
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Algorithms for Counting Minimum-Perimeter Lattice Animals",
+   "authors": [
+    "Gill Barequet",
+    "Gil Ben-Shachar"
+   ],
+   "venue": "Algorithmica",
+   "id": "https://doi.org/10.1007/s00453-022-01008-9",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Automatic generation of formulae for polyominoes with a fixed perimeter defect",
+   "authors": [
+    "Gill Barequet",
+    "Bar Magal"
+   ],
+   "venue": "Computational Geometry",
+   "id": "https://doi.org/10.1016/j.comgeo.2022.101919",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Enumeration of tree-type diagrams assembled from oriented chains of edges",
+   "authors": [
+    "Oleksiy Khorunzhiy"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2207.00766",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Generic Orthotopes",
+   "authors": [
+    "David A. Richter"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2210.12012",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "High-Dimensional Holeyominoes",
+   "authors": [
+    "Greg Malen",
+    "Fedor Manin",
+    "Érika Roldán"
+   ],
+   "venue": "The Electronic Journal of Combinatorics",
+   "id": "https://doi.org/10.37236/10515",
+   "cites": [
+    "B-S",
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Improved Upper Bounds on the Growth Constants of Polyominoes and Polycubes",
+   "authors": [
+    "Gill Barequet",
+    "Mira Shalah"
+   ],
+   "venue": "Algorithmica",
+   "id": "https://doi.org/10.1007/s00453-022-00948-6",
+   "cites": [
+    "B-S",
+    "BBR",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Locobatic theorem for disordered media and validity of linear response",
+   "authors": [
+    "W. De Roeck",
+    "A. Elgart"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:247315010",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2022,
+   "title": "Polycubes with Small Perimeter Defect",
+   "authors": [
+    "Andrei Asinowski",
+    "Gill Barequet",
+    "Yufei Zheng"
+   ],
+   "venue": "Annals of Combinatorics",
+   "id": "https://doi.org/10.1007/s00026-022-00601-7",
+   "cites": [
+    "B-S",
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2021,
+   "title": "A Dynamical System Approach to Polyominoes Generation",
+   "authors": [
+    "P. Massazza"
+   ],
+   "venue": "Fundamenta Informaticae",
+   "id": "https://doi.org/10.3233/FI-2021-2040",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2021,
+   "title": "Concatenation arguments and their applications to polyominoes and polycubes",
+   "authors": [
+    "Gill Barequet",
+    "Gil Ben-Shachar",
+    "Martha Carolina Osegueda"
+   ],
+   "venue": "Computational Geometry",
+   "id": "https://doi.org/10.1016/j.comgeo.2021.101790",
+   "cites": [
+    "B-S",
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2021,
+   "title": "Enumeration of Polyominoes & Polycubes Composed of Magnetic Cubes",
+   "authors": [
+    "Yitong Lu",
+    "Anuruddha Bhattacharjee",
+    "Daniel Biediger",
+    "Min Jun Kim",
+    "Aaron T. Becker"
+   ],
+   "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "id": "https://doi.org/10.1109/iros51168.2021.9636784",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2021,
+   "title": "Extremal $\\{p, q\\}$-Animals",
+   "authors": [
+    "Greg Malen",
+    "Érika Roldán",
+    "Rosemberg Toalá-Enríquez"
+   ],
+   "venue": "",
+   "id": "arXiv:2109.05331",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2021,
+   "title": "Generalised oriented site percolation, probabilistic cellular automata and bootstrap percolation *",
+   "authors": [
+    "Ivailo Hartarsky",
+    "R. Szabó"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:232404789",
+   "cites": [
+    "G-P"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2021,
+   "title": "On the exponential growth rates of lattice animals and interfaces II: new asymptotic bounds",
+   "authors": [
+    "Agelos Georgakopoulos",
+    "Christoforos Panagiotis"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2107.06272",
+   "cites": [
+    "B-S",
+    "BBR",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "Absolute convergence of the free energy of the BEG model in the disordered region for all temperatures",
+   "authors": [
+    "Paulo C. Lima",
+    "Ricardo Lopes de Jesus",
+    "Aldo Procacci"
+   ],
+   "venue": "Journal of Statistical Mechanics Theory and Experiment",
+   "id": "https://doi.org/10.1088/1742-5468/ab837d",
+   "cites": [
+    "B-S",
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "Analyticity of the percolation density $θ$ in all dimensions",
+   "authors": [
+    "Agelos Georgakopoulos",
+    "Christoforos Panagiotis"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.2001.09178",
+   "cites": [
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "Applications of Concatenation Arguments to Polyominoes and Polycubes∗",
+   "authors": [
+    "G. Barequet",
+    "Gil Ben-Shachar",
+    "Martha C. Osegueda"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:218149446",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "CGWeek Young Researchers Forum 2020",
+   "authors": [
+    "Evanthia Papadopoulou",
+    "Shengtan Mao",
+    "J. Snoeyink"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:218991157",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "Enumeration of various animals on the triangular lattice",
+   "authors": [
+    "Toufik Mansour",
+    "Reza Rastegar"
+   ],
+   "venue": "European Journal of Combinatorics",
+   "id": "https://doi.org/10.1016/j.ejc.2020.103294",
+   "cites": [
+    "B-S"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "Improved Upper Bounds on the Growth Constants of Polyominoes and Polycubes",
+   "authors": [
+    "Gill Barequet",
+    "Mira Shalah"
+   ],
+   "venue": "Lecture notes in computer science",
+   "id": "https://doi.org/10.1007/978-3-030-61792-9_42",
+   "cites": [
+    "BBR",
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "Site percolation and isoperimetric inequalities for plane graphs",
+   "authors": [
+    "John Haslegrave",
+    "Christoforos Panagiotis"
+   ],
+   "venue": "Random Structures and Algorithms",
+   "id": "https://doi.org/10.1002/rsa.20946",
+   "cites": [
+    "G-P"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2020,
+   "title": "The planar limit of $$ \\mathcal{N} $$ = 2 superconformal field theories",
+   "authors": [
+    "Bartomeu Fiol",
+    "Jairo Martínez–Montoya",
+    "Alan Ríos Fukelman"
+   ],
+   "venue": "Journal of High Energy Physics",
+   "id": "https://doi.org/10.1007/jhep05(2020)136",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2019,
+   "title": "On the exponential growth rates of lattice animals and interfaces, and new bounds on $p_c$",
+   "authors": [
+    "Agelos Georgakopoulos",
+    "C. Panagiotis"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:262852649",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2018,
+   "title": "Méthodes récursives d'énumération et application aux polycubes-arbres",
+   "authors": [
+    "Lotfi Bouallagui"
+   ],
+   "venue": "Archipel (Université du Québec à Montréal)",
+   "id": "W2943797590",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2018,
+   "title": "Series Expansion of Critical Densities for Percolation on Zd",
+   "authors": [
+    "Stephan Mertens",
+    "Cristopher Moore"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:125082001",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2018,
+   "title": "Series expansion of the percolation threshold on hypercubic lattices",
+   "authors": [
+    "Stephan Mertens",
+    "Cristopher Moore"
+   ],
+   "venue": "Journal of Physics A Mathematical and Theoretical",
+   "id": "https://doi.org/10.1088/1751-8121/aae65c",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2017,
+   "title": "14 POLYOMINOES Gill Barequet ,",
+   "authors": [
+    "S. Golomb",
+    "D. Klarner"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:32851534",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2017,
+   "title": "Counting n -cell polycubes proper in n−k dimensions",
+   "authors": [
+    "Gill Barequet",
+    "Mira Shalah"
+   ],
+   "venue": "European Journal of Combinatorics",
+   "id": "https://doi.org/10.1016/j.ejc.2017.03.006",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2017,
+   "title": "Formulae and Growth Rates of Animals on Cubical and Triangular Lattices",
+   "authors": [
+    "Mira Shalah",
+    "Gill Barequet"
+   ],
+   "venue": "",
+   "id": "W3013675624",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2017,
+   "title": "The Perimeter of Proper Polycubes",
+   "authors": [
+    "Sebastian Luther",
+    "Stephan Mertens"
+   ],
+   "venue": "arXiv",
+   "id": "https://doi.org/10.48550/arxiv.1705.03688",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2015,
+   "title": "Automatic Proofs for Formulae Enumerating Proper Polycubes",
+   "authors": [
+    "Gill Barequet",
+    "Mira Shalah"
+   ],
+   "venue": "Electronic Notes in Discrete Mathematics",
+   "id": "https://doi.org/10.1016/j.endm.2015.06.022",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2015,
+   "title": "Perceptual influence of elementary three-dimensional geometry: (1) objectness",
+   "authors": [
+    "Florentin Wörgötter",
+    "Rahel M. Sutterlütti",
+    "Minija Tamošiūnaitė"
+   ],
+   "venue": "Frontiers in Psychology",
+   "id": "https://doi.org/10.3389/fpsyg.2015.01317",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2013,
+   "title": "Expansion in High Dimension for the Growth Constants of Lattice Trees and Lattice Animals",
+   "authors": [
+    "Yuri Mejía Miranda",
+    "Gordon Slade"
+   ],
+   "venue": "Combinatorics Probability Computing",
+   "id": "https://doi.org/10.1017/s0963548313000102",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2013,
+   "title": "The growth rate of high-dimensional tree polycubes",
+   "authors": [
+    "Gadi Aleksandrowicz",
+    "Gill Barequet"
+   ],
+   "venue": "European Journal of Combinatorics",
+   "id": "https://doi.org/10.1016/j.ejc.2013.06.007",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2012,
+   "title": "Following the instructions for preparing the proposal the CVs of Günter Rote 1 and",
+   "authors": [
+    "G. Ziegler"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:53643117",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2012,
+   "title": "The critical points of lattice trees and lattice animals in high dimensions",
+   "authors": [
+    "Yuri Mejía Miranda"
+   ],
+   "venue": "",
+   "id": "https://doi.org/10.14288/1.0073085",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2011,
+   "title": "Counting lattice animals in high dimensions",
+   "authors": [
+    "Sebastian Luther",
+    "Stephan Mertens"
+   ],
+   "venue": "Journal of Statistical Mechanics Theory and Experiment",
+   "id": "https://doi.org/10.1088/1742-5468/2011/09/p09026",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex"
+   ]
+  },
+  {
+   "year": 2011,
+   "title": "Enumeration of Lattice Animals",
+   "authors": [
+    "Gadi Aleksandrowicz"
+   ],
+   "venue": "",
+   "id": "W2188240704",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2011,
+   "title": "Proper n-Cell Polycubes in n − 3 Dimensions",
+   "authors": [
+    "Andrei Asinowski",
+    "Gill Barequet",
+    "Ronnie Barequet",
+    "Günter Rote"
+   ],
+   "venue": "Lecture notes in computer science",
+   "id": "https://doi.org/10.1007/978-3-642-22685-4_16",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2011,
+   "title": "The Growth Rate of High-Dimensional Tree Polycubes",
+   "authors": [
+    "Gadi Aleksandrowicz",
+    "Gill Barequet"
+   ],
+   "venue": "Electronic Notes in Discrete Mathematics",
+   "id": "https://doi.org/10.1016/j.endm.2011.09.005",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2011,
+   "title": "ournal of Statistical Mechanics : J Theory and Experiment Counting lattice animals in high dimensions",
+   "authors": [
+    "Sebastian Luther",
+    "Stephan Mertens"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:119308823",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": 2009,
+   "title": "Counting polycubes without the dimensionality curse",
+   "authors": [
+    "Gadi Aleksandrowicz",
+    "Gill Barequet"
+   ],
+   "venue": "Discrete Mathematics",
+   "id": "https://doi.org/10.1016/j.disc.2009.02.023",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "OpenAlex",
+    "SemanticScholar"
+   ]
+  },
+  {
+   "year": null,
+   "title": "Combinatorics, Probability and Computing Expansion in High Dimension for the Growth Constants of Lattice Trees and Lattice Animals",
+   "authors": [
+    "Yuri Mejía Miranda",
+    "G. Slade"
+   ],
+   "venue": "",
+   "id": "S2 CorpusId:18094101",
+   "cites": [
+    "BBR"
+   ],
+   "index": [
+    "SemanticScholar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+kill_rank 01 lattice 4-6-12.lat k 32 policy 0 dmax 3 classes 12 bits 2 states 51914556 transitions 79207200
+dumped

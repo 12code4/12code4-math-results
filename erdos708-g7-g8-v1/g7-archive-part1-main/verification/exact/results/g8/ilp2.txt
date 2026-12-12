@@ -1,0 +1,16 @@
+ILP: status Optimal optimum 11
+ILP with |B| <= 10: Infeasible
+DP h = 11
+cover (DP):
+  459808605192524316459816 = x+11  capped contribution {61: 1}
+  459808605192524316459818 = x+13  capped contribution {43: 1}
+  459808605192524316459823 = x+18  capped contribution {47: 1}
+  459808605192524316459845 = x+40  capped contribution {41: 1}
+  459808605192524316459849 = x+44  capped contribution {53: 1}
+  459808605192524316459864 = x+59  capped contribution {59: 1}
+  459808605192524316459877 = x+72  capped contribution {61: 1}
+  459808605192524316459923 = x+118  capped contribution {59: 1}
+  459808605192524316459938 = x+133  capped contribution {61: 1}
+  459808605192524316459982 = x+177  capped contribution {59: 1}
+  459808605192524316461280 = x+1475  capped contribution {41: 1, 59: 1, 61: 1, 43: 1, 47: 1, 53: 1}
+demands {41: 2, 43: 2, 47: 2, 53: 2, 59: 4, 61: 4}

@@ -1,0 +1,8 @@
+a=5 B=8 L=47 states=229345007 threads=4
+K=36 maxV=4.69468e+12 (2^42.094)
+log2 bound on all intermediate values: 97.64
+pass 1 (M^T V) 141.2 s
+pass 2 (M Y) 148.4 s
+K=36 rmax~4047698596213.9404 candidates written=12
+sum W mod 2^64 = 18368039636647674596
+peakRSS_kB=8224812

@@ -1,0 +1,4 @@
+D3Y 3/5 289 certified FAIL at 2709 grid points; not certified: 0 []; parts {'C1:m0': 495, 'C1:tauF1': 9, 'C2:ii': 490, 'C2:iii': 1076, 'C2:i': 639} (120s)
+D3Y 31/50 268 certified FAIL at 2709 grid points; not certified: 0 []; parts {'C1:m0': 486, 'C1:tauF1': 9, 'C2:ii': 492, 'C2:iii': 1074, 'C2:i': 648} (115s)
+D3Y 13/20 239 certified FAIL at 2709 grid points; not certified: 0 []; parts {'C1:m0': 477, 'C2:ii': 496, 'C2:iii': 1077, 'C2:i': 659} (138s)
+D3Y 3/5 290 certified FAIL at 2708 grid points; not certified: 1 [(206, 8)]; parts {'C1:m0': 495, 'C1:tauF1': 9, 'C2:ii': 490, 'C2:iii': 1075, 'C2:i': 639} (133s)

@@ -1,0 +1,7 @@
++ python3 -I <archive>/code/production/ssm/sym_check.py 1031/200 14201/10000 599329303310/1099511627776
+j=1 target 0.545086825978: PASS; best value found [0.54507351379, 0.54507351379]; boxes 861244; all boxes below target
+ALL PASS
+
+real	1m54.334s
+user	1m53.550s
+sys	0m0.078s

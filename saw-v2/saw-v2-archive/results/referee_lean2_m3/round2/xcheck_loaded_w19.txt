@@ -1,0 +1,9 @@
+i=0 j=2 W19 r2 (leanload): x=0.29834721913292817 LOW=0.474513916783622 Hermite from loaded-table DB at W20 = 0.474513916510563 rel diff -5.75e-10
+i=0 j=2 W19 r1 (built): x=0.29840057292910005 LOW=0.478015183405964 Hermite from loaded-table DB at W20 = 0.478015179312689 rel diff -8.56e-09
+i=0 j=3 W19 r2 (leanload): x=0.29834721913292817 LOW=0.392489738002565 Hermite from loaded-table DB at W20 = 0.392489737772267 rel diff -5.87e-10
+i=0 j=3 W19 r1 (built): x=0.29840057292910005 LOW=0.395412315556796 Hermite from loaded-table DB at W20 = 0.395412312104932 rel diff -8.73e-09
+i=1 j=2 W19 r2 (leanload): x=0.29834721913292817 LOW=0.214810908898867 Hermite from loaded-table DB at W20 = 0.214810908773950 rel diff -5.82e-10
+i=1 j=2 W19 r1 (built): x=0.29840057292910005 LOW=0.216403869810111 Hermite from loaded-table DB at W20 = 0.216403867937496 rel diff -8.65e-09
+i=1 j=3 W19 r2 (leanload): x=0.29834721913292817 LOW=0.177678829103716 Hermite from loaded-table DB at W20 = 0.177678828998370 rel diff -5.93e-10
+i=1 j=3 W19 r1 (built): x=0.29840057292910005 LOW=0.179008445746703 Hermite from loaded-table DB at W20 = 0.179008444167656 rel diff -8.82e-09
+worst relative difference 8.82e-09

@@ -1,0 +1,2 @@
+# cmp c_noprune.txt: 109 M compared, 856816 survivor sets in C, 0 mismatching M
+# largest: 150 (55559), 220 (44355), 245 (44026), 126 (36672), 252 (36284), 270 (28502), 280 (28385), 273 (28113)

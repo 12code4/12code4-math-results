@@ -1,0 +1,38 @@
+# Certificate (bridges_per_post.py): rho(sum_W A_W^lo(x_c)) >= 1 => mu >= 1/x_c
+# source problems/saw-connective/results/arch_m3/3-3-3-4-4_W15_p1_merged.txt; x_c = 0x1.333b10aad1fep-2
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0,1 threads=1
+XC 0x1.333b10aad1fep-2 0.30003000300030003
+CERT 0 1 1 0x1.1d4df2ac7471p-1 0x1.1d4df2ac74728p-1 0x1.f150460429f54p-44 0x1.333b10aad1ff9p-2
+CERT 0 2 0 0x1.9b17ef78aa516p-1 0x1.9b17ef78aa556p-1 0x1.7fc692cc271f4p-45 0x1.1f1da41f3da44p-1
+CERT 0 3 1 0x1.e20c33220eba7p-2 0x1.e20c33220ebfap-2 0x1.f9f9e9960b0c1p-46 0x1.336cd16274d95p-1
+CERT 0 4 0 0x1.76906b970d765p-1 0x1.76906b970d7ddp-1 0x1.97f043fcfc53ep-46 0x1.65826be9ff8ep-1
+CERT 0 5 1 0x1.bd5a248318124p-2 0x1.bd5a2483181bbp-2 0x1.c65e94acf1188p-47 0x1.70682b0b08cdap-1
+CERT 0 6 0 0x1.646e93e250cfp-1 0x1.646e93e250dbap-1 0x1.1f23c2d2f1b34p-46 0x1.8bc5bef4d033dp-1
+CERT 0 7 1 0x1.aaa91e967ac9fp-2 0x1.aaa91e967ada1p-2 0x1.604395c8f20ecp-47 0x1.925a1f83aa62dp-1
+CERT 0 8 0 0x1.5b222cbe041c6p-1 0x1.5b222cbe04308p-1 0x1.c2819e2d369e8p-47 0x1.a38b0379beaf1p-1
+CERT 0 9 1 0x1.a13feceb5fe92p-2 0x1.a13feceb6003ap-2 0x1.22dc1b3038ff4p-47 0x1.a7ec60bb120b1p-1
+CERT 0 10 0 0x1.572a9533a1a58p-1 0x1.572a9533a1c5fp-1 0x1.7ed7db02d83f8p-47 0x1.b3b9ff489b567p-1
+CERT 0 11 1 0x1.9daac8aa529adp-2 0x1.9daac8aa52c8bp-2 0x1.b6691509ba4f3p-48 0x1.b6d990f2f7724p-1
+CERT 0 12 0 0x1.56e73f3e1db9cp-1 0x1.56e73f3e1df1bp-1 0x1.304446d02cc7bp-47 0x1.bf76a7473491p-1
+CERT 0 13 1 0x1.9e3ef8d33cc59p-2 0x1.9e3ef8d33d18fp-2 0x1.7034a2649470ap-48 0x1.c1cdd8cc7cd38p-1
+CERT 0 14 0 0x1.597cf1c970d4ep-1 0x1.597cf1c9713c3p-1 0x1.0b3a5ee88b5bbp-47 0x1.c8600b2eace7cp-1
+LOW 0 15 1 0x1.a2174c34bc0f4p-2
+CERT 1 1 0 0x1.1d4df2ac7470fp+0 0x1.1d4df2ac74729p+0 0x1.f150460429f54p-43 0x1.333b10aad1ff8p-2
+CERT 1 2 1 0x1.4532a07eb3dc7p-1 0x1.4532a07eb3debp-1 0x1.02441f8bcac5cp-44 0x1.8f68be964d673p-2
+CERT 1 3 0 0x1.e20c33220ebcfp-1 0x1.e20c33220ec23p-1 0x1.e14eb769548eep-45 0x1.336cd16274d6bp-1
+CERT 1 4 1 0x1.1bf0b34dad4c3p-1 0x1.1bf0b34dad51ap-1 0x1.bd1a5e9889b63p-46 0x1.453c82f9de07bp-1
+CERT 1 5 0 0x1.bd5a24831812dp-1 0x1.bd5a2483181cap-1 0x1.b981a21722a35p-46 0x1.70682b0b08cbdp-1
+CERT 1 6 1 0x1.094a9d7a91bbap-1 0x1.094a9d7a91c4cp-1 0x1.feb9ec71212b6p-47 0x1.7a054c3e9ea2cp-1
+CERT 1 7 0 0x1.aaa91e967acb3p-1 0x1.aaa91e967adb5p-1 0x1.5990818b9b254p-46 0x1.925a1f83aa652p-1
+CERT 1 8 1 0x1.ff51952fc6d81p-2 0x1.ff51952fc6edep-2 0x1.ad3b11267078p-47 0x1.984a668389ddp-1
+CERT 1 9 0 0x1.a13feceb5fe91p-1 0x1.a13feceb60044p-1 0x1.1ed4f60357df1p-46 0x1.a7ec60bb120cbp-1
+CERT 1 10 1 0x1.f5eaf55f59b37p-2 0x1.f5eaf55f59d93p-2 0x1.3713ee7ff6bfap-47 0x1.abf23bb182d07p-1
+CERT 1 11 0 0x1.9daac8aa529b3p-1 0x1.9daac8aa52c9fp-1 0x1.b1c2bd3f50727p-47 0x1.b6d990f2f773fp-1
+CERT 1 12 1 0x1.f2efb403b1bbfp-2 0x1.f2efb403b2018p-2 0x1.f838a9eb0cf86p-48 0x1.b9c154ac08ca4p-1
+CERT 1 13 0 0x1.9e3ef8d33cc56p-1 0x1.9e3ef8d33d196p-1 0x1.6d1c1652bc9fap-47 0x1.c1cdd8cc7cd4ep-1
+CERT 1 14 1 0x1.f4a7e094c594p-2 0x1.f4a7e094c61a7p-2 0x1.be28a600ab24fp-48 0x1.c4009e5ea9835p-1
+LOW 1 15 0 0x1.a2174c34bc108p-1
+# rational Perron certificate vector v (At^lo v >= v):
+V 0 4080524870844177/9007199254740992
+V 1 2463337191948407/4503599627370496
+# result: CERTIFIED mu >= 3.333000000

@@ -1,0 +1,2 @@
+kill_rank 0321 lattice 3-3-4-3-4.lat k 19 policy 0 dmax 3 classes 4 bits 3 states 86425796 transitions 199113356
+dumped

@@ -1,0 +1,6 @@
+brute force: 219826 5-antichains with max <= 40; min F = 275/63 = 4.365079 at [(18, 24, 27, 28, 30)]
+soundness trace (B=14) on all of them: failures = 0
+random/special antichains traced: 3000, failures = 0
+  F(18, 24, 27, 28, 30) = 275/63 = 4.365079
+  F(12, 15, 16, 17, 18) = 22/5 = 4.400000
+runtime_s=347

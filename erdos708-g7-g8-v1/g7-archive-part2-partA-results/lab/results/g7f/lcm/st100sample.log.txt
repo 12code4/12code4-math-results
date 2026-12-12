@@ -1,0 +1,4 @@
+# g7f_strip MLO=100 MHI=100 T=9 sched=[11, 17, 23]
+M 100 gpool 4 opool 62 Gsets 16 nodes 2355109 cutL3 341133 cutUB 294933 allS 0 residue 1737339 ubnew 5208351 time 96.47
+M 100 residue 1737339 distinctP 93212 maximalP 300 cores 292 bad 0 nodes 14366251 P0_11 281 P0_17 19 q_FAIL 18 q_OK 292 stage1 98.3 prep 56.4 stage2 228.2 wall 383.0
+# COMPLETED M in [100,100]

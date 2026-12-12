@@ -1,0 +1,7 @@
+# started 2026-12-04T17:48:06Z, repo HEAD 16f03851, timeout 5400 s, nice 19, run under flock /home/user/heavy.lock (one holder for both concurrent jobs of the round)
+b4x3_upper_m2_claude.py --lower /tmp/claude-0/s/115505706855/scratchpad/perc/closure_flow 0.8763125,0.6071875,0.14078125;0.8743125,0.6071875,0.14078125;0.8753125,0.6031875,0.13678125;0.8753125,0.5991875,0.14078125  (python 3.13.18, numpy 2.5.3)
+488t:B4x3: n=14 boundary vertices, 12 units, unit tables [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14] (frontier DP 0.01s); gluing 193.00s; realised partitions 2521038 of NC(14)=2674440; poset 30421755 covers (37.30s)
+  all 30421755 arcs verified finer->coarser; region digest sha256 4e278ed592fdca7e57261efa0750a461
+  EVAL lower free=0.8763125,0.6071875,0.14078125  p=0.654007216  flows=5 646.0s
+  EVAL lower free=0.8743125,0.6071875,0.14078125  p=0.652950756  flows=3 356.8s
+KILLED 2026-12-04T18:12:58Z at the owner's wrap-up request (coordinator message); remaining points not evaluated; no rc line

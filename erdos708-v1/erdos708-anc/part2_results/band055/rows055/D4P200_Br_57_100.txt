@@ -1,0 +1,2 @@
+D4P(H=1/200) checker B at checker A per-piece grid points (own search where needed)  c=57/100: every n in [451, 490] (40 values): not certified none; 324 s
+D4P(H=1/200) checker B at checker A per-piece grid points (own search where needed)  c=57/100: every n in [491, 517] (27 values): not certified none; 188 s

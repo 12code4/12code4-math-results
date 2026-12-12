@@ -1,0 +1,82 @@
+2026-12-04T20:28:49Z rc 0 264 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-sweep 11/20 450 633
+2026-12-04T20:28:59Z rc 0 10 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-fail 11/20 517
+2026-12-04T20:42:04Z rc 0 785 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-fail 11/20 517
+2026-12-04T20:43:00Z rc 0 56 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-pass 11/20 518
+2026-12-04T20:46:51Z rc 0 231 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-sweep 14/25 250 517
+2026-12-04T20:46:56Z rc 0 5 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-fail 14/25 462
+2026-12-04T20:47:16Z rc 0 20 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-fail 14/25 462
+2026-12-04T20:48:03Z rc 0 47 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-pass 14/25 463
+2026-12-04T20:51:38Z rc 0 215 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-sweep 57/100 250 517
+2026-12-04T20:51:42Z rc 0 4 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-fail 57/100 450
+2026-12-04T20:52:02Z rc 0 20 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-fail 57/100 450
+2026-12-04T20:52:39Z rc 0 37 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-pass 57/100 451
+2026-12-04T20:55:25Z rc 0 166 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-sweep 29/50 250 517
+2026-12-04T20:55:30Z rc 0 5 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-fail 29/50 430
+2026-12-04T20:55:49Z rc 0 19 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-fail 29/50 430
+2026-12-04T20:56:15Z rc 0 26 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-pass 29/50 431
+2026-12-04T20:56:46Z rc 0 31 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-sweep 59/100 250 517
+2026-12-04T20:56:47Z rc 0 1 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt A-fail 59/100 306
+2026-12-04T20:57:05Z rc 0 18 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-fail 59/100 306
+2026-12-04T20:57:06Z rc 0 1 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-pass 59/100 307
+2026-12-04T21:03:34Z rc 0 388 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 11/20 518 557
+2026-12-04T21:09:08Z rc 0 334 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 11/20 558 597
+2026-12-04T21:13:59Z rc 0 291 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 11/20 598 633
+2026-12-04T21:19:50Z rc 0 351 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 14/25 463 502
+2026-12-04T21:21:50Z rc 0 120 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 14/25 503 517
+2026-12-04T21:27:14Z rc 0 324 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 57/100 451 490
+2026-12-04T21:30:22Z rc 0 188 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 57/100 491 517
+2026-12-04T21:34:49Z rc 0 267 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 29/50 431 470
+2026-12-04T21:37:11Z rc 0 142 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 29/50 471 510
+2026-12-04T21:37:11Z rc 0 0 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 29/50 511 517
+2026-12-04T21:37:15Z rc 0 4 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 59/100 307 346
+2026-12-04T21:37:19Z rc 0 4 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 59/100 347 386
+2026-12-04T21:37:22Z rc 0 3 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 59/100 387 426
+2026-12-04T21:37:26Z rc 0 4 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 59/100 427 466
+2026-12-04T21:37:30Z rc 0 4 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 59/100 467 506
+2026-12-04T21:37:31Z rc 0 1 s :: d4pf.py 200 /path/to/erdos-708/results/hall_dec3/band055/vvs_q4_d200.txt B-atA-range 59/100 507 517
+2026-12-04T21:37:38Z (builder) eve055 stopped after d4pBr; d3y x6c xv7 hs4 relaunched as a separate job
+2026-12-04T21:38:00Z rc 0 22 s :: rerun B-fail 11/20 517 (A-guided)
+2026-12-04T21:38:15Z rc 0 15 s :: d3y.py sweep 11/20 100 526
+2026-12-04T21:38:30Z rc 0 15 s :: d3y.py fail 11/20 362
+2026-12-04T21:39:44Z rc 0 74 s :: d3y.py Bfail 11/20 362
+2026-12-04T21:39:58Z rc 0 14 s :: d3y.py Bsample 11/20 363 526 4000 7 21/10 1
+2026-12-04T21:40:11Z rc 0 13 s :: d3y.py sweep 14/25 100 526
+2026-12-04T21:40:24Z rc 0 13 s :: d3y.py fail 14/25 343
+2026-12-04T21:41:40Z rc 0 76 s :: d3y.py Bfail 14/25 343
+2026-12-04T21:41:56Z rc 0 16 s :: d3y.py Bsample 14/25 344 526 4000 7 209/100 1
+2026-12-04T21:42:11Z rc 0 15 s :: d3y.py sweep 57/100 100 526
+2026-12-04T21:42:26Z rc 0 15 s :: d3y.py fail 57/100 331
+2026-12-04T21:43:41Z rc 0 75 s :: d3y.py Bfail 57/100 331
+2026-12-04T21:43:59Z rc 0 18 s :: d3y.py Bsample 57/100 332 526 4000 7 52/25 1
+2026-12-04T21:44:14Z rc 0 15 s :: d3y.py sweep 29/50 100 526
+2026-12-04T21:44:29Z rc 0 15 s :: d3y.py fail 29/50 319
+2026-12-04T21:45:50Z rc 0 81 s :: d3y.py Bfail 29/50 319
+2026-12-04T21:46:09Z rc 0 19 s :: d3y.py Bsample 29/50 320 526 4000 7 52/25 1
+2026-12-04T21:46:22Z rc 0 13 s :: d3y.py sweep 59/100 100 526
+2026-12-04T21:46:37Z rc 0 15 s :: d3y.py fail 59/100 304
+2026-12-04T21:47:56Z rc 0 79 s :: d3y.py Bfail 59/100 304
+2026-12-04T21:48:14Z rc 0 18 s :: d3y.py Bsample 59/100 305 526 4000 7 207/100 1
+2026-12-04T21:48:15Z rc 0 1 s :: x6c.py sweep 11/20 60 526
+2026-12-04T21:48:16Z rc 0 1 s :: x6c.py fail 11/20 121
+2026-12-04T21:48:17Z rc 0 1 s :: x6c.py Bfail 11/20 121
+2026-12-04T22:01:20Z rc 0 783 s :: x6c.py Bsample 11/20 300 526 20000 11 67/25
+2026-12-04T22:12:11Z rc 0 651 s :: x6c.py Bsample 11/20 122 299 20000 12 67/25
+2026-12-04T22:12:11Z rc 0 0 s :: new6b.py fail 11/20 186
+2026-12-04T22:12:12Z rc 0 1 s :: new6b.py range 11/20 187 241 1
+2026-12-04T22:12:13Z rc 0 1 s :: new6b.py range 11/20 242 296 1
+2026-12-04T22:12:14Z rc 0 1 s :: new6b.py range 11/20 297 351 1
+2026-12-04T22:12:14Z rc 0 0 s :: new6b.py range 11/20 352 406 1
+2026-12-04T22:12:15Z rc 0 1 s :: new6b.py range 11/20 407 461 1
+2026-12-04T22:12:15Z rc 0 0 s :: new6b.py range 11/20 462 516 1
+2026-12-04T22:12:15Z rc 0 0 s :: new6b.py range 11/20 517 517 1
+2026-12-04T22:12:16Z rc 0 1 s :: hs4cert.py 11/20 16 640
+2026-12-04T22:12:21Z rc 0 5 s :: hs4cert_b.py 11/20 16 640
+2026-12-04T22:12:21Z rc 0 0 s :: hs4cert.py 14/25 16 640
+2026-12-04T22:12:25Z rc 0 4 s :: hs4cert_b.py 14/25 16 640
+2026-12-04T22:12:26Z rc 0 1 s :: hs4cert.py 57/100 16 640
+2026-12-04T22:12:30Z rc 0 4 s :: hs4cert_b.py 57/100 16 640
+2026-12-04T22:12:31Z rc 0 1 s :: hs4cert.py 29/50 16 640
+2026-12-04T22:12:35Z rc 0 4 s :: hs4cert_b.py 29/50 16 640
+2026-12-04T22:12:35Z rc 0 0 s :: hs4cert.py 59/100 16 640
+2026-12-04T22:12:39Z rc 0 4 s :: hs4cert_b.py 59/100 16 640
+2026-12-04T22:12:39Z EVE055 d3y x6c xv7 hs4 DONE

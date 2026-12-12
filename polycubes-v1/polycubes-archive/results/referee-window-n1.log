@@ -1,0 +1,42 @@
+# Referee log: N1-grammar, lambda_5 <= 19.6531 (fresh referee, 2026-12-07, run 16:01-16:12 UTC)
+# Machine: cloud container x86_64, <= 2 cores used, < 1 GB RAM. Python 3 + numpy; exact parts in Python ints / Fraction.
+# Code: src/referee_window_n1/{ref1.py, brute_n1.py, series_ref.py, tamper.py} (own code; imports nothing from src/window*).
+
+## ref1.py (own types, own closure from own root types, explicit-coordinate geometry, exact check)
+d=3: my closure 400 types, 15910 (T,i,b,S) options, memo keys 1053
+file results/window-n1-check-mycert-d3.json.gz: x=20000/186449 (1/x=9.3224500000); my types missing from file: 0
+x*Phi(T) <= U(T): 0 failures over my 400 types; max ratio 0.999999500001; sum_root U = 0.902501; VERDICT VALID
+d=4: my closure 2728 types, 416618 (T,i,b,S) options, memo keys 10495
+file results/window-n1-check-mycert-d4.json.gz: x=10000/144107 (1/x=14.4107000000); my types missing from file: 0
+x*Phi(T) <= U(T): 0 failures over my 2728 types; max ratio 0.999999500000; sum_root U = 0.409769; VERDICT VALID
+## ref1.py 5 on checker cert d5 (start Mon Dec  7 16:05:02 UTC 2026)
+d=5: my closure 16244 types, 9620070 (T,i,b,S) options, memo keys 85861 (76.4s)
+file ../../results/window-n1-check-mycert-d5.json.gz: x=10000/196531 (1/x=19.6531000000), 16244 types; my types missing from file: 0
+x*Phi(T) <= U(T): 0 failures over my 16244 types; max ratio 0.999999500000; sum_root U = 0.249197; VERDICT VALID (81.0s)
+end Mon Dec  7 16:06:24 UTC 2026
+
+## tamper tests (tamper.py + ref1.py)
+d=4 U of max-ratio type (132,(167,171)) lowered 1e-6 rel: 1 failure, VERDICT INVALID
+d=4 x raised (x_den-1): 2728 failures, VERDICT INVALID
+d=4 one non-root type dropped: rejected (AssertionError: my type missing from file)
+d=5 U of max-ratio type (124,(1015,1019,979,995,835)) lowered 1e-6 rel: 1 failure of 16244, max ratio 1.000000500001, VERDICT INVALID (71.7s)
+
+## series: own type recursion (series_ref.py, exact int64) vs own type-free BFS tree enumeration (brute_n1.py)
+d=2 n<=9 types: [1, 4, 18, 76, 315, 1300, 5376, 22331, 93238]   brute: identical
+d=3 n<=8 types: [1, 6, 45, 344, 2670, 21042, 168210, 1361995]   brute: d=3 n<=8 mode=N1: [1, 6, 45, 344, 2670, 21042, 168210, 1361995]
+d=4 n<=7 types: [1, 8, 84, 936, 10810, 128232, 1553756]         brute: d=4 n<=7: [1, 8, 84, 936, 10810, 128232, 1553756]
+d=5 n<=6 (own type recursion, 16244 types): [1, 10, 135, 1980, 30475, 485182] (96.9s)
+brute: d=5 n<=6 mode=N1: [1, 10, 135, 1980, 30475, 485182]
+All equal to notes/window-n1-check.md section 2.
+
+## mutation / calibration of brute_n1.py
+d=3 n<=7 mode=N (all earlier siblings of w as cousin sources): [1, 6, 45, 344, 2670, 21042, 168158]  (= N-grammar series in notes/window-n-check.md)
+d=3 n<=7 mode=N1: [1, 6, 45, 344, 2670, 21042, 168210]
+
+## lead's verify log (read only): results/window-n1-cert-d5-leadverify.log
+d=5 mode=N1: types=16244 slots=435824 transitions=44994490 build=67.6s
+file types 16244, my reachable types 16244, missing from file 0, extra in file 0
+root types equal: True 1024
+x = 10000/196531 (1/x = 19.6531000): failures 0 of 16244, max x*Phi/U = 0.9999995000 (24s)
+VERDICT: VALID
+5070aa2272a2c6c674cb99340aefe864c63cfa753b2f67bdfd783f38542232cb  results/window-n1-check-mycert-d5.json.gz

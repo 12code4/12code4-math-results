@@ -1,0 +1,8 @@
+# calibration: same data cut at --wmax 16:
+#   x=0.30599755201958384 Wmax=16 rho=0.998605504076393 drho=20.11966382 (x/rho) drho/dx=6.165165
+#   newton x1=0.3060668621202063 1/x1=3.267259947950  rel step=2.265e-04
+#   XC_NEXT 0x1.396997720a6b3p-2 0.3060668624262732 1/x=3.267259944682 (eps=1e-09)
+#   W16 float root 3.2672631 (3-3-3-3-6_W16_p2): Newton point safe by 9.6e-7 relative, kappa ~ 18.8; predicted W17 margin ~ 1.18e-6; round 2 at x1(1 - 5.5e-7)
+x=0.30599755201958384 Wmax=17 rho=1.001618490720053 drho=21.12980054 (x/rho) drho/dx=6.455220
+newton x1=0.3059209544806427 1/x1=3.268818253060  rel step=-2.503e-04
+XC_NEXT 0x1.39434c6fff2c8p-2 0.3059207862241178 1/x=3.268820050911 (eps=-5.5e-07)

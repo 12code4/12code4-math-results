@@ -1,0 +1,8 @@
+   x = 0x1.917552ecac852p-2 = 3531264521233449/9007199254740992; 1/x = 9007199254740992/3531264521233449 = 2.550700804366486
+   floor9(1/x) = 2550700804e-9 (exact);  Wmax = 24; classes [0, 1, 2, 3, 4, 5]; 204 CERT + 12 LOW
+   max relative bracket width (W < Wmax) = 1.551e-13
+   [centered] M v >= v exactly: True;  min ratio - 1 = 5.7847e-07;  A^lo<0 entries: 4;  reserve delta = 9.915e-09 (63936.8x widths)
+   centered certificate vector v = [1600858824008521/9007199254740992, 6141351913540077/36028797018963968, 1600858824008483/9007199254740992, 5469611299908205/36028797018963968, 1535337978384955/9007199254740992, 5469611299907855/36028797018963968]
+   [naive   ] M v >= v exactly: True;  min ratio - 1 = 5.7824e-07;  A^lo<0 entries: 4;  reserve delta = 2.590e-11 (167.0x widths)
+   >>> HOLDS (centered): mu >= 1/x >= 2.550700804
+centered rc=0 wall=128s

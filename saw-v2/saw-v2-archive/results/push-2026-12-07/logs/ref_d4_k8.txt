@@ -1,0 +1,9 @@
+Mon Dec  7 09:32:28 UTC 2026
+d=4: C(0) = 1.239467121848482  [3.4s]
+  23986 lumped states, 163500 transitions [263.8s]
+  p=31.0: lambda_p ~ 19.828250554110; bound ~ 6.7612214627; lambda_1 = 7.066643; rho_count = 6.830290 [1146.4s]
+
+real	19m6.641s
+user	13m57.349s
+sys	0m0.234s
+Mon Dec  7 09:51:35 UTC 2026

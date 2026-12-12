@@ -1,0 +1,26 @@
+$ python3 src/n4_certify.py --small --casea --m11
+failing M in 12..59: {}
+case (a) 60..3455 (sets, fails): (4251, [])
+exact max h, max(A) = 11: (4, [2, 4, 8, 11])
+seconds 28.2
+[exit 0, 29 s]
+
+$ python3 src/referee_check.py --table
+ErSu n=3: A=[77, 91, 143], I=[5935,6077] (|I|=143), demands e_p={7: 2, 11: 2, 13: 2}
+   h = 4, witness B = [5936, 5940, 5941, 6006]  (prod(B) % prod(A) == 0 checked)
+   elements divisible by >=2 primes of A: [(6006, [7, 11, 13])]
+   elements divisible by p^2: {7: [5978, 6027, 6076], 11: [6050], 13: []}
+hub n=4 : A=[299, 323, 391, 437], I=[96359,96795] (|I|=437), demands e_p={13: 1, 23: 3, 17: 2, 19: 2}
+   h = 5, witness B = [96368, 96370, 96373, 96393, 96577]  (prod(B) % prod(A) == 0 checked)
+   elements divisible by >=2 primes of A: [(96577, [13, 17, 19, 23])]
+   elements divisible by p^2: {13: [96499, 96668], 17: [96526], 19: [96387, 96748], 23: []}
+n=4 #2  : A=[13, 77, 91, 143], I=[5935,6077] (|I|=143), demands e_p={13: 3, 7: 2, 11: 2}
+   h = 5, witness B = [5936, 5940, 5941, 5954, 6006]  (prod(B) % prod(A) == 0 checked)
+   elements divisible by >=2 primes of A: [(6006, [7, 11, 13])]
+   elements divisible by p^2: {7: [5978, 6027, 6076], 11: [6050], 13: []}
+n=2, M<=16: max h = (2, ([2, 3], 1))
+n=3, M<=13: max h = (3, ([2, 3, 4], 1))
+n=4, M<=10: max h = (4, ([2, 3, 4, 5], 1))
+seconds 3.98
+[exit 0, 4 s]
+

@@ -1,0 +1,4 @@
+## (c) z3_lower.py auto --d 3 --k 9,10
+d=3 mode=window k=9: states=50451 transitions=236746 weights 47.1s; worst-case 4.245957; Hoelder bound 4.634081 (p=14.309, lam_1=5.115730, rho_count=4.759838) [116.7s]
+d=3 mode=window k=10: states=236747 transitions=1117893 weights 315.4s; worst-case 4.245957; Hoelder bound 4.636538 (p=13.404, lam_1=5.112149, rho_count=4.759838) [655.6s]
+## rtime wall=772.6s user=594.5s maxrss=553MB rc=0

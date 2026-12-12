@@ -1,0 +1,9 @@
+# tri.lat: N=1 classes=1 deg=6 maxstep=1 rank=03421; ccw order per class: [530421]
+autom tri.lat R=03421 K=16: states=9070213 (roots 1) edges=23932692 build=13.8s edge-into-root=0 max-nonroot-deg=5 deg-hist: 691650 1299474 2024742 2568414 1551174 934758 1
+  class 0: n a_n brute: 0:1/1 1:6/6 2:30/30 3:114/114 4:414/414 5:1458/1458 6:5034/5034 7:17142/17142 8:57822/57822 9:193752/193752 10:646044/646044 11:2145846/2145846 12:7105938/7105938 13:23473566/23473566 14:77384010/77384010
+    first n with a_n != c_n: -1; a_n < c_n anywhere: no; harness: 111031176 free nodes, rejected 0, state mismatch 0, degree violations 0
+  Perron(M') float bracket [3.294849225312, 3.294849225312] its=260
+
+real	1m12.964s
+user	1m12.424s
+sys	0m0.297s

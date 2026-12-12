@@ -1,0 +1,8 @@
+d=1 lam=51/20 T=P/2^40=0.385641731190844 boxes=1255 certified=628 sym-discarded=0 uncertified=0
+  best point value found 0.385634018503055 at t=(0.653274536, 0.000000000, 0.000000000); rel. gap to T 2.000e-05; cpu 0.0s
+RESULT PASS (sup Psi_d <= T)
+real	0m0.005s
+d=2 lam=51/20 T=P/2^40=0.411297732403909 boxes=640657 certified=318954 sym-discarded=1375 uncertified=0
+  best point value found 0.411289506606619 at t=(0.464134216, 0.464126587, 0.000000000); rel. gap to T 2.000e-05; cpu 0.2s
+RESULT PASS (sup Psi_d <= T)
+real	0m0.159s

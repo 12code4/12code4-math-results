@@ -1,0 +1,2 @@
+# cmpdp: 1613809 input lines, 1613809 output lines, 0 differing (H, stage) lines; max H 9; histogram {'H7@s0': 277247, 'H7@s1': 4, 'H8@s0': 1011888, 'H8@s1': 8116, 'H9@s0': 313921, 'H9@s1': 2633}
+# M with max H per M: {9: 55}

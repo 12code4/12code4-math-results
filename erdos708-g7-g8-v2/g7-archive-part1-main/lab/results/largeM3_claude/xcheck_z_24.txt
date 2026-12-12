@@ -1,0 +1,2 @@
+M 6016 beta 1 |Z| 0 seeds -1 match True
+# xcheck 24 M in [4732, 30624] seed 7: mismatches 0 cpu 82.7

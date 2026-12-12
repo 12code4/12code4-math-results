@@ -1,0 +1,9 @@
+# bridges_tm.c threads=1 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (1 threads): scalar ok; kernel: 2936 strict dn<up, 0 order violations
+# build L=2: closure in 2 frontier rows, 0.0s, rss=2MB
+STRUCT 2 S=7 mid=14 nnz=39 invalid=0 build=0.0s mem=0MB rss=2MB
+XC 2 0x1.85a1d92218969p-2 0.38050021429639586
+CERT 2 2 0x1.8b59459a96a7cp-1 0x1.8b59459a96ae9p-1 0x1.e35b130a5113p-48 0x1.0cf195179acap-1 51   # lo=7.721654654699956e-01 relwidth=2.54e-14 theta=0.525281 minlo=1.57e-43 zerolo=0 0.0s rss=2MB
+CSUM 2 sumAlo=0.90112346379641151 ok=0 A_L>=5.321255e-02 1/x=2.628119413413
+# finished in 0.0s, peak rss 2 MB

@@ -1,0 +1,7 @@
+S=20 s<=7: tree enumeration sizes {2: 34, 3: 1115, 4: 29483}, identical to generator: True
+S=30 s<=27/5: tree enumeration sizes {2: 55, 3: 2453, 4: 87522}, identical to generator: True
+S=40 s<=23/5: tree enumeration sizes {2: 54, 3: 2079, 4: 58783}, identical to generator: True
+table vvs_q4_d200.txt recomputed from tree enumeration: 600 rows, mismatches 0
+brute force: primitive 4-antichains with max <= 90 and t <= 7: 606520 sets, failures 0, max R/rho = 1.0000
+ALL CHECKS PASS
+rc 0 134 s

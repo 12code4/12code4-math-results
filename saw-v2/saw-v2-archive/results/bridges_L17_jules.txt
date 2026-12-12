@@ -1,0 +1,102 @@
+# Z^2 bridges lower bound span L=17
+# Environment: 4 cores, 7 GB RAM available (less than 15 GB required for L=18, so ran L=17 per instructions)
+# System memory & CPU:
+# Mem total: 7 GB (free -g: Mem: 7, Swap: 0, available: 7)
+# nproc: 4
+# Commit hash: b66d7722a34231ab589ebbb4ce617ebb6a4251a4
+# Runtime: 5641.6s
+# Peak RSS: 5303 MB
+# Certified bound: mu(Z^2) >= 2.627420369
+
+# bridges_tm.c threads=4 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=6MB
+# rounding self-test (4 threads): scalar ok; kernel: 2936 strict dn<up, 0 order violations
+NEWTON x0=0x1.85bc83a40ff6ap-2 (1/x0=2.627417000) Halley step
+# build L=2: closure in 2 frontier rows, 0.0s, rss=6MB
+STRUCT 2 S=7 mid=14 nnz=39 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=2 B=0.773021676788915 dB=8.4218450662502 d2B=93.4188970766549 rows=59 0.0s rss=6MB
+# build L=3: closure in 3 frontier rows, 0.0s, rss=6MB
+STRUCT 3 S=17 mid=34 nnz=144 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=3 B=0.726757766367502 dB=12.7705251876879 d2B=243.985256466724 rows=78 0.0s rss=6MB
+# build L=4: closure in 3 frontier rows, 0.0s, rss=6MB
+STRUCT 4 S=42 mid=84 nnz=484 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=4 B=0.695157650174109 dB=17.2887972383106 d2B=481.883094630577 rows=98 0.0s rss=6MB
+# build L=5: closure in 4 frontier rows, 0.0s, rss=6MB
+STRUCT 5 S=106 mid=212 nnz=1553 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=5 B=0.672321727776086 dB=21.9929479582286 d2B=820.421590865173 rows=118 0.0s rss=6MB
+# build L=6: closure in 4 frontier rows, 0.0s, rss=6MB
+STRUCT 6 S=272 mid=544 nnz=4849 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=6 B=0.655304143573734 dB=26.8965169360478 d2B=1273.28653842845 rows=139 0.0s rss=6MB
+# build L=7: closure in 5 frontier rows, 0.0s, rss=6MB
+STRUCT 7 S=708 mid=1416 nnz=14886 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=7 B=0.642434584145009 dB=32.0124539552614 d2B=1854.80393854272 rows=159 0.0s rss=6MB
+# build L=8: closure in 5 frontier rows, 0.0s, rss=6MB
+STRUCT 8 S=1865 mid=3730 nnz=45199 invalid=0 build=0.0s mem=0MB rss=6MB
+  float l=8 B=0.6326806331311 dB=37.3538662870971 d2B=2580.14627284616 rows=180 0.1s rss=6MB
+# build L=9: closure in 6 frontier rows, 0.0s, rss=6MB
+STRUCT 9 S=4963 mid=9926 nnz=136238 invalid=0 build=0.0s mem=1MB rss=6MB
+  float l=9 B=0.625363306041313 dB=42.9343544642888 d2B=3465.51261891796 rows=201 0.1s rss=6MB
+# build L=10: closure in 6 frontier rows, 0.1s, rss=6MB
+STRUCT 10 S=13323 mid=26646 nnz=408601 invalid=0 build=0.1s mem=2MB rss=6MB
+  float l=10 B=0.620014774310251 dB=48.7681933162387 d2B=4528.29764339374 rows=223 0.2s rss=6MB
+# build L=11: closure in 7 frontier rows, 0.5s, rss=10MB
+STRUCT 11 S=36037 mid=72074 nnz=1221234 invalid=0 build=0.5s mem=6MB rss=10MB
+  float l=11 B=0.616300903912794 dB=54.8704497749893 d2B=5787.25847462666 rows=244 0.8s rss=11MB
+# build L=12: closure in 7 frontier rows, 1.6s, rss=25MB
+STRUCT 12 S=98123 mid=196246 nnz=3641208 invalid=0 build=1.6s mem=17MB rss=25MB
+  float l=12 B=0.613976223318815 dB=61.2570748029394 d2B=7262.68547488229 rows=266 1.9s rss=30MB
+# build L=13: closure in 8 frontier rows, 5.3s, rss=72MB
+STRUCT 13 S=268737 mid=537474 nnz=10837987 invalid=0 build=5.3s mem=50MB rss=72MB
+  float l=13 B=0.612856338012398 dB=67.9449860056202 d2B=8976.58134744838 rows=288 7.1s rss=82MB
+# build L=14: closure in 8 frontier rows, 22.7s, rss=206MB
+STRUCT 14 S=739833 mid=1479666 nnz=32220013 invalid=0 build=22.7s mem=149MB rss=206MB
+  float l=14 B=0.612800294251775 dB=74.952148840859 d2B=10952.8521748446 rows=311 22.3s rss=240MB
+# build L=15: closure in 9 frontier rows, 90.5s, rss=622MB
+STRUCT 15 S=2046207 mid=4092414 nnz=95704466 invalid=0 build=90.5s mem=444MB rss=622MB
+  float l=15 B=0.613698895359169 dB=82.2976605315999 d2B=13217.5135715533 rows=334 66.8s rss=685MB
+# build L=16: closure in 9 frontier rows, 368.8s, rss=1649MB
+STRUCT 16 S=5682915 mid=11365830 nnz=284106330 invalid=0 build=368.8s mem=1318MB rss=1649MB
+  float l=16 B=0.615466725655955 dB=90.00183905487 d2B=15798.9149824406 rows=358 217.2s rss=1844MB
+# build L=17: closure in 10 frontier rows, 1317.8s, rss=4946MB
+STRUCT 17 S=15842505 mid=31685010 nnz=843052681 invalid=0 build=1317.8s mem=3911MB rss=4946MB
+  float l=17 B=0.618036564464707 dB=98.0863187782539 d2B=18727.98517769 rows=381 660.7s rss=5303MB
+NEWTON F(x0)-1=8.909021e-06 F'=1.823737e+01 F''=2.881191e+03 -> Newton x=0x1.85bc62dba2de9p-2 (1/x=2.627420372300), Halley x=0x1.85bc62db4ff65p-2 (1/x=2.627420372430) 2784.8s
+XC 17 0x1.85bc62e1d9dd8p-2 0.38060144904599502
+LOW 17 17 0x1.3c69035d15404p-1 335   # lo=6.179886866690372e-01 theta_est=0.905971 minlo=2.01e-95 275.6s rss=5303MB
+# build L=2: closure in 2 frontier rows, 0.0s, rss=5303MB
+CERT 17 2 0x1.8bc8f5583966ap-1 0x1.8bc8f558396d6p-1 0x1.ebd6380bbb555p-48 0x1.0d08f35565351p-1 51   # lo=7.730175657458862e-01 relwidth=2.54e-14 theta=0.525459 minlo=1.61e-43 zerolo=0 0.0s rss=5303MB
+# build L=3: closure in 3 frontier rows, 0.0s, rss=5303MB
+CERT 17 3 0x1.7418c6e169b9ap-1 0x1.7418c6e169c2ep-1 0x1.cdce3a851b9d9p-49 0x1.3c6423c314b63p-1 69   # lo=7.267515325701084e-01 relwidth=2.99e-14 theta=0.617952 minlo=4.22e-46 zerolo=0 0.0s rss=5303MB
+# build L=4: closure in 3 frontier rows, 0.0s, rss=5303MB
+CERT 17 4 0x1.63ea98ecdd0c4p-1 0x1.63ea98ecdd18p-1 0x1.ae5b94929879bp-49 0x1.5cd09a52b6701p-1 86   # lo=6.951492108478523e-01 relwidth=3.93e-14 theta=0.681279 minlo=1.01e-47 zerolo=0 0.0s rss=5303MB
+# build L=5: closure in 4 frontier rows, 0.0s, rss=5303MB
+CERT 17 5 0x1.58392578763f7p-1 0x1.58392578764dbp-1 0x1.2f0eedc076ef9p-49 0x1.7452aa6d0404p-1 104   # lo=6.723109921978211e-01 relwidth=4.61e-14 theta=0.727193 minlo=5.85e-49 zerolo=0 0.0s rss=5303MB
+# build L=6: closure in 4 frontier rows, 0.0s, rss=5303MB
+CERT 17 6 0x1.4f824dc887cb7p-1 0x1.4f824dc887dcap-1 0x1.e3ef174905087p-50 0x1.86205aab299f6p-1 122   # lo=6.552910144127030e-01 relwidth=5.49e-14 theta=0.761966 minlo=5.27e-52 zerolo=0 0.0s rss=5303MB
+# build L=7: closure in 5 frontier rows, 0.0s, rss=5303MB
+CERT 17 7 0x1.48eb233bbd8f7p-1 0x1.48eb233bbda3ap-1 0x1.a4d739e6600cfp-50 0x1.941252782d1ebp-1 140   # lo=6.424189577508334e-01 relwidth=6.45e-14 theta=0.789202 minlo=3.69e-53 zerolo=0 0.0s rss=5303MB
+# build L=8: closure in 5 frontier rows, 0.0s, rss=5303MB
+CERT 17 8 0x1.43ec537627474p-1 0x1.43ec5376275e3p-1 0x1.8555b77dd24fap-50 0x1.9f4a27bdb4072p-1 158   # lo=6.326623994570029e-01 relwidth=7.37e-14 theta=0.811113 minlo=3.33e-57 zerolo=0 0.1s rss=5303MB
+# build L=9: closure in 6 frontier rows, 0.0s, rss=5303MB
+CERT 17 9 0x1.402cdf4e64b42p-1 0x1.402cdf4e64ce5p-1 0x1.3903761899d0dp-50 0x1.a882b67a8bca5p-1 177   # lo=6.253423484034573e-01 relwidth=8.29e-14 theta=0.829122 minlo=9.16e-59 zerolo=0 0.1s rss=5303MB
+# build L=10: closure in 6 frontier rows, 0.1s, rss=5303MB
+CERT 17 10 0x1.3d6f74cfd8611p-1 0x1.3d6f74cfd87e7p-1 0x1.40b4e923721bfp-50 0x1.b039cbd43f8b2p-1 195   # lo=6.199909690587352e-01 relwidth=9.40e-14 theta=0.844191 minlo=7.21e-64 zerolo=0 0.2s rss=5303MB
+# build L=11: closure in 7 frontier rows, 0.4s, rss=5303MB
+CERT 17 11 0x1.3b88480dee1ffp-1 0x1.3b88480dee411p-1 0x1.215a3431a6095p-50 0x1.b6c7223a8fa6fp-1 214   # lo=6.162741200451477e-01 relwidth=1.05e-13 theta=0.856988 minlo=1.42e-65 zerolo=0 0.5s rss=5303MB
+# build L=12: closure in 7 frontier rows, 1.4s, rss=5303MB
+CERT 17 12 0x1.3a572c1d659dep-1 0x1.3a572c1d65c31p-1 0x1.dba6ae03ebe15p-51 0x1.bc69bd3d6f55p-1 234   # lo=6.139463220486581e-01 relwidth=1.17e-13 theta=0.867994 minlo=3.48e-72 zerolo=0 1.4s rss=5303MB
+# build L=13: closure in 8 frontier rows, 4.5s, rss=5303MB
+CERT 17 13 0x1.39c3f5767ff98p-1 0x1.39c3f57680221p-1 0x1.d9ce46fb5dc89p-51 0x1.c1500728d42b1p-1 253   # lo=6.128231722977828e-01 relwidth=1.27e-13 theta=0.877564 minlo=4.61e-74 zerolo=0 4.6s rss=5303MB
+# build L=14: closure in 8 frontier rows, 19.1s, rss=5303MB
+CERT 17 14 0x1.39bc2a2e82985p-1 0x1.39bc2a2e82c4ep-1 0x1.afa49fe69442bp-51 0x1.c59cefe17ca0dp-1 273   # lo=6.127637082839078e-01 relwidth=1.39e-13 theta=0.885963 minlo=1.04e-81 zerolo=0 15.7s rss=5303MB
+# build L=15: closure in 9 frontier rows, 81.5s, rss=5303MB
+CERT 17 15 0x1.3a3179ed0ecf5p-1 0x1.3a3179ed0effcp-1 0x1.9ad5a63de21p-51 0x1.c96b436868c7bp-1 293   # lo=6.136587240102062e-01 relwidth=1.50e-13 theta=0.893396 minlo=5.78e-84 zerolo=0 53.7s rss=5303MB
+# build L=16: closure in 9 frontier rows, 324.2s, rss=5303MB
+CERT 17 16 0x1.3b18b249e2543p-1 0x1.3b18b249e289bp-1 0x1.6d492ddb7274ap-51 0x1.cccfe6ebbf488p-1 314   # lo=6.154227938833760e-01 relwidth=1.64e-13 theta=0.900024 minlo=8.04e-93 zerolo=0 172.8s rss=5303MB
+CSUM 17 sumAlo=1.0000000066692387 ok=1 A_L>=2.109592e-03 1/x=2.627420369803
+CERTIFIED L=17 sumAlo(C-side)=1.000000006669239 ok=1 mu>=2.627420369 (approx; exact in bridges_post.py) 956.5s total 3741.3s rss=5303MB
+# build L=17: closure in 10 frontier rows, 1410.6s, rss=5303MB
+STRUCT 17 S=15842505 mid=31685010 nnz=843052681 invalid=0 build=1410.6s mem=3911MB rss=5303MB
+RECHECK 17 0x1.3c69035d153ffp-1 335   # seed 9e3779b97f4a7c15->d1b54a32d192ed03 sortkeys=1 threads=2 lo=6.179886866690366e-01 rows=335 1900.0s
+DONE total 5641.6s rss=5303MB
+# finished in 5641.6s, peak rss 5303 MB

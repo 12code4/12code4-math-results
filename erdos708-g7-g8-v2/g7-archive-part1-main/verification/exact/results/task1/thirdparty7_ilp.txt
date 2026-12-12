@@ -1,0 +1,14 @@
+ILP: status Optimal optimum 9
+ILP with |B| <= 8: Infeasible
+DP h = 9
+cover (DP):
+  96369 = x+9  capped contribution {13: 1}
+  96373 = x+13  capped contribution {17: 1}
+  96393 = x+33  capped contribution {23: 1}
+  96407 = x+47  capped contribution {17: 1}
+  96425 = x+65  capped contribution {19: 1}
+  96439 = x+79  capped contribution {23: 1}
+  96441 = x+81  capped contribution {17: 1}
+  96526 = x+166  capped contribution {2: 1, 17: 2}
+  96577 = x+217  capped contribution {17: 1, 13: 1, 23: 1, 19: 1}
+demands {2: 1, 13: 2, 17: 6, 19: 2, 23: 3}

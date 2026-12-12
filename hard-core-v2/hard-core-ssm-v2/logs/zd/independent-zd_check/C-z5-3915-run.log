@@ -1,0 +1,23 @@
+== C-z5-3915 d=5 K=14 ranks="9 0 1 7 8 2 3 4 5 6 9 0 1 7 8 2 6 3 4 5 0" lam=783/2000 q=19/10 control=0.3925 brute n<=9  start 13:48:43
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+states (incl. root) = 3964560
+transitions with multiplicity = 30154608
+degree histogram (non-root): 0:0 1:0 2:0 3:1641 4:22490 5:130579 6:426784 7:1015822 8:1569825 9:797418 10:0  root deg 10
+build cpu seconds = 15.3
+a_n: 10 90 810 7130 61930 530250 4510810 38110490 321184730 2700409690 22695764570 190597989930
+float power iteration: rho = 8.399355884363 after 87 iterations
+EXACT Collatz-Wielandt bound: growth <= 9683798023929085961 / 1152921504606846977 = 8.399355884364 (attained at state 1)
+float power iteration: rho = 0.998948182856 after 88 iterations
+EXACT CERTIFICATE PASS: P_deg (M'x)_s <= (2^40-2^20) x_s on all 3964559 non-root states; max ratio 0.998948183; x in [204311446891156449, 1152921504606846977]
+Collatz-Wielandt LOWER bound on rho(diag(P/2^40)M'): 0.998948183 (support 3964559 states)
+real	0m39.531s
+float power iteration: rho = 1.001083028316 after 88 iterations
+EXACT CERTIFICATE NOT FOUND after 2 rounds (3964559 rows failing, max ratio 1.004836496)
+Collatz-Wielandt LOWER bound on rho(diag(P/2^40)M'): 1.001083028 (support 3964559 states)
+real	0m39.008s
+u_n (unlumped automaton): 10 90 810 7130 61930 530250 4510810 38110490 321184730
+c_n (true free walks)   : 10 90 810 7130 61930 530250 4510810 38110490 321059450
+free (walk,child) pairs tested = 364280970, soundness violations = 0
+real	1m29.469s
+== C-z5-3915 done 13:52:29

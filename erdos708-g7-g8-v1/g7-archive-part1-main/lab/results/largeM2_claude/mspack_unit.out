@@ -1,0 +1,7 @@
+# unit 300 trials seed 3: {'pk2_hyp': 287, 'pk3_hyp': 300, 'pka_hyp': 293} (5.3 s, cpu 5.2 s)
+exit 0
+# unit 300 trials seed 4: {'pk2_hyp': 278, 'pk3_hyp': 300, 'pka_hyp': 298} (5.3 s, cpu 5.3 s)
+exit 0
+# unit 300 trials seed 5: {'pk2_hyp': 274, 'pk3_hyp': 300, 'pka_hyp': 296} (3.5 s, cpu 3.5 s)
+exit 0
+# unit 300 trials seed 1: {'pk2_hyp': 287, 'pk3_hyp': 300, 'pka_hyp': 297} (3.8 s, cpu 3.9 s)

@@ -1,0 +1,2 @@
+BEAMLOW 11 21622 0x1.36c13657935dbp-1 300   # lo=6.069428426650875e-01 exact_lo=6.107491343608850e-01 rel_deficit=6.232e-03 beam<=exact_hi:1 maxD=28778 maxE=37731 pruned=11251922 11.3s rss=11MB
+BEAMLOW 11 0 0x1.38b41c4c47d43p-1 300   # lo=6.107491343608803e-01 exact_lo=6.107491343608850e-01 rel_deficit=7.635e-15 beam<=exact_hi:1 maxD=72072 maxE=116278 pruned=0 29.8s rss=12MB

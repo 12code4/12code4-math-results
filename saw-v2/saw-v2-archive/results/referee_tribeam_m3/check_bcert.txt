@@ -1,0 +1,18 @@
+bcert_L10_x02.txt: L=10 K=0 rows=52 (P-lo)/lo=-8.981e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L10_xc.txt: L=10 K=0 rows=138 (P-lo)/lo=-9.368e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L3_x02.txt: L=3 K=0 rows=30 (P-lo)/lo=-8.584e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L3_xc.txt: L=3 K=0 rows=47 (P-lo)/lo=-7.077e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L4_x02.txt: L=4 K=0 rows=35 (P-lo)/lo=-8.413e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L4_xc.txt: L=4 K=0 rows=60 (P-lo)/lo=-8.032e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L5_x02.txt: L=5 K=0 rows=39 (P-lo)/lo=-8.765e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L5_xc.txt: L=5 K=0 rows=73 (P-lo)/lo=-8.591e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L6_x02.txt: L=6 K=0 rows=43 (P-lo)/lo=-5.811e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L6_xc.txt: L=6 K=0 rows=86 (P-lo)/lo=-8.926e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L7_x02.txt: L=7 K=0 rows=46 (P-lo)/lo=-5.512e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L7_xc.txt: L=7 K=0 rows=99 (P-lo)/lo=-9.126e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L8_x02.txt: L=8 K=0 rows=48 (P-lo)/lo=-7.654e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L8_xc.txt: L=8 K=0 rows=112 (P-lo)/lo=-9.249e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L9_x02.txt: L=9 K=0 rows=50 (P-lo)/lo=-8.833e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert_L9_xc.txt: L=9 K=0 rows=125 (P-lo)/lo=-9.324e-12 P<=hi: True  K=0 within 1e-9 of lo: True
+bcert: 256 beam values, all <= exact hi: True; max (P - lo)/lo = -5.512e-12
+ALL OK

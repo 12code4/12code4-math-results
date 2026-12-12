@@ -1,0 +1,5 @@
+X6C checker A  c=31/50  n in [60, 446] (M0 = c n^2): last failing n = 97 (row holds on [98, 446]); 1 s
+  T used: 267/100: 349
+X6C checker A  c=31/50 n=97: 341 grid points T in 1.10..4.50, not certified failing: none -> certified FAIL at every grid point; 0 s
+X6C checker B  c=31/50 n=97: grid points not certified failing: none -> certified FAIL at every grid point; 1 s
+X6C checker B  c=31/50: 120 values of n in [98, 446] (log-uniform, seed 11) at T=267/100 (other T for 0 n): not certified none; 376 s

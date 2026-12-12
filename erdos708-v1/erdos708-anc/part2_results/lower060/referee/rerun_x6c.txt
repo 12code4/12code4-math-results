@@ -1,0 +1,18 @@
+X6C checker A  c=3/5  n in [93, 115] (M0 = c n^2): last failing n = 103 (row holds on [104, 115]); 0 s
+  T used: 267/100: 12
+X6C checker A  c=3/5 n=103: 341 grid points T in 1.10..4.50, not certified failing: none -> certified FAIL at every grid point; 0 s
+X6C checker B  c=3/5 n=103: grid points not certified failing: none -> certified FAIL at every grid point; 1 s
+X6C checker B c=3/5 n=104 T=267/100: certified PASS; 6.8 s
+X6C checker B c=3/5 n=105 T=267/100: certified PASS; 6.6 s
+X6C checker B c=3/5 n=108 T=267/100: certified PASS; 5.7 s
+X6C checker B c=3/5 n=114 T=267/100: certified PASS; 5.1 s
+X6C checker B c=3/5 n=446 T=267/100: certified PASS; 3.8 s
+X6C checker A  c=13/20  n in [78, 100] (M0 = c n^2): last failing n = 88 (row holds on [89, 100]); 0 s
+  T used: 67/25: 12
+X6C checker A  c=13/20 n=88: 341 grid points T in 1.10..4.50, not certified failing: none -> certified FAIL at every grid point; 0 s
+X6C checker B  c=13/20 n=88: grid points not certified failing: none -> certified FAIL at every grid point; 1 s
+X6C checker B c=13/20 n=89 T=67/25: certified PASS; 7.9 s
+X6C checker B c=13/20 n=90 T=67/25: certified PASS; 6.4 s
+X6C checker B c=13/20 n=93 T=67/25: certified PASS; 6.1 s
+X6C checker B c=13/20 n=99 T=67/25: certified PASS; 4.5 s
+X6C checker B c=13/20 n=446 T=67/25: certified PASS; 3.6 s

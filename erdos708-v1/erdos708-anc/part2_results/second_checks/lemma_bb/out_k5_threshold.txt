@@ -1,0 +1,1 @@
+last failure n = 360 -> K5''' condition holds for every n >= 361 (n <= 20000 exact; quadratic 9n^2-3250n+1650 >= 0 for n >= 361 since its larger root is 360.60270301599706 )

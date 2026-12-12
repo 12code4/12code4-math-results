@@ -1,0 +1,39 @@
+# g8_stage1_m2_claude (direct mode) + g7f_window 11: stand-alone n = 8 pipeline on small M (notes/g8-scout-m2-claude.md §3)
+# Range: every composite M with 14 <= M <= 39 complete; M = 40 stopped by its 150 s cap (2595 residue sets found when cut; not certified).
+# Stage 1: src/g8_stage1_m2_claude.py direct 14 40 --tcap 150 (filters E1-E4: Lemma EA(a),(b),(f), hereditary peels at
+#          (8,3),(6,5),(5,6),(2,9),(1,10), need propagation with O = non-max elements outside GS(M;10); UB with g*(7) = 10).
+#          Python, 603 s in all.
+# Stage 2: src/g7f_window.c, T = 11, on every residue set with M <= 39 (11,229 sets): OK 11,229, FAIL 0, CAP 0;
+#          CPU 11.3 s (M = 30, 844 sets), 55.3 s (M = 36, 2342 sets), 27.7 s (M = 39, 3490 sets), 30.0 s (the other 4553 sets).
+# Machine: cloud container 2, 4 cores, shared (1 core used). Code: g7f_window.c and g7f_core.py as at commit 12fd076;
+#          g8_stage1_m2_claude.py added in this lane's commit.
+# VERDICT [verified, exact]: every 8-set with max A <= 39 has h(A, I) <= 11 on every window (independently of Entry 99;
+#          it uses g(7) <= 10 inside UB and Lemma A for 7-sets in filter E2).
+## stage 1 summary lines
+# direct M 14 pool 6 nodes 64 residue 0 time 0.0s
+# direct M 15 pool 7 nodes 128 residue 1 time 0.1s
+# direct M 16 pool 8 nodes 255 residue 6 time 0.1s
+# direct M 18 pool 9 nodes 502 residue 16 time 0.2s
+# direct M 20 pool 10 nodes 963 residue 44 time 0.6s
+# direct M 21 pool 11 nodes 1778 residue 114 time 1.0s
+# direct M 22 pool 12 nodes 3073 residue 187 time 2.1s
+# direct M 24 pool 13 nodes 4614 residue 572 time 2.6s
+# direct M 25 pool 14 nodes 7159 residue 184 time 5.1s
+# direct M 26 pool 15 nodes 8853 residue 296 time 6.7s
+# direct M 27 pool 16 nodes 19384 residue 121 time 19.0s
+# direct M 28 pool 17 nodes 11653 residue 308 time 8.7s
+# direct M 30 pool 18 nodes 20031 residue 844 time 15.0s
+# direct M 32 pool 19 nodes 20411 residue 106 time 15.9s
+# direct M 33 pool 20 nodes 30452 residue 502 time 37.9s
+# direct M 34 pool 21 nodes 10710 residue 102 time 11.0s
+# direct M 35 pool 22 nodes 55304 residue 1521 time 62.2s
+# direct M 36 pool 23 nodes 73458 residue 2342 time 96.9s
+# direct M 38 pool 17 nodes 20189 residue 473 time 21.0s
+# direct M 39 pool 24 nodes 90909 residue 3490 time 147.0s
+# direct M 40 pool 26 nodes 88355 residue 2595 CUT(tcap) time 150.0s
+# total time 603.1s
+## stage 2 summaries (stderr of g7f_window), files d30, d36, d39, rest
+# sets 844 ok 844 fail 0 cap 0 time 11.25
+# sets 2342 ok 2342 fail 0 cap 0 time 55.29
+# sets 3490 ok 3490 fail 0 cap 0 time 27.66
+# sets 4553 ok 4553 fail 0 cap 0 time 29.96

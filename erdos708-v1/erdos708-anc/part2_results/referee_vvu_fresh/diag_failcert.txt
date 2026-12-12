@@ -1,0 +1,60 @@
+half c=1/2 n=596 piece 309: s=[1109/200,111/20] rho=42/55 u=128/181 klo=570.7681463647708 kmax=599 empty=False p5=True
+   T with Case 1 certified failing: 63 of 301; least T with Case 1 certified: 213/100
+   at T=213/100 lam=0: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=1/8: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=1/4: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=3/8: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=1/2: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=5/8: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=3/4: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=7/8: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   at T=213/100 lam=1: C2 cert pass False, C2 cert fail True, float pass False, top=827.644
+   failcert_piece: True
+half c=1/2 n=597 piece 309: s=[1109/200,111/20] rho=42/55 u=128/181 klo=571.7484771665285 kmax=600 empty=False p5=True
+   T with Case 1 certified failing: 63 of 301; least T with Case 1 certified: 213/100
+   at T=213/100 lam=0: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=1/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=1/4: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=3/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=1/2: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=5/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=3/4: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=7/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.032
+   at T=213/100 lam=1: C2 cert pass True, C2 cert fail False, float pass True, top=829.032
+   failcert_piece: False
+half c=1/2 n=597 piece 310: s=[111/20,1111/200] rho=42/55 u=128/181 klo=572.2766543325939 kmax=600 empty=False p5=True
+   T with Case 1 certified failing: 62 of 301; least T with Case 1 certified: 53/25
+   at T=53/25 lam=0: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=1/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=1/4: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=3/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=1/2: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=5/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=3/4: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=7/8: C2 cert pass False, C2 cert fail True, float pass False, top=829.779
+   at T=53/25 lam=1: C2 cert pass True, C2 cert fail False, float pass True, top=829.779
+   failcert_piece: False
+s38 c=11/20 n=473 piece 232: s=[129/25,1033/200] rho=17/23 u=128/181 klo=461.153856914847 kmax=474 empty=False p5=True
+   T with Case 1 certified failing: 58 of 301; least T with Case 1 certified: 52/25
+   at T=52/25 lam=0: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=1/8: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=1/4: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=3/8: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=1/2: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=5/8: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=3/4: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=7/8: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   at T=52/25 lam=1: C2 cert pass False, C2 cert fail True, float pass False, top=672.548
+   failcert_piece: True
+s38 c=11/20 n=474 piece 232: s=[129/25,1033/200] rho=17/23 u=128/181 klo=462.1573475062279 kmax=475 empty=False p5=True
+   T with Case 1 certified failing: 58 of 301; least T with Case 1 certified: 52/25
+   at T=52/25 lam=0: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=1/8: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=1/4: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=3/8: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=1/2: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=5/8: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=3/4: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=7/8: C2 cert pass False, C2 cert fail True, float pass False, top=673.969
+   at T=52/25 lam=1: C2 cert pass True, C2 cert fail False, float pass True, top=673.969
+   failcert_piece: False

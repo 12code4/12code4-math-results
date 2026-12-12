@@ -1,0 +1,5 @@
+D4P(k<=n+3, H=1/200, table to s=7) checker A  c=1/2  n in [600, 848]: last failing n = 839 (row holds on [840, 848]); pieces {'cert': 5578}; 435 s
+D4P(k<=n+3, H=1/200, table to s=7) checker A  c=1/2  n=839: piece with every grid point certified failing: [603]; 18 s
+D4P(k<=n+3, H=1/200, table to s=7) checker B  c=1/2 n=839: piece 603: every grid point certified FAILING; 32.8 s
+D4P(k<=n+3, H=1/200, table to s=7) checker B  c=1/2 n=840: certified PASS; 113.1 s
+D4P(k<=n+3, H=1/200, table to s=7) checker B  c=1/2: 9 values of n in [840, 848] (uniform, seed 5): not certified none; 883 s

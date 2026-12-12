@@ -1,0 +1,40 @@
+# n=5, alarm at H>=7
+# M sets distinctP searched maxH time_s example_P
+M=41 sets=82251 dominated=76131 undominated_distinctP=4389 searched=2318 maxH=<=6 time=0.10s nodes=213174 P=
+M=42 sets=91390 dominated=83994 undominated_distinctP=5448 searched=4930 maxH=<=6 time=0.71s nodes=1460918 P=
+M=43 sets=101270 dominated=93854 undominated_distinctP=5322 searched=2809 maxH=<=6 time=0.12s nodes=286194 P=
+M=44 sets=111930 dominated=103040 undominated_distinctP=6542 searched=4817 maxH=<=6 time=0.96s nodes=1992793 P=
+M=45 sets=123410 dominated=114322 undominated_distinctP=6678 searched=5383 maxH=<=6 time=1.15s nodes=2365051 P=
+M=46 sets=135751 dominated=125170 undominated_distinctP=7386 searched=4993 maxH=<=6 time=0.73s nodes=1689738 P=
+M=47 sets=148995 dominated=138176 undominated_distinctP=7605 searched=4307 maxH=<=6 time=0.26s nodes=601670 P=
+M=48 sets=163185 dominated=150415 undominated_distinctP=9203 searched=6771 maxH=<=6 time=2.69s nodes=4875484 P=
+M=49 sets=178365 dominated=165594 undominated_distinctP=9238 searched=5268 maxH=<=6 time=1.25s nodes=2656864 P=
+M=50 sets=194580 dominated=179597 undominated_distinctP=10763 searched=6834 maxH=<=6 time=2.14s nodes=4073374 P=
+M=51 sets=211876 dominated=196610 undominated_distinctP=10985 searched=9352 maxH=<=6 time=2.16s nodes=3847589 P=
+M=52 sets=230300 dominated=212798 undominated_distinctP=12094 searched=9490 maxH=<=6 time=3.30s nodes=5583253 P=
+M=53 sets=249900 dominated=232113 undominated_distinctP=12276 searched=7036 maxH=<=6 time=0.48s nodes=1064774 P=
+M=54 sets=270725 dominated=250109 undominated_distinctP=14588 searched=10003 maxH=<=6 time=5.19s nodes=7601267 P=
+M=55 sets=292825 dominated=272183 undominated_distinctP=14504 searched=13391 maxH=<=6 time=6.21s nodes=8307010 P=
+M=56 sets=316251 dominated=292446 undominated_distinctP=16112 searched=12525 maxH=<=6 time=9.46s nodes=12970048 P=
+M=57 sets=341055 dominated=316916 undominated_distinctP=16317 searched=14379 maxH=<=6 time=6.06s nodes=8764957 P=
+M=58 sets=367290 dominated=339961 undominated_distinctP=17891 searched=13666 maxH=<=6 time=3.97s nodes=7048731 P=
+M=59 sets=395010 dominated=367294 undominated_distinctP=18244 searched=12047 maxH=<=6 time=1.16s nodes=2278727 P=
+M=60 sets=424270 dominated=392615 undominated_distinctP=21370 searched=19051 maxH=<=6 time=15.06s nodes=20117939 P=
+M=61 sets=455126 dominated=423470 undominated_distinctP=21046 searched=13731 maxH=<=6 time=1.86s nodes=2697470 P=
+M=62 sets=487635 dominated=451624 undominated_distinctP=24518 searched=18427 maxH=<=6 time=6.08s nodes=9472332 P=
+M=63 sets=521855 dominated=485399 undominated_distinctP=24927 searched=21826 maxH=<=6 time=18.53s nodes=23483743 P=
+M=64 sets=557845 dominated=517004 undominated_distinctP=26458 searched=17655 maxH=<=6 time=14.03s nodes=19011268 P=
+M=65 sets=595665 dominated=554379 undominated_distinctP=27488 searched=25765 maxH=<=6 time=24.62s nodes=19557823 P=
+M=66 sets=635376 dominated=588785 undominated_distinctP=30149 searched=28358 maxH=<=6 time=30.68s nodes=26928401 P=
+M=67 sets=677040 dominated=630417 undominated_distinctP=29783 searched=19144 maxH=<=6 time=2.29s nodes=3798785 P=
+M=68 sets=720720 dominated=668283 undominated_distinctP=34321 searched=26724 maxH=<=6 time=24.26s nodes=23346455 P=
+M=69 sets=766480 dominated=713535 undominated_distinctP=34704 searched=30805 maxH=<=6 time=32.43s nodes=26106779 P=
+M=70 sets=814385 dominated=755594 undominated_distinctP=37535 searched=33983 maxH=<=6 time=50.51s nodes=36722467 P=
+M=71 sets=864501 dominated=805139 undominated_distinctP=37208 searched=24394 maxH=<=6 time=3.67s nodes=5241707 P=
+M=72 sets=916895 dominated=850574 undominated_distinctP=42585 searched=28676 maxH=<=6 time=42.69s nodes=47380695 P=
+M=73 sets=971635 dominated=905313 undominated_distinctP=42501 searched=27716 maxH=<=6 time=3.88s nodes=5891309 P=
+M=74 sets=1028790 dominated=954902 undominated_distinctP=48416 searched=35650 maxH=<=6 time=15.77s nodes=19451503 P=
+M=75 sets=1088430 dominated=1013900 undominated_distinctP=49002 searched=44060 maxH=<=6 time=51.72s nodes=55488483 P=
+M=76 sets=1150626 dominated=1068495 undominated_distinctP=51750 searched=42302 maxH=<=6 time=55.93s nodes=51316944 P=
+M=77 sets=1215450 dominated=1132676 undominated_distinctP=52223 searched=50130 maxH=<=6 time=98.70s nodes=67144829 P=
+# stopped by hand on 28 Nov 2026 after the M line above (to keep usage low); every M from 41 to the last line has maxH <= 6

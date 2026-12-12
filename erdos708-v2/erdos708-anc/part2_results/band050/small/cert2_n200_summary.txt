@@ -1,0 +1,16 @@
+band050: cert2 on every work050 line with n <= 200 (2026-12-05)
+input : awk '$1<=200' work050.tsv  -> small200.tsv, 55,068 lines, n in [15, 200], sha256 c9cdc39edf7d6b0d366fc40868b7b528bd7437871fb945fdad49915d312a6a7d
+binary: band055/cert2.c (sha256 569a2913dcc13012c1787b248b5d0770098df0c7e67406c7a947719dc34dd99b, unmodified), gcc -O2, own build
+        (binary sha256 b71714f62ed74ccab5db6fa00ce852ba88ebad780fe844eccbc318b11e0799ca); ./cert2 file 1 0; nice 19; 1 process
+runs  : job 1 small200.tsv (timeout 1500 s, cut at n ~ 189); job 2 the keys missing from job 1's output (16,855 lines, 1562 s wall)
+        overlap (2,979 keys done by both) agrees; merged and de-duplicated: 55,068 lines, every key of small200.tsv once
+output: /path/to/runs/pilot050/n200/n200_out.txt sha256 1a09f3d7d4baac5c1ca3ee0d940b7436617b270734f5fd1fe348ebcb6b7aeb5a
+        sum of per-point seconds 2821.7 (column 5); machine: cloud container (4 cores; 3 busy with the run055 cert2 run)
+result: X = 0 at 55,066 of 55,068 points; X > 0 (NOT certified) at exactly two points:
+        15  114  63  G=47 small=25 big=0 Etot=0 S=754 F=246 C=4346 X=7 nodes=5138
+        15  117  63  G=39 small=24 big=0 Etot=0 S=627 F=208 C=2365 X=1 nodes=2997
+        (also the only X > 0 points of the 464-point stratified pilot)
+follow-up: exact max-T DP (src/induct_tv_residual_claude.py --merged, solver-free; run via a scratchpad wrapper that stubs
+        scipy.optimize, which the DP does not call) at n = 15, M = 113..123: see tv15_strip.txt.
+        M = 114: |GS(M;28)| = 47, max T = 25;  M = 117: |GS| = 39, max T = 25;  M = 120: |GS| = 39, max T = 26;  other M not feasible.
+        |GS| agrees with cert2's G. max T <= 26 <= 2n - 2 = 28 at every feasible M of the strip at n = 15.

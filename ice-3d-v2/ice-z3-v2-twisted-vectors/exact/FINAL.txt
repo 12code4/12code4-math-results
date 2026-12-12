@@ -1,0 +1,41 @@
+/home/user/icetw/out/exact/p0.cand: # m=4 k=6 b=2 p=0 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 0; exact max Tw/w = 98202/1
+   = 98202.0000000000000000000000000
+/home/user/icetw/out/exact/p1.cand: # m=4 k=6 b=2 p=1 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 0; exact max Tw/w = 1182214/1
+   = 1182214.0000000000000000000000000
+/home/user/icetw/out/exact/p10.cand: # m=4 k=6 b=2 p=10 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 195866; exact max Tw/w = 68303655195408891876868231/16311832338353356
+   = 4187368640.0521204304996071823381428
+/home/user/icetw/out/exact/p11.cand: # m=4 k=6 b=2 p=11 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 132663; exact max Tw/w = 116851171650671575248697385/23631661954788728
+   = 4944686999.7644331638591948673376688
+/home/user/icetw/out/exact/p12.cand: # m=4 k=6 b=2 p=12 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 2064734; exact max Tw/w = 42068301088378952274179383/8093064276515156
+   = 5198068327.5251842552949000178902447
+/home/user/icetw/out/exact/p2.cand: # m=4 k=6 b=2 p=2 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 67; exact max Tw/w = 16786641090843685999607/2251799813685248
+   = 7454766.1780693657005900654155539
+/home/user/icetw/out/exact/p3.cand: # m=4 k=6 b=2 p=3 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 605; exact max Tw/w = 72917256706939457684355/2251799813685248
+   = 32381766.9154189225741347080145260
+/home/user/icetw/out/exact/p4.cand: # m=4 k=6 b=2 p=4 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 2197; exact max Tw/w = 485486868628864416754085/4503599627370496
+   = 107799739.9409867755335679095907153
+/home/user/icetw/out/exact/p5.cand: # m=4 k=6 b=2 p=5 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 5429; exact max Tw/w = 2622773345115626615910869/9007199254740992
+   = 291186335.6120510521919252377998077
+/home/user/icetw/out/exact/p6.cand: # m=4 k=6 b=2 p=6 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 23202; exact max Tw/w = 5916315555989571357671661/8952690988807466
+   = 660842149.4035781625328394899149688
+/home/user/icetw/out/exact/p7.cand: # m=4 k=6 b=2 p=7 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 41460; exact max Tw/w = 1447097899316813876433843/1125899906842624
+   = 1285281125.3665786818645981881559237
+/home/user/icetw/out/exact/p8.cand: # m=4 k=6 b=2 p=8 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 152515; exact max Tw/w = 70244709934448943817154991/32199231088884700
+   = 2181564824.9655778679788064465907333
+/home/user/icetw/out/exact/p9.cand: # m=4 k=6 b=2 p=9 K=78 wmax_bits=79 nonpos_or_nonfinite_v=0 w_clamped_to_1=0 w_not_exactly_v*2^K=0 zero_rows=0
+   argmax rank 509799; exact max Tw/w = 8747228151777265137724523/2764238829683634
+   = 3164425612.5214700826178215592744096
+OVERALL max = 5198068327.5251842552949000178902447 (from /home/user/icetw/out/exact/p12.cand)
+D = 2.5399592517  (D^24 >= max: True; (D-1e-10)^24 < max: True)

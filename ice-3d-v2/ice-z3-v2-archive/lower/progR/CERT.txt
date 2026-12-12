@@ -1,0 +1,7 @@
+# Program R (referee 5) exact Collatz-Wielandt brackets [lower, upper] for rho.
+# Integer test vectors w (uint64, native little-endian) are the *.bin.w files in the lab shared folder ice-z3/lower-vectors (v44 = A_{4,4}, v45 = A_{4,5}, vB = B_{2,10}, vB12 = B_{2,12}); *.bin are the float power-iteration vectors. Too large for git; Tw is recomputed by certify.c.
+A_{4,4}: lower 19136597188804588113176/29753137083083  upper 52155893136690485792957/81090771931721
+A_{4,5}: lower 181880029120977553299763/3529710463773  upper 856905369305222074465567/16629796372464
+B_{2,10}: lower 336978165856068405921191/3317646835082  upper 5799654796704292905207121/57099267342656
+B_{2,12}: lower 113743885209647702013063447/7043877210158  upper 143385173583495020550511923/8879488814873
+# From these: W >= 2.520686362922 (M=12), W >= 2.520684029517 (M=10); 2.5206863^24 <= bound checked exactly.

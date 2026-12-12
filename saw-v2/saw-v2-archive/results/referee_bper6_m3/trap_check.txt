@@ -1,0 +1,4 @@
+x1=0.39174207701649233 x2=0.3916921711548471 rel dx=-1.274e-04; 252 keys; max trapezoid defect: top span (W=28) 6.48e-08 (key (3, 28, 5)), lower spans 4.53e-08
+x1=0.3918802413982287 x2=0.3919371109596324 rel dx=1.451e-04; 232 keys; max trapezoid defect: top span (W=26) 6.79e-08 (key (2, 26, 3)), lower spans 5.67e-08
+x1=0.30599755201958384 x2=0.3059207862241178 rel dx=-2.509e-04; 204 keys; max trapezoid defect: top span (W=17) 1.79e-07 (key (3, 17, 0)), lower spans 1.54e-07
+x1=0.3001921229586936 x2=0.3001078620955161 rel dx=-2.807e-04; 28 keys; max trapezoid defect: top span (W=14) 3.67e-07 (key (0, 14, 0)), lower spans 2.38e-07

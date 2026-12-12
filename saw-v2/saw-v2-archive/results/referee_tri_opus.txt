@@ -1,0 +1,89 @@
+# referee_tri_opus.py (Opus referee, 2026-10-15), owner's PC, Python 3.13.0, numpy; uncommitted working tree on main @ 47efd81
+## check 7 11
+BRUTE 1 2 4 4 4 4 4 4 4 4 4 4
+BRUTE 2 0 4 16 36 72 156 352 796 1776 3932 8680
+BRUTE 3 0 0 8 48 160 432 1140 3092 8584 24164 68352
+BRUTE 4 0 0 0 16 128 560 1888 5808 17584 53588 165056
+BRUTE 5 0 0 0 0 32 320 1728 6976 24592 82160 269968
+BRUTE 6 0 0 0 0 0 64 768 4928 23168 92352 338816
+BRUTE 7 0 0 0 0 0 0 128 1792 13312 71424 318272
+SERIES 2 0 4 16 36 72 156 352 796 1776 3932 8680
+SERIES 3 0 0 8 48 160 432 1140 3092 8584 24164 68352
+SERIES 4 0 0 0 16 128 560 1888 5808 17584 53588 165056
+SERIES 5 0 0 0 0 32 320 1728 6976 24592 82160 269968
+SERIES 6 0 0 0 0 0 64 768 4928 23168 92352 338816
+SERIES 7 0 0 0 0 0 0 128 1792 13312 71424 318272
+CHECK l=1 series==brute True  (R)==irreducible-by-definition True
+CHECK l=2 series==brute True  (R)==irreducible-by-definition True
+CHECK l=3 series==brute True  (R)==irreducible-by-definition True
+CHECK l=4 series==brute True  (R)==irreducible-by-definition True
+CHECK l=5 series==brute True  (R)==irreducible-by-definition True
+CHECK l=6 series==brute True  (R)==irreducible-by-definition True
+CHECK l=7 series==brute True  (R)==irreducible-by-definition True
+CHECK ALL OK
+# 9.1s
+## series 6 15 vs bridges_tri.c SERIES lines (run 38782852774)
+SERIES 2 0 4 16 36 72 156 352 796 1776 3932 8680 19156 42272 93268 205744
+SERIES 3 0 0 8 48 160 432 1140 3092 8584 24164 68352 193136 543460 1522368 4250384
+SERIES 4 0 0 0 16 128 560 1888 5808 17584 53588 165056 513328 1608384 5063112 15969408
+SERIES 5 0 0 0 0 32 320 1728 6976 24592 82160 269968 885232 2911992 9626148 31982272
+SERIES 6 0 0 0 0 0 64 768 4928 23168 92352 338816 1195760 4149952 14313744 49317360
+SERIES l=2..6, n<=15: IDENTICAL to bridges_tri.c
+## point 7 at the L=13 x_c
+x = 0x1.f0d799be02400p-3 B_1 = 0.7960189060197792
+POINT 2 0.71897037255298846 tail<=7.18e-19 rows=49 theta=0.422207 S=10 nnz=74
+POINT 3 0.67523085508681902 tail<=6.36e-19 rows=69 theta=0.540590 S=34 nnz=458
+POINT 4 0.6471112989224127 tail<=4.03e-19 rows=90 theta=0.620704 S=117 nnz=2362
+POINT 5 0.62805719971708496 tail<=4.86e-19 rows=110 theta=0.678026 S=407 nnz=11088
+POINT 6 0.61495215001411785 tail<=6.03e-19 rows=130 theta=0.720984 S=1430 nnz=49386
+POINT 7 0.60608372440003988 tail<=5.82e-19 rows=151 theta=0.754366 S=5070 nnz=212965
+# 5.6s
+## bounds 1..6 (float)
+STATES l=2 S=10 stage sizes=[10, 31] nnz=74
+STATES l=3 S=34 stage sizes=[34, 105, 116] nnz=458
+STATES l=4 S=117 stage sizes=[117, 360, 402, 407] nnz=2362
+STATES l=5 S=407 stage sizes=[407, 1249, 1407, 1429, 1430] nnz=11088
+STATES l=6 S=1430 stage sizes=[1430, 4380, 4970, 5063, 5070, 5070] nnz=49386
+BOUND 1 root x=0.28077640640441515 1/x=3.561552812809 F(root)-1=0.0e+00
+BOUND 2 root x=0.25780065005609504 1/x=3.878966169334 F(root)-1=2.2e-16
+BOUND 3 root x=0.25124401925627765 1/x=3.980194246853 F(root)-1=2.2e-16
+BOUND 4 root x=0.2481937613782291 1/x=4.029110137366 F(root)-1=0.0e+00
+BOUND 5 root x=0.24645415645504828 1/x=4.057549746305 F(root)-1=-2.2e-16
+BOUND 6 root x=0.24534037832341452 1/x=4.075969911002 F(root)-1=0.0e+00
+# 1.9s
+## bound 7 (float)
+BOUND 7 root x=0.24457165208431936 1/x=4.088781310007 F(root)-1=-2.2e-16
+# 7.2s
+## point l=8 at the L=13 x_c (separate run, build 19.6 s): POINT 8 0.60041902680272674 tail<=4.82e-19 rows=173 theta=0.781061 S=18122 nnz=899075
+## exact certificate check: cert ../results/bridges_tri_cert_L13.txt ../results/bridges_tri_run38782852774.txt (+ my B_2..B_8)
+CERTFILE L=13 x_c=0x1.f0d799be02400p-3: certificate lines == raw run lines: True
+EXACT sum_{l<=13} A_l^lo - 1 = 5.618815e-08  (>= 0: True)
+1/x_c = 35184372088832/8535683823625 = 4.122033198025560 ; floor9 = 2061016599/500000000
+  l= 1 A_lo=0.796018906019779 relwidth(B)=0.00e+00
+  l= 2 A_lo=0.085324273812054 relwidth(B)=1.80e-14
+  l= 3 A_lo=0.034997110569727 relwidth(B)=2.87e-14
+  l= 4 A_lo=0.020410785745309 relwidth(B)=3.53e-14
+  l= 5 A_lo=0.013921532145347 relwidth(B)=4.36e-14
+  l= 6 A_lo=0.010404761405681 relwidth(B)=5.24e-14
+  l= 7 A_lo=0.008261088276854 relwidth(B)=6.01e-14
+  l= 8 A_lo=0.006849394889753 relwidth(B)=7.00e-14
+  l= 9 A_lo=0.005868126568312 relwidth(B)=8.02e-14
+  l=10 A_lo=0.005158876173742 relwidth(B)=8.97e-14
+  l=11 A_lo=0.004631398937361 relwidth(B)=9.99e-14
+  l=12 A_lo=0.004230987267238 relwidth(B)=1.11e-13
+  l=13 A_lo=0.003922814376991 relwidth(B)=lower only
+with RECHECK B_13^lo instead of LOW: sum-1 = 5.618815e-08
+ROBUST: certificate survives an extra uniform relative error of 5.339e-11 on every B_l endpoint (l>=2)
+  my B_2 = 0.71897037255298846 in [lo, hi]: True  (v-lo)/lo=1.17e-14
+  my B_3 = 0.67523085508681902 in [lo, hi]: True  (v-lo)/lo=1.83e-14
+  my B_4 = 0.6471112989224127 in [lo, hi]: True  (v-lo)/lo=2.20e-14
+  my B_5 = 0.62805719971708496 in [lo, hi]: True  (v-lo)/lo=2.65e-14
+  my B_6 = 0.61495215001411785 in [lo, hi]: True  (v-lo)/lo=3.01e-14
+  my B_7 = 0.60608372440003988 in [lo, hi]: True  (v-lo)/lo=3.41e-14
+  my B_8 = 0.60041902680272674 in [lo, hi]: True  (v-lo)/lo=3.94e-14
+# 0.1s
+## exact check L=12 certificate
+CERTFILE L=12 x_c=0x1.f1357e5f99bb3p-3: certificate lines == raw run lines: True
+EXACT sum_{l<=12} A_l^lo - 1 = 5.380887e-08  (>= 0: True)
+1/x_c = 36028797018963968/8746992519453619 = 4.118992549591720 ; floor9 = 4118992549/1000000000
+ROBUST: certificate survives an extra uniform relative error of 8.718e-11 on every B_l endpoint (l>=2)

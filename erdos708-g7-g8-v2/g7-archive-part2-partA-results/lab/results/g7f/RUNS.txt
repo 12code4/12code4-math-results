@@ -1,0 +1,39 @@
+Runs of the g(7) finite-range pipeline (notes/g7-2026-11-claude.md). Machine: cloud container, 4 cores
+(at most 2 used). Code: commit cfd974f (the slice binaries were built from the same sources before the
+behaviour-neutral --part / SKIP / count-check additions that are in cfd974f).
+
+slice_8_60.win.txt, slice_8_60.enum.txt, slice_8_60.log
+  command (from problems/erdos-708/src):
+    python3 g7f_run.py 8 60 ../results/g7f/slice_8_60 --T 9 --deadline 3300 --keepS
+  2026-11-26 11:10-12:09 UTC, wall 3528.6 s.  Stopped at its deadline: COMPLETED M in [8,55] ONLY.
+  Method: stage 1 g7f_enum (window-free filters L1-L4; L5 = Theorem C NOT applied), stage 2
+  g7f_window T=9 (exact B&B over Lemma R minimal patterns, node bound Lemma BB).
+  Result: 483,200 residue sets, OK 483,200, FAIL 0, CAP 0; 688,275,338 nodes.
+  => [verified] h(A, I) <= 9 for every 7-set A with 8 <= max A <= 55 and every window I.
+
+slice_8_55.merge.txt
+  python3 g7f_merge.py 8 55 ../results/g7f/slice_8_60   -> verdict ALL CERTIFIED
+
+census_56_100.txt
+  ./g7f_enum 56 100 --keepS | grep -v '^R '   (stage 1 only, one core), 2026-11-26 12:09-12:40 UTC,
+  killed by its 1800 s timeout during M = 95: census for M in [56, 94] ONLY.
+  Sum of residues 9,458,779; stage-1 CPU 1515 s.
+
+Stage-2 timing samples (scratch, not kept): random samples of R(M), fixed seed, g7f_window 9:
+  M=56 1000 sets 10.27 s; M=57 1000 sets 18.21 s; M=58 1000 sets 11.74 s; M=60 1500 sets 26.88 s;
+  M=100 1000 sets (residue of an earlier stage-1 build) 266.15 s; all OK.
+
+local_56, local_57, local_58, local_60 (.win.txt, .enum.txt)
+  The Actions job spec of the g(7) note (M = 56, 57, 58, 60) run instead on the cloud container,
+  1 core, because the free Actions runner was not needed for a job this size. Code: branch commit
+  0510021 (g7f sources as in cfd974f). For each M, from the repo root:
+    python3 problems/erdos-708/src/g7f_run.py M M problems/erdos-708/results/g7f/local_M --keepS
+  (T = 9 by default). 2026-11-26 12:43-13:44 UTC.
+  Results: M=56 residue 84,923 (1007 s), M=57 73,724 (766 s), M=58 2,340 (26 s), M=60 130,483 (1843 s);
+  OK = residue, FAIL 0, CAP 0 for every M. Stage-1 residues equal census_56_100.txt for all four M.
+
+merge_8_61.txt
+  python3 problems/erdos-708/src/g7f_merge.py 8 61 results/g7f/slice_8_60 results/g7f/local_56 \
+      results/g7f/local_57 results/g7f/local_58 results/g7f/local_60     -> verdict ALL CERTIFIED
+  774,670 residue sets in all; 59 and 61 are prime (residue 0 by (L1)).
+  => [verified] h(A, I) <= 9 for every 7-set A with 8 <= max A <= 61 and every window I.

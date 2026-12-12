@@ -1,0 +1,2 @@
+# bridges_post.py on run18.txt
+POST ALL OK

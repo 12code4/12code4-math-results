@@ -1,0 +1,30 @@
+# Corollary 7/5 assembly, 2026-12-08T06:00:52Z, commit base d56b35a0, cloud container
+## python3 src/assemble_7_5.py
+d= 2  window cert        bound 4.610040  target 4.621079  margin 0.011039  K=2.7838
+d= 3  window, Theorem W  bound 9.262000  target 9.423377  margin 0.161377  K=2.4438
+d= 4  Theorem 1 cert     bound 14.504795  target 14.542808  margin 0.038013  K=2.6881
+d= 5  Theorem 1 cert     bound 19.735434  target 19.789092  margin 0.053658  K=2.6026
+d= 6  Theorem 1 cert     bound 25.040113  target 25.098802  margin 0.058689  K=2.5409
+d= 7  Theorem 1 cert     bound 30.385563  target 30.444756  margin 0.059193  K=2.4951
+d= 8  Theorem 1 cert     bound 35.755615  target 35.813363  margin 0.057748  K=2.4601
+d= 9  Theorem 1 cert     bound 41.141573  target 41.197071  margin 0.055498  K=2.4325
+d=10  Theorem 1 cert     bound 46.538382  target 46.591351  margin 0.052969  K=2.4103
+d=11  Theorem 1 cert     bound 51.942908  target 51.993318  margin 0.050410  K=2.3920
+d=12  Theorem 1 cert     bound 57.353113  target 57.401051  margin 0.047938  K=2.3767
+d >= 13: Theorem 2 gives K <= 53/24 + 15/(2d) <= 14/5 since d >= 12.6761; at d = 13, K <= 2.7853
+ALL d >= 2: lambda_d <= (2d-3)e + 7e/(5d)  [checked]
+## python3 src/certify.py verify results/certs-d2-12.json
+2 ok 4701913/1000000 1.0
+3 ok 2356469/250000 1.0
+4 ok 2900959/200000 1.0
+5 ok 9867717/500000 1.0
+6 ok 25040113/1000000 1.0
+7 ok 30385563/1000000 1.0
+8 ok 7151123/200000 1.0
+9 ok 41141573/1000000 1.0
+10 ok 23269191/500000 1.0
+11 ok 12985727/250000 1.0
+12 ok 57353113/1000000 1.0
+## python3 src/window_check/verify_cert.py (d=2, d=3)
+results/window-check-cert-d2.json.gz: d=2, 46 types, closure OK, x*Phi(U) <= U OK (max ratio 0.999999303620), x = 25000/115251 (1/x = 4.61004000), total GF(x) <= 4.143761, 0.1s
+results/window-check-cert-d3.json.gz: d=3, 894 types, closure OK, x*Phi(U) <= U OK (max ratio 0.999999625815), x = 100000/926197 (1/x = 9.26197000), total GF(x) <= 0.940460, 121.9s

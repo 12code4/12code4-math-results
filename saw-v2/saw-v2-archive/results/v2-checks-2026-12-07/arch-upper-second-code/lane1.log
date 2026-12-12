@@ -1,0 +1,40 @@
+# start 2026-12-07T09:05:08Z 3.4.6.4 k21
+arch-c-lean 3-4-6-4.lat k 21 policy 3 dmax 5 classes 6 states 106037466 transitions 231485868 build 440.9s
+round 0 iters 117 lam 2.606674124691 switched 75013356
+round 1 iters 127 lam 2.602685891354 switched 31907124
+round 2 iters 105 lam 2.601909711985 switched 11206956
+round 3 iters 90 lam 2.601806108648 switched 3291420
+round 4 iters 89 lam 2.601798981853 switched 792120
+round 5 iters 65 lam 2.601798590346 switched 163308
+round 6 iters 56 lam 2.601798560566 switched 34236
+round 7 iters 58 lam 2.601798558222 switched 4908
+round 8 iters 51 lam 2.601798558190 switched 1224
+round 9 iters 51 lam 2.601798558189 switched 156
+round 10 iters 51 lam 2.601798558189 switched 0
+reachable 106037466
+refine passes 5
+float_lam 2.601798558189
+certified mu <= 7592328236/2918107634 = 2.6017985587 (rounded up)
+claim 7592328236/2918107634: refine passes 1; violating rows 0 -> CERTIFIED (exact, our automaton)
+cpu 2528.9s
+# peak_rss_GB 5.006 wall 2547 s rc 0
+# start 2026-12-07T09:47:35Z 3^2.4.3.4 k16
+arch-c-lean 3-3-4-3-4.lat k 16 policy 3 dmax 5 classes 4 states 42418592 transitions 119548420 build 207.8s
+round 0 iters 88 lam 3.447268454671 switched 48129368
+round 1 iters 95 lam 3.438629531862 switched 20395160
+round 2 iters 86 lam 3.437106569415 switched 5065864
+round 3 iters 64 lam 3.437024441340 switched 922224
+round 4 iters 57 lam 3.437021865819 switched 118816
+round 5 iters 53 lam 3.437021799129 switched 15480
+round 6 iters 51 lam 3.437021798124 switched 2584
+round 7 iters 51 lam 3.437021798120 switched 408
+round 8 iters 51 lam 3.437021798120 switched 8
+round 9 iters 51 lam 3.437021798120 switched 0
+reachable 42418592
+refine passes 4
+float_lam 3.437021798120
+certified mu <= 2383182818/693386006 = 3.4370217994 (rounded up)
+claim 2383182818/693386006: refine passes 1; violating rows 0 -> CERTIFIED (exact, our automaton)
+cpu 1000.6s
+# peak_rss_GB 2.273 wall 1007 s rc 0
+# end 2026-12-07T10:04:22Z

@@ -1,0 +1,25 @@
+=== d6_window_k9_p72 Mon Dec  7 13:26:11 UTC 2026
+meta 6 9 72 60 lambda = 24.398957583863627
+states 225684 all x>0; min x 266378858543 max x 1099511627777
+weight lines 2445895 distinct values 1685157
+transitions 1826593
+rows violating 0
+max_s (Tx)_s/x_s = 12155262302876650585018342020941/498187771387233144210309775360 
+  float 24.398957583863627
+equals stored lambda: True  <= stored: True
+states with zero row: 0
+exact check claimed 10.877265952 <= (2d-1)((2d-1)/lam)^(1/(p-1)): True
+bound (50 dps) = 10.87726595296945202407019237623497326327
+margin over claim = 9.6945e-10
+my reachable states: 225684
+stored states: 225684  meta states 225684
+stored states not in my canonical form: 0
+reachable but missing from stored: 0
+stored but not reachable: 0
+stored words not SAW or too long: 0
+weight entries: 2445895  my allowed (state,step) pairs: 2445895
+allowed pairs without stored weight: 0
+stored weights for disallowed steps: 0
+total allowed steps (unlumped from canonical reps): 2445895  sum of stored multiplicities: 2445895
+states whose transition multiset differs: 0
+B DONE OK

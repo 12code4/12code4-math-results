@@ -1,0 +1,11 @@
+class 0: rows W < 24, 34 committed CERT lines, 34 recomputed: IDENT (rc=0, 14 s)
+class 1: rows W < 24, 34 committed CERT lines, 34 recomputed: IDENT (rc=0, 8 s)
+class 2: rows W < 24, 34 committed CERT lines, 34 recomputed: IDENT (rc=0, 13 s)
+class 3: rows W < 24, 34 committed CERT lines, 34 recomputed: IDENT (rc=0, 12 s)
+class 4: rows W < 24, 34 committed CERT lines, 34 recomputed: IDENT (rc=0, 9 s)
+class 5: rows W < 24, 34 committed CERT lines, 34 recomputed: IDENT (rc=0, 12 s)
+ROWS_EXACT 3-4-6-4_W26_p2 W < 24: 204 of 204 committed CERT lines bit-identical to the exact path
+
+real	1m8.593s
+user	1m6.643s
+sys	0m1.625s

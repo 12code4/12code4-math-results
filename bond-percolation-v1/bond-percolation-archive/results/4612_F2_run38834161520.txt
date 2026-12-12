@@ -1,0 +1,87 @@
+# commit 7beb81e35251a5e7aff6891635a0d5baed672bfa ref wip/perc-4612-upper
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           4           0           2           6
+======== Fu_graph.txt
+law4612.py --region F --mode graph --kinds upper --start 0.713164,0.724414,0.71509716,0.09125 --step 0.005 --rounds 3 --certify --cbin ./closure_flow --cglue ./glue_region --budget 3000 (python 3.12.3, numpy 2.5.4)
+    glue_region: stage 1: 129 states x 105 parts -> 1050 states, 8 live tips
+    glue_region: stage 2: 1050 states x 129 parts -> 11624 states, 10 live tips
+    glue_region: stage 3: 11624 states x 105 parts -> 94856 states, 12 live tips
+    glue_region: stage 4: 94856 states x 129 parts -> 1065524 states, 14 live tips
+    glue_region: stage 5: 1065524 states x 105 parts -> 196634 states, 12 live tips
+    glue_region: built, 196634 final states
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.11s); gluing 30.20s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (7.77s)
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.11s); gluing 30.20s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (7.77s)
+  lattice law cached by Chebyshev interpolation on [0.55, 0.85] (21.4s; max abs error at a test point 2.73e-16; search only, certificates use exact laws)
+  all 1961256 arcs verified finer->coarser; region digest 1dd1567ff4e8e32252132142b596092d
+  max-flow backend: c
+  4612law:F best upper: free=0.713164,0.724414,0.71509716,0.09125 p=0.709221193
+  CERT upper bound p* = 1773053/2500000 = 0.7092212000  [reference params 178291/250000, 362207/500000, 351945754417/500000000000, 137136314846563407/250000000000000000, 3703364288452993/500000000000000000, 92571278093420193/500000000000000000, 92571278093420193/500000000000000000; crit = +3.346e-12 (percolates)]  K=58  VERIFIED  (flow sha256[:16] f13b6789effca87f, W sha256[:16] d57dc0ddbf6b8470, 78.5s)
+total runtime 928.6s
+-- last search points:
+  4612law:F upper free=0.713164,0.724414,0.71540966,0.09125 p=0.709287966 flows=1 cuts=16 20.5s
+  4612law:F upper free=0.713164,0.724414,0.71509716,0.0909375 p=0.709225410 flows=1 cuts=16 22.0s
+  4612law:F upper free=0.713164,0.724414,0.71509716,0.0915625 p=0.709224312 flows=1 cuts=16 23.5s
+======== Fu_full.txt
+law4612.py --region F --mode full --kinds upper --start 0.713164,0.724414,0.548545,0.007407,0.185143,0.185143 --step 0.01 --rounds 3 --certify --cbin ./closure_flow --cglue ./glue_region --budget 3000 (python 3.12.3, numpy 2.5.4)
+    glue_region: stage 1: 129 states x 105 parts -> 1050 states, 8 live tips
+    glue_region: stage 2: 1050 states x 129 parts -> 11624 states, 10 live tips
+    glue_region: stage 3: 11624 states x 105 parts -> 94856 states, 12 live tips
+    glue_region: stage 4: 94856 states x 129 parts -> 1065524 states, 14 live tips
+    glue_region: stage 5: 1065524 states x 105 parts -> 196634 states, 12 live tips
+    glue_region: built, 196634 final states
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.11s); gluing 30.20s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (9.02s)
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.11s); gluing 30.20s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (9.02s)
+  lattice law cached by Chebyshev interpolation on [0.55, 0.85] (21.6s; max abs error at a test point 2.73e-16; search only, certificates use exact laws)
+  all 1961256 arcs verified finer->coarser; region digest 1dd1567ff4e8e32252132142b596092d
+  max-flow backend: c
+  4612law:F best upper: free=0.675039,0.724414,0.548545,0.070532,0.182643,0.185143 p=0.708978047
+  CERT upper bound p* = 7089781/10000000 = 0.7089781000  [reference params 675039/1000000, 362207/500000, 716691121571/1000000000000, 109709/200000, 17633/250000, 182643/1000000, 185143/1000000; crit = +2.549e-12 (percolates)]  K=58  VERIFIED  (flow sha256[:16] 07e43c6572d07580, W sha256[:16] a9f13da248e2b145, 26.4s)
+total runtime 2783.2s
+-- last search points:
+  4612law:F upper free=0.675039,0.724414,0.548545,0.070532,0.183268,0.185143 p=0.709015560 flows=1 cuts=63 7.3s
+  4612law:F upper free=0.675039,0.724414,0.548545,0.070532,0.182643,0.184518 p=0.709071092 flows=1 cuts=63 8.1s
+  4612law:F upper free=0.675039,0.724414,0.548545,0.070532,0.182643,0.185768 p=0.709015682 flows=1 cuts=63 7.3s
+======== Fl_graph.txt
+law4612.py --region F --mode graph --kinds lower --start 0.669941407,0.693691407,0.649577193,0.770898436 --step 0.005 --rounds 3 --certify --cbin ./closure_flow --cglue ./glue_region --budget 3000 (python 3.12.3, numpy 2.5.4)
+    glue_region: stage 1: 129 states x 105 parts -> 1050 states, 8 live tips
+    glue_region: stage 2: 1050 states x 129 parts -> 11624 states, 10 live tips
+    glue_region: stage 3: 11624 states x 105 parts -> 94856 states, 12 live tips
+    glue_region: stage 4: 94856 states x 129 parts -> 1065524 states, 14 live tips
+    glue_region: stage 5: 1065524 states x 105 parts -> 196634 states, 12 live tips
+    glue_region: built, 196634 final states
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.10s); gluing 30.92s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (9.04s)
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.10s); gluing 30.92s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (9.04s)
+  lattice law cached by Chebyshev interpolation on [0.55, 0.85] (20.9s; max abs error at a test point 2.73e-16; search only, certificates use exact laws)
+  all 1961256 arcs verified finer->coarser; region digest 1dd1567ff4e8e32252132142b596092d
+  max-flow backend: c
+  4612law:F best lower: free=0.669003907,0.694003907,0.649264693,0.770898436 p=0.683023791
+  CERT lower bound p* = 6830237/10000000 = 0.6830237000  [reference params 669003907/1000000000, 694003907/1000000000, 346014723319/500000000000, 96580338069124270102716359/125000000000000000000000000, 23708067031993724022283641/250000000000000000000000000, 13042754983827698772283641/250000000000000000000000000, 13042754983827698772283641/250000000000000000000000000; crit = -1.855e-12 (exp. decay)]  K=58  VERIFIED  (flow sha256[:16] 5a43fcf429d88da7, W sha256[:16] 9b6d853206f6f658, 71.5s)
+total runtime 1483.0s
+-- last search points:
+  4612law:F lower free=0.669003907,0.694003907,0.649577193,0.770898436 p=0.683018882 flows=1 cuts=12 17.1s
+  4612law:F lower free=0.669003907,0.694003907,0.649264693,0.770585936 p=0.683020537 flows=1 cuts=12 18.8s
+  4612law:F lower free=0.669003907,0.694003907,0.649264693,0.771210936 p=0.683023467 flows=1 cuts=12 19.1s
+======== Fl_full.txt
+law4612.py --region F --mode full --kinds lower --start 0.669941407,0.693691407,0.772906,0.094663,0.05215,0.05215 --step 0.01 --rounds 3 --certify --cbin ./closure_flow --cglue ./glue_region --budget 3000 (python 3.12.3, numpy 2.5.4)
+    glue_region: stage 1: 129 states x 105 parts -> 1050 states, 8 live tips
+    glue_region: stage 2: 1050 states x 129 parts -> 11624 states, 10 live tips
+    glue_region: stage 3: 11624 states x 105 parts -> 94856 states, 12 live tips
+    glue_region: stage 4: 94856 states x 129 parts -> 1065524 states, 14 live tips
+    glue_region: stage 5: 1065524 states x 105 parts -> 196634 states, 12 live tips
+    glue_region: built, 196634 final states
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.10s); gluing 28.82s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (8.60s)
+4612law:F: n=12 boundary vertices, 6 units, unit tables [129, 105, 129, 105, 129, 105] (0.10s); gluing 28.82s; realised partitions 196634 of NC(12)=208012; poset 1961256 covers (8.60s)
+  lattice law cached by Chebyshev interpolation on [0.55, 0.85] (21.1s; max abs error at a test point 2.73e-16; search only, certificates use exact laws)
+  all 1961256 arcs verified finer->coarser; region digest 1dd1567ff4e8e32252132142b596092d
+  max-flow backend: c
+  4612law:F best lower: free=0.666816407,0.694316407,0.772906,0.102163,0.05215,0.05215 p=0.683031390
+  CERT lower bound p* = 6830313/10000000 = 0.6830313000  [reference params 666816407/1000000000, 694316407/1000000000, 691907698507/1000000000000, 386453/500000, 102163/1000000, 1043/20000, 1043/20000; crit = -2.236e-12 (exp. decay)]  K=58  VERIFIED  (flow sha256[:16] 0c2ce4d54bf1d995, W sha256[:16] a9c1a929c59ace24, 39.5s)
+total runtime 1894.0s
+-- last search points:
+  4612law:F lower free=0.666816407,0.694316407,0.772906,0.102163,0.052775,0.05215 p=0.683016504 flows=1 cuts=26 10.6s
+  4612law:F lower free=0.666816407,0.694316407,0.772906,0.102163,0.05215,0.051525 p=0.682976907 flows=1 cuts=26 9.8s
+  4612law:F lower free=0.666816407,0.694316407,0.772906,0.102163,0.05215,0.052775 p=0.683016504 flows=1 cuts=26 10.4s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 46:43.52
+	Maximum resident set size (kbytes): 640392

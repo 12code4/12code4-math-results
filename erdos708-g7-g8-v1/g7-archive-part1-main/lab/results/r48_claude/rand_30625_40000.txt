@@ -1,0 +1,1 @@
+# rand M in [30625, 40000]: SM 29984 (viol 0); 7S-A 29917 (not packable 0, construction fail 0); 7S-B 29955 (not packable 0, construction fail 0) cpu 0.5

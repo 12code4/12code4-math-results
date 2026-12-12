@@ -1,0 +1,1 @@
+LOC c=13/20 n in [4000, 6845]: last failing n = None; blocks 17 (cap 1024); least slack (slack, n1, n2, k) = (118, 4511, 5022, 5143); 16 s

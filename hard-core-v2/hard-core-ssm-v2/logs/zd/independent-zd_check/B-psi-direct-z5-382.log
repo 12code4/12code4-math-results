@@ -1,0 +1,9 @@
+d=1: direct max 0.092689629723  P_d/2^40 0.092689629724  rel gap 8.21e-12  OK
+d=2: direct max 0.106605980742  P_d/2^40 0.106606075605  rel gap 8.90e-07  OK
+d=3: direct max 0.111723710341  P_d/2^40 0.111723818290  rel gap 9.66e-07  OK
+d=4: direct max 0.114112133561  P_d/2^40 0.114112211361  rel gap 6.82e-07  OK
+d=5: direct max 0.115347524963  P_d/2^40 0.115347627094  rel gap 8.85e-07  OK
+d=6: direct max 0.116008603937  P_d/2^40 0.116008717992  rel gap 9.83e-07  OK
+d=7: direct max 0.116352758557  P_d/2^40 0.116352872490  rel gap 9.79e-07  OK
+d=8: direct max 0.116509575710  P_d/2^40 0.116509690233  rel gap 9.83e-07  OK
+d=9: direct max 0.116550233443  P_d/2^40 0.116550320499  rel gap 7.47e-07  OK

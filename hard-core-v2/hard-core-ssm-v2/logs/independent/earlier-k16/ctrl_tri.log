@@ -1,0 +1,16 @@
+wcert tri R=03421 K=16 lam=289/200 q=4297/2500: states=9070213 edges=23932692 build=12.2s deg(root)=6 anomalies=0 deg-hist: 691650 1299474 2024742 2568414 1551174 934758 1
+  P/2^40: 0.272049857758 0.298932970873 0.304464248723 0.304464846870 0.304464846870 6.000000000000
+  float alpha(d)=max_{k<=d} xi(k): 0.272047137286 0.298929981573 0.304461204110 0.304461802252 0.304461802252
+  power: iters=460 bracket=[1.000411886678, 1.000411886678] time=28.0s
+  refine 0: max ratio 1.5223242344 exact failures 7775647 raised 42252
+  refine 1: max ratio 1.5223212436 exact failures 7773523 raised 16710
+  refine 2: max ratio 1.5223212436 exact failures 7771795 raised 2976
+  refine 3: max ratio 1.0004120797 exact failures 7771597 raised 474
+  refine 4: max ratio 1.0004120926 exact failures 7771597 raised 36
+  refine 5: max ratio 1.0004118877 exact failures 7771597 raised 0
+  WCERT tri K=16 lam=289/200 q=4297/2500: FAIL failures=7771597 max ratio=1.000411888 (state 5213901 deg 3) excl.root=1.000411888 xmax=2^40.00 time=40.9s
+  total time 40.9s maxrss 597 MB
+
+real	0m40.882s
+user	1m6.653s
+sys	0m0.541s

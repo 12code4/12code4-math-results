@@ -1,0 +1,9 @@
+# bridges_tri.c threads=1 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (1 threads): scalar ok; kernel: 18034 strict dn<up, 0 order violations
+# build L=6: closure in 4 frontier rows, 0.0s, rss=3MB
+# beam rounding self-test (1 threads): K=0 (up-dn)/dn 2.07e-14, K=300 (up-dn)/dn 1.64e-14, K=300/K=0 0.608858, |beam-k_pass|/k_pass 0.00e+00: ok
+XB 8 0x1.f3bcacbaf0931p-3 0.24401221223349404
+# beam pass L=8 nd=1 K=0 rows=141: 3.7s (generate 2.9s, reduce 0.8s, select 0.0s) maxD=46984 maxE=103398 rss=11MB
+BEAMPASS 8 0 0x1.5860a7ac90754p-1 141   # lo=6.726124189519660e-01 maxD=46984 maxE=103398 maxkept=46984 pruned=0 3.7s rss=11MB
+# finished in 3.7s, peak rss 11 MB

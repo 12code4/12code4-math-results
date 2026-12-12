@@ -1,0 +1,16 @@
+488B3x3low_Q: states 111980  mults 2258789  err_bound_ulps 2258906  mass_deficit_ulps 1124346 wall .241189465 s; ./glue peak VmHWM:	   52788 kB
+488B3x3low_P: states 199004  mults 4464082  err_bound_ulps 4464208  mass_deficit_ulps 2233022 wall .445801512 s; ./glue peak VmHWM:	   78412 kB
+488B3x3lowCTRL_P: states 199004  mults 4464082  err_bound_ulps 4464208  mass_deficit_ulps 2232416 wall .442208499 s; ./glue peak VmHWM:	   78380 kB
+4612low_P: states 196634  mults 72252655  err_bound_ulps 72253216  mass_deficit_ulps 36173735 wall 5.324028991 s; ./glue peak VmHWM:	  495360 kB
+4612lowCTRL_P: states 196634  mults 72252655  err_bound_ulps 72253216  mass_deficit_ulps 36411813 wall 6.651336138 s; ./glue peak VmHWM:	  495340 kB
+4612up_P: states 196634  mults 72252655  err_bound_ulps 72253216  mass_deficit_ulps 35872168 wall 5.647415137 s; ./glue peak VmHWM:	  495312 kB
+4612upCTRL_P: states 196634  mults 72252655  err_bound_ulps 72253216  mass_deficit_ulps 36068129 wall 5.969283769 s; ./glue peak VmHWM:	  495352 kB
+488B4x3low_Q: states 1333219  mults 27622478  err_bound_ulps 27622634  mass_deficit_ulps 13838294 wall 3.055419512 s; ./glue peak VmHWM:	  397004 kB
+488B4x3low_P: states 2521038  mults 60943302  err_bound_ulps 60943470  mass_deficit_ulps 30466458 wall 6.741189581 s; ./glue peak VmHWM:	 1199696 kB
+488B4x3lowCTRL_P: states 2521038  mults 60943302  err_bound_ulps 60943470  mass_deficit_ulps 30483133 wall 6.470316249 s; ./glue peak VmHWM:	 1199664 kB
+488B4x3up_Q: states 1333219  mults 27622478  err_bound_ulps 27622634  mass_deficit_ulps 13837974 wall 3.085903145 s; ./glue peak VmHWM:	  397004 kB
+488B4x3up_P: states 2521038  mults 60943302  err_bound_ulps 60943470  mass_deficit_ulps 30478679 wall 6.840611224 s; ./glue peak VmHWM:	 1199688 kB
+488B4x3upCTRL_P: states 2521038  mults 60943302  err_bound_ulps 60943470  mass_deficit_ulps 30469652 wall 7.037517109 s; ./glue peak VmHWM:	 1199696 kB
+4612low_Q: states 74451  mults 10516146  err_bound_ulps 10516578  mass_deficit_ulps 5260255 wall 1.451171060 s; ./glue peak VmHWM:	  323184 kB
+4612upA_Q: states 74451  mults 10475372  err_bound_ulps 10475801  mass_deficit_ulps 5235705 wall 1.268743897 s; ./glue peak VmHWM:	  323184 kB
+4612upB_Q: states 74451  mults 10475372  err_bound_ulps 10475801  mass_deficit_ulps 5238570 wall 1.197690653 s; ./glue peak VmHWM:	  323184 kB

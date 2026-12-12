@@ -1,0 +1,40 @@
+# indep4 validation, 2026-12-07 05:09:22 UTC, cloud container, 4 cores
+== Strassen flow vs brute force over all up-sets of NC(4), NC(5)
+  NC(4): 49 random cases consistent with brute force over all 234 up-sets (33 verified, 9 with a negative up-set correctly rejected, 7 exact ties rejected by rounding, as designed)
+  NC(5): 11 random cases consistent with brute force over all 2342196 up-sets (1 verified, 5 with a negative up-set correctly rejected, 5 exact ties rejected by rounding, as designed)
+== (4,8^2) geometry
+  lattice faces: 168 inner vertices checked, 0 not of type (4,8,8)
+  reference = disjoint union of wedge generators: {'inner_edges': 175, 'missing': 0, 'noncentre_shared': 0, 'centres_in_3': True}
+  B1x1: n=4 boundary vertices, identical for lattice and reference, same cyclic order; translates edge-disjoint
+  B2x2: n=8 boundary vertices, identical for lattice and reference, same cyclic order; translates edge-disjoint
+  B3x2: n=10 boundary vertices, identical for lattice and reference, same cyclic order; translates edge-disjoint
+  B3x3: n=12 boundary vertices, identical for lattice and reference, same cyclic order; translates edge-disjoint
+  B4x3: n=14 boundary vertices, identical for lattice and reference, same cyclic order; translates edge-disjoint
+  B3x4: n=14 boundary vertices, identical for lattice and reference, same cyclic order; translates edge-disjoint
+== wedge generator crit: brute force vs closed form (Entry 7)
+  20 random rational points: equal; y=0 gives 2 r1 b r2 - 1; r1=r2=1,y=0 gives 2b-1 (Z^2, p_c=1/2)
+== region law: glue DP vs brute force
+  B1x1 lat: 14 partitions, glue == brute force over all 2^6 bond states (exact)
+  B1x1 ref: 13 partitions, glue == brute force over all 2^7 bond states (exact)
+  B2x1 lat: 106 partitions, glue == brute force over all 2^12 bond states (exact)
+  B2x1 ref: 89 partitions, glue == brute force over all 2^14 bond states (exact)
+  B1x2 lat: 106 partitions, glue == brute force over all 2^12 bond states (exact)
+  B1x2 ref: 89 partitions, glue == brute force over all 2^14 bond states (exact)
+  B2x2 lat: 1330 partitions, glue == direct enumeration over all 38416 unit-partition tuples (exact)
+  B2x2 ref: 923 partitions, glue == direct enumeration over all 38416 unit-partition tuples (exact)
+  B3x2 lat: unit cells (column order) == bond cells (row order), 14806 partitions, exact
+  B3x2 ref: unit cells (column order) == bond cells (row order), 9386 partitions, exact
+  B3x3 lat: unit cells (column order) == bond cells (row order), 199004 partitions, exact
+  B3x3 ref: unit cells (column order) == bond cells (row order), 111980 partitions, exact
+== (4,6,12) geometry
+  lattice faces: 228 inner vertices checked, 0 not of type (4,6,12)
+  reference = disjoint union of generators core(a)+3 pieces: {'noncentre_shared': 0, 'centres_in_3': True, 'hyperedge_shapes': 1}
+  region F sites (cyclic about the face centre): [('B', 1, 0), ('A', 0, 1), ('B', 0, 0), ('A', 0, 0), ('B', 1, -1), ('A', 1, 0)]
+  F translates by Lambda_3 = {m v1 + n v2 : m = n mod 3}: lattice edges and reference cells disjoint, window covered (missing 0); boundary n = 12 (lattice) / 12 (reference), equal: True
+== generator crit sanity checks
+  graph pieces = (alpha, beta, gamma, gamma) formula of the notes; h1=h2=1 gives -(q^3-3q^2+1) (honeycomb, q = Wheatstone reliability); b=r=1 gives -(h2^3-3h2+1) (triangular); exact, 4 random points each
+== region F law: unit cells vs bond / piece cells (exact)
+  lattice F at p=0.6830313: 196634 partitions; unit cells == 54 bond cells exactly; all non-crossing
+  reference F (asymmetric test pieces): 74451 partitions; composed B-cells == separate 3-terminal pieces with C_beta in the DP, exactly; all non-crossing
+  A-unit + adjacent B-hexagon (18 bonds, 8 terminals): glue == brute force over 2^18 bond states, exact
+validation done in 164.4 s

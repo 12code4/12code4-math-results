@@ -1,0 +1,5 @@
+ST-low: M in [125, 440] not of ST-low form: 146 (55 primes, 91 with a prime p >= 11, p^2 >= 7M)
+LOGIC ok_violates_NF2G 20000
+LOGIC sets 20000
+LOGIC sets_with_G_carrier 1012
+# cpu 1.6 s

@@ -1,0 +1,27 @@
+Runs of the new stage 2 (notes/g7-range440-2026-11-claude.md). Machine: cloud container, 4 cores (1 used).
+Code: commit f56e4b9 (g7f_front.py added in the results commit). Build first:
+  gcc -O2 -o src/g7f_enum src/g7f_enum.c && gcc -O2 -o src/g7f_window src/g7f_window.c
+All commands from problems/erdos-708/src.
+
+v8_61.{log,check}.txt   first version, no cross-M cache:
+  python3 g7f_strip.py 8 61 ../results/g7f/strip/v8_61 --sched 11 --deadline 2600   (398 s, BAD 0)
+  python3 g7f_strip.py --check ../results/g7f/strip/v8_61                         -> verdict ALL COVERED
+  (its cert file was not kept; 1.8 MB)
+
+main.log.txt, main.cert.txt.gz   production (g7f_strip2.py), one cert file shared by all chunks:
+  python3 g7f_strip2.py 8 61 ../results/g7f/strip/main --sched 11,17,23 --deadline 2400
+      2026-11-26 21:46-21:51 UTC, 266 s, BAD 0
+  python3 g7f_strip2.py 62 440 ../results/g7f/strip/main --sched 11,17,23 --deadline 2500
+      2026-11-26 21:52-22:41 UTC, COMPLETED M in [62,84] ONLY (deadline), 2903 s, BAD 0
+  gunzip -k main.cert.txt.gz before any --check or continuation.
+check_8_61.txt   python3 g7f_strip2.py --check ../results/g7f/strip/main 8 61   -> 774,670 sets, ALL CERTIFIED
+check_62_84.txt  python3 g7f_strip2.py --check ../results/g7f/strip/main 62 84  -> 4,899,956 sets, ALL CERTIFIED (511 s)
+  => [verified] h(A, I) <= 9 for every 7-set A with 8 <= max A <= 84 and every window I.
+
+front60_q.txt    python3 g7f_front.py 60 11 --query    (Theorem F at M = 60: 1436 points, all OK, 73 s)
+front100_q.txt   python3 g7f_front.py 100 11 --query   (2581 points: 2377 OK, 204 FAIL, 2632 s)
+front_sizes.txt  python3 g7f_front.py M 11  for M = 100, 200, 300, 440 (sizes only)
+
+../lcm/: measurements of the note's §1 (maximal products only, M = 60 full run test60s.log.txt;
+M = 100 sample of 300 maximal products sample100.txt; strip sample st100sample.log.txt; Lemma EP
+sample p6test60.*); certify nothing beyond what their logs state.

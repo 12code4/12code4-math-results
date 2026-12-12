@@ -1,0 +1,22 @@
+# honeycomb.lat: N=2 classes=2 deg=3 maxstep=1 rank=01; ccw order per class: [021] [120]
+autom honeycomb.lat R=01 K=30: states=11915750 (roots 2) edges=19187868 build=15.9s edge-into-root=0 max-nonroot-deg=2 deg-hist: 534222 3575190 7806336 2
+  P/2^40: 0.545081342074 0.545081342074
+  weighted Perron float bracket [0.999932889539, 0.999932889539] its=500 time 57.1s
+  refine 0: max ratio 1.0901626841 exact failures 237816 raised 238218
+  refine 1: max ratio 1.6352440262 exact failures 199740 raised 200694
+  refine 2: max ratio 1.6352440262 exact failures 104172 raised 106344
+  refine 3: max ratio 1.6352440262 exact failures 58860 raised 60168
+  refine 4: max ratio 1.6352440262 exact failures 23256 raised 24378
+  refine 5: max ratio 1.6352440262 exact failures 7458 raised 7926
+  refine 6: max ratio 1.6352440262 exact failures 2604 raised 2664
+  refine 7: max ratio 1.6352440262 exact failures 834 raised 1002
+  refine 8: max ratio 1.6352440262 exact failures 186 raised 372
+  refine 9: max ratio 1.6352440262 exact failures 30 raised 66
+  refine 10: max ratio 1.0901626841 exact failures 6 raised 12
+  refine 11: max ratio 0.9999328905 exact failures 0 raised 0
+  WCERT honeycomb.lat R=01 K=30 P=599323273694,599323273694: PASS failures=0 non-root states=11915748 max ratio=0.999932891 (state 9759953 deg 2) xmax=2^40.00 time=75.5s
+  maxrss 870 MB
+
+real	1m15.555s
+user	1m14.474s
+sys	0m0.557s

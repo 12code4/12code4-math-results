@@ -1,0 +1,20 @@
+mine lattice Z^5 k 14 policy 3 states 8159687 transitions 60054576 build 70.4s
+a_n(plain): 10 90 810 7210 64250 570330 5065530 44906970 398227610 3527691690 31255491850 276741169130 2450591960890 21690684337690
+round 0 iters 51 lam 8.852027983619 switched 30954509
+round 1 iters 56 lam 8.851180198476 switched 3849182
+round 2 iters 51 lam 8.851090995453 switched 653736
+round 3 iters 51 lam 8.851089608216 switched 87080
+round 4 iters 51 lam 8.851089605382 switched 26005
+round 5 iters 51 lam 8.851089605330 switched 12748
+round 6 iters 51 lam 8.851089605326 switched 6616
+round 7 iters 51 lam 8.851089605326 switched 2470
+round 8 iters 51 lam 8.851089605326 switched 47
+round 9 iters 51 lam 8.851089605326 switched 0
+reachable 8159687
+a_n(final): 10 90 810 7210 64250 570330 5065530 44906970 398227610 3527691690 31255491850 276741169130 2450591960890 21690685226650
+refine passes 1
+float_lam 8.851089605326
+certified mu <= 5831227420630/658814640981 = 8.8510896054 (rounded up)
+claim 5831227420630/658814640981: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+claim 3512936555256/396851044953: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+cpu 207.3s

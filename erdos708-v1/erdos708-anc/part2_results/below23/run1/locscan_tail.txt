@@ -1,0 +1,4 @@
+LOC c=13/20 n in [4000, 6845]: last failing n = None; blocks 50; 54 s
+LOC c=3/5 n in [4000, 16245]: last failing n = None; blocks 197; 474 s
+Terminated
+LOC c=11/20 n in [4000, 20000]: last failing n = None; blocks 256; 939 s

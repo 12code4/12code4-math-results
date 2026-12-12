@@ -1,0 +1,37 @@
+# z3_lower.py prototype runs on the owner's PC (2026-10-14), Python 3.13 + numpy, float64.
+# Code: src/z3_lower.py (branch wip/z3-lower; first commit of the file). Each run < 21 s.
+# Green function inputs: float quadrature, agree with Watson's closed form and mpmath (25 digits) to 1e-12.
+# All lambda_p are float Collatz-Wielandt upper bounds (margin 1e-12); NOT interval-certified.
+
+## python z3_lower.py hss --d 3 --k 4
+d=3: C(0)=1.5163860592  C2(0,0)=1.213109
+  k=0: (0,k) 3.956776   (2,k) 4.121642   (2e,k) 4.245957
+  k=1: (0,k) 4.475817   (2,k) 4.441266   (2e,k) 4.539420
+  k=2: (0,k) 4.492417   (2,k) 4.457137   (2e,k) 4.552468   opt: (0) 4.519098 (2) 4.476324 (2e) 4.562330  [Hoelder-NRW (2e) 4.562330 at p=261.858]
+  k=3: (0,k) 4.499126   (2,k) 4.463834   (2e,k) 4.557994   opt: (0) 4.526764 (2) 4.484030 (2e) 4.568750  [Hoelder-NRW (2e) 4.568750 at p=239.335]
+  k=4: (0,k) 4.502565   (2,k) 4.467350   (2e,k) 4.560904   opt: (0) 4.530780 (2) 4.488140 (2e) 4.572221  [Hoelder-NRW (2e) 4.572221 at p=227.052]
+
+## python z3_lower.py hss --d 4 --k 4   (Hoelder p capped at 400 in this run; opt column is the exact optimum)
+d=4: C(0)=1.2394671218  C2(0,0)=1.062400
+  k=0: (0,k) 6.454387   (2,k) 6.588853   (2e,k) 6.637586
+  k=1: (0,k) 6.704650   (2,k) 6.696516   (2e,k) 6.737460
+  k=2: (0,k) 6.706478   (2,k) 6.698206   (2e,k) 6.738907   opt: (0) 6.715959 (2) 6.704502 (2e) 6.742089
+  k=3: (0,k) 6.706931   (2,k) 6.698632   (2e,k) 6.739274   opt: (0) 6.716749 (2) 6.705249 (2e) 6.742726
+  k=4: (0,k) 6.707091   (2,k) 6.698784   (2e,k) 6.739404   opt: (0) 6.717020 (2) 6.705505 (2e) 6.742950
+
+## python z3_lower.py auto --mode window --k K   (new Hoelder/automaton bound, memory-2-tilde loops)
+d=3 mode=window k=2: states=4 transitions=9 weights 0.0s; worst-case 4.245957; Hoelder bound 4.575356 (p=353.007, lam_1=5.461295, rho_count=5.000000) [0.0s]
+d=3 mode=window k=3: states=10 transitions=31 weights 0.0s; worst-case 4.245957; Hoelder bound 4.596585 (p=51.263, lam_1=5.278095, rho_count=4.864537) [0.8s]
+d=3 mode=window k=4: states=32 transitions=123 weights 0.0s; worst-case 4.245957; Hoelder bound 4.608096 (p=38.170, lam_1=5.262135, rho_count=4.864537) [0.0s]
+d=3 mode=window k=5: states=124 transitions=525 weights 0.1s; worst-case 4.245957; Hoelder bound 4.616630 (p=25.685, lam_1=5.188938, rho_count=4.807411) [0.1s]
+d=3 mode=window k=6: states=526 transitions=2357 weights 0.4s; worst-case 4.245957; Hoelder bound 4.622312 (p=22.205, lam_1=5.180730, rho_count=4.807411) [0.4s]
+d=3 mode=window k=7: states=2358 transitions=10810 weights 2.7s; worst-case 4.245957; Hoelder bound 4.627245 (p=18.024, lam_1=5.143535, rho_count=4.777970) [4.5s]
+d=3 mode=window k=8: states=10811 transitions=50450 weights 14.1s; worst-case 4.245957; Hoelder bound 4.630780 (p=16.442, lam_1=5.138377, rho_count=4.777970) [20.2s]
+
+## python z3_lower.py auto --mode pt --k K   (taboo = Poenitz-Tittmann remembered suffix)
+d=3 mode=pt k=4: states=5 transitions=12 weights 0.0s; worst-case 4.245957; Hoelder bound 4.583059 (p=51.258, lam_1=5.292492, rho_count=4.864537) [0.0s]
+d=3 mode=pt k=6: states=25 transitions=86 weights 0.0s; worst-case 4.245957; Hoelder bound 4.604502 (p=26.714, lam_1=5.201691, rho_count=4.807411) [0.0s]
+d=3 mode=pt k=8: states=237 transitions=929 weights 0.3s; worst-case 4.245957; Hoelder bound 4.617106 (p=18.900, lam_1=5.154076, rho_count=4.777970) [0.3s]
+
+# ("worst-case" column = (2d-1)/max weight including the transient root state; it is the k=0 HSS value
+#  and is NOT the HSS (2e,k) value -- see notes.)

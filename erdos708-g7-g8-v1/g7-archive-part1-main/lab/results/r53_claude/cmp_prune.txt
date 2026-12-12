@@ -1,0 +1,3 @@
+# cmp c_prune.txt: 61 M compared (of 61 in Entry 207), 0 mismatching M
+# C totals {'cpu': 8.649999999999999, 'kill_nf0': 283661, 'kill_nf2': 1143843, 'kill_nf2p': 36537053, 'kill_sm': 0, 'leaves': 39578366, 'pruned': 59616341, 'surv': 1613809}
+# Entry 207 M not in this C run: -

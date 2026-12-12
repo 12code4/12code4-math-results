@@ -1,0 +1,6 @@
+python-flint 0.9.0 prec 128 T = 1e10
+  tail(0) in [0, [3.0280e-22 +/- 4.33e-27]]
+  227 Green values (|x|_1 <= 12) in 32.8s; max radius 9.08e-22
+  automaton: 225684 states, 1826593 transitions (41.5s)
+  interval loop weights done (7971.5s)
+CERT d=6 mode=window k=9 p=72: states=225684 lambda_p <= 24.398957583864 (exact fraction, 104-bit num; float 24.398957583832); mu >= 10.877265952 (rounded DOWN; lower end 10.877265952969)  [8030.7s]

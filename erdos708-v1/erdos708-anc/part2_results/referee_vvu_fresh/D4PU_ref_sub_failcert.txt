@@ -1,0 +1,5 @@
+D4P-VVu(ref, s38, k<=n+1, H=1/200) c=11/20 n=473: search finds no point on pieces [232]; certified failing at every grid point (T 1.50..4.50, lam i/8): [232]; 2 s
+D4P-VVu(ref, s38, k<=n+1, H=1/200) c=14/25 n=462: search finds no point on pieces [224]; certified failing at every grid point (T 1.50..4.50, lam i/8): [224]; 2 s
+D4P-VVu(ref, s38, k<=n+1, H=1/200) c=57/100 n=445: search finds no point on pieces [223, 224]; certified failing at every grid point (T 1.50..4.50, lam i/8): [223]; 2 s
+D4P-VVu(ref, s38, k<=n+1, H=1/200) c=29/50 n=412: search finds no point on pieces [207]; certified failing at every grid point (T 1.50..4.50, lam i/8): [207]; 2 s
+D4P-VVu(ref, s38, k<=n+1, H=1/200) c=59/100 n=306: search finds no point on pieces [124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 143, 144, 145, 146, 164, 165, 166, 167, 168]; certified failing at every grid point (T 1.50..4.50, lam i/8): [124]; 2 s

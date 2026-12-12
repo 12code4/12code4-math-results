@@ -1,0 +1,16 @@
+# ref1114 scan n=4 r=6 M in [5,287] (Mtop=r^2(r+2)-1=287); machine vm 4 cpus; python 3.13.18
+# feasible M (M in GS, |GS|>=n): 13; GS enumeration 0.0s
+M=18 |GS|=4 maxTV=6 reeval=6 ok=True nodes=7 witness [8, 12, 16, 18]
+M=20 |GS|=5 maxTV=6 reeval=6 ok=True nodes=7 witness [12, 16, 18, 20]
+M=24 |GS|=6 maxTV=6 reeval=6 ok=True nodes=7 witness [16, 18, 20, 24]
+M=27 |GS|=7 maxTV=6 reeval=6 ok=True nodes=15 witness [16, 20, 24, 27]
+M=30 |GS|=5 maxTV=6 reeval=6 ok=True nodes=7 witness [16, 24, 27, 30]
+M=32 |GS|=5 maxTV=6 reeval=6 ok=True nodes=9 witness [18, 24, 30, 32]
+M=36 |GS|=6 maxTV=6 reeval=6 ok=True nodes=11 witness [24, 30, 32, 36]
+M=40 |GS|=7 maxTV=6 reeval=6 ok=True nodes=7 witness [24, 32, 36, 40]
+M=45 |GS|=5 maxTV=6 reeval=6 ok=True nodes=7 witness [32, 36, 40, 45]
+M=48 |GS|=5 maxTV=6 reeval=6 ok=True nodes=9 witness [27, 32, 40, 48]
+M=50 |GS|=6 maxTV=6 reeval=6 ok=True nodes=11 witness [32, 40, 48, 50]
+M=54 |GS|=7 maxTV=6 reeval=6 ok=True nodes=27 witness [32, 40, 48, 54]
+M=60 |GS|=5 maxTV=6 reeval=6 ok=True nodes=9 witness [27, 50, 54, 60]
+# SUMMARY n=4: feasible M = 13 (18..60); max TV = 6 (2n = 8) attained at 13 M, first [18, 20, 24, 27, 30, 32, 36, 40, 45, 48]; re-evaluation failures 0; B&B 0.0s; total 0.0s

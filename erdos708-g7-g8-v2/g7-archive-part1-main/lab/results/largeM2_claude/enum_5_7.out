@@ -1,0 +1,4 @@
+# c = 5: 303002 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c5.txt
+# c = 6: 500385 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c6.txt
+# c = 7: 316075 types -> /home/user/math-lab/.claude/worktrees/agent-a70673f9c6a63bc2e/problems/erdos-708/src/../results/largeM2_claude/types_c7.txt
+# enum cpu 684.8 s

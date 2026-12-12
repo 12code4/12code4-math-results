@@ -1,0 +1,1 @@
+4x5: sectors 0..10 certified (rest by complement); top sector p=10; rho <= 129145254.64936258 (8666791330509441/67108864); W <= 2.5442156672

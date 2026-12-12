@@ -1,0 +1,4 @@
+# g7f_strip MLO=60 MHI=60 T=9 sched=[11]
+M 60 gpool 8 opool 31 Gsets 245 nodes 236967 cutL3 67101 cutUB 85941 allS 0 residue 130483 ubnew 597833 time 9.34
+M 60 residue 130483 distinctP 14150 maximalP 6301 cores 1990 bad 0 nodes 9680319 P0_11 6301 q_OK 1990 stage1 9.5 prep 2.1 stage2 89.2 wall 100.8
+# COMPLETED M in [60,60]

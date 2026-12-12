@@ -1,0 +1,40 @@
+B1=12 B2=6 H=193 maxDb=4849  (paper: 12, 6, 193, 4849)
+
+Conditions at N = 5277:
+  R1b K'=3: alpha=0.482257 beta=0.074682 lead=0.484305 vertex=11.18 value=1.34291e+07
+  R1b K'=192: alpha=0.482257 beta=0.074682 lead=7817.09 vertex=11.64 value=2.16713e+11
+  T2: lead=141389156801349084320/18087179794426591 ...
+  T2 phi(n): lead=81/400 (>0: True), vertex=1501.556 (<= 5277: True), value at N=2.43039e+06 (>=0: True) -> OK
+  R2_1: D_b=329  4c r^(b-1) N^2 = 5.56935e+07 >= (N+D_b+3)^2 = 31460881: True
+  R2_2: D_b=721  4c r^(b-1) N^2 = 6.29336e+07 >= (N+D_b+3)^2 = 36012001: True
+  R2_3: D_b=1369  4c r^(b-1) N^2 = 7.1115e+07 >= (N+D_b+3)^2 = 44209201: True
+  R2_4: D_b=2273  4c r^(b-1) N^2 = 8.03599e+07 >= (N+D_b+3)^2 = 57047809: True
+  R2_5: D_b=3433  4c r^(b-1) N^2 = 9.08067e+07 >= (N+D_b+3)^2 = 75916369: True
+  R2_6: D_b=4849  4c r^(b-1) N^2 = 1.02612e+08 >= (N+D_b+3)^2 = 102596641: True
+  T1a: True
+  T1b: True
+  T2: True
+  R2_1: True
+  R2_2: True
+  R2_3: True
+  R2_4: True
+  R2_5: True
+  R2_6: True
+  R1a: True
+  R1b_K3: True
+  R1b_K192: True
+ALL CONDITIONS HOLD AT N = 5277 : True
+
+Least N (scan) from which each condition holds, scanning N in [500, 5277]:
+  T1a: last failure None, holds from <=500
+  T1b: last failure None, holds from <=500
+  T2: last failure 3002, holds from 3003
+  R2_1: last failure 801, holds from 802
+  R2_2: last failure 1438, holds from 1439
+  R2_3: last failure 2294, holds from 2295
+  R2_4: last failure 3257, holds from 3258
+  R2_5: last failure 4264, holds from 4265
+  R2_6: last failure 5276, holds from 5277
+  R1a: last failure None, holds from <=500
+  R1b_K3: last failure 1767, holds from 1768
+  R1b_K192: last failure 724, holds from 725

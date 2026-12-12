@@ -1,0 +1,9 @@
+d=30: x(1/2d)>0 and M x <= Lambda x exactly: False;  max (Mx-Lx)_s = 4.325e-09
+d=31: x(1/2d)>0 and M x <= Lambda x exactly: False;  max (Mx-Lx)_s = 1.711e-09
+d=32: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -1.223e-11
+d=33: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -1.123e-09
+d=100: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -3.201e-11
+d=200: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -6.165e-13
+d=1000: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -4.539e-17
+d=10000: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -4.673e-23
+d=1000000: x(1/2d)>0 and M x <= Lambda x exactly: True;  max (Mx-Lx)_s = -4.687e-35

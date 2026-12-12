@@ -1,0 +1,2 @@
+# xcheck CPU (python's own process_time): xcheck_z_30 5.2 s, xcheck_dfs 38.4 s
+43.6 xcheck

@@ -1,0 +1,5 @@
+W<=10         max width 1.06e-13  naive: delta* = 1.015e-13  center: delta* = 4.782e-08
+11<=W<=21     max width 1.32e-13  naive: delta* = 1.246e-11  center: delta* = 5.192e-08
+22<=W<=30     max width 1.53e-13  naive: delta* = 1.953e-09  center: delta* = 6.287e-08
+31<=W<=34     max width 1.64e-13  naive: delta* = 1.684e-07  center: delta* = 2.128e-07
+top LOW W=35  max width 0.00e+00  naive: delta* = 2.676e-06  center: delta* = 2.861e-06

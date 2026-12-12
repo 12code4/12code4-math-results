@@ -1,0 +1,9 @@
+310 manual: profiling, memo-variant comparison and speed tests, gsample 26/35 (2026-11-28, before driver)
+48 msbench smooth quick (60 s)
+382 msbench_a medband+mixed
+25 profiling of fast vs original implementation (prof2, 3 runs)
+60 CPU of the two invocations killed by the 30-min background limit (partial chunks, type loading), estimate
+400 mspack unit 8000 trials (timed out at 400 s; no violation line printed; discarded)
+4 mspack unit 300 trials seed 1
+169 mspack NF bench (4 modes)
+14 mspack unit seeds 3-5

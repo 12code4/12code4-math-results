@@ -1,0 +1,47 @@
+# commit 4f87637e3c8e51cbbcc6e61c5740f2e4904d620f ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           3           0           3           6
+--- zd 3 k=12 policy=0
+certified mu <= 890328970132/187535390085 = 4.7475250924 (rounded up)
+--- zd 3 k=12 policy=1
+certified mu <= 854885086751/180215663620 = 4.7436780443 (rounded up)
+--- zd 3 k=12 policy=2
+certified mu <= 1348422013187/284225540247 = 4.7441972035 (rounded up)
+--- zd 3 k=12 policy=3
+certified mu <= 1475724648305/311111310290 = 4.7433976185 (rounded up)
+--- zd 3 k=14 policy=0
+certified mu <= 644474096102/136004286198 = 4.7386307750 (rounded up)
+--- zd 3 k=14 policy=1
+certified mu <= 137747944713/29090518799 = 4.7351491277 (rounded up)
+--- zd 3 k=14 policy=2
+certified mu <= 228118565972/48169830218 = 4.7357145529 (rounded up)
+--- zd 3 k=14 policy=3
+certified mu <= 141101647154/29800611337 = 4.7348574685 (rounded up)
+--- tri k=10 policy=0
+certified mu <= 29222617744/6806386293 = 4.2934115824 (rounded up)
+--- tri k=10 policy=1
+certified mu <= 22223355974/5199898275 = 4.2738059091 (rounded up)
+--- tri k=10 policy=2
+certified mu <= 417765248826/97625680931 = 4.2792556717 (rounded up)
+--- tri k=10 policy=3
+certified mu <= 93802008059/21955727897 = 4.2723251308 (rounded up)
+--- tri k=12 policy=0
+certified mu <= 6734810899/1577199001 = 4.2701085245 (rounded up)
+--- tri k=12 policy=1
+certified mu <= 4930170297/1159269182 = 4.2528261543 (rounded up)
+--- tri k=12 policy=2
+certified mu <= 12629407264/2965732137 = 4.2584450250 (rounded up)
+--- tri k=12 policy=3
+certified mu <= 5224115714/1228738919 = 4.2516075899 (rounded up)
+--- tri k=14 policy=0
+certified mu <= 6678415553/1570140892 = 4.2533861688 (rounded up)
+--- tri k=14 policy=1
+certified mu <= 6500853221/1534013385 = 4.2378073651 (rounded up)
+--- tri k=14 policy=2
+certified mu <= 10332084779/2434847918 = 4.2434209967 (rounded up)
+--- tri k=14 policy=3
+certified mu <= 13993130304/3302799524 = 4.2367483108 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.26
+	Maximum resident set size (kbytes): 92592

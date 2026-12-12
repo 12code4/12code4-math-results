@@ -1,0 +1,12 @@
+# bridges_tri_post.py on problems/saw-connective/results/bridges_tri_L14_beam_run_cloud.txt
+STRUCT l=2: S=9 nnz=60 invalid=0  prototype S=9 nnz=60  match=True
+STRUCT l=3: S=31 nnz=349 invalid=0  prototype S=31 nnz=349  match=True
+STRUCT l=4: S=110 nnz=1795 invalid=0  prototype S=110 nnz=1795  match=True
+STRUCT l=5: S=392 nnz=8505 invalid=0  prototype S=392 nnz=8505  match=True
+STRUCT l=6: S=1399 nnz=38205 invalid=0  prototype S=1399 nnz=38205  match=True
+STRUCT l=7: S=5007 nnz=165794 invalid=0  prototype S=5007 nnz=165794  match=True
+STRUCT l=8: S=17995 nnz=703205 invalid=0  prototype S=17995 nnz=703205  match=True
+L=14  sumAlo=1.000000056718920 ok=True  mu(tri) >= 4.124341087  vs Jensen 4.118935: ABOVE by +5.406e-03
+       x_c=0x1.f0906d4e8b344p-3  A_L^lo=3.113455e-03  max rel width (certified spans) 1.21e-13  theta: 2:0.4219 3:0.5401 4:0.6201 5:0.6774 6:0.7203 7:0.7536 8:0.7802 9:0.8020 10:0.8202 11:0.8355 12:0.8487 13:0.8602
+       certificate written to /tmp/claude-0/-home-user-math-lab/59ed229e-83bd-514b-b831-1113420c1293/scratchpad/ref14/cert_L14_O.txt
+POST ALL OK

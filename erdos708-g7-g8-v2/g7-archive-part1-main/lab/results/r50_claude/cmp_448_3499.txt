@@ -1,0 +1,10 @@
+# R50: lane-4 logs vs the R48 C checker (src/r48_ms_check_claude.c, sha256 of source in note) on [448, 3499]
+# C summaries: # mid 448 3499 w 0/2: nostruct 911 beta0/1/2 108/416/91 noseed 60 smallZ 428 search 127 leaves(SM) 147294122 survivors 2215 packtests 558241 cpu 5.4 | # mid 448 3499 w 1/2: nostruct 1087 beta0/1/2 26/191/222 noseed 52 smallZ 106 search 281 leaves(SM) 472120130 survivors 2798 packtests 1612092 cpu 15.8
+M compared: 3052; lane entries 3052; C-printed (ST form) 1054
+kinds (C): {'SEARCH': 408, 'NOSTRUCT': 1998, 'SMALLZ': 534, 'NOSEED': 112}
+totals (C): {'beta0': 134, 'leaves_sm': 619414252, 'leaves_all': 619414252, 'nf2p_killed': 619403032, 'nf02_killed': 6207, 'surv': 5013, 'nosm_surv': 5013, 'nosm_nf2p': 11220, 'M_with_surv': 131, 'beta2': 313, 'beta1': 607, 'open_DONE': 48}
+per-M mismatches: 0 []
+survivor sets: lane 5013 (distinct 5013, dup 0), C 5013 (distinct 5013, dup 0); lane-only 0, C-only 0
+lane-only examples []; C-only examples []
+open M: 126; C kinds at open M: {'SEARCH': 48, 'NOSEED': 78}; beta(M) at open M (C): {2: 126}
+open M with survivors (C): {1802: 4, 1805: 1, 1955: 10, 2006: 11, 2185: 10, 3335: 15}

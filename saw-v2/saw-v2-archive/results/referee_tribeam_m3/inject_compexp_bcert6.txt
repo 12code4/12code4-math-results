@@ -1,0 +1,41 @@
+# bridges_tri.c threads=1 seed=9e3779b97f4a7c15 sortkeys=0 rtol=1e-14
+# build L=6: closure in 4 frontier rows, 0.0s, rss=2MB
+# rounding self-test (1 threads): scalar ok; kernel: 18034 strict dn<up, 0 order violations
+# build L=6: closure in 4 frontier rows, 0.0s, rss=3MB
+# beam rounding self-test (1 threads): K=0 (up-dn)/dn 2.04e-14, K=300 (up-dn)/dn 1.52e-14, K=300/K=0 0.608858, |beam-k_pass|/k_pass 3.12e+00: FAILED
+XC 6 0x1.f675042a4d521p-3 0.24534037832351266
+# build L=2: closure in 3 frontier rows, 0.0s, rss=3MB
+STRUCT 2 S=9 mid=18 nnz=60 invalid=0 build=0.0s mem=0MB rss=3MB
+CERT 6 2 0x1.7e9ad874642b4p-1 0x1.7e9ad87464308p-1 0x1.493ea87fd0f2p-47 0x1.b6c893369fe54p-2 39   # lo=7.472751276091771e-01 relwidth=2.18e-14 theta=0.428500 minlo=1.28e-47 zerolo=0 0.0s rss=3MB
+# build L=3: closure in 3 frontier rows, 0.0s, rss=3MB
+STRUCT 3 S=31 mid=74 nnz=349 invalid=0 build=0.0s mem=0MB rss=3MB
+CERT 6 3 0x1.704d3fc9f4306p-1 0x1.704d3fc9f4382p-1 0x1.13ef7f3333af8p-48 0x1.1971b229446bdp-1 56   # lo=7.193393644357406e-01 relwidth=2.58e-14 theta=0.549696 minlo=4.26e-51 zerolo=0 0.0s rss=3MB
+# build L=4: closure in 3 frontier rows, 0.0s, rss=3MB
+STRUCT 4 S=110 mid=276 nnz=1795 invalid=0 build=0.0s mem=0MB rss=3MB
+CERT 6 4 0x1.6abb30fd034fdp-1 0x1.6abb30fd035a3p-1 0x1.a0df74976c621p-49 0x1.439de3f6de955p-1 73   # lo=7.084594067434008e-01 relwidth=3.32e-14 theta=0.632064 minlo=2.04e-52 zerolo=0 0.0s rss=3MB
+# build L=5: closure in 4 frontier rows, 0.0s, rss=3MB
+STRUCT 5 S=392 mid=1000 nnz=8505 invalid=0 build=0.0s mem=0MB rss=3MB
+CERT 6 5 0x1.6aa69c4774628p-1 0x1.6aa69c47747p-1 0x1.aa1e0c2391737p-49 0x1.61ee31ce60f05p-1 90   # lo=7.083023869728935e-01 relwidth=4.34e-14 theta=0.691270 minlo=3.41e-53 zerolo=0 0.0s rss=3MB
+# build L=6: closure in 4 frontier rows, 0.0s, rss=3MB
+STRUCT 6 S=1399 mid=3600 nnz=38205 invalid=0 build=0.0s mem=0MB rss=3MB
+CERT 6 6 0x1.6e9680d69a20fp-1 0x1.6e9680d69a315p-1 0x1.1dd03109f343dp-49 0x1.78c1f6e9f07fp-1 109   # lo=7.159919988599216e-01 relwidth=4.85e-14 theta=0.735855 minlo=4.90e-55 zerolo=0 0.0s rss=3MB
+CSUM 6 sumAlo=1.0000000000011562 ok=1 A_L>=1.501704e-02 1/x=4.075969911000
+# beam pass L=6 nd=1 K=0 rows=86: 0.1s (generate 0.1s, reduce 0.0s, select 0.0s) maxD=3598 maxE=7775 rss=3MB
+BEAMLOW 6 0 0x1.758ce1829a01ap+1 86   # lo=2.918361843843752e+00 exact_lo=7.159919988599216e-01 rel_deficit=-3.076e+00 beam<=exact_hi:0 maxD=3598 maxE=7775 pruned=0 0.1s rss=3MB
+CSUM 6 sumAlo=3.2023698449849864 ok=1 A_L>=2.217387e+00 1/x=4.075969911000
+# beam pass L=6 nd=1 K=1000 rows=84: 0.1s (generate 0.0s, reduce 0.0s, select 0.1s) maxD=1610 maxE=2547 rss=3MB
+BEAMLOW 6 1000 0x1.5f6247927dfaep+1 84   # lo=2.745186754731512e+00 exact_lo=7.159919988599216e-01 rel_deficit=-2.834e+00 beam<=exact_hi:0 maxD=1610 maxE=2547 pruned=193789 0.1s rss=3MB
+CSUM 6 sumAlo=3.0291947558727466 ok=1 A_L>=2.044212e+00 1/x=4.075969911000
+# beam pass L=6 nd=1 K=100 rows=69: 0.1s (generate 0.0s, reduce 0.0s, select 0.1s) maxD=379 maxE=478 rss=3MB
+BEAMLOW 6 100 0x1.d8e6660c486fep-1 69   # lo=9.236328020089954e-01 exact_lo=7.159919988599216e-01 rel_deficit=-2.900e-01 beam<=exact_hi:0 maxD=379 maxE=478 pruned=38014 0.1s rss=3MB
+CSUM 6 sumAlo=1.2076408031502301 ok=1 A_L>=2.226578e-01 1/x=4.075969911000
+# beam pass L=6 nd=1 K=10 rows=29: 0.0s (generate 0.0s, reduce 0.0s, select 0.0s) maxD=58 maxE=59 rss=3MB
+BEAMLOW 6 10 0x1.7d2a9bc57ec1ap-5 29   # lo=4.652910637010894e-02 exact_lo=7.159919988599216e-01 rel_deficit=9.350e-01 beam<=exact_hi:1 maxD=58 maxE=59 pruned=2644 0.0s rss=3MB
+CSUM 6 sumAlo=0.33053710751134374 ok=0 A_L>=-6.544458e-01 1/x=4.075969911000
+# beam pass L=6 nd=1 K=3 rows=20000: 16.1s (generate 0.3s, reduce 5.1s, select 0.4s) maxD=21 maxE=21 rss=3MB
+BEAMLOW 6 3 0x0p+0 20000   # lo=0.000000000000000e+00 exact_lo=7.159919988599216e-01 rel_deficit=1.000e+00 beam<=exact_hi:1 maxD=21 maxE=21 pruned=22853 16.1s rss=3MB
+CSUM 6 sumAlo=0.28400800114123476 ok=0 A_L>=-7.009750e-01 1/x=4.075969911000
+# beam pass L=6 nd=1 K=1 rows=20000: 15.7s (generate 0.3s, reduce 4.9s, select 0.5s) maxD=7 maxE=7 rss=3MB
+BEAMLOW 6 1 0x0p+0 20000   # lo=0.000000000000000e+00 exact_lo=7.159919988599216e-01 rel_deficit=1.000e+00 beam<=exact_hi:1 maxD=7 maxE=7 pruned=9313 15.7s rss=3MB
+CSUM 6 sumAlo=0.28400800114123476 ok=0 A_L>=-7.009750e-01 1/x=4.075969911000
+# finished in 32.3s, peak rss 3 MB

@@ -1,0 +1,2 @@
+# lanecheck compact_c6.txt sigma1 8: {'lane_7': 20, 'lane_8': 297, 'lane_9': 83, 'n': 400}, cpu 89.7 s
+# lanecheck compact_c7.txt sigma1 8: {'lane_7': 7, 'lane_8': 178, 'lane_9': 215, 'n': 400}, cpu 105.8 s

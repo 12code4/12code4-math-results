@@ -1,0 +1,13 @@
+c 0: lines 2, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (0, 0), 3: (0, 0), 4: (2, 2)}, equal True, sha256 9695ead28d502c18852ca3e2be2de755c1785e907fb97fe218d5dc77a1199abf
+c 1: lines 55, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (0, 0), 3: (10, 10), 4: (45, 45)}, equal True, sha256 2503043ba14b0f3f2cb86376b977080ab0bcf0931469f8b0bf823647aa4d7579
+c 2: lines 1030, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (0, 0), 3: (325, 325), 4: (705, 705)}, equal True, sha256 2f74ac60352f515ec78d9f3df9c7f83f66921dd4f075939b4229a68f9ef8259a
+c 3: lines 12815, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (0, 0), 3: (5545, 5545), 4: (7270, 7270)}, equal True, sha256 dd715b5ff125110623e106ad27155620a1d6ff3cbf6f0851ac18c0fb5f1b5f59
+c 4: lines 86790, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (710, 710), 3: (43105, 43105), 4: (42975, 42975)}, equal True, sha256 da611e11e5b2e3d015193f33cc3f1a44f3952812738354c6852a867bd7604bac
+c 5: lines 303002, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (4452, 4452), 3: (157725, 157725), 4: (140825, 140825)}, equal True, sha256 8dd745bc93dcfeca34f6904bfca831d65dbbada77a67a57d50cafafbffc8fd91
+c 6: lines 500385, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (7320, 7320), 3: (260560, 260560), 4: (232505, 232505)}, equal True, sha256 1759e05eb54aaaf025b051890d579052840f2cf518d8845e0a6cdc158f89a32f
+c 7: lines 316075, invalid/duplicate 0, per k (lines, orbits) {1: (0, 0), 2: (3250, 3250), 3: (157750, 157750), 4: (155075, 155075)}, equal True, sha256 4a7f957916e5efeb5813b9af3fa9eedb4e28fc292d398aff44c1c7e77e6120c5
+ALL OK
+
+real	1m42.817s
+user	1m40.925s
+sys	0m0.997s

@@ -1,0 +1,3 @@
+hubrand seed=22 sets=1500 with_prime=True windows evaluated=115500
+  max-h histogram: {5: 20, 6: 576, 7: 717, 8: 184, 9: 3}  h>=10: 0  (*)-bound violations: 0  (*)-bound attained: 517
+  a max instance: (9, [37, 1073, 1147, 1189, 1271, 1369, 1517], 665718784610996167)  347.7s

@@ -1,0 +1,6 @@
+q=3 S=20 s<=13/2: tree enumeration sizes {2: 36, 3: 1284}, identical to generator: True
+q=3 S=30 s<=22/5: tree enumeration sizes {2: 55, 3: 2453}, identical to generator: True
+q=3 S=40 s<=18/5: tree enumeration sizes {2: 54, 3: 2079}, identical to generator: True
+table recomputed from tree enumeration: 70 rows, mismatches 0
+brute force: primitive 3-antichains with max <= 150 and t <= 13/2: 241578 sets, failures 0, max R/rho = 1.0000
+ALL CHECKS PASS

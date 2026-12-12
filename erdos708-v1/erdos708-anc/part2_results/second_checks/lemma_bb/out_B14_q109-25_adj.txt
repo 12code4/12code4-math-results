@@ -1,0 +1,4 @@
+B=14 q=109/25 order=adj fractions=50
+stats: {'nodes': 1515007, 'infeasible': 616766, 'pruned': 868535, 'branched': 29706, 'forced': 3440, 'unresolved': 0}
+unresolved leaves: 0
+runtime_s=105.8

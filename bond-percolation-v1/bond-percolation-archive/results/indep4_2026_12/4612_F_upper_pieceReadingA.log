@@ -1,0 +1,24 @@
+# indep4 re-check, case 4612_F_upper, 2026-12-07 05:23:36 UTC
+# machine: cloud container, 4 cores (x86_64), python 3.13.18
+# parameters copied from: results/m3_4612/cert_F_core_7079776.json (x law, tips_xy, piece law, crit, mu)
+lattice (4,6,12) bond, region F (3 A-units + 3 B-hexagons), side upper
+p* = 221243/312500 = 0.7079776000
+core law x: 128 partitions of the 6 tips with positive mass (json, denominator 10^12); tips mapped by tips_xy
+piece law (alpha, beta, gamma1, gamma2) = (571929889957/1000000000000, 6988703469/125000000000, 166024040909/1000000000000, 33330981389/200000000000), eps = 39481534437/1000000000000
+core law: every partition non-crossing in the tips' counter-clockwise order: True
+piece reading a (gamma1 = {u1,C|u2}, u1 first ccw about the A-site): crit = 5.405045e-07; differs from the json
+piece reading b (gamma1 = {u2,C|u1}, i.e. u1 first ccw about C_beta): crit = 6.243350e-07; crit and all five mu EQUAL the json exactly
+using piece reading a (forced by INDEP4_PIECE_READING)
+crit = mu_ABC - mu_0 = 108100898312182003311683460585941902410399/200000000000000000000000000000000000000000000000 ~ 5.405045e-07  (exact, brute force over the generator)
+mu: ABC 0.284805402, AB|C 0.143451104, AC|B 0.143480075, BC|A 0.143458558, none 0.284804861
+crit sign required: > 0 -> OK
+boundary: n = 12 vertices, cyclic order (identical for lattice and reference): [('B', 1, 0, 0), ('B', 1, 0, 1), ('B', 0, 1, 5), ('B', 0, 1, 4), ('B', 0, 0, 2), ('B', 0, 0, 3), ('B', 0, -1, 1), ('B', 0, -1, 0), ('B', 1, -1, 4), ('B', 1, -1, 5), ('B', 2, -1, 3), ('B', 2, -1, 2)]
+reference law Q: 74451 partitions in support, DP peak 240077 states, 4.8 s, denominator 479 bits
+lattice law P:   196634 partitions in support, DP peak 482846 states, 14.2 s, denominator 986 bits
+sum P = sum Q = 1 exactly (asserted); all support partitions found in NC(12) (asserted)
+Strassen flow (upper: P >=_st Q, w = P - Q), K = 59, bottom pinned: demand=195851327389867433 maxflow=195845228025044263 phases=101 INFEASIBLE
+min-cut up-set: 14565 nodes, sum W = -6099364823170, exact sum_U w = -1.058071e-05 (exact rational, 302/307 digits)
+RESULT at p* = 221243/312500: NOT VERIFIED  (26.0 s)
+CONTROL p = 283191/400000 (0.7079775000): NOT VERIFIED (as required); min-cut up-set U (14565 nodes) with exact sum_U w = -1.085970e-05 (exact rational, 296/301 digits), sum_U W = -6260192487164 (20.8 s)
+runtime 46.8 s; peak RSS: python 0.35 GB, largest child (glue/ncflow) 0.30 GB
+sources sha256: {"README.md": "cca0bb16f183470c205838a53df6ce2081bb2a749dba482c8886bc54286247ae", "common.py": "42cbdaed79c4549b7ce1349a04577e0eea92e9d645fa2fdc349e0d727a2889cb", "crosscheck_b4x3.py": "e480dabb75c6f750a362a4691774a961ce390e5610b237e06b80297aeba017da", "geom4612.py": "6122b3681375a2f07490afd0c8f36488fbc292c390abd3be7879f03bcea7faac", "geom488.py": "eec94e84a6326984df85f2d4b56086aa1f8324ff489bc9f69074f0857d7c95aa", "glue.c": "cd30cc5703cabfdbbc49d57b8f4ddce28c79f7a754b8207ad2bca67c9503d483", "ncflow.c": "ad11d90de6e3f8ad80c57ed4f72b21da2ee76553a47b77c44be5ff03ae50875f", "run_cert.py": "31e05fb3d240cec129bd594300608e999bfd903eeb683cef5c819364032239f7", "validate.py": "14159f5cf8b9bdb0c240651687fe3bc3246b35239dc15e061849126ed3131c40", "validate4612.py": "7cf313c806690ee6562969a46b1cb470825c44a8ed2ab4bed053a65e32650769"}

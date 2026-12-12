@@ -1,0 +1,12 @@
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=1 threads=1
+# LEAN2: spans 9 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=1 W=2): 19 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=1 W=2): 134 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.3338a68324442p-2 0.30002079177308272
+# leanload SCRATCH/split/tab_W12_i1/lean_i1_W12.bin (checksum c61f24cbb50fd984 verified, 0.2s)
+# lean i=1 W=12 K=0 cap=0 sweeps=9 closed=1 states=8330926 maxstage=780461 moves=16582347 dropped_moves=0 pruned=0 rows=229 (build 0.2s, total 18.3s, rss=104MB)
+LOW 1 12 1 0x1.f2633123b862ep-2
+DB 1 12 1 0.48670651226527528 58.152781515021395
+# total 18.3s

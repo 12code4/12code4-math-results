@@ -1,0 +1,3 @@
+LOC_3 tail c=1/2: N_t = 5277 (r = 113/100, K = 17, {'B1': 12, 'B2': 6, 'H': 193, 'Dmax': 4849}): for every n >= N_t and M >= c n^2, every violator with m >= 3 has k <= n + 3 and D, D_A <= 3
+LOC_3 tail c=49/100: N_t = 5523 (r = 111/100, K = 15, {'B1': 14, 'B2': 7, 'H': 197, 'Dmax': 5048}): for every n >= N_t and M >= c n^2, every violator with m >= 3 has k <= n + 3 and D, D_A <= 3
+LOC_3 tail c=2021/4200: N_t = 6891 (r = 28/25, K = 17, {'B1': 13, 'B2': 7, 'H': 209, 'Dmax': 6537}): for every n >= N_t and M >= c n^2, every violator with m >= 3 has k <= n + 3 and D, D_A <= 3

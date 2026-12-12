@@ -1,0 +1,3 @@
+# g7f_enum MLO=57 MHI=57 step=1 off=0 g3=off no5=0 keepS=1
+M 57 gpool 9 opool 18 Gsets 453 nodes 138536 cutL3 38637 cutUB 58204 allS 25 residue 73724 ubnew 367847 time 6.41
+# total residue 73724

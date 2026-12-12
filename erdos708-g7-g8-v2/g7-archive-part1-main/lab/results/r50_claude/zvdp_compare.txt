@@ -1,0 +1,8 @@
+# R50: lane-4 survivor ZV values (surv_w*.txt, l3_zv_claude.dp via largeM_nfsample_claude.staged) vs src/r50_zvdp_claude.c
+sets lane 5013, R50 5013, same keys True
+(H, stage) mismatches with g-base: 0
+max H with g-base 9; without g-base 9; ZK/W-prime only (Theorem ZI/ZI4) 9
+base [((7, 0), 727), ((8, 0), 2913), ((8, 1), 8), ((9, 0), 1332), ((9, 1), 33)]
+nobase [((7, 0), 727), ((8, 0), 2850), ((8, 1), 25), ((9, 0), 1349), ((9, 1), 62)]
+zk_only [((8, 0), 4), ((9, 0), 2364), ((9, 1), 2607), ((9, 2), 6), ((9, 3), 32)]
+pair-peel M (base): [450, 459, 460, 462, 475, 494, 495, 506, 510, 522, 529, 540, 555, 558, 564, 575, 625, 646, 725, 899]

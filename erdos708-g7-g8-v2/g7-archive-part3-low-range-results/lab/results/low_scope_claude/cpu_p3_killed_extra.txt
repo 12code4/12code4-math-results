@@ -1,0 +1,2 @@
+# p3 killed during M 240 (redone in the sweep); process CPU 19:00 = 1140 s, ledger cpu_p3 holds 877.5; extra
+263.0 p3_killed_extra

@@ -1,0 +1,11 @@
+# ../lattices/4-6-12.lat h = 1x + 1y, certificate ../../results/arch_m3/4-6-12_W35_p2_cert.txt: Wmax = 35, 840 lines
+# reachable keys: 808 with W < Wmax, 32 at Wmax
+# start classes with no bridge at any W <= Wmax: [0, 1] (neighbours above: [0, 0])
+# every reachable key satisfies h_j = h_i + W (mod 5): True; congruence-allowed keys from the other classes: 840, reachable: 840 (so 0 allowed keys are unreachable)
+missing CERT (W < Wmax): []
+missing LOW (W = Wmax): []
+lines on unreachable keys: []
+lines of the wrong kind: []
+union of 12 start files == certificate lines (CERT, LOW, XC, byte for byte): True
+>>> COMPLETE
+rc=0

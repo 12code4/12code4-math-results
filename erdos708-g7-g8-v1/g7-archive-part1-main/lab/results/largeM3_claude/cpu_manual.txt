@@ -1,0 +1,9 @@
+97.0 unit runs (200 seed 1: 6.2 s; 3000 seed 2: 90.8 s)
+14.1 xcheck 6 M seed 1
+0.5 mid 4732-4800 test run (log discarded, superseded)
+5.0 d7 checks (scratch + d7.txt)
+1.9 xcheck dfs 4805 5125 5177 5375
+0.2 survdp 3500-4731 (21 sets)
+7.4 xcheck dfs b
+82.7 xcheck z 24 seed 7
+14.0 xcheck z 6 seed 1 rerun to file

@@ -1,0 +1,6 @@
+selected 29089 run 29089 missing 0 extra 0
+stored cert2g lines found 29089 mismatches 0
+fcheck not PASS at [(15, 113, 63), (15, 115, 63), (15, 116, 63), (15, 118, 63), (15, 119, 63)]
+fcheck core-s 22147 slowest (48.69, (494, 122340, 32))
+by group (selected, PASS): {'n15_100': [9729, 9724], 'n<=140': [17230, 17230], 'rand': [2130, 2130]}
+RESULT: AGREE

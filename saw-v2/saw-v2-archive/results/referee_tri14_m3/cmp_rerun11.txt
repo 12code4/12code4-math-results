@@ -1,0 +1,12 @@
+span  2: ulp(rerun - run) Plo +0 Phi +0 chi +0 theta +0; rows 39 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  3: ulp(rerun - run) Plo +0 Phi +0 chi +0 theta +0; rows 54 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  4: ulp(rerun - run) Plo -1 Phi +0 chi +0 theta +0; rows 70 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  5: ulp(rerun - run) Plo +0 Phi +0 chi +0 theta +0; rows 86 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  6: ulp(rerun - run) Plo +0 Phi +0 chi +0 theta +0; rows 102 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  7: ulp(rerun - run) Plo +0 Phi +0 chi +0 theta +0; rows 118 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  8: ulp(rerun - run) Plo -1 Phi +0 chi +0 theta +0; rows 135 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span  9: ulp(rerun - run) Plo +0 Phi +1 chi +0 theta +0; rows 151 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span 10: ulp(rerun - run) Plo +0 Phi +1 chi +0 theta +0; rows 168 equal; intervals overlap: True  (cert11_xc_t1.txt)
+span 11: ulp(rerun - run) Plo -1 Phi +0 chi +1 theta +0; rows 186 equal; intervals overlap: True  (cert11_xc_t1.txt)
+max |ulp| difference: 1
+L=14 re-certified with the re-run spans substituted: sumAlo-1 = 5.671889e-08 (run: 5.671892e-08), ok=True, difference -2.58e-14

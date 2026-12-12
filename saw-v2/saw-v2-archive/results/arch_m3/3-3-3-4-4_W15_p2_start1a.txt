@@ -1,0 +1,54 @@
+## 2026-11-28T00:41:22Z start (ulimit -v 10000000, OMP_NUM_THREADS=1, host vm, 1 cores): build/bper6 problems/saw-connective/src/lattices/3-3-3-4-4.lat 0 1 1 0 --threads 1 --starts 1 --lean --dbtoo --lean2 9 --topskip 1 --cert 15 0x1.3338a68324442p-2
+# bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=1 threads=1
+# LEAN2: spans 9 <= W < Wmax two-sided from lean tables
+# lean2 rounding self-test (i=1 W=2): 19 strict dn<up, 0 order violations
+# BEAM top span: lean K=0 mem=0 leansweeps=1000 leancap=0 classes=0 1 (Lemma B; notes/kagome-beam-2026-11-claude.md)
+# beam rounding self-test (1 threads, i=1 W=2): 134 strict dn<up, 0 order violations
+# rounding self-test (1 threads): 19 strict dn<up, 0 order violations
+XC 0x1.3338a68324442p-2 0.30002079177308272
+CERT 1 1 0 0x1.1d4a3a1e696f7p+0 0x1.1d4a3a1e6971p+0 0x1.f0edb15560374p-43 0x1.3338a68324459p-2
+# i=1 W=1 states=6 edges=8 rows=25 theta=0.300021 (0.0s)
+DB 1 1 0 1.1144138645409314 6.1637502670430733
+CERT 1 2 1 0x1.4529e08f5a3fp-1 0x1.4529e08f5a414p-1 0x1.01f09ec004d3cp-44 0x1.8f64e181fb489p-2
+# i=1 W=2 states=26 edges=41 rows=33 theta=0.390033 (0.0s)
+DB 1 2 1 0.6350851225844637 7.2468250752768846
+CERT 1 3 0 0x1.e1f485e5ff8fcp-1 0x1.e1f485e5ff94fp-1 0x1.e000eb46f5c0ap-45 0x1.33694ded79ff3p-1
+# i=1 W=3 states=115 edges=206 rows=60 theta=0.600413 (0.0s)
+DB 1 3 0 0.94131868774990979 19.608697736399211
+CERT 1 4 1 0x1.1bde2cbc7dadap-1 0x1.1bde2cbc7db3p-1 0x1.bba86043be6f5p-46 0x1.4538977bbfef7p-1
+# i=1 W=4 states=384 edges=682 rows=68 theta=0.635197 (0.0s)
+DB 1 4 1 0.55442943383140197 15.342160989481771
+CERT 1 5 0 0x1.bd309c9839d88p-1 0x1.bd309c9839e27p-1 0x1.314b40f82d78ap-45 0x1.7063424a2bfb4p-1
+# i=1 W=5 states=1563 edges=2961 rows=93 theta=0.719507 (0.0s)
+DB 1 5 0 0.86951150282131517 34.39171620452467
+CERT 1 6 1 0x1.092d2ad7fee59p-1 0x1.092d2ad7feeeap-1 0x1.fbe5bb9fe619ap-47 0x1.7a001c14433f8p-1
+# i=1 W=6 states=4942 edges=9234 rows=102 theta=0.738282 (0.0s)
+DB 1 6 1 0.51792272459669308 24.384776781093397
+CERT 1 7 0 0x1.aa6bd6174080ep-1 0x1.aa6bd61740916p-1 0x1.56fe4814c10a3p-46 0x1.925432aa742eep-1
+# i=1 W=7 states=19160 edges=37309 rows=128 theta=0.785799 (0.0s)
+DB 1 7 0 0.8328539756187856 50.742480090174396
+CERT 1 8 1 0x1.fefe5f245c2a1p-2 0x1.fefe5f245c3ffp-2 0x1.a9c2dbaeac9a9p-47 0x1.984442be406fap-1
+# i=1 W=8 states=59905 edges=115302 rows=136 theta=0.797396 (0.1s)
+DB 1 8 1 0.49901722583225022 34.448004651545716
+CERT 1 9 0 0x1.a0ecb7b6f9b1ep-1 0x1.a0ecb7b6f9cd7p-1 0x1.1be6f8a882d6bp-46 0x1.a7e5a4752a38p-1
+# lean2 i=1 W=9 sweeps=7 states=226718 maxstage=28593 moves=449735 rows=163 theta=0.827924 (build 0.6s, total 0.9s, rss=8MB)
+DB 1 9 0 0.81430601223554677 68.88693180650867
+CERT 1 10 1 0x1.f57caa6c9539cp-2 0x1.f57caa6c955f7p-2 0x1.33aaba00565f9p-47 0x1.abeb5237d879ap-1
+# lean2 i=1 W=10 sweeps=8 states=709632 maxstage=78811 moves=1393363 rows=172 theta=0.835780 (build 2.4s, total 3.2s, rss=17MB)
+DB 1 10 1 0.48973337447870591 45.653157099586892
+CERT 1 11 0 0x1.9d3f2a7ddfcccp-1 0x1.9d3f2a7ddffb9p-1 0x1.abfc2f75b7ac9p-47 0x1.b6d225fd391a7p-1
+# lean2 i=1 W=11 sweeps=8 states=2651508 maxstage=276987 moves=5322853 rows=200 theta=0.857072 (build 9.2s, total 12.8s, rss=54MB)
+DB 1 11 0 0.80712254320662913 89.082814057584955
+CERT 1 12 1 0x1.f2633123b8353p-2 0x1.f2633123b87aap-2 0x1.f11af0ee6c93ep-48 0x1.b9b9c2e136b9ep-1
+# lean2 i=1 W=12 sweeps=9 states=8330926 maxstage=780461 moves=16582347 rows=209 theta=0.862745 (build 36.4s, total 50.3s, rss=130MB)
+DB 1 12 1 0.48670651226527528 58.152781515021395
+CERT 1 13 0 0x1.9db818e87c917p-1 0x1.9db818e87ce57p-1 0x1.67058daf58fb5p-47 0x1.c1c5d56b01d93p-1
+# lean2 i=1 W=13 sweeps=9 states=30891363 maxstage=2753239 moves=62588322 rows=238 theta=0.878462 (build 145.8s, total 208.5s, rss=412MB)
+DB 1 13 0 0.80804517591413272 111.62760934157838
+CERT 1 14 1 0x1.f3f991c3c9b9p-2 0x1.f3f991c3ca3f3p-2 0x1.b658189026093p-48 0x1.c3f878a474c99p-1
+# lean2 i=1 W=14 sweeps=10 states=97448450 maxstage=7892135 moves=195990032 rows=247 theta=0.882755 (build 558.6s, total 949.1s, rss=1289MB)
+DB 1 14 1 0.48825671918357627 72.128500277917084
+# i=1 W=15 top span skipped (--topskip): no LOW line, lower bound 0
+# total 1589.7s
+## rtime wall=1589.7s user=1325.3s maxrss=1289MB rc=0
+## 2026-11-28T01:07:51Z done

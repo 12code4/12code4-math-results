@@ -1,0 +1,57 @@
+## 2026-11-26T11:06:13Z start: bper problems/saw-connective/src/lattices/kagome36.lat 1 1 1 -1 --threads 1 --starts 2 --cert 20 0x1.91a8ab7716abbp-2
+# bridges_per: problems/saw-connective/src/lattices/kagome36.lat N=2 C=3 h=1x+1y off=0,0,0 s=1x+-1y starts=2 threads=1
+# rounding self-test (1 threads): 13 strict dn<up, 0 order violations
+XC 0x1.91a8ab7716abbp-2 0.39224498667105551
+CERT 2 1 0 0x1.cc0f5c2b3d4c2p-1 0x1.cc0f5c2b3d4d4p-1 0x1.519633182e4b1p-44 0x1.3b18ec264a17bp-3
+CERT 2 1 1 0x1.cc0f5c2b3d402p-1 0x1.cc0f5c2b3d414p-1 0x1.ae538c88b5fa6p-43 0x1.3b18ec264a17bp-3
+# i=2 W=1 states=12 edges=15 rows=17 theta=0.153856 (0.0s)
+CERT 2 2 2 0x1.84a172dd6c7bcp-1 0x1.84a172dd6c7d5p-1 0x1.3ae730e04d0a6p-44 0x1.b6b1557a15748p-3
+# i=2 W=2 states=15 edges=20 rows=21 theta=0.214205 (0.0s)
+CERT 2 3 0 0x1.84a5fd33f4368p-1 0x1.84a5fd33f4393p-1 0x1.cf1fc4f0fdadcp-45 0x1.5321b377cb65cp-2
+CERT 2 3 1 0x1.84a5fd33f43acp-1 0x1.84a5fd33f43d6p-1 0x1.46a2286eb03f1p-45 0x1.5321b377cb65cp-2
+# i=2 W=3 states=120 edges=179 rows=29 theta=0.331183 (0.0s)
+CERT 2 4 2 0x1.5b5fbf557a0d3p-1 0x1.5b5fbf557a102p-1 0x1.5d63a213620a4p-44 0x1.9a1b0ab539ff2p-2
+# i=2 W=4 states=104 edges=150 rows=34 theta=0.400494 (0.0s)
+CERT 2 5 0 0x1.660673e85dbfbp-1 0x1.660673e85dc42p-1 0x1.dceb2a1771815p-45 0x1.e88860cdd6279p-2
+CERT 2 5 1 0x1.660673e85dbadp-1 0x1.660673e85dbf3p-1 0x1.17f0ad271f66ap-44 0x1.e88860cdd6279p-2
+# i=2 W=5 states=661 edges=991 rows=42 theta=0.477083 (0.0s)
+CERT 2 6 2 0x1.45a50e7989fe8p-1 0x1.45a50e798a033p-1 0x1.e7772be8404dep-45 0x1.0cf4080b5f11ep-1
+# i=2 W=6 states=643 edges=947 rows=48 theta=0.525299 (0.0s)
+CERT 2 7 0 0x1.548da99f15e03p-1 0x1.548da99f15e7cp-1 0x1.acad4eb41dc0ep-45 0x1.26fea45a360fp-1
+CERT 2 7 1 0x1.548da99f15e36p-1 0x1.548da99f15eabp-1 0x1.85b63a49b169cp-45 0x1.26fea45a360fp-1
+# i=2 W=7 states=4006 edges=6122 rows=56 theta=0.576162 (0.0s)
+CERT 2 8 2 0x1.38ac30c7cb1b6p-1 0x1.38ac30c7cb22dp-1 0x1.fedc324ccaba4p-46 0x1.38587a5252e2bp-1
+# i=2 W=8 states=3338 edges=4979 rows=63 theta=0.610050 (0.0s)
+CERT 2 9 0 0x1.49dcb15f6045bp-1 0x1.49dcb15f60507p-1 0x1.e20809ee072fep-46 0x1.4ab05f46bf22fp-1
+CERT 2 9 1 0x1.49dcb15f6044p-1 0x1.49dcb15f604e9p-1 0x1.00d81e9074ea3p-45 0x1.4ab05f46bf22fp-1
+# i=2 W=9 states=19218 edges=29238 rows=71 theta=0.645877 (0.0s)
+CERT 2 10 2 0x1.30ace19604cap-1 0x1.30ace19604d47p-1 0x1.727e39407676p-46 0x1.5765db2fca184p-1
+# i=2 W=10 states=17847 edges=26815 rows=78 theta=0.670699 (0.0s)
+CERT 2 11 0 0x1.43583ac583b8ep-1 0x1.43583ac583cabp-1 0x1.912a8f88b43f6p-46 0x1.64f9fcfefc1dbp-1
+CERT 2 11 1 0x1.43583ac583b9fp-1 0x1.43583ac583cbep-1 0x1.7f0a8153bd01dp-46 0x1.64f9fcfefc1dbp-1
+# i=2 W=11 states=105295 edges=162197 rows=86 theta=0.697220 (0.1s)
+CERT 2 12 2 0x1.2bec43a4b680dp-1 0x1.2bec43a4b691bp-1 0x1.4135ddcafc1e1p-46 0x1.6ea5feb6e9d0dp-1
+# i=2 W=12 states=86371 edges=130720 rows=93 theta=0.716110 (0.1s)
+CERT 2 13 0 0x1.3fb32eaad8c1ep-1 0x1.3fb32eaad8dc5p-1 0x1.61469281a93d3p-46 0x1.7919354a8dc1ap-1
+CERT 2 13 1 0x1.3fb32eaad8c18p-1 0x1.3fb32eaad8dbep-1 0x1.6de15eb9d3f22p-46 0x1.7919354a8dc1ap-1
+# i=2 W=13 states=487137 edges=746986 rows=101 theta=0.736520 (0.5s)
+CERT 2 14 2 0x1.297e933d1fbadp-1 0x1.297e933d1fd3dp-1 0x1.3b29d0f2ed3b3p-46 0x1.80b228a891d7ep-1
+# i=2 W=14 states=443245 edges=673154 rows=108 theta=0.751359 (0.4s)
+CERT 2 15 0 0x1.3e3237a1e07e6p-1 0x1.3e3237a1e0b23p-1 0x1.1d7f20cadabedp-46 0x1.88fcfd850d207p-1
+CERT 2 15 1 0x1.3e3237a1e07ffp-1 0x1.3e3237a1e0b45p-1 0x1.15b0e84e0967p-46 0x1.88fcfd850d207p-1
+# i=2 W=15 states=2592042 edges=4012457 rows=117 theta=0.767555 (2.8s)
+CERT 2 16 2 0x1.28d9cab3ad4ebp-1 0x1.28d9cab3ad7d2p-1 0x1.066814376140ep-46 0x1.8f1ccc97f1a2ep-1
+# i=2 W=16 states=2107665 edges=3216038 rows=124 theta=0.779517 (2.4s)
+CERT 2 17 0 0x1.3e63a49dad3d7p-1 0x1.3e63a49dad8f5p-1 0x1.f5e0516c15cddp-47 0x1.95db294da8c09p-1
+CERT 2 17 1 0x1.3e63a49dad3d4p-1 0x1.3e63a49dad8bcp-1 0x1.009ed86ec3e25p-46 0x1.95db294da8c09p-1
+# i=2 W=17 states=11911522 edges=18350110 rows=133 theta=0.792688 (14.6s)
+CERT 2 18 2 0x1.29a7f6970663dp-1 0x1.29a7f69706ab8p-1 0x1.ef09886aff356p-47 0x1.9ae61cd90cbf4p-1
+# i=2 W=18 states=10716684 edges=16375512 rows=140 theta=0.802537 (13.9s)
+CERT 2 19 0 0x1.3fff031bf05c8p-1 0x1.3fff031bf10e4p-1 0x1.007b127a951cfp-46 0x1.a07e7c742a438p-1
+CERT 2 19 1 0x1.3fff031bf05e4p-1 0x1.3fff031bf10acp-1 0x1.f789888294523p-47 0x1.a07e7c742a438p-1
+# i=2 W=19 states=62976446 edges=97816883 rows=149 theta=0.813465 (94.8s)
+LOW 2 20 2 0x1.2bb177250a73p-1
+# i=2 W=20 states=50920016 edges=78082154 rows=174 theta=0.000000 (71.2s)
+# total 200.9s
+## rtime wall=200.9s user=177.8s maxrss=2670MB rc=0
+## 2026-11-26T11:09:34Z done

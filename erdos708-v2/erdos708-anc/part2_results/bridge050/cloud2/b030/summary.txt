@@ -1,0 +1,2 @@
+START b030 2026-12-08T07:08:50Z lines=8063 procs=4 chunks=16 host=vm Linux commit=494d2928 bin=1bfb9f5fc661bf13
+END b030 2026-12-08T08:03:16Z wall=3266s summed_point_s=13029 keys=equal X_pos_lines=0 fails_lines=0 rcs=0  err_bytes=0

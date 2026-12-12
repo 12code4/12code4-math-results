@@ -1,0 +1,4 @@
+L=11  sumAlo=1.000000051345490 ok=True  mu(tri) >= 4.115334222  vs Jensen 4.118935: below by -3.601e-03
+POST ALL OK
+L=11  sumAlo=1.000000008927320 ok=True  mu(tri) >= 4.114827631  vs Jensen 4.118935: below by -4.107e-03
+POST ALL OK

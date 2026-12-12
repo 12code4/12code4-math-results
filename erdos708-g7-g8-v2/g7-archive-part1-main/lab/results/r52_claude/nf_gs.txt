@@ -1,0 +1,4 @@
+GS: M in [125, 5000], mismatches with the Entry 202 table (and with GS = {} above 440): 0
+GS: M >= 441 with GS(M;7) nonempty: [] count 0
+GS: closed form vs r52_lib.wp_kappa: 3000 random (M, d) + 12 full M, mismatches 0
+# cpu 0.5 s

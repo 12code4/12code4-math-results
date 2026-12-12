@@ -1,0 +1,6 @@
+# rows (unique) 892152, needing a peel 4595
+SURV logH9 5
+SURV nobase_checked 1
+SURV peel_sets 5
+SURV sets 5
+# cpu 740.9

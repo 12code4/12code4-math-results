@@ -1,0 +1,13 @@
+0.1 test_mid_4800_4870 rc=0
+8.0 mid_4732_30624_w1of2 rc=0
+14.9 mid_4732_30624_w0of2 rc=0
+0.5 mid_3500_4731 rc=0
+49.3 mid_30625_60000 rc=0
+0.2 d7 rc=0
+27.9 pairs_30625 rc=0
+178.6 pairs_below rc=0
+484.8 pairs_above rc=0
+0.5 rand_a rc=0
+7.2 rand_b rc=0
+6.8 rand_c rc=0
+6.6 rand_d rc=0

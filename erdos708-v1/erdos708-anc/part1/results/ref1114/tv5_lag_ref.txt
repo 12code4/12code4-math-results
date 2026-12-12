@@ -1,0 +1,32 @@
+# ref1114 scan n=5 r=8 M in [6,639] (Mtop=r^2(r+2)-1=639); machine vm 4 cpus; python 3.13.18
+# feasible M (M in GS, |GS|>=n): 25; GS enumeration 0.0s
+M=20 |GS|=5 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.000 states=1 peak=1 witness [8, 12, 16, 18, 20]
+M=24 |GS|=6 maxTV=8 reeval=8 ok=True nodes=11 rootUB=8.000 states=1 peak=1 witness [8, 16, 18, 20, 24]
+M=27 |GS|=7 maxTV=7 reeval=7 ok=True nodes=9 rootUB=7.702 states=1 peak=1 witness [16, 18, 20, 24, 27]
+M=28 |GS|=8 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.475 states=1 peak=1 witness [16, 20, 24, 27, 28]
+M=30 |GS|=9 maxTV=8 reeval=8 ok=True nodes=11 rootUB=8.715 states=1 peak=1 witness [16, 18, 24, 28, 30]
+M=32 |GS|=10 maxTV=8 reeval=8 ok=True nodes=15 rootUB=8.104 states=1 peak=1 witness [16, 20, 24, 28, 32]
+M=36 |GS|=7 maxTV=7 reeval=7 ok=True nodes=9 rootUB=7.956 states=1 peak=1 witness [24, 27, 30, 32, 36]
+M=40 |GS|=7 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.144 states=1 peak=1 witness [24, 27, 32, 36, 40]
+M=42 |GS|=8 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.647 states=1 peak=1 witness [27, 32, 36, 40, 42]
+M=45 |GS|=9 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.755 states=1 peak=1 witness [27, 32, 36, 42, 45]
+M=48 |GS|=10 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.859 states=1 peak=1 witness [32, 36, 42, 45, 48]
+M=50 |GS|=11 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.765 states=1 peak=1 witness [36, 42, 45, 48, 50]
+M=54 |GS|=8 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.387 states=1 peak=1 witness [27, 36, 45, 48, 54]
+M=56 |GS|=9 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.852 states=1 peak=1 witness [32, 40, 48, 54, 56]
+M=60 |GS|=9 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.968 states=1 peak=1 witness [32, 48, 54, 56, 60]
+M=63 |GS|=10 maxTV=8 reeval=8 ok=True nodes=9 rootUB=9.035 states=5 peak=2 witness [45, 48, 54, 60, 63]
+M=64 |GS|=11 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.640 states=1 peak=1 witness [48, 54, 60, 63, 64]
+M=70 |GS|=12 maxTV=8 reeval=8 ok=True nodes=13 rootUB=9.079 states=5 peak=2 witness [40, 45, 50, 60, 70]
+M=72 |GS|=9 maxTV=8 reeval=8 ok=True nodes=11 rootUB=8.848 states=1 peak=1 witness [54, 60, 63, 64, 72]
+M=75 |GS|=10 maxTV=9 reeval=9 ok=True nodes=17 rootUB=9.149 states=1 peak=1 witness [27, 45, 54, 63, 75]
+M=80 |GS|=10 maxTV=8 reeval=8 ok=True nodes=9 rootUB=8.793 states=1 peak=1 witness [54, 63, 72, 75, 80]
+M=81 |GS|=6 maxTV=8 reeval=8 ok=True nodes=11 rootUB=8.050 states=1 peak=1 witness [50, 60, 70, 80, 81]
+M=84 |GS|=7 maxTV=8 reeval=8 ok=True nodes=13 rootUB=8.224 states=1 peak=1 witness [50, 75, 80, 81, 84]
+M=105 |GS|=5 maxTV=7 reeval=7 ok=True nodes=9 rootUB=7.000 states=1 peak=1 witness [75, 84, 96, 98, 105]
+M=125 |GS|=5 maxTV=7 reeval=7 ok=True nodes=9 rootUB=7.000 states=1 peak=1 witness [75, 98, 105, 112, 125]
+# SUMMARY n=5: feasible M = 25 (20..125); max TV = 9 (2n = 10) attained at 1 M, first [75]; re-evaluation failures 0; B&B 0.0s; total 0.0s
+
+real	0m0.091s
+user	0m0.272s
+sys	0m0.012s

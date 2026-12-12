@@ -1,0 +1,62 @@
+=== d4_window_k9_p26 Mon Dec  7 11:21:51 UTC 2026
+meta 4 9 26 60 lambda = 16.607064442123153
+states 150334 all x>0; min x 64170149423 max x 1099511629837
+weight lines 1023130 distinct values 869517
+transitions 966253
+rows violating 0
+max_s (Tx)_s/x_s = 2979854424927152594362849887439/179432941644332466089798664192 
+  float 16.607064442123153
+equals stored lambda: True  <= stored: True
+states with zero row: 0
+exact check claimed 6.762234806 <= (2d-1)((2d-1)/lam)^(1/(p-1)): True
+bound (50 dps) = 6.76223480632013645591926887540555508923
+margin over claim = 3.2014e-10
+my reachable states: 150334
+stored states: 150334  meta states 150334
+stored states not in my canonical form: 0
+reachable but missing from stored: 0
+stored but not reachable: 0
+stored words not SAW or too long: 0
+weight entries: 1023130  my allowed (state,step) pairs: 1023130
+allowed pairs without stored weight: 0
+stored weights for disallowed steps: 0
+row mismatch state 32858 ((0, 1), (0, 1), (1, 1), (1, 1), (0, -1), (2, 1), (0, -1), (1, -1), (0, 1)) Counter({(78899, '0x1.04e508a9ec78cp+0'): 1, (78900, '0x1.04e474b022998p+0'): 1, (78901, '0x1.04c2a90c63077p+0'): 1, (78902, '0x1.057260987fbdbp+0'): 1, (78903, '0x1.04da2846850e3p+0'): 1, (78903, '0x1.04da2846850e2p+0'): 1}) Counter({(78903, '0x1.04da2846850e3p+0'): 2, (78899, '0x1.04e508a9ec78cp+0'): 1, (78900, '0x1.04e474b022998p+0'): 1, (78901, '0x1.04c2a90c63077p+0'): 1, (78902, '0x1.057260987fbdbp+0'): 1})
+total allowed steps (unlumped from canonical reps): 1023130  sum of stored multiplicities: 1023130
+states whose transition multiset differs: 1
+B DONE PROBLEM
+d 4 k 9 states 150334 pairs 1023130 time 636.3s
+max refinement residual 1.36e-20
+pairs with stored < mine (long double): 0
+min relative margin 6.4426e-11 at state 1 step (1, 0, 0, 0) stored 1.0381148922175627 mine np.longdouble('1.0381148921506812222')
+quantiles [min,0.1%,50%,max]: 6.4426e-11 7.3582e-11 8.8685e-11 1.3930e-10
+=== d5_window_k9_p50 Mon Dec  7 11:33:06 UTC 2026
+meta 5 9 50 60 lambda = 22.200545771206002
+states 211306 all x>0; min x 149009466551 max x 1099511627777
+weight lines 1866032 distinct values 1474245
+transitions 1608370
+rows violating 0
+max_s (Tx)_s/x_s = 12696471543108542651664316700241/571899072840623735930982760448 
+  float 22.200545771206002
+equals stored lambda: True  <= stored: True
+states with zero row: 0
+exact check claimed 8.835681188 <= (2d-1)((2d-1)/lam)^(1/(p-1)): True
+bound (50 dps) = 8.835681188735974139123625955800830719017
+margin over claim = 7.3597e-10
+my reachable states: 211306
+stored states: 211306  meta states 211306
+stored states not in my canonical form: 0
+reachable but missing from stored: 0
+stored but not reachable: 0
+stored words not SAW or too long: 0
+weight entries: 1866032  my allowed (state,step) pairs: 1866032
+allowed pairs without stored weight: 0
+stored weights for disallowed steps: 0
+total allowed steps (unlumped from canonical reps): 1866032  sum of stored multiplicities: 1866032
+states whose transition multiset differs: 0
+B DONE OK
+d 5 k 9 states 211306 pairs 1866032 time 1582.9s
+max refinement residual 5.08e-21
+pairs with stored < mine (long double): 0
+min relative margin 1.2393e-15 at state 186707 step (0, 0, 0, 0, -1) stored 1.007244152666616 mine np.longdouble('1.0072441526666147956')
+quantiles [min,0.1%,50%,max]: 1.2393e-15 1.2561e-15 1.3817e-15 1.7001e-15
+done Mon Dec  7 12:00:43 UTC 2026

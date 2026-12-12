@@ -1,0 +1,1 @@
+# verify c1_s26_w0of1 with fast (largeM2_fast_claude): 55 types, mismatches 0, codes {'7': 6, '8': 25, '9': 23, 'F': 1}, cpu 7.7 s

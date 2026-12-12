@@ -1,0 +1,8 @@
+dir=/tmp/thmH/d4_window_k9_p26 d=4 k=9 p=26 states=150334 trans=966253 weights=1023130
+sum of mult per state: min 3 max 8 root 8
+weights used by transitions: 966253 of 1023130
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 127350 -> uniform relative weight slack eps = 0.0
+lambda = 16.60706444212315400803374
+mu bound (50 digits) = 6.76223480632013645591926887541
+claim mu >= 6762234806320129/1000000000000000 (=6.762234806320129) exact-rational valid: True

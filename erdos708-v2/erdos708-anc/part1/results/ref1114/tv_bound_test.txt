@@ -1,0 +1,10 @@
+# ref1114 TV bound test: 500 random (A, I), seed 20261204; violations h > TV: 0; cases h = TV: 26; max (h - TV) = 0
+
+real	0m0.520s
+user	0m0.516s
+sys	0m0.004s
+# ref1114 TV bound test: 5000 random (A, I), seed 7; violations h > TV: 0; cases h = TV: 229; max (h - TV) = 0
+
+real	0m5.164s
+user	0m5.143s
+sys	0m0.004s

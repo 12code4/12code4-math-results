@@ -1,0 +1,9 @@
+m01=2 m02=3 m12=6 K 34 DMAX 5 claim 3797932832/2104776288
+phase 1: states 32044209 (certificate 32044209) [530s]
+rows 32044209: zero x 0, unsound children 0, allowed-step mismatches 0, violating rows 0
+max (Mx)_s/x_s = 3797932832/2104776288
+RESULT: CERTIFIED mu <= 3797932832/2104776288 [wall 738s]
+
+real	12m18.314s
+user	22m30.788s
+sys	0m1.041s

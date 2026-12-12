@@ -1,0 +1,6 @@
+c=13/20 scan [20, 4000]: last failure per condition {'Ch': 115, 'P2': 301, 'TRI': 4000, 'LOC': 101}; LOC blocks 173; 33.4 s
+   counting row (S1,Ch,P2,TRI,LOC) holds on [4001, 4000]; without S1/Ch/P2: [4001, 4000]
+c=3/5 scan [20, 4000]: last failure per condition {'S1': 21, 'Ch': 147, 'P2': 354, 'TRI': 4000, 'LOC': 104}; LOC blocks 203; 39.4 s
+   counting row (S1,Ch,P2,TRI,LOC) holds on [4001, 4000]; without S1/Ch/P2: [4001, 4000]
+c=11/20 scan [20, 4000]: last failure per condition {'S1': 25, 'Ch': 191, 'P2': 422, 'TRI': 4000, 'LOC': 121}; LOC blocks 311; 62.9 s
+   counting row (S1,Ch,P2,TRI,LOC) holds on [4001, 4000]; without S1/Ch/P2: [4001, 4000]

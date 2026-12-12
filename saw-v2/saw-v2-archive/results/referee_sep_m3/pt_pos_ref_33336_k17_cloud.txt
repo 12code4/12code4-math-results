@@ -1,0 +1,20 @@
+# Third implementation: src/referee_sep_m3/pt_pos_ref.c (machine-3 referee, position-based states), 3^4.6 k=17 policy 3 dmax 5, 1 thread; peak RSS 8.80398 GB; third lab cloud container
+# commit 69fba3904d457a3b831a570464b6c423724ea16f start 2026-11-26T23:03:19Z host cloud-container nproc 4; build gcc -O2 -o pt_pos_ref problems/saw-connective/src/referee_sep_m3/pt_pos_ref.c -lm sha256 6bc2ac236eb9c830
+ref lattice problems/saw-connective/src/lattices/3-3-3-3-6.lat k 17 policy 3 dmax 5 states 121670034 transitions 332914680
+policy round 0: lam 3.358067068967 switched 164823948
+policy round 1: lam 3.349021390907 switched 65762526
+policy round 2: lam 3.347421627809 switched 20371704
+policy round 3: lam 3.347289776839 switched 4533324
+policy round 4: lam 3.347282332290 switched 739716
+policy round 5: lam 3.347282086171 switched 121044
+policy round 6: lam 3.347282079823 switched 18402
+policy round 7: lam 3.347282079629 switched 2544
+policy round 8: lam 3.347282079622 switched 306
+policy round 9: lam 3.347282079622 switched 6
+policy round 10: lam 3.347282079622 switched 0
+reachable states 121670034
+refine_passes 5
+min x on reachable 1 (must be > 0)
+float_lam 3.347282079622
+certified mu <= 9977420603/2980752851 = 3.3472820800 (rounded up)
+# rc=0 wall=1963 s end 2026-11-26T23:36:02Z

@@ -1,0 +1,11 @@
+D3Y checker A  c=11/20  n in [100, 700]: last failing n = 362 (row holds on [363, 700]); 17 s
+  grid points used (T, lam): n-count  (21/10, 1): 338
+
+real	0m17.399s
+user	0m17.237s
+sys	0m0.024s
+D3Y checker B  c=11/20: 174 values of n in [527, 700] (uniform, seed 7) at (T, lam)=(21/10, 1) (other grid points for 0 n): not certified none; 12 s
+
+real	0m12.317s
+user	0m12.189s
+sys	0m0.020s

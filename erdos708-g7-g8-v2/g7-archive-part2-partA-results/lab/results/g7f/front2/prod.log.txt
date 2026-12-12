@@ -1,0 +1,14 @@
+# g7f_front2 (Theorem F2, notes/g7-frontier-2026-11-claude.md). machine: cloud container, 4 cores (1 core per run, 2 runs in parallel); code commit 50a75c1; PF=23, sched 11c,17c,23c,11,17,23, cap 300000.
+# PRODUCTION run, core cache seeded with ../strip/main.cert.txt (residue-route stage-2 OKs at M0 <= 91, reused by Lemma WL): range = every composite M in [92,98], all closed, BAD 0; runtime: 2 chunks 2026-11-27 01:07-01:51 and 01:53-02:38 UTC (sum of per-M walls of the completed M: 3706 s; M 98 aborted once, closed in chunk 2; M 99 aborted, not done).
+# g7f_front2 MLO=92 MHI=440 PF=23 T=9 sched=[(11, True), (17, True), (23, True), (11, False), (17, False), (23, False)] cap=300000 cached_cores=25375 seed=../results/g7f/strip/main start 2026-11-27 01:07:15 UTC
+M 92 PF 23 pool 34 fine 14930 bad 0 nodes 18026073 cert_11c 11919 cert_17 6 cert_17c 3003 cert_23c 2 q11_FAIL 5 q11c_FAIL 320 q11c_OK 26 q17_OK 6 q17c_CAP 8 q17c_OK 340 q23c_CAP 6 q23c_OK 2 front 0.1 query 46.3 wall 46.5
+M 93 PF 23 pool 27 fine 6560 bad 0 nodes 23438 cert_11c 6047 cert_17c 513 q11c_FAIL 160 q11c_OK 2 front 0.0 query 1.6 wall 1.7
+M 94 PF 23 pool 14 fine 1001 bad 0 nodes 7 cert_11c 1000 cert_17c 1 q11c_FAIL 1 front 0.0 query 0.4 wall 0.4
+M 95 PF 23 pool 47 fine 38835 bad 0 nodes 174736594 cert_11c 26338 cert_17 165 cert_17c 12229 cert_23c 103 infFAIL_11 10 q11_FAIL 18 q11c_FAIL 398 q11c_OK 27 q17_OK 53 q17c_CAP 64 q17c_FAIL 4 q17c_OK 1866 q23c_CAP 165 q23c_OK 102 front 0.7 query 489.9 wall 490.6
+M 96 PF 23 pool 63 fine 48307 bad 0 nodes 30801359 cert_11 4 cert_11c 42312 cert_17 7 cert_17c 5979 cert_23c 5 infFAIL_11 3 q11_OK 1 q11c_CAP 2 q11c_FAIL 147 q11c_OK 1138 q17_OK 3 q17c_CAP 4 q17c_OK 539 q23c_CAP 10 q23c_OK 5 front 1.8 query 1196.4 wall 1198.2
+# ABORTED M 98 at the wall-clock limit (its K lines are valid; M not done)
+# COMPLETED M in [92,97] ONLY (deadline; requested [92,440])
+# g7f_front2 MLO=98 MHI=440 PF=23 T=9 sched=[(11, True), (17, True), (23, True), (11, False), (17, False), (23, False)] cap=300000 cached_cores=30322 seed=../results/g7f/strip/main start 2026-11-27 01:53:48 UTC
+M 98 PF 23 pool 65 fine 47778 bad 0 nodes 118651519 cert_11 50 cert_11c 40042 cert_17 45 cert_17c 7624 cert_23c 17 infFAIL_11 6 q11_FAIL 1 q11_OK 13 q11c_CAP 24 q11c_FAIL 142 q11c_OK 522 q17_OK 22 q17c_CAP 46 q17c_OK 1064 q23c_CAP 72 q23c_OK 8 front 2.4 query 1965.9 wall 1968.3
+# ABORTED M 99 at the wall-clock limit (its K lines are valid; M not done)
+# COMPLETED M in [98,98] ONLY (deadline; requested [98,440])

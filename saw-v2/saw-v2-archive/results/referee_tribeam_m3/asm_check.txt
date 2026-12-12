@@ -1,0 +1,47 @@
+# gcc 13.3.0 -O2 -fopenmp -frounding-math -S bridges_tri.c (397f456); x86-64 baseline: -mfma disabled, -fassociative-math disabled
+FMA instructions (vfmadd/vfmsub/vfnmadd) in the whole file: 0
+== beam_stage._omp_fn.0 (asm lines 4022-4534): order of fesetround calls and FP arithmetic (first/last)
+      1 44: call fesetround@PLT
+      1 204: addsd (%rbx),
+      1 211: addsd 8(%rbx),
+      1 214: addsd 16(%rbx),
+      1 255: mulsd %xmm0,
+      1 264: mulsd (%rbx),
+      1 267: mulsd %xmm0,
+      1 269: addsd %xmm3,
+      1 271: mulsd 16(%rbx),
+      1 274: mulsd 8(%rbx),
+      1 275: addsd %xmm1,
+      1 402: call fesetround@PLT
+== beam_stage._omp_fn.2 (asm lines 3245-3663): order of fesetround calls and FP arithmetic (first/last)
+      1 40: call fesetround@PLT
+      1 230: addsd (%rsi),
+      1 288: call fesetround@PLT
+== beam_eval (asm lines 7370-8517): order of fesetround calls and FP arithmetic (first/last)
+      1 44: mulsd .LC3(%rip),
+      1 48: addsd %xmm1,
+      1 158: mulsd .LC3(%rip),
+      1 171: addsd %xmm1,
+      1 176: call fesetround@PLT
+      1 209: addpd -528(%rax),
+      1 212: addpd -272(%rax),
+      1 215: addpd -16(%rax),
+      1 235: mulsd %xmm3,
+      1 256: mulsd %xmm9,
+      1 257: mulsd %xmm6,
+      1 259: mulsd %xmm10,
+      1 260: mulsd 512(%rdx),
+      1 261: mulsd %xmm6,
+      1 262: addsd %xmm11,
+      1 265: addsd %xmm7,
+      1 266: addpd %xmm8,
+      1 267: mulsd %xmm10,
+      1 268: mulsd %xmm9,
+      1 269: addsd %xmm1,
+# Reading (referee): in beam_stage._omp_fn.0 (Phase 1, products w*f and per-block completion sums) and
+# _omp_fn.2 (Phase 2, target accumulation) every FP add/mul lies between the region's first fesetround
+# (rmode, every thread) and its last (FE_TONEAREST).  In beam_eval (beam_stage inlined), the completion
+# block (addpd: per-k block sums, vectorised across k only, block order per k kept; mulsd: x^k chain and
+# weights) lies between fesetround(rmode) at asm line 176 and fesetround(0) at .L1131; the nd = 1 branch
+# (.L1264/.L1130: tot += xp*t[0][k]; xp *= x) is placed out of line and jumps back to .L1131 before that
+# fesetround.  The mulsd .LC3 lines before 176 are the now() timers (1e-9 * ns), not beam values.

@@ -1,0 +1,19 @@
+R=2: types=27 variables=66 monomials=603 rootmonomials=2331 maxdeg=3 (build 0.02s)
+  (LFP found at x_c*(1-1e-07))
+critical x_c ~ 0.175874502350347, growth 1/x_c ~ 5.685872520668; rho(x J) just below x_c = 0.999736
+EXACT certificate at 1/x0 = 56859/10000: x0*F(y) <= y for all 66 vars: True; max ratio x0*F(y)_i/y_i = 0.999997584 (exact check 0.00s); all y_i>0: True
+root series bound at x0: x0*G(y) <= 5.08992 (finite)
+n  grammar[x^n]  n*A(n)  ratio
+1 1 1 1.0000 OK
+2 6 6 1.0000 OK
+3 33 33 1.0000 OK
+4 176 176 1.0000 OK
+5 930 930 1.0000 OK
+6 4884 4884 1.0000 OK
+7 25582 25564 1.0007 OK
+8 133967 133512 1.0034 OK
+9 702397 696231 1.0089 OK
+10 3690169 3626710 1.0175 OK
+11 19434535 18876363 1.0296 OK
+12 102623437 98186556 1.0452 OK
+total 11.0s

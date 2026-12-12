@@ -1,0 +1,143 @@
+M=8 |GS|=1 sets=0
+M=9 |GS|=1 (M not in GS) sets=0
+M=10 |GS|=1 (M not in GS) sets=0
+M=11 |GS|=1 (M not in GS) sets=0
+M=12 |GS|=2 sets=0
+M=13 |GS|=2 (M not in GS) sets=0
+M=14 |GS|=2 (M not in GS) sets=0
+M=15 |GS|=2 (M not in GS) sets=0
+M=16 |GS|=3 sets=0
+M=17 |GS|=3 (M not in GS) sets=0
+M=18 |GS|=4 sets=0
+M=19 |GS|=4 (M not in GS) sets=0
+M=20 |GS|=5 sets=0
+M=21 |GS|=5 (M not in GS) sets=0
+M=22 |GS|=5 (M not in GS) sets=0
+M=23 |GS|=5 (M not in GS) sets=0
+M=24 |GS|=6 sets=1
+M=25 |GS|=6 (M not in GS) sets=0
+M=26 |GS|=6 (M not in GS) sets=0
+M=27 |GS|=7 sets=6
+M=28 |GS|=4 (M not in GS) sets=0
+M=29 |GS|=4 (M not in GS) sets=0
+M=30 |GS|=5 sets=0
+M=31 |GS|=5 (M not in GS) sets=0
+M=32 |GS|=5 sets=0
+M=33 |GS|=5 (M not in GS) sets=0
+M=34 |GS|=5 (M not in GS) sets=0
+M=35 |GS|=5 (M not in GS) sets=0
+M=36 |GS|=6 sets=1
+M=37 |GS|=6 (M not in GS) sets=0
+M=38 |GS|=6 (M not in GS) sets=0
+M=39 |GS|=6 (M not in GS) sets=0
+M=40 |GS|=7 sets=6
+M=41 |GS|=7 (M not in GS) sets=0
+M=42 |GS|=4 (M not in GS) sets=0
+M=43 |GS|=4 (M not in GS) sets=0
+M=44 |GS|=4 (M not in GS) sets=0
+M=45 |GS|=5 sets=0
+M=46 |GS|=5 (M not in GS) sets=0
+M=47 |GS|=5 (M not in GS) sets=0
+M=48 |GS|=5 sets=0
+M=49 |GS|=5 (M not in GS) sets=0
+M=50 |GS|=6 sets=1
+M=51 |GS|=6 (M not in GS) sets=0
+M=52 |GS|=6 (M not in GS) sets=0
+M=53 |GS|=6 (M not in GS) sets=0
+M=54 |GS|=7 sets=6
+M=55 |GS|=7 (M not in GS) sets=0
+M=56 |GS|=4 (M not in GS) sets=0
+M=57 |GS|=4 (M not in GS) sets=0
+M=58 |GS|=4 (M not in GS) sets=0
+M=59 |GS|=4 (M not in GS) sets=0
+M=60 |GS|=5 sets=0
+M=61 |GS|=5 (M not in GS) sets=0
+M=62 |GS|=5 (M not in GS) sets=0
+M=63 |GS|=2 (M not in GS) sets=0
+M=64 |GS|=2 (M not in GS) sets=0
+M=65 |GS|=2 (M not in GS) sets=0
+M=66 |GS|=2 (M not in GS) sets=0
+M=67 |GS|=2 (M not in GS) sets=0
+M=68 |GS|=2 (M not in GS) sets=0
+M=69 |GS|=2 (M not in GS) sets=0
+M=75 |GS|=1 sets=0
+M=76 |GS|=1 (M not in GS) sets=0
+M=77 |GS|=1 (M not in GS) sets=0
+M=78 |GS|=1 (M not in GS) sets=0
+M=79 |GS|=1 (M not in GS) sets=0
+M=80 |GS|=1 (M not in GS) sets=0
+M=81 |GS|=1 (M not in GS) sets=0
+M=82 |GS|=1 (M not in GS) sets=0
+M=83 |GS|=1 (M not in GS) sets=0
+M=84 |GS|=1 (M not in GS) sets=0
+M=85 |GS|=1 (M not in GS) sets=0
+M=86 |GS|=1 (M not in GS) sets=0
+M=87 |GS|=1 (M not in GS) sets=0
+M=88 |GS|=1 (M not in GS) sets=0
+M=89 |GS|=1 (M not in GS) sets=0
+M=90 |GS|=1 (M not in GS) sets=0
+M=91 |GS|=1 (M not in GS) sets=0
+M=92 |GS|=1 (M not in GS) sets=0
+M=93 |GS|=1 (M not in GS) sets=0
+M=94 |GS|=1 (M not in GS) sets=0
+M=95 |GS|=1 (M not in GS) sets=0
+M=96 |GS|=1 (M not in GS) sets=0
+M=97 |GS|=1 (M not in GS) sets=0
+M=98 |GS|=1 (M not in GS) sets=0
+M=99 |GS|=1 (M not in GS) sets=0
+M=100 |GS|=1 (M not in GS) sets=0
+M=101 |GS|=1 (M not in GS) sets=0
+M=102 |GS|=1 (M not in GS) sets=0
+M=103 |GS|=1 (M not in GS) sets=0
+M=104 |GS|=1 (M not in GS) sets=0
+M=125 |GS|=1 sets=0
+M=126 |GS|=1 (M not in GS) sets=0
+M=127 |GS|=1 (M not in GS) sets=0
+M=128 |GS|=1 (M not in GS) sets=0
+M=129 |GS|=1 (M not in GS) sets=0
+M=130 |GS|=1 (M not in GS) sets=0
+M=131 |GS|=1 (M not in GS) sets=0
+M=132 |GS|=1 (M not in GS) sets=0
+M=133 |GS|=1 (M not in GS) sets=0
+M=134 |GS|=1 (M not in GS) sets=0
+M=135 |GS|=1 (M not in GS) sets=0
+M=136 |GS|=1 (M not in GS) sets=0
+M=137 |GS|=1 (M not in GS) sets=0
+M=138 |GS|=1 (M not in GS) sets=0
+M=139 |GS|=1 (M not in GS) sets=0
+M=140 |GS|=1 (M not in GS) sets=0
+M=141 |GS|=1 (M not in GS) sets=0
+M=142 |GS|=1 (M not in GS) sets=0
+M=143 |GS|=1 (M not in GS) sets=0
+M=144 |GS|=1 (M not in GS) sets=0
+M=145 |GS|=1 (M not in GS) sets=0
+M=146 |GS|=1 (M not in GS) sets=0
+M=147 |GS|=1 (M not in GS) sets=0
+M=148 |GS|=1 (M not in GS) sets=0
+M=149 |GS|=1 (M not in GS) sets=0
+M=150 |GS|=1 (M not in GS) sets=0
+M=151 |GS|=1 (M not in GS) sets=0
+M=152 |GS|=1 (M not in GS) sets=0
+M=153 |GS|=1 (M not in GS) sets=0
+M=154 |GS|=1 (M not in GS) sets=0
+M=155 |GS|=1 (M not in GS) sets=0
+M=156 |GS|=1 (M not in GS) sets=0
+M=157 |GS|=1 (M not in GS) sets=0
+M=158 |GS|=1 (M not in GS) sets=0
+M=159 |GS|=1 (M not in GS) sets=0
+M=160 |GS|=1 (M not in GS) sets=0
+M=161 |GS|=1 (M not in GS) sets=0
+M=162 |GS|=1 (M not in GS) sets=0
+M=163 |GS|=1 (M not in GS) sets=0
+M=164 |GS|=1 (M not in GS) sets=0
+M=165 |GS|=1 (M not in GS) sets=0
+M=166 |GS|=1 (M not in GS) sets=0
+M=167 |GS|=1 (M not in GS) sets=0
+M=168 |GS|=1 (M not in GS) sets=0
+M=169 |GS|=1 (M not in GS) sets=0
+M=170 |GS|=1 (M not in GS) sets=0
+M=171 |GS|=1 (M not in GS) sets=0
+M=172 |GS|=1 (M not in GS) sets=0
+M=173 |GS|=1 (M not in GS) sets=0
+M=174 |GS|=1 (M not in GS) sets=0
+TOTAL sets 21; last M with GS nonempty checked up to 400

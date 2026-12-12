@@ -1,0 +1,8 @@
+R=2: 720 orders -> 6 distinct systems (91s)
+rel.order(d5,d0,d1 subseq)=[1, 5, 0] rep=[1, 2, 3, 4, 5, 0] class_size=120 types=28 vars=67 terms=4812 growth=5.6821685419
+rel.order(d5,d0,d1 subseq)=[5, 1, 0] rep=[2, 3, 4, 5, 1, 0] class_size=120 types=28 vars=67 terms=4812 growth=5.6821685424
+rel.order(d5,d0,d1 subseq)=[0, 5, 1] rep=[0, 2, 3, 4, 5, 1] class_size=120 types=28 vars=67 terms=4856 growth=5.6853062397
+rel.order(d5,d0,d1 subseq)=[0, 1, 5] rep=[0, 1, 2, 3, 4, 5] class_size=120 types=28 vars=67 terms=4856 growth=5.6853062444
+rel.order(d5,d0,d1 subseq)=[1, 0, 5] rep=[1, 0, 2, 3, 4, 5] class_size=120 types=28 vars=67 terms=4848 growth=5.6858725013
+rel.order(d5,d0,d1 subseq)=[5, 0, 1] rep=[2, 3, 4, 5, 0, 1] class_size=120 types=28 vars=67 terms=4848 growth=5.6858725013
+total 102s

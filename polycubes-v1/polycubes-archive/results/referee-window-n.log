@@ -1,0 +1,50 @@
+# Referee of the N-grammar bound lambda_4 <= 14.3944 (Claude Opus 5.5, 2026-12-07). Cloud container, <=2 cores, Python 3 + numpy; exact parts in Python ints/Fraction.
+# Code: src/referee_window_n/ (ref_types.py own type system, verify_ref.py, series_dag.py, direct_n.py, brute_sound.py). No commit (working tree uncommitted).
+
+## own closure from own root types + exact check of lead certificates (types mapped by (K,A) value)
+file ../../results/window-n-cert-d3.json.gz: x=20000/186179 1/x=9.3089500 U_den=2^60 types=488
+own closure types: 488 slots 6148 transitions 43500
+types reachable but missing a U in file: 0 ; file types not reachable: 0
+U>0: ok; min U = 4.4893821645910006e-05
+file root_types == own root types: True
+x*Phi(U) <= U: failures 0 of 488; max ratio 0.999999076159 at (63, (61, 62, 52, 56, 16, 32)) (0s)
+GF of N-trees at x <= sum over root types of U = 0.9116671664574864
+VERDICT: VALID growth(a_N) <= 186179/20000 = 9.3089500
+file ../../results/window-n-cert-d4.json.gz: x=1250/17993 1/x=14.3944000 U_den=2^60 types=4786
+own closure types: 4786 slots 436951 transitions 6199300
+types reachable but missing a U in file: 0 ; file types not reachable: 0
+U>0: ok; min U = 2.169547028401525e-08
+file root_types == own root types: True
+x*Phi(U) <= U: failures 0 of 4786; max ratio 0.999999259671 at (253, (253, 246, 250, 210, 226, 66, 130)) (2s)
+GF of N-trees at x <= sum over root types of U = 0.4150695959417522
+VERDICT: VALID growth(a_N) <= 17993/1250 = 14.3944000
+
+## lead's own exact_check (certify_n.exact_check) on the file's U, lead DAG rebuilt by fast_n.build(4,'N')
+d=4: lead DAG types=4786 slots=436951 transitions=6199300; file types == build types (same order); root ids equal; failures 0, max ratio 0.9999992597 (1.8s)
+
+## series of total tree GF (truncated power series over each DAG) vs type-free direct BFS simulation
+direct d=3 n<=8: [1, 6, 45, 344, 2670, 21042, 168158, 1360620] (69s)
+direct d=4 n<=7: [1, 8, 84, 936, 10810, 128232, 1553508] (173s)
+referee DAG d=3 n<=8: [1, 6, 45, 344, 2670, 21042, 168158, 1360620]
+lead DAG    d=3 n<=8: [1, 6, 45, 344, 2670, 21042, 168158, 1360620]
+referee DAG d=4 n<=8: [1, 8, 84, 936, 10810, 128232, 1553508, 19144384]
+lead DAG    d=4 n<=8: [1, 8, 84, 936, 10810, 128232, 1553508, 19144384]
+
+## soundness brute force on fixed polycubes (canonical BFS, N-rule P(x) processed before x, children avoid N[P(x)], code injective)
+  n=1: 1 polycubes, codes injective, cumulative child-checks 0, violations 0, P-not-processed-before-x 0
+  n=2: 4 polycubes, codes injective, cumulative child-checks 0, violations 0, P-not-processed-before-x 0
+  n=3: 28 polycubes, codes injective, cumulative child-checks 22, violations 0, P-not-processed-before-x 0
+  n=4: 234 polycubes, codes injective, cumulative child-checks 422, violations 0, P-not-processed-before-x 0
+  n=5: 2162 polycubes, codes injective, cumulative child-checks 6200, violations 0, P-not-processed-before-x 0
+  n=6: 21272 polycubes, codes injective, cumulative child-checks 83958, violations 0, P-not-processed-before-x 0
+  n=7: 218740 polycubes, codes injective, cumulative child-checks 1100549, violations 0, P-not-processed-before-x 0
+brute d=4 n<=7: counts [1, 4, 28, 234, 2162, 21272, 218740]; violations 0; unprocessed P cells 0 (27s)
+
+## mutation controls
+brute, P also contains ALL children of w except x (unsound): d=3 n<=6 -> 284 violations, 3142 P-cells not processed before x (caught)
+brute, cousins from LATER siblings of w: d=3 n<=6 -> 0 (vacuous: such a cell w+z' would be w's own child, so never occurs in BFS trees)
+verifier, largest U lowered by 1e-5 relative -> INVALID; x raised to 1250/17992 -> INVALID; last type dropped -> rejected (missing U, assertion)
+
+## literature arithmetic
+B-S style saddle bound min_b ((1+b)^(2d-2)+b^2)/b: d=3 9.8072956 (matches their 9.8073), d=4 15.1283324 (matches their 15.1284)
+Hsu-Nadler-Grassberger MC log lambda_4 = 2.587858(6) -> lambda_4 ~ 13.3012; Luther-Mertens enumeration 2.58750 -> 13.2965 (estimates, not bounds)

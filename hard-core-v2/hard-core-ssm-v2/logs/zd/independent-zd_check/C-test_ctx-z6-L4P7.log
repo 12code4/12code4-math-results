@@ -1,0 +1,7 @@
+test_ctx d=6 ranks="19 0 10 9 1 2 8 3 4 5 6 7 19 0 10 8 9 1 7 2 3 4 5 6 0" Lmax=4 Pmax=7: 31 canonical stored strings, 622756228 histories, 172 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+
+real	2m10.242s
+user	2m8.717s
+sys	0m0.004s

@@ -1,0 +1,6 @@
+n=414 M0=94267: K4 71M >= 20(2n-1)(n+15): False (6692957 vs 7095660)
+n=495 M0=122513: D3lem 2M >= n(n+3): False (245026 vs 246510) ; Mlo = ceil(n^2/2) = 122513
+D4P-VVu-S(own split, k<=n+1) n=414 M0=94267 piece 223 (s in [5.115, 5.12], rho=17/23, u=128/181): every grid point unsplit and every split r = i/200 < rho certified failing: True; 129 s
+D4P-VVu-S(own split, k<=n+3) n=414 M0=94267 piece 205 (s in [5.025, 5.03], rho=130/181, u=128/181): every grid point unsplit and every split r = i/200 < rho certified failing: True; 132 s
+D4P-VVu-S(own split, k<=n+3) n=495 M0=122513 piece 227 (s in [5.135, 5.14], rho=17/23, u=128/181): every grid point unsplit and every split r = i/200 < rho certified failing: True; 115 s
+DONE

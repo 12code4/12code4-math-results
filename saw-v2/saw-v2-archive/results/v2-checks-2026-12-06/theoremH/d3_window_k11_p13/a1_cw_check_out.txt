@@ -1,0 +1,11 @@
+dir=/mnt/project-files/saw-v2-checks/theoremH/d3_window_k11_p13 d=3 k=11 p=13 states=1117894 trans=5280759 weights=5304537
+sum of mult per state: min 0 max 6 root 6
+weights used by transitions: 5280759 of 5304537
+CW inequality holds for all states: True
+min_s lam*x_s/(Tx)_s = 1.0 at state 359032 -> uniform relative weight slack eps = 0.0
+lambda = 12.29224271270333610781088
+mu bound (50 digits) = 4.63889893381813697841623077611
+claim mu >= 4638898933/1000000000 (=4.638898933) exact-rational valid: True
+claim mu >= 1159724733454533/250000000000000 (=4.638898933818132) exact-rational valid: True
+claim+1e-9 valid: False (expected False if digits are tight)
+largest lambda keeping the claim: lambda_max/lambda - 1 = 2.11637e-9 ; uniform relative weight inflation tolerated by the claim = 1.62798e-10

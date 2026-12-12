@@ -1,0 +1,33 @@
+# SAW upper bound mu(3^4.6), Ponitz-Tittmann automaton, k=17, policy 3 (PT_POLICY=3), dmax 5 (PT_DMAX=5), VALN 8; OMP_NUM_THREADS=4
+# machine: third lab cloud container (4 cores, ~15.7 GB cgroup), gcc 13.3.0; build: gcc -O2 -fopenmp -o pt_lattice problems/saw-connective/src/pt_lattice.c -lm (rebuild sha matches)
+# binary sha256 382e2047abab481d; peak RSS 7.35317 GB (30 s samples); wall 2049 s
+# commit 824511f4470b0e16e862b21cd2b1d539daa951d8 start 2026-11-26T21:26:52Z host cloud-container nproc 4
+lattice problems/saw-connective/src/lattices/3-3-3-3-6.lat k 17 policy 3 dmax 5 classes 6 bits 3 states 121670034 transitions 332914680
+class 0: n a_n c_n: 1:5/5 2:20/20 3:72/72 4:252/252 5:874/874 6:3016/3016 7:10372/10372 8:35538/35538  OK (a_n = c_n for n <= K)
+class 1: n a_n c_n: 1:5/5 2:20/20 3:72/72 4:252/252 5:874/874 6:3016/3016 7:10372/10372 8:35538/35538  OK (a_n = c_n for n <= K)
+class 2: n a_n c_n: 1:5/5 2:20/20 3:72/72 4:252/252 5:874/874 6:3016/3016 7:10372/10372 8:35538/35538  OK (a_n = c_n for n <= K)
+class 3: n a_n c_n: 1:5/5 2:20/20 3:72/72 4:252/252 5:874/874 6:3016/3016 7:10372/10372 8:35538/35538  OK (a_n = c_n for n <= K)
+class 4: n a_n c_n: 1:5/5 2:20/20 3:72/72 4:252/252 5:874/874 6:3016/3016 7:10372/10372 8:35538/35538  OK (a_n = c_n for n <= K)
+class 5: n a_n c_n: 1:5/5 2:20/20 3:72/72 4:252/252 5:874/874 6:3016/3016 7:10372/10372 8:35538/35538  OK (a_n = c_n for n <= K)
+policy round 0: lam 3.358067068967 switched 164823948
+policy round 1: lam 3.349021390907 switched 65762526
+policy round 2: lam 3.347421627809 switched 20371704
+policy round 3: lam 3.347289776839 switched 4533324
+policy round 4: lam 3.347282332290 switched 739716
+policy round 5: lam 3.347282086171 switched 121044
+policy round 6: lam 3.347282079823 switched 18402
+policy round 7: lam 3.347282079629 switched 2544
+policy round 8: lam 3.347282079622 switched 306
+policy round 9: lam 3.347282079622 switched 6
+policy round 10: lam 3.347282079622 switched 0
+reachable states 121670034
+class 0 a_n_final: 5 20 72 252 874 3016 10372 35538  OK (>= c_n)
+class 1 a_n_final: 5 20 72 252 874 3016 10372 35538  OK (>= c_n)
+class 2 a_n_final: 5 20 72 252 874 3016 10372 35538  OK (>= c_n)
+class 3 a_n_final: 5 20 72 252 874 3016 10372 35538  OK (>= c_n)
+class 4 a_n_final: 5 20 72 252 874 3016 10372 35538  OK (>= c_n)
+class 5 a_n_final: 5 20 72 252 874 3016 10372 35538  OK (>= c_n)
+refine_passes 5
+float_lam 3.347282079622
+certified mu <= 9977420603/2980752851 = 3.3472820800 (rounded up)
+# rc=0 wall=2049 s end 2026-11-26T22:01:01Z

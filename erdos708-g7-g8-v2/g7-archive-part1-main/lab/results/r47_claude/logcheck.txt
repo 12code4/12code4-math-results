@@ -1,0 +1,10 @@
+c 0: indices 2 of 2, missing 0, out of range 0, duplicates 0, codes {'9': 1, 'F': 1}, by implementation {'unattributed': 2}, FAILTYPE lines 1
+    FAILTYPE 0 4 (((0, 0), 1), ((0, 1), 1), ((0, 2), 1), ((0, 3), 1), ((1, 2), 1), ((1, 3), 1), ((2, 3), 1)) leaves 1 first 
+c 1: indices 55 of 55, missing 0, out of range 0, duplicates 0, codes {'7': 6, '8': 25, '9': 23, 'F': 1}, by implementation {'unattributed': 55}, FAILTYPE lines 1
+    FAILTYPE 50 4 (((0, 1), 1), ((0, 1), 2), ((0, 2), 1), ((0, 3), 1), ((1, 2), 1), ((1, 3), 1), ((2, 3), 1)) leaves 1 first
+c 2: indices 1030 of 1030, missing 0, out of range 0, duplicates 0, codes {'7': 405, '8': 523, '9': 102}, by implementation {'unattributed': 1030}, FAILTYPE lines 0
+c 3: indices 12815 of 12815, missing 0, out of range 0, duplicates 0, codes {'7': 6474, '8': 5681, '9': 660}, by implementation {'unattributed': 12815}, FAILTYPE lines 0
+c 4: indices 86790 of 86790, missing 0, out of range 0, duplicates 0, codes {'7': 42889, '8': 40436, '9': 3465}, by implementation {'unattributed': 86790}, FAILTYPE lines 0
+c 5: indices 303002 of 303002, missing 0, out of range 0, duplicates 0, codes {'7': 125078, '8': 160256, '9': 17668}, by implementation {'fast': 87001, 'unattributed': 216001}, FAILTYPE lines 0
+c 6: indices 500385 of 500385, missing 0, out of range 0, duplicates 0, codes {'7': 144037, '8': 304838, '9': 51510}, by implementation {'fast': 473885, 'original': 26500}, FAILTYPE lines 0
+c 7: indices 316075 of 316075, missing 0, out of range 0, duplicates 0, codes {'7': 50591, '8': 204218, '9': 61266}, by implementation {'fast': 316075}, FAILTYPE lines 0

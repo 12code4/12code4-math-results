@@ -1,0 +1,8 @@
+a=4 b=0 c=5 it 5  rayleigh 129145254.649009  cw_approx 129145536.28824727  gap 1.946e-05  drq 2.805e-10  (11.8 s) W_le_approx 2.5442156949 
+a=4 b=1 c=5 it 5  rayleigh 129030833.558876  cw_approx 129031107.90221454  gap 1.924e-05  drq 2.732e-10  (12.5 s) W_le_approx 2.5441029396 
+a=4 b=2 c=5 it 5  rayleigh 128944768.86498  cw_approx 128945037.37299447  gap 1.908e-05  drq 2.678e-10  (135.5 s) W_le_approx 2.5440180652 
+a=5 b=0 c=4 it 5  rayleigh 129145254.649008  cw_approx 129145536.28824727  gap 1.946e-05  drq 2.805e-10  (62.6 s) W_le_approx 2.5442156949 
+a=5 b=1 c=4 it 5  rayleigh 128365447.536512  cw_approx 128365654.16995198  gap 1.379e-05  drq 1.460e-10  (57.1 s) W_le_approx 2.5434453484 
+a=5 b=2 c=4 it 5  rayleigh 127578629.918848  cw_approx 127578699.85591809  gap 3.702e-06  drq 2.108e-11  (54.7 s) W_le_approx 2.5426635517 
+a=3 b=0 c=7 it 5  rayleigh 347777586.157378  cw_approx 347795398.09745193  gap 7.185e-04  drq 6.445e-08  (5.1 s) W_le_approx 2.5511079569 
+a=3 b=1 c=7 it 5  rayleigh 347771785.079251  cw_approx 347789623.07728684  gap 7.185e-04  drq 6.444e-08  (6.0 s) W_le_approx 2.5511059321 

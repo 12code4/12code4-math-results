@@ -1,0 +1,6 @@
+D4P-VVu(k<=n+3, H=1/200, rho to s=15/2, u4 to s=15/2) checker A  c=1/2  n in [450, 780]: last failing n = 596 (row holds on [597, 780]); pieces {'cert': 66058, 'empty': 48757}; 370 s
+D4P-VVu(k<=n+3, H=1/200, rho to s=15/2, u4 to s=15/2) checker A  c=1/2  n=596: piece with every grid point certified failing: [309]; 10 s
+D4P-VVu(k<=n+3, H=1/200, rho to s=15/2, u4 to s=15/2) checker B  c=1/2 n=596: piece 309: every grid point certified FAILING; 35.2 s
+D4P-VVu(k<=n+3, H=1/200, rho to s=15/2, u4 to s=15/2) checker B  c=1/2 n=597: certified PASS; 88.1 s
+D4P-VVu(k<=n+3, H=1/200, rho to s=15/2, u4 to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [598, 660] (63 values): not certified none; 517 s
+D4P-VVu(k<=n+3, H=1/200, rho to s=15/2, u4 to s=15/2) checker B at checker A per-piece grid points (own search where needed)  c=1/2: every n in [661, 780] (120 values): not certified none; 908 s

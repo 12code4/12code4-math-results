@@ -1,0 +1,10 @@
+S=20 block s <= 15/2 done
+S=30 block s <= 27/5 done
+S=40 block s <= 23/5 done
+written /path/to/erdos-708/results/hall_dec3/half/eve/vvs_q4_d200_s75.txt
+S=20 s<=15/2: tree enumeration sizes {2: 36, 3: 1284, 4: 39027}, identical to generator: True
+S=30 s<=27/5: tree enumeration sizes {2: 55, 3: 2453, 4: 87522}, identical to generator: True
+S=40 s<=23/5: tree enumeration sizes {2: 54, 3: 2079, 4: 58783}, identical to generator: True
+table vvs_q4_d200_s75.txt recomputed from tree enumeration: 700 rows, mismatches 0
+brute force: primitive 4-antichains with max <= 90 and t <= 15/2: 712714 sets, failures 0, max R/rho = 1.0000
+ALL CHECKS PASS

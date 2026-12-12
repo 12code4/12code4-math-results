@@ -1,0 +1,13 @@
+R46 referee of Theorem C (Entry 66). Machine: cloud container, 4 cores (<= 2 processes used), Python 3 + numpy.
+Base commit 8e7adf3. Every run: timeout <= 900 s, nice -n 19.
+
+python3 src/r46_classmax_claude.py 7 6        -> classmax_n7_v6.txt     2.3 s
+python3 src/r46_classmax_claude.py 7 8        -> classmax_n7_v8.txt     25.3 s
+python3 src/r46_exacth_claude.py selftest     -> selftest.txt           3.1 s   (DP == DFS on 450 pairs, M <= 40)
+python3 src/r46_exacth_claude.py families 7   -> families.txt           13.5 s
+python3 src/r46_exacth_claude.py random 11 400 150 S0 -> random_S0_M150.txt   55.6 s
+python3 src/r46_exacth_claude.py random 12 400 150 S1 -> random_S1_M150.txt   33.1 s
+python3 src/r46_exacth_claude.py random 31 300 64 P   -> random_P_M64.txt     8.5 s
+python3 src/r46_exacth_claude.py hubrand 21 1500 0    -> hubrand_S0.txt       441.4 s
+python3 src/r46_exacth_claude.py hubrand 22 1500 1    -> hubrand_S1.txt       347.7 s
+Total ~ 16 core-minutes.

@@ -1,0 +1,12 @@
+# --check output (integer arithmetic, frontier recomputed from scratch); cloud container; commit 50a75c1; 2026-11-27 02:38 UTC
+M 92 fine 14930 Flines 14930 invalid 0 uncovered 0
+M 93 fine 6560 Flines 6560 invalid 0 uncovered 0
+M 94 fine 1001 Flines 1001 invalid 0 uncovered 0
+M 95 fine 38835 Flines 38835 invalid 0 uncovered 0
+M 96 fine 48307 Flines 48307 invalid 0 uncovered 0
+M 98 fine 47778 Flines 47778 invalid 0 uncovered 0
+verdict ALL CERTIFIED
+
+real	0m5.942s
+user	0m5.975s
+sys	0m0.088s

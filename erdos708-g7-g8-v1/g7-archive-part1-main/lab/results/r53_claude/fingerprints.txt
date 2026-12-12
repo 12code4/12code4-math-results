@@ -1,0 +1,11 @@
+# R53 fingerprints (md5)
+# sorted "M a1 .. a7" survivor lines, all 61 M of Entry 207 (1 613 809 sets)
+lane surv_low2_M*.txt.gz        edba6557129ed1a0ae29608c0bf8dcea
+R51 C checker, NF2' prune       edba6557129ed1a0ae29608c0bf8dcea
+R51 C checker, no prune         edba6557129ed1a0ae29608c0bf8dcea
+# DP input dump ("M a1..a7 H h stage s", a sorted, lane values; r53_tables_claude.py dump) and R50 DP base output
+# (summary comment line removed): identical files
+dump                            02b3fae807e6a3d36fa45433371adb4f
+R50 DP output, base             02b3fae807e6a3d36fa45433371adb4f
+# G(M) printed by the C checker == the lane's G= field at all 61 M (46 with G nonempty: {125} 17, {125,147} 10,
+# {125,175} 13, {245} 6; 15 with G empty)

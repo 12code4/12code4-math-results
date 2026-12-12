@@ -1,0 +1,4 @@
+dump f33336.bin: states 71116926 transitions 153891084, states by degree: 0:7452168 1:12812172 2:18958464 3:24414510 4:7479606 5:6
+weighted float rho 0.998556983924
+refine_passes 5
+max_i (A M x)_i / x_i ~ 0.998557069074 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS

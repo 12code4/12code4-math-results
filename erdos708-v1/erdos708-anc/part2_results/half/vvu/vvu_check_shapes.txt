@@ -1,0 +1,7 @@
+  S=30 smax=15/2: tree-built shapes |Sh_2..4| = [83, 7268, 566315] (48 s)
+  S=40 smax=23/5: tree-built shapes |Sh_2..4| = [54, 2079, 58783] (64 s)
+SHAPES+DEF: 700 grid points recomputed, 0 mismatches (65 s)
+
+real	1m5.165s
+user	1m4.552s
+sys	0m0.199s

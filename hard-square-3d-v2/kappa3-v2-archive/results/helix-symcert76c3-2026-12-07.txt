@@ -1,0 +1,14 @@
+CERT[sym] a=7 B=6 c=3 N=42 lambda_upper=17197252302354.996 argmax=20552 vmin=0.000192938
+kappa3_upper(approx, outward-rounded later)=1.437358126902
+
+sys	0m11.831s
+root_up.py: kappa_3 <= 1.4373581270  (exact check: (14373581270/10^10)^84 >= L)
+vector: /home/user/scratch/v76c3_it14.bin (iterate 14), SHA-256 c9098c51e55f302218299f14998e5acda2f1c7057c033c97c245b193742d7536, 302221931 float32, compressed layout
+command: ./dths 7 6 3 1 -c v76c3_it14.bin  (src/diagtube_helix_sym.c, gcc -O2 -fopenmp -frounding-math), 6.5 min, 4 threads
+
+Rerun 2026-12-07 14:07 UTC after referee F3, with the orbit check added to -c:
+[sym] a=7 B=6 c=3 N=42 stored valid=97871042 stored=302221931 (full 1801088541), buffers 3.02+5.23 GB
+orbit check: 0 mismatches
+CERT[sym] a=7 B=6 c=3 N=42 lambda_upper=17197252302354.996 argmax=20552 vmin=0.000192938
+kappa3_upper(approx, outward-rounded later)=1.437358126902
+identical lambda bound; 8.1 min

@@ -1,0 +1,132 @@
+# g7f_enum MLO=8 MHI=8 step=1 off=0 g3=off no5=0 keepS=1
+M 8 gpool 0 opool 2 Gsets 1 nodes 4 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 7 time 0.05
+# total residue 0
+# g7f_enum MLO=9 MHI=9 step=1 off=0 g3=off no5=0 keepS=1
+M 9 gpool 1 opool 2 Gsets 2 nodes 8 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 15 time 0.05
+# total residue 0
+# g7f_enum MLO=10 MHI=10 step=1 off=0 g3=off no5=0 keepS=1
+M 10 gpool 1 opool 3 Gsets 2 nodes 16 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 31 time 0.05
+# total residue 0
+# g7f_enum MLO=11 MHI=11 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=12 MHI=12 step=1 off=0 g3=off no5=0 keepS=1
+M 12 gpool 1 opool 4 Gsets 2 nodes 32 cutL3 0 cutUB 0 allS 0 residue 0 ubnew 63 time 0.05
+# total residue 0
+# g7f_enum MLO=13 MHI=13 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=14 MHI=14 step=1 off=0 g3=off no5=0 keepS=1
+M 14 gpool 2 opool 4 Gsets 4 nodes 64 cutL3 0 cutUB 0 allS 0 residue 1 ubnew 127 time 0.05
+# total residue 1
+# g7f_enum MLO=15 MHI=15 step=1 off=0 g3=off no5=0 keepS=1
+M 15 gpool 2 opool 5 Gsets 4 nodes 127 cutL3 0 cutUB 0 allS 0 residue 7 ubnew 253 time 0.05
+# total residue 7
+# g7f_enum MLO=16 MHI=16 step=1 off=0 g3=off no5=0 keepS=1
+M 16 gpool 2 opool 6 Gsets 4 nodes 231 cutL3 0 cutUB 10 allS 0 residue 20 ubnew 477 time 0.05
+# total residue 20
+# g7f_enum MLO=17 MHI=17 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=18 MHI=18 step=1 off=0 g3=off no5=0 keepS=1
+M 18 gpool 3 opool 6 Gsets 8 nodes 373 cutL3 0 cutUB 45 allS 0 residue 38 ubnew 821 time 0.05
+# total residue 38
+# g7f_enum MLO=19 MHI=19 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=20 MHI=20 step=1 off=0 g3=off no5=0 keepS=1
+M 20 gpool 4 opool 6 Gsets 16 nodes 711 cutL3 3 cutUB 89 allS 0 residue 116 ubnew 1581 time 0.06
+# total residue 116
+# g7f_enum MLO=21 MHI=21 step=1 off=0 g3=off no5=0 keepS=1
+M 21 gpool 5 opool 6 Gsets 32 nodes 1177 cutL3 9 cutUB 170 allS 0 residue 252 ubnew 2653 time 0.07
+# total residue 252
+# g7f_enum MLO=22 MHI=22 step=1 off=0 g3=off no5=0 keepS=1
+M 22 gpool 5 opool 7 Gsets 32 nodes 1743 cutL3 66 cutUB 338 allS 0 residue 400 ubnew 4091 time 0.08
+# total residue 400
+# g7f_enum MLO=23 MHI=23 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=24 MHI=24 step=1 off=0 g3=off no5=0 keepS=1
+M 24 gpool 5 opool 8 Gsets 32 nodes 2845 cutL3 351 cutUB 312 allS 0 residue 857 ubnew 6271 time 0.10
+# total residue 857
+# g7f_enum MLO=25 MHI=25 step=1 off=0 g3=off no5=0 keepS=1
+M 25 gpool 6 opool 8 Gsets 64 nodes 2936 cutL3 335 cutUB 1258 allS 0 residue 547 ubnew 7903 time 0.11
+# total residue 547
+# g7f_enum MLO=26 MHI=26 step=1 off=0 g3=off no5=0 keepS=1
+M 26 gpool 6 opool 9 Gsets 64 nodes 3724 cutL3 1049 cutUB 1398 allS 0 residue 760 ubnew 9483 time 0.12
+# total residue 760
+# g7f_enum MLO=27 MHI=27 step=1 off=0 g3=off no5=0 keepS=1
+M 27 gpool 6 opool 10 Gsets 64 nodes 4375 cutL3 637 cutUB 3641 allS 0 residue 558 ubnew 13679 time 0.14
+# total residue 558
+# g7f_enum MLO=28 MHI=28 step=1 off=0 g3=off no5=0 keepS=1
+M 28 gpool 7 opool 10 Gsets 127 nodes 4252 cutL3 0 cutUB 1807 allS 0 residue 882 ubnew 11219 time 0.18
+# total residue 882
+# g7f_enum MLO=29 MHI=29 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=30 MHI=30 step=1 off=0 g3=off no5=0 keepS=1
+M 30 gpool 8 opool 10 Gsets 232 nodes 6250 cutL3 25 cutUB 2467 allS 0 residue 1686 ubnew 16483 time 0.22
+# total residue 1686
+# g7f_enum MLO=31 MHI=31 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=32 MHI=32 step=1 off=0 g3=off no5=0 keepS=1
+M 32 gpool 9 opool 10 Gsets 373 nodes 4694 cutL3 0 cutUB 3986 allS 0 residue 598 ubnew 15677 time 0.18
+# total residue 598
+# g7f_enum MLO=33 MHI=33 step=1 off=0 g3=off no5=0 keepS=1
+M 33 gpool 10 opool 9 Gsets 594 nodes 7674 cutL3 0 cutUB 5982 allS 0 residue 1473 ubnew 25177 time 0.30
+# total residue 1473
+# g7f_enum MLO=34 MHI=34 step=1 off=0 g3=off no5=0 keepS=1
+M 34 gpool 9 opool 5 Gsets 369 nodes 2972 cutL3 0 cutUB 1858 allS 0 residue 438 ubnew 9417 time 0.15
+# total residue 438
+# g7f_enum MLO=35 MHI=35 step=1 off=0 g3=off no5=0 keepS=1
+M 35 gpool 10 opool 11 Gsets 587 nodes 15958 cutL3 0 cutUB 8173 allS 6 residue 4870 ubnew 45439 time 0.51
+# total residue 4870
+# g7f_enum MLO=36 MHI=36 step=1 off=0 g3=off no5=0 keepS=1
+M 36 gpool 6 opool 16 Gsets 64 nodes 20603 cutL3 1289 cutUB 10071 allS 0 residue 6622 ubnew 54245 time 0.66
+# total residue 6622
+# g7f_enum MLO=37 MHI=37 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=38 MHI=38 step=1 off=0 g3=off no5=0 keepS=1
+M 38 gpool 7 opool 9 Gsets 125 nodes 6903 cutL3 662 cutUB 2963 allS 0 residue 1801 ubnew 18079 time 0.24
+# total residue 1801
+# g7f_enum MLO=39 MHI=39 step=1 off=0 g3=off no5=0 keepS=1
+M 39 gpool 7 opool 17 Gsets 126 nodes 29139 cutL3 6181 cutUB 13353 allS 7 residue 10121 ubnew 77237 time 0.92
+# total residue 10121
+# g7f_enum MLO=40 MHI=40 step=1 off=0 g3=off no5=0 keepS=1
+M 40 gpool 6 opool 19 Gsets 63 nodes 46102 cutL3 5780 cutUB 18679 allS 0 residue 19620 ubnew 115749 time 1.52
+# total residue 19620
+# g7f_enum MLO=41 MHI=41 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=42 MHI=42 step=1 off=0 g3=off no5=0 keepS=1
+M 42 gpool 7 opool 19 Gsets 127 nodes 33201 cutL3 717 cutUB 5632 allS 0 residue 15872 ubnew 75959 time 1.14
+# total residue 15872
+# g7f_enum MLO=43 MHI=43 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=44 MHI=44 step=1 off=0 g3=off no5=0 keepS=1
+M 44 gpool 8 opool 18 Gsets 245 nodes 44225 cutL3 1353 cutUB 9305 allS 0 residue 21821 ubnew 103919 time 1.55
+# total residue 21821
+# g7f_enum MLO=45 MHI=45 step=1 off=0 g3=off no5=0 keepS=1
+M 45 gpool 8 opool 20 Gsets 246 nodes 67037 cutL3 3059 cutUB 8633 allS 0 residue 36891 ubnew 148805 time 2.34
+# total residue 36891
+# g7f_enum MLO=46 MHI=46 step=1 off=0 g3=off no5=0 keepS=1
+M 46 gpool 9 opool 6 Gsets 448 nodes 8553 cutL3 0 cutUB 974 allS 0 residue 3774 ubnew 18881 time 0.30
+# total residue 3774
+# g7f_enum MLO=47 MHI=47 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=48 MHI=48 step=1 off=0 g3=off no5=0 keepS=1
+M 48 gpool 9 opool 21 Gsets 459 nodes 64844 cutL3 3439 cutUB 9416 allS 0 residue 34104 ubnew 146657 time 2.27
+# total residue 34104
+# g7f_enum MLO=49 MHI=49 step=1 off=0 g3=off no5=0 keepS=1
+M 49 gpool 10 opool 20 Gsets 706 nodes 60206 cutL3 2300 cutUB 30471 allS 1 residue 25068 ubnew 169141 time 2.36
+# total residue 25068
+# g7f_enum MLO=50 MHI=50 step=1 off=0 g3=off no5=0 keepS=1
+M 50 gpool 10 opool 22 Gsets 783 nodes 75889 cutL3 4485 cutUB 50345 allS 0 residue 31324 ubnew 222567 time 3.35
+# total residue 31324
+# g7f_enum MLO=51 MHI=51 step=1 off=0 g3=off no5=0 keepS=1
+M 51 gpool 11 opool 12 Gsets 1406 nodes 59757 cutL3 11071 cutUB 29212 allS 1 residue 28071 ubnew 166759 time 2.79
+# total residue 28071
+# g7f_enum MLO=52 MHI=52 step=1 off=0 g3=off no5=0 keepS=1
+M 52 gpool 11 opool 21 Gsets 1418 nodes 123238 cutL3 17830 cutUB 59009 allS 0 residue 60745 ubnew 344527 time 5.66
+# total residue 60745
+# g7f_enum MLO=53 MHI=53 step=1 off=0 g3=off no5=0 keepS=1
+# total residue 0
+# g7f_enum MLO=54 MHI=54 step=1 off=0 g3=off no5=0 keepS=1
+M 54 gpool 7 opool 27 Gsets 125 nodes 138078 cutL3 16506 cutUB 93739 allS 0 residue 61181 ubnew 397065 time 6.79
+# total residue 61181
+# g7f_enum MLO=55 MHI=55 step=1 off=0 g3=off no5=0 keepS=1
+M 55 gpool 8 opool 27 Gsets 240 nodes 214318 cutL3 23350 cutUB 111493 allS 7 residue 112682 ubnew 592237 time 11.62
+# total residue 112682

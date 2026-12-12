@@ -1,0 +1,3 @@
+# origcheck c 5: {'code_7': 154, 'code_8': 305, 'code_9': 37, 'n': 496, 'rand_sample': 400, 'stage1_sample': 96}, cpu 79.1 s
+# origcheck c 6: {'code_7': 116, 'code_8': 417, 'code_9': 67, 'n': 600, 'rand_sample': 399, 'stage1_sample': 201}, cpu 225.2 s
+# origcheck c 7: {'code_7': 59, 'code_8': 376, 'code_9': 165, 'n': 600, 'rand_sample': 400, 'stage1_sample': 200}, cpu 239.9 s

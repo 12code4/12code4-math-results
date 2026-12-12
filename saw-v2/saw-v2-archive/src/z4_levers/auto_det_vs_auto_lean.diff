@@ -1,0 +1,29 @@
+26c26
+< static int TRI = 0, D, K, ND, BITS, POL, CHECKCANON = 0;
+---
+> static int DMAX = 3; static int TRI = 0, D, K, ND, BITS, POL, CHECKCANON = 0;
+122c122,129
+<                 for (int j = 0; j + 2 < n; j++) if (t[j + 2] == NEG[t[j]]) { jj = j; if (m == 1) break; }
+---
+>                 int u = -1, mm = 0;
+>                 for (int q = 0; q < n && jj < 0; q++) for (int g = 3; g <= DMAX; g += 2) {
+>                     int j = (m == 1) ? q : n - g - q;
+>                     if (j < 0 || j + g > n) continue;
+>                     int s[12] = {0}; for (int r = j; r < j + g; r++) for (int i = 0; i < D; i++) s[i] += DIRV[t[r]][i];
+>                     int di = dirindex(s);
+>                     if (di >= 0) { jj = j; u = di; mm = g; break; }
+>                 }
+124,126c131,133
+<                     t[jj] = t[jj + 1];
+<                     for (int j = jj + 1; j + 2 < n; j++) t[j] = t[j + 2];
+<                     n -= 2; continue;
+---
+>                     t[jj] = u;
+>                     for (int j = jj + 1; j + mm - 1 < n; j++) t[j] = t[j + mm - 1];
+>                     n -= mm - 1; continue;
+218a226
+>     if (getenv("DMAX")) DMAX = atoi(getenv("DMAX")); fprintf(stderr, "DMAX %d\n", DMAX);
+236a245,247
+>     if (getenv("DUMP")) { FILE *f = fopen(getenv("DUMP"), "wb"); uint64_t ns = NS; fwrite(&ns, 8, 1, f);
+>         for (uint64_t q = 0; q < NS; q++) { uint32_t tr[32][3]; int lm[32]; int nl = trans_of(q, tr, lm, 0); uint32_t z = nl; fwrite(&z, 4, 1, f);
+>             for (int j = 0; j < nl; j++) { fwrite(tr[j], 4, 3, f); z = lm[j]; fwrite(&z, 4, 1, f); } } fclose(f); }

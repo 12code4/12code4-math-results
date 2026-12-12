@@ -1,0 +1,6 @@
+# x_c = 0x1.919191919191ap-2 = 3532235001859213/9007199254740992
+# Wmax = 24, classes = [0, 1, 2, 3, 4, 5], max theta = 0.7069613670806927
+# max relative width of certified B brackets: 1.632e-13
+# float rho(At^lo) = 1.001600809572905; exact min_a (At v)_a / v_a = 1.001600809572905
+CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/3532235001859213 = 2.550000000000 >= 2.549999999
+post rc=0 (2026-11-27T02:16:14Z, today's bridges_per_post.py without --zero-starts, merged with the fixed merge_certs.py)

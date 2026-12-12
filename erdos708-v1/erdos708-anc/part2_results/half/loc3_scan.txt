@@ -1,0 +1,3 @@
+LOC_3 n-blocks c=1/2 n in [1501, 5277] (width <= n/50): failing n none; blocks 65; 78 s
+LOC_3 n-blocks c=49/100 n in [1501, 5523] (width <= n/50): failing n none; blocks 67; 87 s
+LOC_3 n-blocks c=2021/4200 n in [1501, 6891] (width <= n/50): failing n none; blocks 78; 117 s

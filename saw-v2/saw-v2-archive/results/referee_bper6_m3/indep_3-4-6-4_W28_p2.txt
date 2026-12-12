@@ -1,0 +1,15 @@
+# file results/arch_m3/3-4-6-4_W28_p2_cert.txt
+# # bridges_per: problems/saw-connective/src/lattices/3-4-6-4.lat N=4 C=6 h=1x+1y off=0,0,0,0,0,0 s=1x+-1y starts=0,1,2,3,4,5 threads=1
+# XC 0x1.9117c0a4d6538p-2 = 882012358028455/2251799813685248
+UNION OK: 6 start files, 240 CERT + 12 LOW lines; certificate 240 CERT + 12 LOW
+COMPLETE OK: 240 reachable keys W<Wmax (all with CERT: True), 12 reachable top keys (12 with LOW), spurious lines 0; start classes with no bridge: []
+# Wmax=28 classes=6 CERT=240 LOW=12 max theta=0.7424 max rel width=2.003e-13
+STEP left    : M v >= v with my v: True (min ratio - 1 = 1.8460e-06); with the file V: True (1.8460e-06)
+RESERVE left    : 1.548e-11 = 77.3 x the max width
+STEP right   : M v >= v with my v: True (min ratio - 1 = 1.8459e-06); with the file V: True (1.8459e-06)
+RESERVE right   : 1.707e-11 = 85.2 x the max width
+STEP centered: M v >= v with my v: True (min ratio - 1 = 1.8469e-06); with the file V: True (1.8469e-06)
+RESERVE centered: 2.598e-08 = 1.3e+05 x the max width
+BOUND mu >= 1/x_c = 2251799813685248/882012358028455 = 2.553025241867 >= 2.553025241
+VERDICT HOLDS
+## wall 35s

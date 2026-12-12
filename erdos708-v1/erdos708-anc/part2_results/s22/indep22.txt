@@ -1,0 +1,25 @@
+q=3 ex=1 c=7/10 n=188716 T=291/100 lam=0: C1 True C2 True -> PASS
+q=3 ex=1 c=7/10 n=188715 T=291/100 lam=0: C1 True C2 False -> not certified
+q=3 ex=1 c=2/3 n=258744 T=293/100 lam=0: C1 True C2 True -> PASS
+q=3 ex=1 c=2/3 n=258743 T=293/100 lam=0: C1 False C2 True -> not certified
+q=3 ex=1 c=13/20 n=309861 T=59/20 lam=0: C1 True C2 True -> PASS
+q=3 ex=1 c=13/20 n=309860 T=59/20 lam=0: C1 True C2 False -> not certified
+q=3 ex=1 c=3/5 n=501650 T=149/50 lam=0: C1 True C2 True -> PASS
+q=3 ex=1 c=3/5 n=501649 T=149/50 lam=0: C1 True C2 False -> not certified
+q=3 ex=1 c=11/20 n=826450 T=301/100 lam=0: C1 True C2 True -> PASS
+q=3 ex=3 c=1/2 n=1391829 T=76/25 lam=0: C1 True C2 True -> PASS
+q=3 ex=3 c=1/2 n=1391828 T=76/25 lam=0: C1 True C2 False -> not certified
+q=4 ex=1 c=11/20 n=33043156 T=369/100 lam=0: C1 True C2 True -> PASS
+q=4 ex=1 c=11/20 n=33043155 T=369/100 lam=0: C1 True C2 False -> not certified
+q=4 ex=3 c=1/2 n=63735044 T=373/100 lam=0: C1 True C2 True -> PASS
+q=4 ex=3 c=1/2 n=63735043 T=373/100 lam=0: C1 True C2 False -> not certified
+q=3 ex=1 c=7/10 n=1887160 T=291/100 lam=0: C1 True C2 True -> PASS
+q=4 ex=3 c=1/2 n=637350440 T=373/100 lam=0: C1 True C2 True -> PASS
+q=3 ex=1 c=11/20 n=826449 T=301/100 lam=0: C1 True C2 False -> not certified
+q=3 ex=1 c=1/2 n=1391812 T=76/25 lam=0: C1 True C2 True -> PASS
+q=3 ex=1 c=1/2 n=1391811 T=76/25 lam=0: C1 True C2 False -> not certified
+q=4 ex=1 c=1/2 n=63735021 T=373/100 lam=0: C1 True C2 True -> PASS
+q=4 ex=1 c=1/2 n=63735020 T=373/100 lam=0: C1 True C2 False -> not certified
+q=4 ex=3 c=11/20 n=33043177 T=369/100 lam=0: C1 True C2 True -> PASS
+q=4 ex=3 c=11/20 n=33043176 T=369/100 lam=0: C1 True C2 False -> not certified
+q=2 ex=3 c=1/2 n=2483347 T=2 lam=0: C1 False C2 True -> not certified

@@ -1,0 +1,81 @@
+  autom 4-8-8.lat R=01 K=16: states=9804 (roots 4) edges=15764 build=0.0s edge-into-root=0 max-nonroot-deg=2 deg-hist: 444 2960 6396 4
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1792417 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1792417 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1792417 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1792417 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [1.782663333961, 1.782663333961] its=320
+  autom 3-12-12.lat R=01 K=16: states=5502 (roots 6) edges=7572 build=0.0s edge-into-root=0 max-nonroot-deg=2 deg-hist: 630 2178 2688 6
+      first n with a_n != c_n: 17; a_n < c_n anywhere: no; harness: 447034 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 17; a_n < c_n anywhere: no; harness: 447034 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 17; a_n < c_n anywhere: no; harness: 447034 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 17; a_n < c_n anywhere: no; harness: 447034 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 17; a_n < c_n anywhere: no; harness: 447034 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 17; a_n < c_n anywhere: no; harness: 447034 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [1.581701673869, 1.581701673869] its=340
+  autom 4-6-12.lat R=01 K=16: states=20754 (roots 12) edges=33426 build=0.0s edge-into-root=0 max-nonroot-deg=2 deg-hist: 888 6318 13536 12
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1358885 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1362471 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1358885 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1362471 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1358885 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1362471 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1362471 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1358885 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1362471 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1358885 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1362471 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 16; a_n < c_n anywhere: no; harness: 1358885 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [1.759165451032, 1.759165451032] its=320
+  autom kagome36.lat R=021 K=12: states=11661 (roots 3) edges=23502 build=0.0s edge-into-root=0 max-nonroot-deg=3 deg-hist: 762 1608 5982 3306 3
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 477330 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 477330 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 477330 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [2.259924709090, 2.259924709090] its=300
+  autom 3-4-6-4.lat R=021 K=12: states=24714 (roots 6) edges=49500 build=0.0s edge-into-root=0 max-nonroot-deg=3 deg-hist: 1524 7140 5796 10248 6
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 302682 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 302682 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 302682 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 302682 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 302682 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 11; a_n < c_n anywhere: no; harness: 302682 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [2.317512980758, 2.317512980758] its=280
+  autom 3-3-3-3-6.lat R=2031 K=9: states=8868 (roots 6) edges=23070 build=0.0s edge-into-root=0 max-nonroot-deg=4 deg-hist: 342 894 2748 2862 2016 6
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 386699 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 386699 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 386699 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 386699 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 386699 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 386699 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [2.823741185868, 2.823741185868] its=260
+  autom 3-3-3-4-4.lat R=0132 K=9: states=4830 (roots 2) edges=11822 build=0.0s edge-into-root=0 max-nonroot-deg=4 deg-hist: 316 748 1230 1532 1002 2
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 574926 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 574926 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [2.923714901412, 2.923714901412] its=260
+  autom 3-3-4-3-4.lat R=0132 K=9: states=10540 (roots 4) edges=26236 build=0.0s edge-into-root=0 max-nonroot-deg=4 deg-hist: 592 1244 3136 3556 2008 4
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 587928 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 587928 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 587928 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 8; a_n < c_n anywhere: no; harness: 587928 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [2.931945996076, 2.931945996076] its=260
+  autom 3-3-3-3-6.lat R=0123 K=6: states=936 (roots 6) edges=2496 build=0.0s edge-into-root=0 max-nonroot-deg=4 deg-hist: 24 102 198 456 150 6
+      first n with a_n != c_n: 6; a_n < c_n anywhere: no; harness: 149795 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 6; a_n < c_n anywhere: no; harness: 149795 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 6; a_n < c_n anywhere: no; harness: 149795 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 6; a_n < c_n anywhere: no; harness: 149795 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 6; a_n < c_n anywhere: no; harness: 149795 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 6; a_n < c_n anywhere: no; harness: 149795 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [2.897949196884, 2.897949196884] its=260
+  autom 4-6-12.lat R=10 K=13: states=3654 (roots 12) edges=6114 build=0.0s edge-into-root=0 max-nonroot-deg=2 deg-hist: 114 978 2550 12
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 446556 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 445300 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 446556 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 445300 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 446556 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 445300 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 445300 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 446556 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 445300 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 446556 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 445300 free nodes, rejected 0, state mismatch 0, degree violations 0
+      first n with a_n != c_n: 12; a_n < c_n anywhere: no; harness: 446556 free nodes, rejected 0, state mismatch 0, degree violations 0
+    Perron(M') float bracket [1.766045089511, 1.766045089511] its=320

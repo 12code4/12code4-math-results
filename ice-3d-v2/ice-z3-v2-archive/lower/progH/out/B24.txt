@@ -1,0 +1,6 @@
+type B P 2 Q 4 W 2 H 4 n 8
+iters 20 float_lo 25482.148025484683 float_hi 25482.148025484723
+K 60 vmin_over_vmax 0.202813 bits_w 75 bits_v 61
+L_num 5958425456762788613248 L_den 233827440716683872 argmin 255
+U_num 25064133579600612739808 U_den 983595792416477056 argmax 99
+time_power 0.00 time_exact 0.00 threads 1

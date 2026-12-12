@@ -1,0 +1,8 @@
+L= 1  mu(tri) >= 3.561552812  x_c=0x1.1f83d9abfbc03p-2  states=     1/     1 nnz=      0 rows=   0 theta_row=0.0000  A_L=1.000e+00 B_L=1.000e+00  sumAlo-1=6.44e-13  build 0.0s total 0.0s
+L= 2  mu(tri) >= 3.878966169  x_c=0x1.07fce4c384015p-2  states=     9/    18 nnz=     60 rows=  43 theta_row=0.4575  A_L=1.262e-01 B_L=8.897e-01  sumAlo-1=8.59e-13  build 0.0s total 0.0s
+L= 3  mu(tri) >= 3.980194246  x_c=0x1.01461cb816429p-2  states=    31/    74 nnz=    349 rows=  59 theta_row=0.5696  A_L=5.358e-02 B_L=8.249e-01  sumAlo-1=9.95e-13  build 0.0s total 0.0s
+L= 4  mu(tri) >= 4.029110137  x_c=0x1.fc4d02c18778bp-3  states=   110/   276 nnz=   1795 rows=  76 theta_row=0.6440  A_L=3.111e-02 B_L=7.791e-01  sumAlo-1=1.04e-12  build 0.0s total 0.0s
+L= 5  mu(tri) >= 4.057549746  x_c=0x1.f8bcf4ef8146ap-3  states=   392/  1000 nnz=   8505 rows=  92 theta_row=0.6967  A_L=2.076e-02 B_L=7.441e-01  sumAlo-1=8.92e-13  build 0.0s total 0.1s
+L= 6  mu(tri) >= 4.075969911  x_c=0x1.f675042a4d521p-3  states=  1399/  3600 nnz=  38205 rows= 109 theta_row=0.7359  A_L=1.502e-02 B_L=7.160e-01  sumAlo-1=2.97e-13  build 0.1s total 0.4s
+L= 7  mu(tri) >= 4.088781310  x_c=0x1.f4e1fb79da7c3p-3  states=  5007/ 12979 nnz= 165794 rows= 125 theta_row=0.7661  A_L=1.146e-02 B_L=6.926e-01  sumAlo-1=2.98e-13  build 0.2s total 1.8s
+L= 8  mu(tri) >= 4.098155542  x_c=0x1.f3bcacbaf4021p-3  states= 17995/ 46986 nnz= 703205 rows= 141 theta_row=0.7901  A_L=9.079e-03 B_L=6.726e-01  sumAlo-1=1.56e-12  build 1.0s total 12.9s

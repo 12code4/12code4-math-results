@@ -1,0 +1,21 @@
+XB 6 0x1.f675042a4d521p-3 0.24534037832351266
+BEAMPASS 6 0 0x1.5cf9d4283fd3dp-8 1   # lo=5.324949547002075e-03 maxD=433 maxE=612 maxkept=433 pruned=0 0.0s rss=3MB
+BEAMPASS 6 1000 0x1.5cf9d4283fd3dp-8 1   # lo=5.324949547002075e-03 maxD=433 maxE=612 maxkept=433 pruned=0 0.0s rss=3MB
+BEAMPASS 6 100 0x0p+0 1   # lo=0.000000000000000e+00 maxD=270 maxE=334 maxkept=100 pruned=252 0.0s rss=3MB
+BEAMPASS 6 10 0x0p+0 1   # lo=0.000000000000000e+00 maxD=34 maxE=37 maxkept=10 pruned=82 0.0s rss=3MB
+BEAMPASS 6 3 0x0p+0 1   # lo=0.000000000000000e+00 maxD=12 maxE=12 maxkept=3 pruned=34 0.0s rss=3MB
+BEAMPASS 6 1 0x0p+0 1   # lo=0.000000000000000e+00 maxD=7 maxE=7 maxkept=1 pruned=18 0.0s rss=3MB
+XB 6 0x1.f675042a4d521p-3 0.24534037832351266
+BEAMPASS 6 0 0x1.f8f999e9cffc4p-4 2   # lo=1.232849132766197e-01 maxD=3295 maxE=5839 maxkept=3295 pruned=0 0.0s rss=3MB
+BEAMPASS 6 1000 0x1.f8153628e2108p-4 2   # lo=1.230671039212475e-01 maxD=1494 maxE=2457 maxkept=1000 pruned=1821 0.0s rss=3MB
+BEAMPASS 6 100 0x0p+0 2   # lo=0.000000000000000e+00 maxD=355 maxE=478 maxkept=100 pruned=889 0.0s rss=3MB
+BEAMPASS 6 10 0x0p+0 2   # lo=0.000000000000000e+00 maxD=57 maxE=59 maxkept=10 pruned=209 0.0s rss=3MB
+BEAMPASS 6 3 0x0p+0 2   # lo=0.000000000000000e+00 maxD=21 maxE=21 maxkept=3 pruned=81 0.0s rss=3MB
+BEAMPASS 6 1 0x0p+0 2   # lo=0.000000000000000e+00 maxD=7 maxE=7 maxkept=1 pruned=36 0.0s rss=3MB
+XB 6 0x1.f675042a4d521p-3 0.24534037832351266
+BEAMPASS 6 0 0x1.e6530f4a9506fp-2 3   # lo=4.749262227317165e-01 maxD=3596 maxE=7763 maxkept=3596 pruned=0 0.0s rss=3MB
+BEAMPASS 6 1000 0x1.ddde7112f42c8p-2 3   # lo=4.666688602274403e-01 maxD=1585 maxE=2521 maxkept=1000 pruned=4623 0.0s rss=3MB
+BEAMPASS 6 100 0x1.7125606948e38p-5 3   # lo=4.506176786733501e-02 maxD=379 maxE=478 maxkept=100 pruned=1677 0.0s rss=3MB
+BEAMPASS 6 10 0x0p+0 3   # lo=0.000000000000000e+00 maxD=57 maxE=59 maxkept=10 pruned=330 0.0s rss=3MB
+BEAMPASS 6 3 0x0p+0 3   # lo=0.000000000000000e+00 maxD=21 maxE=21 maxkept=3 pruned=122 0.0s rss=3MB
+BEAMPASS 6 1 0x0p+0 3   # lo=0.000000000000000e+00 maxD=7 maxE=7 maxkept=1 pruned=54 0.0s rss=3MB

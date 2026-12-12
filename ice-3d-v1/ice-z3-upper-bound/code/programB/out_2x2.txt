@@ -1,0 +1,7 @@
+m=2 k=2 n=4 build=0.00s sym_violations=0 handshake_violations=0 sumN=162 Z(m,k,2)=tr(T^2)=9600
+sector  0 size        1 iters     1 rho~18 CWupper 19791209299968/1099511627776 CWlower 19791209299968/1099511627776 time 0.00s
+sector  1 size        4 iters     1 rho~46 CWupper 50577534877696/1099511627776 CWlower 50577534877696/1099511627776 time 0.00s
+sector  2 size        6 iters    11 rho~60.913664589602 CWupper 58458813730814/959699504613 CWlower 66975282506696/1099511627776 time 0.00s
+sector  3 size        4 iters     1 rho~46 CWupper 50577534877696/1099511627776 CWlower 50577534877696/1099511627776 time 0.00s
+sector  4 size        1 iters     1 rho~18 CWupper 19791209299968/1099511627776 CWlower 19791209299968/1099511627776 time 0.00s
+GLOBAL rho~60.913664589602 sector 2 CWupper_all_sectors 58458813730814/959699504613 total_time 0.00s

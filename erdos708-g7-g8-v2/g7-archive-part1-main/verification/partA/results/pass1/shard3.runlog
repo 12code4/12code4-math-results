@@ -1,0 +1,11 @@
+2026-11-29T07:01:43Z results/pass1/shard3.part1.txt: OK 1141 FAIL 0 CAP 1 in 2002 s; 9988 left
+2026-11-29T07:33:22Z results/pass1/shard3.part2.txt: OK 1046 FAIL 0 CAP 0 in 1899 s; 8942 left
+2026-11-29T08:03:32Z results/pass1/shard3.part3.txt: OK 1119 FAIL 0 CAP 0 in 1810 s; 7823 left
+2026-11-29T08:33:34Z results/pass1/shard3.part4.txt: OK 1536 FAIL 0 CAP 0 in 1802 s; 6287 left
+2026-11-29T09:03:34Z results/pass1/shard3.part5.txt: OK 1245 FAIL 0 CAP 0 in 1800 s; 5042 left
+2026-11-29T09:33:34Z results/pass1/shard3.part6.txt: OK 842 FAIL 0 CAP 0 in 1800 s; 4200 left
+2026-11-29T10:07:19Z results/pass1/shard3.part7.txt: OK 1154 FAIL 0 CAP 1 in 2025 s; 3045 left
+2026-11-29T10:37:22Z results/pass1/shard3.part8.txt: OK 948 FAIL 0 CAP 0 in 1803 s; 2097 left
+2026-11-29T11:10:44Z results/pass1/shard3.part9.txt: OK 850 FAIL 0 CAP 0 in 2002 s; 1247 left
+2026-11-29T11:41:24Z results/pass1/shard3.part10.txt: OK 1095 FAIL 0 CAP 0 in 1840 s; 152 left
+2026-11-29T11:45:51Z results/pass1/shard3.part11.txt: OK 152 FAIL 0 CAP 0 in 266 s; 0 left; ALL DONE

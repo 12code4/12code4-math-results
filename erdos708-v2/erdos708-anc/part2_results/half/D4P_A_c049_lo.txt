@@ -1,0 +1,6 @@
+  ... n=1060 blocks=1000 last_fail=905 32s
+  ... n=2060 blocks=2000 last_fail=905 88s
+  ... n=3360 blocks=3000 last_fail=905 141s
+  ... n=23152 blocks=4000 last_fail=905 203s
+  ... n=169139 blocks=5000 last_fail=905 261s
+D4P(k<=n+3) checker A  c=49/100  n in [60, 200000] (n-blocks of width <= n/500 above 3000): last failing n = 905 (row holds on [906, 200000]); blocks 5084; 266 s

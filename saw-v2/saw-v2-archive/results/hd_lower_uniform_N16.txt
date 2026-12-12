@@ -1,0 +1,16 @@
+# loops to length 16: 30.2s
+  R_up(t)(1-t)^N starts at t^9 with coefficient 1.23102e+07
+  SS: G = 2 t^4 + ...; |rest| at t1 <= 0.380335 -> OK
+  TT1: G = 1 t^4 + ...; |rest| at t1 <= 0.342367 -> OK
+  TT2: G = 1 t^4 + ...; |rest| at t1 <= 0.352532 -> OK
+  TT3: G = 1 t^4 + ...; |rest| at t1 <= 0.342354 -> OK
+  (ST+TS)/2: G = 1.5 t^4 + ...; |rest| at t1 <= 0.361351 -> OK
+# uniform: mu(Z^d) >= 2d-1-1/(2d)-3/(2d)^2-19/(2d)^3 for all d >= 200: PROVED (exact rational coefficient test)  (30.3s)
+# loops to length 16: 29.1s
+  R_up(t)(1-t)^N starts at t^9 with coefficient 1.23102e+07
+  SS: G = 1.5 t^4 + ...; |rest| at t1 <= 0.0353234 -> OK
+  TT1: G = 0.5 t^4 + ...; |rest| at t1 <= 0.0315688 -> OK
+  TT2: G = 0.5 t^4 + ...; |rest| at t1 <= 0.0325704 -> OK
+  TT3: G = 0.5 t^4 + ...; |rest| at t1 <= 0.0315686 -> OK
+  (ST+TS)/2: G = 1 t^4 + ...; |rest| at t1 <= 0.0334461 -> OK
+# uniform: mu(Z^d) >= 2d-1-1/(2d)-3/(2d)^2-37/2/(2d)^3 for all d >= 2000: PROVED (exact rational coefficient test)  (29.1s)

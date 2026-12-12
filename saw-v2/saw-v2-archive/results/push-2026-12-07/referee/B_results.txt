@@ -1,0 +1,39 @@
+#### d4_window_k8_p31
+my reachable states: 23986
+stored states: 23986  meta states 23986
+stored states not in my canonical form: 0
+reachable but missing from stored: 0
+stored but not reachable: 0
+stored words not SAW or too long: 0
+weight entries: 163500  my allowed (state,step) pairs: 163500
+allowed pairs without stored weight: 0
+stored weights for disallowed steps: 0
+total allowed steps (unlumped from canonical reps): 163500  sum of stored multiplicities: 163500
+states whose transition multiset differs: 0
+B DONE OK
+#### d5_window_k8_p52
+my reachable states: 29350
+stored states: 29350  meta states 29350
+stored states not in my canonical form: 0
+reachable but missing from stored: 0
+stored but not reachable: 0
+stored words not SAW or too long: 0
+weight entries: 259269  my allowed (state,step) pairs: 259269
+allowed pairs without stored weight: 0
+stored weights for disallowed steps: 0
+total allowed steps (unlumped from canonical reps): 259269  sum of stored multiplicities: 259269
+states whose transition multiset differs: 0
+B DONE OK
+#### d6_window_k8_p75
+my reachable states: 30173
+stored states: 30173  meta states 30173
+stored states not in my canonical form: 0
+reachable but missing from stored: 0
+stored but not reachable: 0
+stored words not SAW or too long: 0
+weight entries: 326983  my allowed (state,step) pairs: 326983
+allowed pairs without stored weight: 0
+stored weights for disallowed steps: 0
+total allowed steps (unlumped from canonical reps): 326983  sum of stored multiplicities: 326983
+states whose transition multiset differs: 0
+B DONE OK

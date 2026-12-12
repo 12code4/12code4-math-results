@@ -1,0 +1,2 @@
+XCHECK197 M 432 DONE |C|=231 |Z|=51 seeds=M leaves=8084223 surv=479 | equal survivor sets: True 479 479
+cpu 36.5

@@ -1,0 +1,8 @@
+  ... n=5023 blocks=20 21s
+  ... n=7199 blocks=40 47s
+  ... n=9887 blocks=60 87s
+  ... n=14239 blocks=80 141s
+  ... n=19615 blocks=100 220s
+  ... n=35487 blocks=120 388s
+  ... n=55967 blocks=140 711s
+LOC c=11/20 n in [4000, 66331]: last failing n = None; blocks 151 (cap 1024); least slack (slack, n1, n2, k) = (5, 5407, 5662, 5671); 928 s

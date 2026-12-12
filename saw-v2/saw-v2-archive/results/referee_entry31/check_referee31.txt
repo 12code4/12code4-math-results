@@ -1,0 +1,16 @@
+file kagome_W21L_s1439e-7_cert.txt: Wmax = 21, classes [0, 1, 2], 90 CERT, 4 LOW
+  completeness: start-class rows (i, W < Wmax) missing: none; top rows present for classes [0, 1, 2]
+  expected nonzero keys from indep_dfs_kagome_W14_n26.txt (W <= 14): 63; missing CERT: none; CERT keys not in the series: 0
+  x = 7064213812306041/18014398509481984;  1/x = 18014398509481984/7064213812306041 = 2.550092478528954; floor9 = 2550092478e-9
+  [naive   ] M v >= v exactly: True; min ratio - 1 = 1.279909e-05; v = ['4347966590108273/18014398509481984', '8695933180216499/36028797018963968', '4659232664632731/9007199254740992']
+             B_Wmax enters only A_Wmax (A^lo_W, W < Wmax, unchanged when LOW lines are halved): True; with coefficient +1 entrywise: True
+             class-0 top row set to 0: certifies False (ratio - 1 = -3.2467e-04); tolerated relative deficit on the class-0 LOW lines: 8.8479e-05
+             class-1 top row set to 0: certifies False (ratio - 1 = -3.2467e-04); tolerated relative deficit on the class-1 LOW lines: 8.8479e-05
+             class-2 top row set to 0: certifies False (ratio - 1 = -8.5162e-04); tolerated relative deficit on the class-2 LOW lines: 4.4215e-05
+  [centered] M v >= v exactly: True; min ratio - 1 = 1.280420e-05; v = ['8695933178991563/36028797018963968', '8695933178991513/36028797018963968', '582404083155653/1125899906842624']
+             B_Wmax enters only A_Wmax (A^lo_W, W < Wmax, unchanged when LOW lines are halved): True; with coefficient +1 entrywise: True
+             class-0 top row set to 0: certifies False (ratio - 1 = -3.2467e-04); tolerated relative deficit on the class-0 LOW lines: 8.8515e-05
+             class-1 top row set to 0: certifies False (ratio - 1 = -3.2467e-04); tolerated relative deficit on the class-1 LOW lines: 8.8515e-05
+             class-2 top row set to 0: certifies False (ratio - 1 = -8.5161e-04); tolerated relative deficit on the class-2 LOW lines: 4.4233e-05
+  centered A^lo_Wmax positive entries (i, j, value): [(0, 2, 0.0006297352262092486), (1, 2, 0.0006297352262077592), (2, 0, 0.0018517144915143717), (2, 1, 0.0018517144915198278)]
+rc=0

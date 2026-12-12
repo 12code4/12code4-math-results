@@ -1,0 +1,11 @@
+== results/kagome_beam/kagome_W21L_s1439e-7_cert.txt
+   None
+   (no V lines in the file: using my own certificate vector as the primary one)
+   x_c = 0x1.918dd72e66079p-2 = 7064213812306041/18014398509481984;  1/x_c = 18014398509481984/7064213812306041 = 2.550092478528954;  floor9 = 2.550092478
+   Wmax = 21, classes [0, 1, 2], 90 CERT + 4 LOW lines, max theta = 0.820713, max relative B width = 5.882e-13, A^lo entries < 0: 0
+   float rho(At^lo) ~ 1.000012799091972 (Collatz-Wielandt min ratio 1.000012799091972)
+   file vector v: nonneg & nonzero = True;  At v >= v exactly: True;  min_a (At v)_a / v_a = 1.0000127990919718
+   own vector (2^-60 rounding of my Perron vector): At v >= v: True; min ratio 1.0000127990919718
+   file says: None  ->  consistent with floor9: n/a
+   robustness: certificate survives a uniform extra relative error of 5.082e-11 on every B endpoint (the brackets are 5.9e-13 wide, so the margin is ~86x the widths)
+   >>> CERTIFICATE HOLDS: mu >= 1/x_c = 2.550092478528954 >= 2.550092478

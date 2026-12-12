@@ -1,0 +1,8 @@
+brute d=5 K=8 N=9 ranks="9 0 1 7 8 2 3 4 5 6 9 0 1 7 8 2 6 3 4 5 0"
+u_n (unlumped automaton): 10 90 810 7130 61930 532650 4586650 39451530 339452410
+c_n (true free walks)   : 10 90 810 7130 61930 530250 4510810 38110490 321059450
+free (walk,child) pairs tested = 364280970, soundness violations = 0
+
+real	1m15.697s
+user	1m15.211s
+sys	0m0.000s

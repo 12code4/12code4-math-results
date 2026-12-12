@@ -1,0 +1,6 @@
+K2(9/5,1/13) = 14447/98865 0.14612855914631062
+K2(3/13,1/13) = 98237/85683 1.1465168119697022
+Case I bound at lambda=9/5, sqrt n=13: 73/45
+Case 2a bound at R=n=169 (theta = 1/2+3/2*eta): 22.594246
+Case 2b at R=n=169: True
+TAIL PASS

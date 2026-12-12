@@ -1,0 +1,3 @@
+D3k3 c=1/2 n0=1391829 T*=76/25 lam*=0 | n0-1 fails on grid: True | spot: True
+D3k3 c=49/100 n0=1534758 T*=76/25 lam*=0 | n0-1 fails on grid: True | spot: True
+D3k3 c=2021/4200 n0=1698646 T*=61/20 lam*=0 | n0-1 fails on grid: True | spot: True

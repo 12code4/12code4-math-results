@@ -1,0 +1,11 @@
+== problems/saw-connective/results/arch_m3/3-3-3-4-4_W14_p2_cert.txt
+   x = 2703131311808645/9007199254740992;  1/x = 3.332135296347976;  Wmax = 14; C = 2; 26 CERT + 2 LOW
+   max theta = 0.879041;  max relative bracket width = 2.772e-13
+   completeness: 26 positive keys below Wmax, missing CERT 0, spurious lines 0; structurally zero start classes []; top-span keys without LOW: 0
+   certificate lines == union of the start files (problems/saw-connective/results/arch_m3/3-3-3-4-4_W14_p2_start*.txt): True
+   naive renewal: A^lo < 0 entries 0; own vector: M v >= v exactly: True; min (Mv)_a/v_a - 1 = 8.415682e-06
+   file vector V: M V >= V exactly: True; min ratio - 1 = 8.415681538812253e-06
+   >>> HOLDS: mu >= 1/x = 9007199254740992/2703131311808645 >= 26032307/7812500 = 3.332135296
+   naive reserve: holds at delta = 2.561e-09, fails at 2.590e-09 (9238.4x the max bracket width)
+   (0.2s)
+ref rc=0 wall=0s

@@ -1,0 +1,216 @@
+  ... n=530 blocks=500 last_fail=67 2s
+  ... n=1030 blocks=1000 last_fail=67 3s
+  ... n=1530 blocks=1500 last_fail=67 4s
+  ... n=2030 blocks=2000 last_fail=67 6s
+  ... n=2530 blocks=2500 last_fail=67 7s
+  ... n=3030 blocks=3000 last_fail=67 9s
+  ... n=3530 blocks=3500 last_fail=67 10s
+  ... n=4060 blocks=4000 last_fail=67 12s
+  ... n=5060 blocks=4500 last_fail=67 13s
+  ... n=6090 blocks=5000 last_fail=67 15s
+  ... n=7590 blocks=5500 last_fail=67 16s
+  ... n=9453 blocks=6000 last_fail=67 18s
+  ... n=11816 blocks=6500 last_fail=67 19s
+  ... n=14908 blocks=7000 last_fail=67 21s
+  ... n=18846 blocks=7500 last_fail=67 22s
+  ... n=23888 blocks=8000 last_fail=67 24s
+D1L checker A  c=13/20  n in [30, 25000]: last failing n = 67 (row holds on [68, 25000]); blocks 8094; 24 s
+  grid points used: (51/25, 7/8): 24933
+  ... n=530 blocks=500 last_fail=80 2s
+  ... n=1030 blocks=1000 last_fail=80 3s
+  ... n=1530 blocks=1500 last_fail=80 5s
+  ... n=2030 blocks=2000 last_fail=80 6s
+  ... n=2530 blocks=2500 last_fail=80 7s
+  ... n=3030 blocks=3000 last_fail=80 9s
+  ... n=3530 blocks=3500 last_fail=80 11s
+  ... n=4060 blocks=4000 last_fail=80 12s
+  ... n=5060 blocks=4500 last_fail=80 14s
+  ... n=6090 blocks=5000 last_fail=80 15s
+  ... n=7590 blocks=5500 last_fail=80 17s
+  ... n=9453 blocks=6000 last_fail=80 18s
+  ... n=11816 blocks=6500 last_fail=80 19s
+  ... n=14908 blocks=7000 last_fail=80 21s
+  ... n=18846 blocks=7500 last_fail=80 22s
+  ... n=23888 blocks=8000 last_fail=80 24s
+D1L checker A  c=3/5  n in [30, 25000]: last failing n = 80 (row holds on [81, 25000]); blocks 8094; 24 s
+  grid points used: (207/100, 7/8): 24920
+  ... n=530 blocks=500 last_fail=96 2s
+  ... n=1030 blocks=1000 last_fail=96 3s
+  ... n=1530 blocks=1500 last_fail=96 5s
+  ... n=2030 blocks=2000 last_fail=96 6s
+  ... n=2530 blocks=2500 last_fail=96 8s
+  ... n=3030 blocks=3000 last_fail=96 9s
+  ... n=3530 blocks=3500 last_fail=96 10s
+  ... n=4060 blocks=4000 last_fail=96 12s
+  ... n=5060 blocks=4500 last_fail=96 13s
+  ... n=6090 blocks=5000 last_fail=96 15s
+  ... n=7590 blocks=5500 last_fail=96 16s
+  ... n=9453 blocks=6000 last_fail=96 17s
+  ... n=11816 blocks=6500 last_fail=96 19s
+  ... n=14908 blocks=7000 last_fail=96 20s
+  ... n=18846 blocks=7500 last_fail=96 22s
+  ... n=23888 blocks=8000 last_fail=96 23s
+D1L checker A  c=11/20  n in [30, 25000]: last failing n = 96 (row holds on [97, 25000]); blocks 8094; 23 s
+  grid points used: (21/10, 7/8): 24904
+  ... n=530 blocks=500 last_fail=118 2s
+  ... n=1030 blocks=1000 last_fail=118 3s
+  ... n=1530 blocks=1500 last_fail=118 5s
+  ... n=2030 blocks=2000 last_fail=118 6s
+  ... n=2530 blocks=2500 last_fail=118 7s
+  ... n=3030 blocks=3000 last_fail=118 9s
+  ... n=3530 blocks=3500 last_fail=118 11s
+  ... n=4060 blocks=4000 last_fail=118 12s
+  ... n=5060 blocks=4500 last_fail=118 14s
+  ... n=6090 blocks=5000 last_fail=118 15s
+  ... n=7590 blocks=5500 last_fail=118 17s
+  ... n=9453 blocks=6000 last_fail=118 18s
+  ... n=11816 blocks=6500 last_fail=118 20s
+  ... n=14908 blocks=7000 last_fail=118 21s
+  ... n=18846 blocks=7500 last_fail=118 22s
+  ... n=23888 blocks=8000 last_fail=118 24s
+D1L checker A  c=1/2  n in [30, 25000]: last failing n = 118 (row holds on [119, 25000]); blocks 8094; 24 s
+  grid points used: (213/100, 7/8): 24882
+  ... n=530 blocks=500 last_fail=124 1s
+  ... n=1030 blocks=1000 last_fail=124 3s
+  ... n=1530 blocks=1500 last_fail=124 4s
+  ... n=2030 blocks=2000 last_fail=124 6s
+  ... n=2530 blocks=2500 last_fail=124 7s
+  ... n=3030 blocks=3000 last_fail=124 9s
+  ... n=3530 blocks=3500 last_fail=124 10s
+  ... n=4060 blocks=4000 last_fail=124 12s
+  ... n=5060 blocks=4500 last_fail=124 13s
+  ... n=6090 blocks=5000 last_fail=124 14s
+  ... n=7590 blocks=5500 last_fail=124 16s
+  ... n=9453 blocks=6000 last_fail=124 17s
+  ... n=11816 blocks=6500 last_fail=124 18s
+  ... n=14908 blocks=7000 last_fail=124 20s
+  ... n=18846 blocks=7500 last_fail=124 21s
+  ... n=23888 blocks=8000 last_fail=124 22s
+D1L checker A  c=49/100  n in [30, 25000]: last failing n = 124 (row holds on [125, 25000]); blocks 8094; 23 s
+  grid points used: (213/100, 7/8): 24876
+  ... n=530 blocks=500 last_fail=128 2s
+  ... n=1030 blocks=1000 last_fail=128 4s
+  ... n=1530 blocks=1500 last_fail=128 5s
+  ... n=2030 blocks=2000 last_fail=128 7s
+  ... n=2530 blocks=2500 last_fail=128 8s
+  ... n=3030 blocks=3000 last_fail=128 9s
+  ... n=3530 blocks=3500 last_fail=128 11s
+  ... n=4060 blocks=4000 last_fail=128 13s
+  ... n=5060 blocks=4500 last_fail=128 14s
+  ... n=6090 blocks=5000 last_fail=128 15s
+  ... n=7590 blocks=5500 last_fail=128 17s
+  ... n=9453 blocks=6000 last_fail=128 19s
+  ... n=11816 blocks=6500 last_fail=128 20s
+  ... n=14908 blocks=7000 last_fail=128 22s
+  ... n=18846 blocks=7500 last_fail=128 23s
+  ... n=23888 blocks=8000 last_fail=128 25s
+D1L checker A  c=2021/4200  n in [30, 25000]: last failing n = 128 (row holds on [129, 25000]); blocks 8094; 25 s
+  grid points used: (107/50, 7/8): 24872
+  ... n=530 blocks=500 last_fail=93 2s
+  ... n=1030 blocks=1000 last_fail=93 3s
+  ... n=1530 blocks=1500 last_fail=93 5s
+  ... n=2030 blocks=2000 last_fail=93 6s
+  ... n=2530 blocks=2500 last_fail=93 8s
+  ... n=3030 blocks=3000 last_fail=93 9s
+  ... n=3530 blocks=3500 last_fail=93 11s
+  ... n=4060 blocks=4000 last_fail=93 12s
+  ... n=5060 blocks=4500 last_fail=93 14s
+  ... n=6090 blocks=5000 last_fail=93 16s
+  ... n=7590 blocks=5500 last_fail=93 18s
+  ... n=9453 blocks=6000 last_fail=93 20s
+  ... n=11816 blocks=6500 last_fail=93 22s
+  ... n=14908 blocks=7000 last_fail=93 24s
+  ... n=18846 blocks=7500 last_fail=93 26s
+  ... n=23888 blocks=8000 last_fail=93 28s
+D2cL checker A  c=13/20  n in [30, 25000]: last failing n = 93 (row holds on [94, 25000]); blocks 8094; 28 s
+  grid points used: (43/20, 3/4): 24907
+  ... n=530 blocks=500 last_fail=111 2s
+  ... n=1030 blocks=1000 last_fail=111 5s
+  ... n=1530 blocks=1500 last_fail=111 6s
+  ... n=2030 blocks=2000 last_fail=111 8s
+  ... n=2530 blocks=2500 last_fail=111 10s
+  ... n=3030 blocks=3000 last_fail=111 12s
+  ... n=3530 blocks=3500 last_fail=111 14s
+  ... n=4060 blocks=4000 last_fail=111 16s
+  ... n=5060 blocks=4500 last_fail=111 18s
+  ... n=6090 blocks=5000 last_fail=111 19s
+  ... n=7590 blocks=5500 last_fail=111 21s
+  ... n=9453 blocks=6000 last_fail=111 23s
+  ... n=11816 blocks=6500 last_fail=111 25s
+  ... n=14908 blocks=7000 last_fail=111 27s
+  ... n=18846 blocks=7500 last_fail=111 29s
+  ... n=23888 blocks=8000 last_fail=111 31s
+D2cL checker A  c=3/5  n in [30, 25000]: last failing n = 111 (row holds on [112, 25000]); blocks 8094; 31 s
+  grid points used: (109/50, 3/4): 24889
+  ... n=530 blocks=500 last_fail=133 2s
+  ... n=1030 blocks=1000 last_fail=133 4s
+  ... n=1530 blocks=1500 last_fail=133 5s
+  ... n=2030 blocks=2000 last_fail=133 7s
+  ... n=2530 blocks=2500 last_fail=133 8s
+  ... n=3030 blocks=3000 last_fail=133 10s
+  ... n=3530 blocks=3500 last_fail=133 11s
+  ... n=4060 blocks=4000 last_fail=133 13s
+  ... n=5060 blocks=4500 last_fail=133 14s
+  ... n=6090 blocks=5000 last_fail=133 15s
+  ... n=7590 blocks=5500 last_fail=133 17s
+  ... n=9453 blocks=6000 last_fail=133 18s
+  ... n=11816 blocks=6500 last_fail=133 20s
+  ... n=14908 blocks=7000 last_fail=133 21s
+  ... n=18846 blocks=7500 last_fail=133 23s
+  ... n=23888 blocks=8000 last_fail=133 24s
+D2cL checker A  c=11/20  n in [30, 25000]: last failing n = 133 (row holds on [134, 25000]); blocks 8094; 24 s
+  grid points used: (221/100, 3/4): 24867
+  ... n=530 blocks=500 last_fail=164 2s
+  ... n=1030 blocks=1000 last_fail=164 3s
+  ... n=1530 blocks=1500 last_fail=164 5s
+  ... n=2030 blocks=2000 last_fail=164 6s
+  ... n=2530 blocks=2500 last_fail=164 8s
+  ... n=3030 blocks=3000 last_fail=164 9s
+  ... n=3530 blocks=3500 last_fail=164 11s
+  ... n=4060 blocks=4000 last_fail=164 12s
+  ... n=5060 blocks=4500 last_fail=164 13s
+  ... n=6090 blocks=5000 last_fail=164 15s
+  ... n=7590 blocks=5500 last_fail=164 16s
+  ... n=9453 blocks=6000 last_fail=164 18s
+  ... n=11816 blocks=6500 last_fail=164 20s
+  ... n=14908 blocks=7000 last_fail=164 21s
+  ... n=18846 blocks=7500 last_fail=164 23s
+  ... n=23888 blocks=8000 last_fail=164 24s
+D2cL checker A  c=1/2  n in [30, 25000]: last failing n = 164 (row holds on [165, 25000]); blocks 8094; 24 s
+  grid points used: (223/100, 3/4): 24836
+  ... n=530 blocks=500 last_fail=170 2s
+  ... n=1030 blocks=1000 last_fail=170 3s
+  ... n=1530 blocks=1500 last_fail=170 5s
+  ... n=2030 blocks=2000 last_fail=170 7s
+  ... n=2530 blocks=2500 last_fail=170 9s
+  ... n=3030 blocks=3000 last_fail=170 10s
+  ... n=3530 blocks=3500 last_fail=170 12s
+  ... n=4060 blocks=4000 last_fail=170 13s
+  ... n=5060 blocks=4500 last_fail=170 15s
+  ... n=6090 blocks=5000 last_fail=170 16s
+  ... n=7590 blocks=5500 last_fail=170 17s
+  ... n=9453 blocks=6000 last_fail=170 19s
+  ... n=11816 blocks=6500 last_fail=170 20s
+  ... n=14908 blocks=7000 last_fail=170 22s
+  ... n=18846 blocks=7500 last_fail=170 23s
+  ... n=23888 blocks=8000 last_fail=170 24s
+D2cL checker A  c=49/100  n in [30, 25000]: last failing n = 170 (row holds on [171, 25000]); blocks 8094; 25 s
+  grid points used: (56/25, 3/4): 24830
+  ... n=530 blocks=500 last_fail=178 2s
+  ... n=1030 blocks=1000 last_fail=178 3s
+  ... n=1530 blocks=1500 last_fail=178 5s
+  ... n=2030 blocks=2000 last_fail=178 6s
+  ... n=2530 blocks=2500 last_fail=178 8s
+  ... n=3030 blocks=3000 last_fail=178 9s
+  ... n=3530 blocks=3500 last_fail=178 11s
+  ... n=4060 blocks=4000 last_fail=178 12s
+  ... n=5060 blocks=4500 last_fail=178 14s
+  ... n=6090 blocks=5000 last_fail=178 15s
+  ... n=7590 blocks=5500 last_fail=178 17s
+  ... n=9453 blocks=6000 last_fail=178 18s
+  ... n=11816 blocks=6500 last_fail=178 20s
+  ... n=14908 blocks=7000 last_fail=178 21s
+  ... n=18846 blocks=7500 last_fail=178 22s
+  ... n=23888 blocks=8000 last_fail=178 24s
+D2cL checker A  c=2021/4200  n in [30, 25000]: last failing n = 178 (row holds on [179, 25000]); blocks 8094; 24 s
+  grid points used: (56/25, 3/4): 24822

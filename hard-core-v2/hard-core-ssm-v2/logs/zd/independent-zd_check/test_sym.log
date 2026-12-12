@@ -1,0 +1,4 @@
+test_sym d=3 K=18: 1199994 (sigma,g,e) triples, 0 failures
+test_sym d=4 K=16: 1600000 (sigma,g,e) triples, 0 failures
+test_sym d=5 K=14: 2000000 (sigma,g,e) triples, 0 failures
+test_sym d=6 K=14: 2400000 (sigma,g,e) triples, 0 failures

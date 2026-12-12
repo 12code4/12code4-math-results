@@ -1,0 +1,6 @@
+# x_c = 0x1.1f36c1537a15ap-1 = 2526360071033005/4503599627370496
+# Wmax = 30, classes = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], max theta = 0.7170803522653229
+# max relative width of certified B brackets: 1.463e-13
+# float rho(At^lo) = 1.000001423114214; exact min_a (At v)_a / v_a = 1.000001423114213
+CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 4503599627370496/2526360071033005 = 1.782643606115 >= 1.782643606
+post rc=0 wall=4s

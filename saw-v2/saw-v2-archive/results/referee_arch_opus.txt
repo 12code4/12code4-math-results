@@ -1,0 +1,148 @@
+# referee_arch.py (Opus referee, 2026-10-15), HEAD ebd08fe + uncommitted src/referee_arch.py; owner's PC, Python 3.13.0, each run < 15 s
+## specs
+3-12-12.lat     N=3 classes=6 deg=[3] V-E+F=6-9+3=0 faces/period {3: 2, 12: 1} connected=True  OK
+3-3-3-3-6.lat   N=3 classes=6 deg=[5] V-E+F=6-15+9=0 faces/period {3: 8, 6: 1} connected=True  OK
+3-3-3-4-4.lat   N=2 classes=2 deg=[5] V-E+F=2-5+3=0 faces/period {3: 2, 4: 1} connected=True  OK
+3-3-4-3-4.lat   N=3 classes=4 deg=[5] V-E+F=4-10+6=0 faces/period {3: 4, 4: 2} connected=True  OK
+3-4-6-4.lat     N=4 classes=6 deg=[4] V-E+F=6-12+6=0 faces/period {3: 2, 4: 3, 6: 1} connected=True  OK
+4-6-12.lat      N=5 classes=12 deg=[3] V-E+F=12-18+6=0 faces/period {4: 3, 6: 2, 12: 1} connected=True  OK
+4-8-8.lat       N=3 classes=4 deg=[3] V-E+F=4-6+2=0 faces/period {4: 1, 8: 1} connected=True  OK
+honeycomb.lat   N=2 classes=2 deg=[3] V-E+F=2-3+1=0 faces/period {6: 1} connected=True  OK
+kagome36.lat    N=2 classes=3 deg=[4] V-E+F=3-6+3=0 faces/period {3: 2, 6: 1} connected=True  OK
+ALL SPECS OK
+## auto 33344 5 0 3 7
+own lattice 33344: vertex types from true angles [[3, 3, 4, 4, 3], [4, 3, 3, 3, 4]]
+own automaton 33344 k 5 policy 0 dmax 3 states 176 transitions 570
+  class 0 a_n(PT) [5, 20, 74, 266, 948, 3392, 12118] c_n [5, 20, 74, 266, 948, 3344, 11724] OK
+  class 1 a_n(PT) [5, 20, 74, 266, 948, 3392, 12118] c_n [5, 20, 74, 266, 948, 3344, 11724] OK
+reachable states 176
+float_lam 3.573085023882
+emulated certificate (refine_passes 1): mu <= 2251817909602/630216715961 = 3.5730850239 (rounded up)
+independent CW bracket: 3.573085023882 <= rho <= 3.5730850239
+## auto 33344 8 1 3 9
+own lattice 33344: vertex types from true angles [[3, 3, 4, 4, 3], [4, 3, 3, 3, 4]]
+own automaton 33344 k 8 policy 1 dmax 3 states 3560 transitions 10694
+  class 0 a_n(PT) [5, 20, 74, 266, 948, 3344, 11724, 40850, 142792] c_n [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766] OK
+  class 1 a_n(PT) [5, 20, 74, 266, 948, 3344, 11724, 40850, 142792] c_n [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766] OK
+policy round 0: lam 3.492608911399 switched 2364
+policy round 1: lam 3.478367193584 switched 796
+policy round 2: lam 3.477326939056 switched 68
+policy round 3: lam 3.477314207942 switched 0
+reachable states 3560
+  class 0 a_n(final policy) [5, 20, 74, 266, 948, 3344, 11724, 40854, 142120]
+  class 1 a_n(final policy) [5, 20, 74, 266, 948, 3344, 11724, 40854, 142120]
+float_lam 3.477314207942
+emulated certificate (refine_passes 1): mu <= 713952042033/205317092255 = 3.4773142080 (rounded up)
+independent CW bracket: 3.477314207942 <= rho <= 3.4773142080
+## auto 33344 10 3 5 10
+own lattice 33344: vertex types from true angles [[3, 3, 4, 4, 3], [4, 3, 3, 3, 4]]
+own automaton 33344 k 10 policy 3 dmax 5 states 28272 transitions 81870
+  class 0 a_n(PT) [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766, 490316] c_n [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766, 490316] OK
+  class 1 a_n(PT) [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766, 490316] c_n [5, 20, 74, 266, 948, 3344, 11724, 40850, 141766, 490316] OK
+policy round 0: lam 3.464810944761 switched 29236
+policy round 1: lam 3.453264699988 switched 9992
+policy round 2: lam 3.452023045803 switched 1264
+policy round 3: lam 3.451994969410 switched 160
+policy round 4: lam 3.451993615170 switched 16
+policy round 5: lam 3.451993610966 switched 0
+reachable states 28272
+  class 0 a_n(final policy) [5, 20, 74, 266, 948, 3344, 11724, 40850, 141780, 490532]
+  class 1 a_n(final policy) [5, 20, 74, 266, 948, 3344, 11724, 40850, 141780, 490532]
+float_lam 3.451993610966
+emulated certificate (refine_passes 1): mu <= 201146568815/58269681663 = 3.4519936110 (rounded up)
+independent CW bracket: 3.451993610966 <= rho <= 3.4519936110
+## auto 33344 11 3 5
+own lattice 33344: vertex types from true angles [[3, 3, 4, 4, 3], [4, 3, 3, 3, 4]]
+own automaton 33344 k 11 policy 3 dmax 5 states 80976 transitions 231618
+policy round 0: lam 3.454664698173 switched 89688
+policy round 1: lam 3.444163689609 switched 30428
+policy round 2: lam 3.442773468968 switched 4536
+policy round 3: lam 3.442741129317 switched 300
+policy round 4: lam 3.442740493883 switched 28
+policy round 5: lam 3.442740492270 switched 8
+policy round 6: lam 3.442740492263 switched 0
+reachable states 80976
+float_lam 3.442740492263
+emulated certificate (refine_passes 1): mu <= 32739668975/9509769629 = 3.4427404924 (rounded up)
+independent CW bracket: 3.442740492262 <= rho <= 3.4427404923
+## auto 488 10 0 3 12
+own lattice 488: vertex types from true angles [[8, 8, 4], [4, 8, 8], [4, 8, 8], [8, 4, 8]]
+own automaton 488 k 10 policy 0 dmax 3 states 800 transitions 1380
+  class 0 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3448] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412] OK
+  class 1 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3448] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412] OK
+  class 2 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3448] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412] OK
+  class 3 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3448] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412] OK
+reachable states 800
+float_lam 1.865880088973
+emulated certificate (refine_passes 1): mu <= 228584191105/122507438959 = 1.8658800890 (rounded up)
+independent CW bracket: 1.865880088973 <= rho <= 1.8658800890
+## auto 488 16 1 7 16
+own lattice 488: vertex types from true angles [[8, 8, 4], [4, 8, 8], [4, 8, 8], [8, 4, 8]]
+own automaton 488 k 16 policy 1 dmax 7 states 14464 transitions 23956
+  class 0 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] OK
+  class 1 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] OK
+  class 2 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] OK
+  class 3 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952] OK
+policy round 0: lam 1.846649369951 switched 2152
+policy round 1: lam 1.845079061374 switched 920
+policy round 2: lam 1.844598084748 switched 232
+policy round 3: lam 1.844546696782 switched 32
+policy round 4: lam 1.844546429354 switched 0
+reachable states 14464
+  class 0 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952]
+  class 1 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952]
+  class 2 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952]
+  class 3 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952]
+float_lam 1.844546429354
+emulated certificate (refine_passes 2): mu <= 60295091284/32688302297 = 1.8445464294 (rounded up)
+independent CW bracket: 1.844546429354 <= rho <= 1.8445464294
+## auto 488 20 3 7 18
+own lattice 488: vertex types from true angles [[8, 8, 4], [4, 8, 8], [4, 8, 8], [8, 4, 8]]
+own automaton 488 k 20 policy 3 dmax 7 states 110880 transitions 180756
+  class 0 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] OK
+  class 1 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] OK
+  class 2 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] OK
+  class 3 a_n(PT) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] c_n [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135668] OK
+policy round 0: lam 1.839641854814 switched 24816
+policy round 1: lam 1.838110415266 switched 9448
+policy round 2: lam 1.837687562419 switched 3592
+policy round 3: lam 1.837627194061 switched 640
+policy round 4: lam 1.837620560119 switched 224
+policy round 5: lam 1.837615236128 switched 56
+policy round 6: lam 1.837614867835 switched 24
+policy round 7: lam 1.837614860311 switched 0
+reachable states 110880
+  class 0 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135682]
+  class 1 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135682]
+  class 2 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135682]
+  class 3 a_n(final policy) [3, 6, 12, 22, 42, 80, 152, 284, 536, 988, 1848, 3412, 6352, 11724, 21718, 39952, 73808, 135682]
+float_lam 1.837614860311
+emulated certificate (refine_passes 4): mu <= 177365141692/96519213857 = 1.8376148604 (rounded up)
+independent CW bracket: 1.837614860311 <= rho <= 1.8376148604
+## grid (own side of the Actions comparison, run 38783990214)
+own automaton 488 k 10 policy 1 dmax 7 states 800 transitions 1380 reachable states 800 emulated certificate (refine_passes 1): mu <= 2046056494447/1099511627776 = 1.8608775413 (rounded up) independent CW bracket: 1.860877541226 <= rho <= 1.8608775413 
+own automaton 488 k 12 policy 1 dmax 7 states 2032 transitions 3412 reachable states 2032 emulated certificate (refine_passes 1): mu <= 547201325293/294822741231 = 1.8560349959 (rounded up) independent CW bracket: 1.856034995831 <= rho <= 1.8560349959 
+own automaton 488 k 14 policy 1 dmax 7 states 5128 transitions 8612 reachable states 5128 emulated certificate (refine_passes 1): mu <= 110373399909/59669431784 = 1.8497477957 (rounded up) independent CW bracket: 1.849747795621 <= rho <= 1.8497477957 
+own automaton 488 k 16 policy 1 dmax 7 states 14464 transitions 23956 reachable states 14464 emulated certificate (refine_passes 2): mu <= 60295091284/32688302297 = 1.8445464294 (rounded up) independent CW bracket: 1.844546429354 <= rho <= 1.8445464294 
+own automaton 488 k 10 policy 2 dmax 7 states 800 transitions 1380 reachable states 800 emulated certificate (refine_passes 1): mu <= 553092348957/297221129135 = 1.8608782982 (rounded up) independent CW bracket: 1.860878298139 <= rho <= 1.8608782982 
+own automaton 488 k 12 policy 2 dmax 7 states 2032 transitions 3412 reachable states 2032 emulated certificate (refine_passes 1): mu <= 538835748371/290308920031 = 1.8560771344 (rounded up) independent CW bracket: 1.856077134357 <= rho <= 1.8560771344 
+own automaton 488 k 14 policy 2 dmax 7 states 5128 transitions 8612 reachable states 5128 emulated certificate (refine_passes 1): mu <= 45687076705/24698245274 = 1.8498106323 (rounded up) independent CW bracket: 1.849810632207 <= rho <= 1.8498106323 
+own automaton 488 k 16 policy 2 dmax 7 states 14464 transitions 23956 reachable states 14464 emulated certificate (refine_passes 2): mu <= 180894115585/98065641281 = 1.8446227774 (rounded up) independent CW bracket: 1.844622777363 <= rho <= 1.8446227774 
+own automaton 488 k 10 policy 3 dmax 7 states 800 transitions 1380 reachable states 800 emulated certificate (refine_passes 1): mu <= 176315906641/94748796057 = 1.8608775413 (rounded up) independent CW bracket: 1.860877541226 <= rho <= 1.8608775413 
+own automaton 488 k 12 policy 3 dmax 7 states 2032 transitions 3412 reachable states 2032 emulated certificate (refine_passes 1): mu <= 547201325293/294822741231 = 1.8560349959 (rounded up) independent CW bracket: 1.856034995831 <= rho <= 1.8560349959 
+own automaton 488 k 14 policy 3 dmax 7 states 5128 transitions 8612 reachable states 5128 emulated certificate (refine_passes 1): mu <= 256619162455/138732510081 = 1.8497406434 (rounded up) independent CW bracket: 1.849740643374 <= rho <= 1.8497406434 
+own automaton 488 k 16 policy 3 dmax 7 states 14464 transitions 23956 reachable states 14464 emulated certificate (refine_passes 2): mu <= 147582395498/80010606291 = 1.8445353978 (rounded up) independent CW bracket: 1.844535397725 <= rho <= 1.8445353978 
+own automaton 488 k 16 policy 3 dmax 5 states 14464 transitions 23956 emulated certificate (refine_passes 2): mu <= 181330150798/98288041467 = 1.8448851772 (rounded up) 
+own automaton 33344 k 6 policy 1 dmax 5 states 480 transitions 1522 reachable states 480 emulated certificate (refine_passes 1): mu <= 105988081679/30095897814 = 3.5216786798 (rounded up) independent CW bracket: 3.521678679730 <= rho <= 3.5216786798 
+own automaton 33344 k 7 policy 1 dmax 5 states 1268 transitions 3902 reachable states 1268 emulated certificate (refine_passes 1): mu <= 453543479383/129652879758 = 3.4981365646 (rounded up) independent CW bracket: 3.498136564563 <= rho <= 3.4981365646 
+own automaton 33344 k 8 policy 1 dmax 5 states 3560 transitions 10694 reachable states 3560 emulated certificate (refine_passes 1): mu <= 406214693242/116776925171 = 3.4785527419 (rounded up) independent CW bracket: 3.478552741870 <= rho <= 3.4785527419 
+own automaton 33344 k 9 policy 1 dmax 5 states 9916 transitions 29158 reachable states 9916 emulated certificate (refine_passes 1): mu <= 436879179271/126107888325 = 3.4643287195 (rounded up) independent CW bracket: 3.464328719419 <= rho <= 3.4643287195 
+own automaton 33344 k 6 policy 2 dmax 5 states 480 transitions 1522 reachable states 480 emulated certificate (refine_passes 1): mu <= 1933953488583/548700974242 = 3.5246037084 (rounded up) independent CW bracket: 3.524603708336 <= rho <= 3.5246037084 
+own automaton 33344 k 7 policy 2 dmax 5 states 1268 transitions 3902 reachable states 1268 emulated certificate (refine_passes 1): mu <= 47996253677/13707444683 = 3.5014734539 (rounded up) independent CW bracket: 3.501473453799 <= rho <= 3.5014734538 
+own automaton 33344 k 8 policy 2 dmax 5 states 3560 transitions 10694 reachable states 3560 emulated certificate (refine_passes 1): mu <= 406843010201/116849543099 = 3.4817680875 (rounded up) independent CW bracket: 3.481768087487 <= rho <= 3.4817680875 
+own automaton 33344 k 9 policy 2 dmax 5 states 9916 transitions 29158 reachable states 9916 emulated certificate (refine_passes 1): mu <= 437571265311/126180265937 = 3.4678264629 (rounded up) independent CW bracket: 3.467826462878 <= rho <= 3.4678264629 
+own automaton 33344 k 6 policy 3 dmax 5 states 480 transitions 1522 reachable states 480 emulated certificate (refine_passes 1): mu <= 1872801815285/531849904506 = 3.5212976433 (rounded up) independent CW bracket: 3.521297643218 <= rho <= 3.5212976433 
+own automaton 33344 k 7 policy 3 dmax 5 states 1268 transitions 3902 reachable states 1268 emulated certificate (refine_passes 1): mu <= 554080910692/158444905593 = 3.4969941673 (rounded up) independent CW bracket: 3.496994167262 <= rho <= 3.4969941673 
+own automaton 33344 k 8 policy 3 dmax 5 states 3560 transitions 10694 reachable states 3560 emulated certificate (refine_passes 1): mu <= 406138778697/116787040295 = 3.4776014331 (rounded up) independent CW bracket: 3.477601433087 <= rho <= 3.4776014331 
+own automaton 33344 k 9 policy 3 dmax 5 states 9916 transitions 29158 reachable states 9916 emulated certificate (refine_passes 1): mu <= 287408910233/82982382090 = 3.4634931295 (rounded up) independent CW bracket: 3.463493129426 <= rho <= 3.4634931295 
+own automaton 33344 k 8 policy 3 dmax 3 states 3560 transitions 10694 emulated certificate (refine_passes 1): mu <= 147432733407/42408617252 = 3.4764805590 (rounded up) 

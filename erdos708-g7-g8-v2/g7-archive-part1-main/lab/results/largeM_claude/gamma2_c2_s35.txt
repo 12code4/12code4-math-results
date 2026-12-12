@@ -1,0 +1,8 @@
+# gamma2 types: 1030 (enumerated in 12.6 s), sigma1 = 35, M1 = 7 sigma1^2 = 8575
+# progress 0 / 1030, nodes 1, 12.6 s, {'stage_0': 1, 'closed_H8': 1}
+# progress 200 / 1030, nodes 201, 12.9 s, {'stage_0': 201, 'closed_H8': 96, 'closed_H7': 95, 'closed_H9': 10}
+# progress 400 / 1030, nodes 401, 13.3 s, {'stage_0': 401, 'closed_H8': 163, 'closed_H7': 225, 'closed_H9': 13}
+# progress 600 / 1030, nodes 601, 13.7 s, {'stage_0': 601, 'closed_H8': 279, 'closed_H7': 281, 'closed_H9': 41}
+# progress 800 / 1030, nodes 801, 14.3 s, {'stage_0': 801, 'closed_H8': 382, 'closed_H7': 371, 'closed_H9': 48}
+# progress 1000 / 1030, nodes 1001, 14.8 s, {'stage_0': 1001, 'closed_H8': 500, 'closed_H7': 404, 'closed_H9': 97}
+# done: types 1030, failing types 0, nodes 1030, stats {'closed_H7': 405, 'closed_H8': 523, 'closed_H9': 102, 'stage_0': 1030}, time 14.9 s

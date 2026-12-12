@@ -1,0 +1,3 @@
+LOC_3 c=1/2 n in [60, 1500]: last n with Dstar > 3: 162; max D_A bound above it: 3; 451 s
+LOC_3 c=49/100 n in [60, 1500]: last n with Dstar > 3: 167; max D_A bound above it: 3; 510 s
+LOC_3 c=2021/4200 n in [60, 1500]: last n with Dstar > 3: 183; max D_A bound above it: 3; 472 s

@@ -1,0 +1,8 @@
+dump d=6 K=14 states=4360800 transitions=42028514 max non-root degree=11 threads=2
+float power iteration: rho = 0.998677471202 after 80 iterations
+EXACT CERTIFICATE PASS: P_deg (M'x)_s <= (2^40-2^20) x_s on all 4360799 non-root states; max ratio 0.998677471; x in [363195987535761345, 1152921504606846977]
+Collatz-Wielandt LOWER bound on rho(diag(P/2^40)M'): 0.998677471 (support 4360799 states)
+
+real	0m49.365s
+user	0m55.669s
+sys	0m0.290s

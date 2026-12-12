@@ -1,0 +1,16 @@
++ env KILL_RANK=03421 DUMP=tri18.bin ./pt_lattice_w tri 18
+kill_rank 03421 lattice tri k 18 policy 0 dmax 3 classes 1 bits 3 states 72575575 transitions 191307264
+dumped
+
+real	2m12.013s
+user	2m9.513s
+sys	0m2.345s
++ env 'WCERT=298285227361 328736044292 335346695402 335704208807 335704208807 335704208807' OMP_NUM_THREADS=4 ./w_check tri18.bin
+dump tri18.bin: states 72575575 transitions 191307264, states by degree: 0:5433912 1:10458144 2:16401300 3:20455410 4:12453756 5:7373052 6:1
+weighted float rho 0.999659586537
+refine_passes 4
+max_i (A M x)_i / x_i ~ 0.999660392949 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS
+
+real	0m54.792s
+user	2m35.354s
+sys	0m1.181s

@@ -1,0 +1,18 @@
+file ../../results/window-n-cert-d3.json.gz: d=3 x=20000/186179 = 0.107423501039 (1/x = 9.308950000) U_den=1152921504606846976 ntypes=488
+U>0 check: 0 nonpositive entries
+root types: 64 expected, 0 missing; file root_types set equals expected: True
+closure: 0 child types missing from the file (1.0s)
+compare with my reachable set (488 types): file has 0 extra, lacks 0
+DAG: nodes=5661 edges=43500 (2.8s)
+inequality x*Phi(T) <= U(T): 0 failures out of 488; max ratio 0.9999990762 (type #63 (63, (61, 62, 52, 56, 16, 32))), min ratio 0.9999990762
+total GF at x <= sum of root-type U = 0.911667
+VERDICT: VALID  -> growth(a_N) <= 1/x = 9.308950000  (2.8s)
+file ../../results/window-n-cert-d4.json.gz: d=4 x=1250/17993 = 0.069471461124 (1/x = 14.394400000) U_den=1152921504606846976 ntypes=4786
+U>0 check: 0 nonpositive entries
+root types: 256 expected, 0 missing; file root_types set equals expected: True
+closure: 0 child types missing from the file (71.3s)
+compare with my reachable set (4786 types): file has 0 extra, lacks 0
+DAG: nodes=432166 edges=6199300 (222.4s)
+inequality x*Phi(T) <= U(T): 0 failures out of 4786; max ratio 0.9999992597 (type #253 (253, (253, 246, 250, 210, 226, 66, 130))), min ratio 0.9999992597
+total GF at x <= sum of root-type U = 0.415070
+VERDICT: VALID  -> growth(a_N) <= 1/x = 14.394400000  (223.4s)

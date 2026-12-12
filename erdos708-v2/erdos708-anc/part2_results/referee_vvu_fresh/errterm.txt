@@ -1,0 +1,2 @@
+# (1) exact worst deficit over all windows, primitive 4-antichains max <= 40, lcm <= 5000000: 43375 sets (0 skipped for lcm), violations of deficit <= E(V): 0 []; largest deficit 1902/161 = 11.8137 at (11, 23, 34, 35) (E = 14.7947); 37 s
+# (2) random 4-antichains (elements < 1500), random windows (M <= 6000), direct count: 20000 tests, violations 0 []; least slack 11.2425 at ((72, 182, 646, 1312), 4149, 953078); 21 s

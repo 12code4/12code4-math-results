@@ -1,0 +1,2 @@
+d=4 x=1250/17993 (1/x=14.3944) types=4786 failures=0 max x*Phi/U=0.9999992597 (1s)
+wrote ../../results/window-n-cert-d4.json.gz

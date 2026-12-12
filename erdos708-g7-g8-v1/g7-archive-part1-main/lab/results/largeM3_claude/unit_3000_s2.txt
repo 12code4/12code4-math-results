@@ -1,0 +1,1 @@
+# unit 3000 seed 2: {'7sA': 2950, '7sB': 2951, 'exact': 2993, 'exact_pack': 2513, 'sm': 3000} cpu 90.8 s

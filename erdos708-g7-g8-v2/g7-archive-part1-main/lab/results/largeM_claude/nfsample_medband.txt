@@ -1,0 +1,1 @@
+# medband M in [10000, 1000000] seed 5: {'H7': 841, 'H8': 5, 'M_tried': 53, 'leaves': 4901584, 'sets': 846, 'stage0': 846}  (110.2 s)

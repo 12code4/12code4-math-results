@@ -1,0 +1,10 @@
+n=63450713 (incl. root) K=18  P1..P5 = 217846607611 244140028823 251692560454 253950311747 254202803822
+non-root degree counts 0..5: 196244 1668665 6351489 15589524 25117192 14527598 ; root degree 6
+iter 25: ratio over states with x>1e-280: min 0.999370513917 max 0.999413037305
+iter 50: ratio over states with x>1e-280: min 0.999386669085 max 0.999386669301
+iter 57: ratio over states with x>1e-280: min 0.999386669261 max 0.999386669269
+float vector: max 1, min positive 1.820e-04, exact zeros 211699 ; float rho in [0.999386669261, 0.999386669269] restricted to positive support (lower bound valid, upper bound only if no zeros matter)
+fix-up sweep 1: raised 0 entries
+EXACT CHECK: states checked 63450712 (all non-root: yes), degree-0 states among them 196244, x<=0 entries 0, violations 0
+x range: min 1 max 1152921504606846976 ; max ratio P_deg (Mx)_s / (2^40 x_s) = 0.999386669266 ; theta = 1-2^-20 = 0.999999046326
+RESULT: CERTIFICATE VERIFIED (exact integer arithmetic)

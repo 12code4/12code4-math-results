@@ -1,0 +1,7 @@
+window-check-cert-d3.json.gz: d=3 rule=window types=894 x=100000/926197 1/x=9.26197000 U_den=1152921504606846976
+root types: mine=64 cert=64 identical=True all in cert=True
+  0/894 types, 0s, transitions memo 0
+inequality x*Phi(U) <= U: failures=0, U<=0 entries=0, max ratio=0.999999625815 at (31, (29, 30, 20, 24, 16))
+closure: reachable types=894, reachable but not in cert=0, missing lookups during check=0; cert types not reachable=0
+1/x = 926197/100000 = 9.2619700000; time 67s
+VERDICT: PASS

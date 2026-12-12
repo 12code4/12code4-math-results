@@ -1,0 +1,10 @@
+## (a) series, W <= 8, n <= 15, classes 0 1 2 3 4 5
+# BR vs SER: 96 common keys, coefficients compared up to the common length
+# BR vs LSER: 96 common keys, coefficients compared up to the common length
+SERIES OK mismatches=0
+STRUCT lines with stage_mismatch != 0 or closed != 1 or dropped != 0: 0 of 48
+RES lines (lean_cert vs eval_cert at 0x1.39434c6fff2c8p-2): 48 of 48 bit-identical
+## (b) containment at x = 0x1p-3 (--lean --lean2 1 --cert 8, rc=0)
+CONTAIN OK keys=96 failures=0 teeth=0
+## (b) containment at x = 0x1p-5 (--lean --lean2 1 --cert 8, rc=0)
+CONTAIN OK keys=96 failures=0 teeth=18

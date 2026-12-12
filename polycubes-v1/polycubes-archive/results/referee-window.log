@@ -1,0 +1,34 @@
+Referee of the window grammar (notes/referee-window.md), 2026-12-07. Cloud container, Linux x86_64, 4 cores, Python 3 + python-flint 0.9.0. Not a git repo (no commit hash).
+
+$ cd src/window && time python3 cert.py verify ../../results/window-cert-d3A.pkl.gz
+d=3 kind=A: states=549 pairs=4240 dpnodes=25237 terms=219476 build 105.9s
+d=3 kind=A: exact check ok=True fails=0 worst=0.999997999999; bound 9.26224 >= 1/x: True
+real 1m46.6s
+
+$ cd src/window_check && time python3 verify_cert.py ../../results/window-check-cert-d3.json.gz ../../results/window-check-cert-d2.json.gz
+../../results/window-check-cert-d3.json.gz: d=3, 894 types, closure OK, x*Phi(U) <= U OK (max ratio 0.999999625815), x = 100000/926197 (1/x = 9.26197000), total GF(x) <= 0.940460, 226.8s
+../../results/window-check-cert-d2.json.gz: d=2, 46 types, closure OK, x*Phi(U) <= U OK (max ratio 0.999999303620), x = 25000/115251 (1/x = 4.61004000), total GF(x) <= 4.143761, 0.1s
+real 3m46.9s
+
+$ cd src/window && python3 ../referee_window/series_lead.py 2 11
+lead recursion series d=2: [1, 4, 18, 76, 315, 1300, 5372, 22280, 92838, 388744, 1635614] 0.2s
+$ cd src/window && python3 ../referee_window/series_lead.py 3 8
+lead recursion series d=3: [1, 6, 45, 344, 2670, 21018, 167598, 1352132] 114.2s (incl. 108s DAG build)
+
+$ cd src/referee_window && python3 direct.py 2 8 ; python3 direct.py 3 8
+direct d=2 N=8: [1, 4, 18, 76, 315, 1300, 5372, 22280] 0.7s
+direct d=3 N=8: [1, 6, 45, 344, 2670, 21018, 167598, 1352132] 86.1s
+
+$ cd src/window_check && python3 -c "from grammar import build, series; print(series(build(3,verbose=False),8))"
+checker recursion d=3: [1, 6, 45, 344, 2670, 21018, 167598, 1352132] 5.7s
+
+$ cd src/referee_window && python3 brute_check.py 2 10 ; python3 brute_check.py 3 8
+d=2 N=10: counts [1, 2, 6, 19, 63, 216, 760, 2725, 9910, 36446] total 50148, nodes 482480, violations 0, distinct codes 50148 (injective: True), 6.2s
+d=3 N=8: counts [1, 3, 15, 86, 534, 3481, 23502, 162913] total 190535, nodes 1491770, violations 0, distinct codes 190535 (injective: True), 27.3s
+
+$ cd src/window && python3 ../referee_window/lead_at.py 9.2620
+(first attempt had x' < x by mistake -> fixed point at x' is not a supersolution at x; failed as expected, discarded)
+d=3 kind=A: states=549 pairs=4240 dpnodes=25237 terms=219476 build 95.3s
+x'=0.107968257396: iterations 15308, converged=True
+exact check of lead recursion at x = 500/4631 (1/x = 9.262000): ok=True worst=0.999998000004 fails=0  130s
+(U not saved; reproducible by rerunning the script.)

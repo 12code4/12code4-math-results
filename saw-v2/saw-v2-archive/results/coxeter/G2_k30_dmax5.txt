@@ -1,0 +1,25 @@
+group G2: orders of s_i s_j: m01=2 m02=3 m12=6  K 30 DMAX 5
+states 3549439 build 11.8s
+a_n(plain): 3 6 12 22 42 78 146 264 490 894 1646 3012 5528 10086 18476 33648 61472 111702 203552 368872 670538 1213118 2201208 3980380 7214200 13044916 23627064 42714902 77316682 139695536
+round 0 iters 184 lam 1.808426862879 switched 899714 [15s]
+round 1 iters 155 lam 1.807271637611 switched 387637 [18s]
+round 2 iters 140 lam 1.807003036346 switched 164344 [21s]
+round 3 iters 132 lam 1.806928648856 switched 60085 [23s]
+round 4 iters 144 lam 1.806916785967 switched 23510 [26s]
+round 5 iters 130 lam 1.806914708261 switched 9720 [29s]
+round 6 iters 102 lam 1.806914258769 switched 6181 [30s]
+round 7 iters 92 lam 1.806914181451 switched 3066 [32s]
+round 8 iters 101 lam 1.806914168073 switched 1741 [34s]
+round 9 iters 85 lam 1.806914162952 switched 884 [35s]
+round 10 iters 96 lam 1.806914162312 switched 456 [37s]
+round 11 iters 64 lam 1.806914162234 switched 192 [38s]
+round 12 iters 64 lam 1.806914162228 switched 40 [39s]
+round 13 iters 51 lam 1.806914162228 switched 7 [40s]
+round 14 iters 51 lam 1.806914162228 switched 16 [41s]
+round 15 iters 51 lam 1.806914162228 switched 3 [42s]
+round 16 iters 51 lam 1.806914162228 switched 0 [43s]
+reachable 3549439
+refine passes 6
+float_lam 1.806914162228
+certified mu <= 2282984320/1263471374 = 1.8069141629 (rounded up)
+wall 43.2s

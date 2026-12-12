@@ -1,0 +1,47 @@
+# start 2026-12-07T09:05:08Z 4.8^2 k32 (arch_c, u128 keys)
+arch-c 4-8-8.lat k 32 policy 3 dmax 7 classes 4 states 65081184 transitions 104579196 build 204.4s
+round 0 iters 187 lam 1.828421349611 switched 19482264
+round 1 iters 168 lam 1.827392104047 switched 7880824
+round 2 iters 172 lam 1.827124373759 switched 3484656
+round 3 iters 155 lam 1.827042865203 switched 1398000
+round 4 iters 143 lam 1.827027461440 switched 556056
+round 5 iters 133 lam 1.827025456111 switched 246608
+round 6 iters 128 lam 1.827024904433 switched 113192
+round 7 iters 105 lam 1.827024768347 switched 55592
+round 8 iters 91 lam 1.827024745919 switched 25488
+round 9 iters 70 lam 1.827024744859 switched 12864
+round 10 iters 68 lam 1.827024744768 switched 6280
+round 11 iters 60 lam 1.827024744764 switched 3840
+round 12 iters 51 lam 1.827024744764 switched 3816
+round 13 iters 51 lam 1.827024744764 switched 3400
+round 14 iters 51 lam 1.827024744764 switched 736
+round 15 iters 51 lam 1.827024744764 switched 72
+round 16 iters 51 lam 1.827024744764 switched 0
+reachable 65081184
+refine passes 8
+float_lam 1.827024744764
+certified mu <= 1189643569/651137086 = 1.8270247458 (rounded up)
+claim 1189643569/651137086: refine passes 1; violating rows 0 -> CERTIFIED (exact, our automaton)
+cpu 1752.4s
+# peak_rss_GB 3.379 wall 1766 s rc 0
+# start 2026-12-07T09:34:33Z 3^3.4^2 k17
+arch-c-lean 3-3-3-4-4.lat k 17 policy 3 dmax 5 classes 2 states 56222852 transitions 156436050 build 273.2s
+round 0 iters 100 lam 3.418553439971 switched 64164316
+round 1 iters 98 lam 3.410806645728 switched 25641780
+round 2 iters 91 lam 3.409403919397 switched 6506012
+round 3 iters 73 lam 3.409331369485 switched 1256504
+round 4 iters 68 lam 3.409328985870 switched 192484
+round 5 iters 55 lam 3.409328913988 switched 28752
+round 6 iters 51 lam 3.409328912564 switched 3560
+round 7 iters 51 lam 3.409328912528 switched 508
+round 8 iters 51 lam 3.409328912527 switched 24
+round 9 iters 51 lam 3.409328912527 switched 24
+round 10 iters 51 lam 3.409328912527 switched 0
+reachable 56222852
+refine passes 5
+float_lam 3.409328912527
+certified mu <= 5313547286/1558531729 = 3.4093289134 (rounded up)
+claim 5313547286/1558531729: refine passes 1; violating rows 0 -> CERTIFIED (exact, our automaton)
+cpu 1484.9s
+# peak_rss_GB 3.018 wall 1495 s rc 0
+# end 2026-12-07T09:59:28Z

@@ -1,0 +1,16 @@
+# R51 CPU ledger (core-s, child CPU)
+0.01 gs rc 0 wall 0.0 tlim 120 Sat Nov 28 05:19:29 2026
+0.03 st rc 0 wall 0.0 tlim 120 Sat Nov 28 05:20:09 2026
+2.48 audit rc 0 wall 2.5 tlim 600 Sat Nov 28 05:20:12 2026
+0.04 t_432_440 rc 0 wall 0.0 tlim 300 Sat Nov 28 05:20:18 2026
+0.31 t_432_np rc 0 wall 0.3 tlim 300 Sat Nov 28 05:20:19 2026
+8.78 c_prune_settled rc 0 wall 9.0 tlim 1800 Sat Nov 28 05:20:45 2026
+3.81 cmp_prune rc 0 wall 3.9 tlim 600 Sat Nov 28 05:21:03 2026
+123.47 c_noprune_settled rc 0 wall 124.6 tlim 2400 Sat Nov 28 05:23:14 2026
+3.88 cmp_noprune rc 0 wall 4.0 tlim 600 Sat Nov 28 05:23:24 2026
+3.18 dump rc 0 wall 3.2 tlim 600 Sat Nov 28 05:23:46 2026
+2.30 dp_timing20k rc 0 wall 2.3 tlim 600 Sat Nov 28 05:23:54 2026
+238.23 dp_all_base rc 0 wall 246.4 tlim 2400 Sat Nov 28 05:28:05 2026
+4.60 gexempt rc 0 wall 6.7 tlim 900 Sat Nov 28 05:28:54 2026
+266.18 dp_all_nobase rc 0 wall 295.0 tlim 2400 Sat Nov 28 05:33:55 2026
+700.00 dp_h9_zk killed by hand at 55350/175298 sets (ledger line lost with the driver; upper bound = wall 05:33:55-05:45:35, 1 process)

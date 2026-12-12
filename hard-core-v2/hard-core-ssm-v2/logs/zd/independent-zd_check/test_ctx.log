@@ -1,0 +1,21 @@
+test_ctx d=3 ranks="9 7 1 3 5 4  9 5 7 1 3 0 0" Lmax=4 Pmax=6: 30 canonical stored strings, 468254 histories, 93 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+test_ctx d=4 ranks="3 0 1 2 2 2 2 2  1 0 0 0 0 0 0 0 0" Lmax=4 Pmax=6: 31 canonical stored strings, 3756759 histories, 133 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+test_ctx d=5 ranks="3 0 1 2 2 2 2 2 2 2  1 0 0 0 0 0 0 0 0 0 0" Lmax=4 Pmax=6: 31 canonical stored strings, 17128507 histories, 165 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+test_ctx d=6 ranks="3 0 1 2 2 2 2 2 2 2 2 2  1 0 0 0 0 0 0 0 0 0 0 0 0" Lmax=4 Pmax=6: 31 canonical stored strings, 57187935 histories, 197 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+test_ctx d=4 ranks="9 1 3 5 7 5 7 4  9 5 7 1 3 1 3 0 0" Lmax=5 Pmax=7: 139 canonical stored strings, 113128630 histories, 945 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+test_ctx d=6 ranks="9 1 3 5 7 5 7 5 7 5 7 4  9 5 7 1 3 1 3 1 3 1 3 0 0" Lmax=4 Pmax=6: 31 canonical stored strings, 57187935 histories, 201 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 0
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0
+test_ctx d=4 ranks="9 7 1 3 5 2 4 8  9 5 7 1 3 2 4 8 6" Lmax=4 Pmax=6: 31 canonical stored strings, 3756759 histories, 145 certain (j,y) pairs
+  soundness failures (certain but some real history does not kill): 46
+  exactness gaps (every real history with prefix <= Pmax kills, table not certain): 0

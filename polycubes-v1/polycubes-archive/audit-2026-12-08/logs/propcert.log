@@ -1,0 +1,12 @@
+d= 2 cond OK  worst ratio 0.999999999558 at (P,r)=(0, 0)  1/x=4.701911606 decimal 4.701913 >=1/x:True table=4.701913 K=2.9189485 (table 2.919, rounded up ok: True)  B-S formula 5.9365637
+d= 3 cond OK  worst ratio 0.999999999796 at (P,r)=(1, 0)  1/x=9.425874315 decimal 9.425876 >=1/x:True table=9.425876 K=2.805516 (table 2.8056, rounded up ok: True)  B-S formula 11.123127
+d= 4 cond OK  worst ratio 0.999999999874 at (P,r)=(2, 0)  1/x=14.504793083 decimal 14.504795 >=1/x:True table=14.504795 K=2.688127 (table 2.6882, rounded up ok: True)  B-S formula 16.476358
+d= 5 cond OK  worst ratio 0.999999999911 at (P,r)=(3, 0)  1/x=19.735432263 decimal 19.735434 >=1/x:True table=19.735434 K=2.6026043 (table 2.6027, rounded up ok: True)  B-S formula 21.871255
+d= 6 cond OK  worst ratio 0.999999999932 at (P,r)=(4, 0)  1/x=25.040111830 decimal 25.040113 >=1/x:True table=25.040113 K=2.5409133 (table 2.541, rounded up ok: True)  B-S formula 27.282818
+d= 7 cond OK  worst ratio 0.999999999945 at (P,r)=(5, 0)  1/x=30.385561661 decimal 30.385563 >=1/x:True table=30.385563 K=2.4951351 (table 2.4952, rounded up ok: True)  B-S formula 32.702715
+d= 8 cond OK  worst ratio 0.999999999954 at (P,r)=(6, 0)  1/x=35.755613031 decimal 35.755615 >=1/x:True table=35.755615 K=2.4600906 (table 2.4601, rounded up ok: True)  B-S formula 38.127374
+d= 9 cond OK  worst ratio 0.999999999961 at (P,r)=(7, 0)  1/x=41.141571963 decimal 41.141573 >=1/x:True table=41.141573 K=2.4324999 (table 2.4325, rounded up ok: True)  B-S formula 43.555009
+d=10 cond OK  worst ratio 0.999999999966 at (P,r)=(8, 0)  1/x=46.538380218 decimal 46.538382 >=1/x:True table=46.538382 K=2.4102793 (table 2.4103, rounded up ok: True)  B-S formula 48.984628
+d=11 cond OK  worst ratio 0.999999999970 at (P,r)=(9, 0)  1/x=51.942906190 decimal 51.942908 >=1/x:True table=51.942908 K=2.3920153 (table 2.3921, rounded up ok: True)  B-S formula 54.415637
+d=12 cond OK  worst ratio 0.999999999973 at (P,r)=(10, 0)  1/x=57.353111940 decimal 57.353113 >=1/x:True table=57.353113 K=2.3767478 (table 2.3768, rounded up ok: True)  B-S formula 59.847655
+ALL PASS

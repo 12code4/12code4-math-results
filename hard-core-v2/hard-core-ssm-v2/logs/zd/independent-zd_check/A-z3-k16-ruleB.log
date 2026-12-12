@@ -1,0 +1,19 @@
+d=3 K=16 ranks="9 7 1 3 5 4  9 5 7 1 3 0 0"
+states (incl. root) = 4520222
+transitions with multiplicity = 16759811
+distinct (state,target) pairs = 16741091
+degree histogram (non-root): 0:12037 1:111086 2:440500 3:1104262 4:1806747 5:1045589 6:0  root deg 6
+build cpu seconds = 10.3
+a_n: 6 30 150 702 3222 14358 64014 281454 1238478 5407662 23624190 102712806 446756742 1937332902 8411665398 36476227254
+dump written: out/z3-k16-ruleB.dump
+
+real	0m10.871s
+user	0m10.607s
+sys	0m0.164s
+dump d=3 K=16 states=4520222 transitions=16759811 max non-root degree=5 threads=2
+float power iteration: rho = 4.338399771299 after 107 iterations
+EXACT Collatz-Wielandt bound: growth <= 4891486207298436229 / 1127486277235115137 = 4.338399771298 (attained at state 2)
+
+real	0m23.874s
+user	0m37.135s
+sys	0m0.167s

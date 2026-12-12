@@ -1,0 +1,25 @@
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           6           0           0           7
+Swap:              0           0           0
+4
+7350cc7c69c3592b7ac905cb1c62223fcef669f2
+CERTRUN 4-8-8 W=116 time=0.5s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5021603715987273 = 1.793689778041 >= 1.793689778
+CERTRUN 4-8-8 W=118 time=0.5s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 2251799813685248/1254977459938873 = 1.794295025661 >= 1.794295025
+CERTRUN 4-8-8 W=126 time=0.9s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5015912314362717 = 1.795725022734 >= 1.795725022
+CERTRUN 4-8-8 W=134 time=1.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5014633720700929 = 1.796182883220 >= 1.796182883
+CERTRUN 4-8-8 W=136 time=1.2s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 562949953421312/313337695263583 = 1.796623776618 >= 1.796623776
+CERTRUN 4-8-8 W=144 time=2.3s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5010439433388179 = 1.797686485285 >= 1.797686485
+CERTRUN 4-8-8 W=152 time=3.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 562949953421312/313092330090733 = 1.798031760338 >= 1.798031760
+CERTRUN 4-8-8 W=154 time=3.3s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 4503599627370496/2504273672801373 = 1.798365600487 >= 1.798365600
+CERTRUN 4-8-8 W=162 time=6.7s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 2251799813685248/1251568146144983 = 1.799182745759 >= 1.799182745
+CERTRUN 4-8-8 W=170 time=9.3s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 2251799813685248/1251381343084499 = 1.799451323235 >= 1.799451323
+CERTRUN 4-8-8 W=172 time=10.4s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 2251799813685248/1251200186990823 = 1.799711858341 >= 1.799711858
+CERTRUN 4-8-8 W=180 time=22.4s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5003006204692705 = 1.800357402374 >= 1.800357402
+CERTRUN 4-8-8 W=188 time=26.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5002411113933639 = 1.800571574306 >= 1.800571574
+CERTRUN 4-8-8 W=190 time=23.6s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/5001832423611203 = 1.800779892629 >= 1.800779892
+CERTRUN 4-8-8 W=198 time=49.6s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 562949953421312/312524054099443 = 1.801301199178 >= 1.801301199
+CERTRUN 4-8-8 W=206 time=68.6s :: NOT CERTIFIED (At^lo v >= v fails)
+CERTRUN 4-8-8 W=208 time=65.6s :: NOT CERTIFIED (At^lo v >= v fails)
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           6           0           0           7
+Swap:              0           0           0

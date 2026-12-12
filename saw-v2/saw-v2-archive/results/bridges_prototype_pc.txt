@@ -1,0 +1,63 @@
+# Z^2 Kesten lower bounds by strip transfer matrix evaluated at a point (prototype)
+# Code: src/bridges_tm.py (uncommitted working tree on top of fa66004), tests: tests/test_bridges_tm.py
+# Machine: owner's PC (Windows 11, Python 3.13, numpy 2.5.4), single thread. Every run < 30 s,
+# total compute for this session ~ 100 s.  Date 2026-10-15.
+# Method: notes/lower-bound-opus.md.  B_l(x) for l <= L by forward row iteration with outward-rounded
+# float intervals and the row-ratio tail certificate (Lemma 4); A_l by the interval renewal recursion in
+# exact rationals; certified sum_{l<=L} A_l(x_c) >= 1 at the double x_c, bound = floor_9(1/x_c).
+
+## 1. Cross-checks
+python bridges_tm.py --check 6 19          (13.6 s)
+  b_{n,l} from the transfer matrix == brute-force DFS for all l <= 6, n <= 19        ALL OK
+  a_{n,l} from recursion (R) == brute-force irreducible count (crossing test)          ALL OK
+  sample: l=2 b: 0,1,4,8,12,18,28,48,80,134,216,352,...   a: 0,0,0,0,0,2,8,24,52,102,180,312,...
+          l=3 a: first nonzero a_{9,3} = 2, then 14, 74, 270, ...  (a_{n,l} = 0 for n < 3l)
+Row matrix (StripTM) and cell-by-cell factorisation (CellTM) give identical bounds for L <= 8.
+N-truncated series route (independent: float series -> polynomial recursion -> root) converges to the
+point-evaluated value (L = 6: N = 240 differs by 2e-14).
+
+## 2. Certified bounds  (python bridges_tm.py --bounds 10, 16.9 s; L = 11 by --single 11 0.381691, 13.4 s)
+ L   mu >=          x_c (double)            boundary/mid states  nnz/row    rows  theta_row  A_L(x_c)   B_L(x_c)
+ 1   2.414213562    0.41421356237326074            1/1                 -       -      -      1.000      1.000   (= 1+sqrt2)
+ 2   2.517367275    0.3972404066084888             7/14               39      56   0.5550   7.917e-02  0.9271
+ 3   2.558357607    0.3908757701371825            17/34              144      75   0.6424   3.937e-02  0.8719
+ 4   2.579607528    0.3876558696909516            42/84              484      93   0.7014   2.398e-02  0.8301
+ 5   2.592451078    0.38573534063930215          106/212            1553     112   0.7439   1.641e-02  0.7969
+ 6   2.600986905    0.384469448072772            272/544            4849     130   0.7759   1.207e-02  0.7696
+ 7   2.607035935    0.3835773748095616           708/1416          14886     149   0.8009   9.324e-03  0.7465
+ 8   2.611526247    0.38291784394223133         1865/3730          45199     167   0.8208   7.457e-03  0.7266
+ 9   2.614978826    0.3824122741476481          4963/9926         136238     186   0.8372   6.124e-03  0.7091
+10   2.617707854    0.38201359957580755        13323/26646        408601     204   0.8508   5.135e-03  0.6936
+11   2.619913584    0.3816919786724915         36037/72074       1221234     192*  0.8623       -          -
+  (* L = 11 certified with rtol 1e-12 and x_c = root*(1+1e-9); float root gives 1/x = 2.619913587)
+  rows = rows iterated until the certified tail < rtol * B_L (rtol 1e-14);  theta_row = certified
+  row-ratio bound (Lemma 4).  Interval widths of every B_l < 1e-12 relative.
+
+## 3. Length truncation (Jensen's eq. (4)) vs point evaluation   (--ntrunc 6 240; and L = 4..7)
+L = 6:  N = 18, 24, 36, 48, 60, 90, 120, 240  ->  loss 4.7e-2, 2.8e-2, 8.3e-3, 2.0e-3, 4.6e-4, 9.4e-6, 1.8e-7, 2e-14
+At Jensen's ratio N = 250 L / 15:
+  L = 4 (N = 67): loss 1.28e-6;  L = 5 (N = 83): 1.99e-6;  L = 6 (N = 100): 2.54e-6;  L = 7 (N = 117): 3.19e-6
+  -> roughly linear in L; extrapolated loss at L = 15, N = 250: ~ 1e-5  [heuristic]
+
+## 4. Extrapolation in L (mu = 2.63815853032790, Jacobsen-Scullard-Guttmann 2016, [literature])
+ gap g(L) = mu - bound(L);  local exponent a(L) = log(g(L)/g(L+1)) / log((L+1)/L)
+  2->3 1.0224   3->4 1.0763   4->5 1.1098   5->6 1.1338   6->7 1.1522   7->8 1.1668
+  8->9 1.1788   9->10 1.1889  10->11 1.1974
+ fit a(L+1/2) = a_inf - c/(L+1/2) on the last three: a_inf = 1.276, c = 0.829
+ predictions                  L=15      L=16      L=17      L=18      L=19      L=20
+   a_inf - c/L fit          2.625629  2.626580  2.627409  2.628138  2.628784  2.629359
+   constant a = 1.1974      2.625574  2.626510  2.627325  2.628042  2.628676  2.629241
+   a -> 4/3 linearly in 1/L 2.625669  2.626630  2.627470  2.628208  2.628861  2.629443
+ Jensen 2004, L = 15, N = 250: 2.625622  (validates the fit to ~5e-6)
+ Prediction from L <= 10 for L = 11 was 2.619920; certified 2.619913584.
+ State counts: S(L) * L / 3^L = 1.89, 2.07, 2.18, 2.24, 2.27, 2.27, 2.27, 2.26, 2.24 (L = 3..11)
+
+## 5. Column-insertion tail (Theorem 2), float evaluation, not certified  (--insertion 7, 2.4 s)
+ L   Kesten         with tail       gain     best k  tail/A_L
+ 2   2.517367275    2.522214617    4.85e-3     1     0.0612
+ 3   2.558357607    2.560211888    1.85e-3     1     0.0548
+ 4   2.579607529    2.580556516    9.49e-4     3     0.0519
+ 5   2.592451079    2.593020002    5.69e-4     1     0.0501
+ 6   2.600986905    2.601362872    3.76e-4     1     0.0489
+ 7   2.607035935    2.607301290    2.65e-4     1     0.0481
+ (tail = sum_{j=1,2} A_L^{(k)}(x, x^j); gain ~ 6% of one span step)

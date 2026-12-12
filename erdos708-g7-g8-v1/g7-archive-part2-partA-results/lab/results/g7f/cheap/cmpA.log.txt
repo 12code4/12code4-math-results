@@ -1,0 +1,4 @@
+# RESULT: M = 99 closed (BAD 0), job J5 (schedule A comparison: 11c,17c,23c,11,17,23, cap 3e5, g7f_window2 --refl), 225 s; its K ids overlap cmpB, so it is not used as a seed and its cert file is not committed; code: commit 2e7eafe; machine: cloud container, 4 cores (1 core per part, at most 2 at a time); 2026-11-27
+# g7f_front3 MLO=99 MHI=99 part=0/1 win=g7f_window2 --refl PF=23 T=9 sched=11c=300000,17c=300000,23c=300000,11,17,23 cached_cores=32261 seeds=['../results/g7f/strip/main', '../results/g7f/front2/prod'] start 2026-11-27 03:32:02 UTC
+M 99 PF 23 pool 64 fine 49375 bad 0 nodes 147454771 cert_11 3 cert_11c 27936 cert_17 52 cert_17c 21378 cert_23c 6 infFAIL_11 13 q11_FAIL 3 q11_OK 2 q11c_CAP 3 q11c_FAIL 443 q11c_OK 540 q17_OK 24 q17c_CAP 27 q17c_OK 3980 q23c_CAP 47 q23c_OK 6 front 2.1 query 223.0 wall 225.0
+# CLOSED in this invocation: 99; still to do in this part: -

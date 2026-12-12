@@ -1,0 +1,9 @@
+window-n-cert-d4.json.gz: d=4 rule=N types=4786 x=1250/17993 1/x=14.39440000 U_den=1152921504606846976
+root types: mine=256 cert=256 identical=True all in cert=True
+  0/4786 types, 0s, transitions memo 0
+  2000/4786 types, 119s, transitions memo 269634
+  4000/4786 types, 124s, transitions memo 288372
+inequality x*Phi(U) <= U: failures=0, U<=0 entries=0, max ratio=0.999999259671 at (253, (253, 246, 250, 210, 226, 66, 130))
+closure: reachable types=4786, reachable but not in cert=0, missing lookups during check=0; cert types not reachable=0
+1/x = 17993/1250 = 14.3944000000; time 160s
+VERDICT: PASS

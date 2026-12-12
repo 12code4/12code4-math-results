@@ -1,0 +1,8 @@
+state sets identical: True
+stored (src, e) pairs not matching my (allowed step, dst): 0
+states whose (dst -> total mult) differ from rebuild: 0
+merged transitions (mult>1): 736 ; of these, groups not equal to the stabiliser orbit of e: 0
+states whose weight keys != allowed steps: 0
+ALL OK
+
+[exited with code 0]

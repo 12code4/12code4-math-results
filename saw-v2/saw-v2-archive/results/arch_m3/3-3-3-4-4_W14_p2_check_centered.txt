@@ -1,0 +1,9 @@
+   # bridges_per: problems/saw-connective/src/lattices/3-3-3-4-4.lat N=2 C=2 h=0x+1y off=0,0 s=1x+0y starts=0 threads=1
+   x = 0x1.334f79b3e410ap-2 = 2703131311808645/9007199254740992; 1/x = 9007199254740992/2703131311808645 = 3.332135296347976
+   floor9(1/x) = 3332135296e-9 (exact);  Wmax = 14; classes [0, 1]; 26 CERT + 2 LOW
+   max relative bracket width (W < Wmax) = 2.772e-13
+   [centered] M v >= v exactly: True;  min ratio - 1 = 8.4158e-06;  A^lo<0 entries: 0;  reserve delta = 1.740e-07 (627695.7x widths)
+   centered certificate vector v = [8166155846127481/18014398509481984, 4924121331677251/9007199254740992]
+   [naive   ] M v >= v exactly: True;  min ratio - 1 = 8.4157e-06;  A^lo<0 entries: 0;  reserve delta = 2.588e-09 (9334.9x widths)
+   >>> HOLDS (centered): mu >= 1/x >= 3.332135296
+centered rc=0

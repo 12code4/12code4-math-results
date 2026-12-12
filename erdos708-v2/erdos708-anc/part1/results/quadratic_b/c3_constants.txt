@@ -1,0 +1,7 @@
+K(7/4,1/9) = 593/20412 0.02905153831079757
+min K(3e,e), e in (0,1/9] grid step 1/9000: 0.8010973936899863
+K(7/4,e) decreasing on grid: True
+K(3e,e) decreasing on grid: True
+rI at sqrt n = 9: 1/28 0.03571428571428571
+p2a: R coeff >= 0.221687  sqrt(n) coeff <= 1.066989  value at n=81 (R=n): 7.353746
+p2b at n=81: 17.236352085016744

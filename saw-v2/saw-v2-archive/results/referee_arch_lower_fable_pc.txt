@@ -1,0 +1,55 @@
+# Referee (Claude Fable) runs for review-arch-lower-fable.md, 2026-10-15
+# machine: owner's PC (Windows 11, 16 threads), PC switch OFF: Python 3.13 only plus the prebuilt bper.exe
+#   (WinLibs gcc 16.2, -O2 -fopenmp -frounding-math, built by the Opus agent from commit ebd4aa6, whose
+#   bridges_per.c is byte-identical to wip/arch-saw-lower HEAD 7350cc7); every run < 15 s, ~70 s CPU in total.
+# code: branch wip/arch-lower-referee, problems/saw-connective/src/referee_arch_lower_fable/
+# certificates checked: results/bridges_per_cert_{33336,33344,33434,3464,4612}_pc.txt (commit ebd4aa6) and the four
+#   Actions blocks extracted from main b324092:results/bridges_per_actions_run38831424434_A.txt (commit c51d4b8),
+#   stored as src/referee_arch_lower_fable/certs/cert_*_run38831424434.txt
+#
+# ---------------------------------------------------------------- 1. brute force (definitions) vs bper --series
+# bper.exe LAT HA HB SC SD --series WMAX NMAX > ser.txt ; python brute_fable.py LAT HA HB [--off] --wmax --nmax --ser ser.txt
+3-4-6-4   h=(1,0)  W<=6 n<=14 : 448 nonzero b cells, 252 a cells, 97780 bridges, 18800 irreducible; renewal identity ALL OK; vs TM 728 cells ALL OK (0.6 s)
+3-3-3-4-4 h=(0,1)  W<=3 n<=9  : 48 b cells, 32 a cells, 8059 bridges, 1727 irreducible; renewal ALL OK; vs TM 54 cells ALL OK
+3-3-3-3-6 h=(1,1)  W<=3 n<=8  : 179 b cells, 130 a cells, 2960 bridges, 1444 irreducible; renewal ALL OK; vs TM 288 cells ALL OK
+3-3-4-3-4 h=(0,1)  W<=3 n<=9  : 116 b cells, 96 a cells, 3686 bridges, 2670 irreducible; renewal ALL OK; vs TM 144 cells ALL OK
+4-6-12    h=(1,1)  W<=4 n<=12 : 258 b cells, 106 a cells, 876 bridges, 266 irreducible; renewal ALL OK; vs TM 1056 cells ALL OK
+honeycomb h=(3,3) off=(-2,0) W<=12 n<=14 : 34 b cells, 11 a cells, 253 bridges, 105 irreducible; renewal ALL OK; vs TM 112 cells ALL OK
+#
+# ---------------------------------------------------------------- 2. own transfer matrix (tm_fable.py series) vs own brute force
+3-4-6-4   h=(1,0) s=(0,1)  W<=4 n<=11 : 396 cells ALL OK
+3-3-3-4-4 h=(0,1) s=(1,0)  W<=3 n<=9  : 54 cells ALL OK
+honeycomb h=(3,3) off=(-2,0) s=(1,-1) W<=12 n<=14 : 112 cells ALL OK
+# state counts differ from bper (no pruning), e.g. 3-4-6-4 i=0 W=4: 60 states (bper 54), W=5: 229 (bper 195)
+#
+# ---------------------------------------------------------------- 3. own rigorous brackets at the certificates' x_c (tm_fable.py bracket)
+# Decimal directed rounding, 160 digits; own Lemma-4 tail in exact rationals; my widths <= 1e-27 relative
+3-4-6-4   h=(1,0)  s=(0,1)  W<=5 vs bridges_per_cert_3464_pc.txt (x_c=0x1.92cebc94115e6p-2) : 44 CERT brackets compared, 44 contain my interval, 0 missing-nonzero (0.4 s)
+3-4-6-4   h=(1,1)  s=(1,-1) W<=5 vs cert_3-4-6-4_W22_run38831424434.txt (x_c=0x1.91d132b24762p-2) : 44/44 inside
+3-3-3-4-4 h=(0,1)  s=(1,0)  W<=5 vs cert_3-3-3-4-4_W13_run38831424434.txt (x_c=0x1.33887ae530ea1p-2) : 10/10 inside (11.8 s; rows up to 193, theta up to 0.72)
+3-3-3-3-6 h=(1,1)  s=(1,-1) W<=3 vs cert_3-3-3-3-6_W15_run38831424434.txt (x_c=0x1.399b641eb35e5p-2) : 36/36 inside
+3-3-3-3-6 h=(1,0)  s=(0,1)  W<=3 vs bridges_per_cert_33336_pc.txt (x_c=0x1.3b63cda827b03p-2) : 36/36 inside
+3-3-4-3-4 h=(0,1)  s=(1,0)  W<=4 vs cert_3-3-4-3-4_W17_run38831424434.txt (x_c=0x1.31dc1174ca91cp-2) : 20/20 inside
+3-3-4-3-4 h=(1,0)  s=(0,1)  W<=4 vs bridges_per_cert_33434_pc.txt (x_c=0x1.32c680bf65b0ap-2) : 20/20 inside
+4-6-12    h=(1,1)  s=(1,-1) W<=5 vs bridges_per_cert_4612_pc.txt (x_c=0x1.204b2cb800f5bp-1) : 120/120 inside
+# total: 330 production brackets, all contain the independent value; true values at 0.85-0.98 of the bracket from the lower end
+#
+# ---------------------------------------------------------------- 4. exact certificate re-verification (cert_fable.py), 43 s for the nine files
+# file                                   Wmax C  min (At v)_a/v_a - 1   robustness delta   mu >=
+bridges_per_cert_33336_pc.txt            10   6  4.737e-9               2.968e-11          3.246775309   HOLDS
+bridges_per_cert_33344_pc.txt            10   2  5.673e-9               1.471e-11          3.322978077   HOLDS
+bridges_per_cert_33434_pc.txt            13   4  5.037e-9               2.779e-11          3.337946892   HOLDS
+bridges_per_cert_3464_pc.txt             16   6  4.666e-9               4.871e-12          2.542156823   HOLDS
+bridges_per_cert_4612_pc.txt             15  12  5.015e-9               3.026e-12          1.775966962   HOLDS
+cert_3-3-3-3-6_W15_run38831424434.txt    15   6  5.974e-9               4.086e-12          3.265233274   HOLDS
+cert_3-3-3-4-4_W13_run38831424434.txt    13   2  6.342e-9               3.326e-12          3.329722608   HOLDS
+cert_3-3-4-3-4_W17_run38831424434.txt    17   4  5.768e-9               8.673e-12          3.347940890   HOLDS
+cert_3-4-6-4_W22_run38831424434.txt      22   6  5.300e-9               5.389e-13          2.548422644   HOLDS
+# in every file: all theta < 1 (max 0.876), Plo <= Phi, LOW only at Wmax, file v >= 0 and != 0, At v >= v exactly,
+# own 2^-60 Perron vector also certifies, 1/x_c fraction and 9-digit floor equal the "# result" line.
+#
+# ---------------------------------------------------------------- 5. anchors reproduced with bper.exe --run and certified with cert_fable.py
+square.lat  h=(1,0) --run 6 2.6   : Newton root 1/x = 2.600986905496 (Entry 3: 2.600986905); certified mu >= 2.600986902 (x_c = 0x1.89b25bedbcc63p-2)
+tri.lat     h=(1,0) --run 7 4.08  : Newton root 4.088781310007 (Entry 13: 4.088781310); certified mu >= 4.088781305 (x_c = 0x1.f4e1fb824016ep-3)
+honeycomb   h=(3,3) off=(-2,0) --run 12 1.78 : Newton root 1.787760335164 (Jensen 2004 L=2: 1.787760); certified mu >= 1.787760333 (x_c = 0x1.1e6450ad2381cp-1)
+# rounding self-test printed by every bper run: "N strict dn<up, 0 order violations" (N = 36 on 3.4.6.4 with 4 threads in the PC certificates; 14/19 in run A)

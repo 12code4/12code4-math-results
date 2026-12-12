@@ -1,0 +1,16 @@
+# Honeycomb sanity check (exact mu = sqrt(2+sqrt2) = 1.847759065): bridges_per.c with Jensen's geometry
+# heights h = 3(x+y) + (-2, 0) on src/lattices/honeycomb.lat (vertical edge 4, zigzag edges 2), sweep x - y; span W = 6L
+# machine: owner's PC (Windows 11), PC switch OFF, short local runs (<= 6 s each, 4 threads)
+# build: gcc -O2 -Wall -static -fopenmp -frounding-math -o bper.exe problems/saw-connective/src/bridges_per.c -lm (WinLibs gcc 16.2)
+# code: branch wip/arch-saw-lower, commit ebd4aa6
+# driver: python bridges_per_pipeline.py bper.exe lattices honeycomb 22 P --force "3 3 1 -1|-2,0" --wstart 36 --wstep 6 --wcap 120
+# Earlier (same method, commit f92f502): W = 12, 18 (L = 2, 3) certified 1.787760333, 1.808677943 (Jensen 1.787760, 1.808678).
+# Jensen 2004 Table 1 (N = 500, 6 decimals), L = 6..10: 1.829984, 1.832951, 1.835140, 1.836814, 1.838132
+#
+CERTRUN honeycomb W=36 time=0.3s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/4922010675402255 = 1.829983689339 >= 1.829983689
+CERTRUN honeycomb W=42 time=0.5s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 2251799813685248/1228510968854395 = 1.832950515521 >= 1.832950515
+CERTRUN honeycomb W=48 time=0.8s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/4908181940525907 = 1.835139643127 >= 1.835139643
+CERTRUN honeycomb W=54 time=2.1s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 562949953421312/306481706257473 = 1.836814210857 >= 1.836814210
+CERTRUN honeycomb W=60 time=5.8s :: CERTIFIED: At^lo v >= v exactly  =>  rho >= 1  =>  mu >= 1/x_c = 9007199254740992/4900191850320469 = 1.838131960926 >= 1.838131960
+#
+# All certified values agree with Jensen's Table 1 to his 6 printed digits and stay below the exact value.

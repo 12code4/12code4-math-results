@@ -1,0 +1,4 @@
+D3P checker B  c=1/2 n=333: certified PASS, 61 pieces (0 empty); 13.5 s
+D3P checker B  c=1/2 n=332: piece 34: every grid point certified FAILING; 118.2 s
+D3P checker B  c=1/2: 14 values of n in [333, 200000] (uniform, seed 1): not certified none; 117 s
+D3P checker B  c=1/2: 14 values of n in [200001, 1391829] (uniform, seed 2): not certified none; 114 s

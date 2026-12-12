@@ -1,0 +1,3 @@
+M compared 3052 mismatches 0
+survivor sets: mine 5013 lab 5013 equal True
+leaves 619414252 k2p 619403032 k02 6207 surv 5013

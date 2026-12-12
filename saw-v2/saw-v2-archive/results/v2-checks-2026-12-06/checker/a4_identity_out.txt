@@ -1,0 +1,15 @@
+d=3 n=0: NRW count 1  identity(outgoing end constraint) 1  OK   [incoming-constraint variant 1]
+d=3 n=1: NRW count 6  identity(outgoing end constraint) 6  OK   [incoming-constraint variant 6]
+d=3 n=2: NRW count 30  identity(outgoing end constraint) 30  OK   [incoming-constraint variant 30]
+d=3 n=3: NRW count 150  identity(outgoing end constraint) 150  OK   [incoming-constraint variant 150]
+d=3 n=4: NRW count 750  identity(outgoing end constraint) 750  OK   [incoming-constraint variant 750]
+d=3 n=5: NRW count 3750  identity(outgoing end constraint) 3750  OK   [incoming-constraint variant 3774]
+d=3 n=6: NRW count 18750  identity(outgoing end constraint) 18750  OK   [incoming-constraint variant 18966]
+d=3 n=7: NRW count 93750  identity(outgoing end constraint) 93750  OK   [incoming-constraint variant 95670]
+d=3 n=8: NRW count 468750  identity(outgoing end constraint) 468750  OK   [incoming-constraint variant 481830]
+d=3 n=9: NRW count 2343750  identity(outgoing end constraint) 2343750  OK   [incoming-constraint variant 2432310]
+IDENTITY OK
+
+real	0m26.081s
+user	0m25.867s
+sys	0m0.012s

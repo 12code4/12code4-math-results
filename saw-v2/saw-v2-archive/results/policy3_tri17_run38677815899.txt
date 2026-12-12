@@ -1,0 +1,23 @@
+# commit 9ed79735c7562bf39eb7208bbc51db9f8aabbb9e ref main
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           4           0           2           6
+lattice tri policy_alt 3 k 17 states 61473567 transitions 209116961 build_cpu 324.3s
+policy round 0: lam 4.235589009021, switched 132369082
+policy round 1: lam 4.223089754567, switched 44202548
+policy round 2: lam 4.221120235486, switched 13389542
+policy round 3: lam 4.220990997592, switched 2526269
+policy round 4: lam 4.220986765833, switched 351856
+policy round 5: lam 4.220986680427, switched 42370
+policy round 6: lam 4.220986679330, switched 6513
+policy round 7: lam 4.220986679321, switched 765
+policy round 8: lam 4.220986679321, switched 260
+policy round 9: lam 4.220986679321, switched 75
+policy round 10: lam 4.220986679321, switched 30
+policy round 11: lam 4.220986679321, switched 6
+policy round 12: lam 4.220986679321, switched 0
+reachable states 61473567
+certified mu <= 10393312076/2462294450 = 4.2209866802 (rounded up)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:59.07
+	Maximum resident set size (kbytes): 4584616

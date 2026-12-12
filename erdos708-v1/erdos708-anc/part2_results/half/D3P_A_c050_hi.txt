@@ -1,0 +1,1 @@
+D3P(k<=n+3) checker A  c=1/2  n in [200001, 1391829] (n-blocks of width <= n/500 above 3000): last failing n = None (row holds on [200001, 1391829]); blocks 972; 83 s

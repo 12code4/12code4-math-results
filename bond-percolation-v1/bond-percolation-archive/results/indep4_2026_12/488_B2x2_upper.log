@@ -1,0 +1,21 @@
+# indep4 re-check, case 488_B2x2_upper, 2026-12-07 05:12:07 UTC
+# machine: cloud container, 4 cores (x86_64), python 3.13.18
+# parameters copied from: results/archimedean_488t_run38680360061.txt line 126
+lattice (4,8^2) bond, region B2x2 (4 units), side upper
+p* = 693017/1000000 = 0.6930170000
+reference wedge-T: r1 = 353931042023/500000000000, r2 = 2729/3200, b = 1201/1600, y = 4003/12800
+crit = mu_ABC - mu_0 = 104145739331545057531717321667/83886080000000000000000000000000000000000 ~ 1.241514e-12  (brute force over 2^7 generator states; equals Entry 7 closed form)
+mu (partitions of (A,B,C) as RGS): (0, 0, 0) 0.258331460, (0, 0, 1) 0.236199959, (0, 1, 0) 0.236199959, (0, 1, 1) 0.010937162, (0, 1, 2) 0.258331460
+crit sign required: > 0 -> OK
+boundary: n = 8 vertices, cyclic order (identical for lattice and reference): [(-1, 0), (0, -1), (4, -1), (7, 0), (7, 4), (4, 7), (0, 7), (-1, 4)]
+reference law Q: 923 partitions in support, DP peak 923 states, 0.0 s, denominator 544 bits
+lattice law P:   1330 partitions in support, DP peak 1330 states, 0.0 s, denominator 479 bits
+sum P = sum Q = 1 exactly (asserted); all support partitions found in NC(8) (asserted)
+Strassen flow (upper: P >=_st Q, w = P - Q), K = 59, bottom pinned: demand=88207240322168181 maxflow=88207240322168181 phases=21 FEASIBLE
+flow re-check (numpy int64, exact Python-int overflow guard: sum of arc flows = 166618571971477180 < 2^62): 0 violations; arcs carrying flow re-verified finer->coarser
+W sha256[:16] ef60fc491a93916d, flow sha256[:16] 3989f249e592be4a
+RESULT at p* = 693017/1000000: VERIFIED  (0.0 s)
+CONTROL p = 6930169/10000000 (0.6930169000): NOT VERIFIED (as required); min-cut up-set U (940 nodes) with exact sum_U w = -9.768768e-08 (exact rational, 179/186 digits), sum_U W = -56313115164 (0.0 s)
+CONTROL p = 693007/1000000 (0.6930070000): NOT VERIFIED (as required); min-cut up-set U (940 nodes) with exact sum_U w = -2.522290e-05 (exact rational, 165/169 digits), sum_U W = -14540013722743 (0.0 s)
+runtime 0.1 s; peak RSS: python 0.07 GB, largest child (glue/ncflow) 0.07 GB
+sources sha256: {"README.md": "cca0bb16f183470c205838a53df6ce2081bb2a749dba482c8886bc54286247ae", "common.py": "42cbdaed79c4549b7ce1349a04577e0eea92e9d645fa2fdc349e0d727a2889cb", "crosscheck_b4x3.py": "e480dabb75c6f750a362a4691774a961ce390e5610b237e06b80297aeba017da", "geom4612.py": "6122b3681375a2f07490afd0c8f36488fbc292c390abd3be7879f03bcea7faac", "geom488.py": "eec94e84a6326984df85f2d4b56086aa1f8324ff489bc9f69074f0857d7c95aa", "glue.c": "cd30cc5703cabfdbbc49d57b8f4ddce28c79f7a754b8207ad2bca67c9503d483", "ncflow.c": "ad11d90de6e3f8ad80c57ed4f72b21da2ee76553a47b77c44be5ff03ae50875f", "run_cert.py": "31e05fb3d240cec129bd594300608e999bfd903eeb683cef5c819364032239f7", "validate.py": "14159f5cf8b9bdb0c240651687fe3bc3246b35239dc15e061849126ed3131c40", "validate4612.py": "7cf313c806690ee6562969a46b1cb470825c44a8ed2ab4bed053a65e32650769"}

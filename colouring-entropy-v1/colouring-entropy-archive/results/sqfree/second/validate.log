@@ -1,0 +1,31 @@
+q=3 k=1 N=3: tr(T^N)=6 brute=6 OK
+q=3 k=1 N=4: tr(T^N)=18 brute=18 OK
+q=3 k=1 N=5: tr(T^N)=30 brute=30 OK
+q=3 k=2 N=3: tr(T^N)=12 brute=12 OK
+q=3 k=2 N=4: tr(T^N)=114 brute=114 OK
+q=3 k=2 N=5: tr(T^N)=180 brute=180 OK
+q=3 k=2 N=6: tr(T^N)=858 brute=858 OK
+q=3 k=3 N=3: tr(T^N)=24 brute=24 OK
+q=3 k=3 N=4: tr(T^N)=726 brute=726 OK
+q=3 k=3 N=5: tr(T^N)=1080 brute=1080 OK
+q=3 k=4 N=3: tr(T^N)=48 brute=48 OK
+q=3 k=4 N=4: tr(T^N)=4626 brute=4626 OK
+q=4 k=2 N=3: tr(T^N)=264 brute=264 OK
+q=4 k=2 N=4: tr(T^N)=2652 brute=2652 OK
+q=4 k=2 N=5: tr(T^N)=16080 brute=16080 OK
+q=4 k=3 N=3: tr(T^N)=2904 brute=2904 OK
+q=4 k=3 N=4: tr(T^N)=84036 brute=84036 OK
+q=5 k=2 N=3: tr(T^N)=1920 brute=1920 OK
+q=5 k=2 N=4: tr(T^N)=29660 brute=29660 OK
+q=5 k=3 N=3: tr(T^N)=61440 brute=61440 OK
+q=6 k=2 N=3: tr(T^N)=8520 brute=8520 OK
+q=3 k=3 |S|=12 dense lambda=4.561552812808831  C enclosure [4.561552812808827, 4.561552812808834] OK
+q=3 k=6 |S|=96 dense lambda=16.392041198957827  C enclosure [16.392041198957816, 16.392041198957848] OK
+q=3 k=8 |S|=384 dense lambda=38.683160866531928  C enclosure [38.683160866531892, 38.683160866531971] OK
+q=4 k=4 |S|=108 dense lambda=38.188748998197809  C enclosure [38.188748998197788, 38.188748998197923] OK
+q=4 k=6 |S|=972 dense lambda=208.398096425397341  C enclosure [208.398096425397114, 208.398096425398023] OK
+q=5 k=4 |S|=320 dense lambda=137.344848480761499  C enclosure [137.344848480761101, 137.344848480761840] OK
+q=5 k=5 |S|=1280 dense lambda=446.426299171970982  C enclosure [446.426299171969561, 446.426299171972346] OK
+q=6 k=3 |S|=150 dense lambda=88.201895692018383  C enclosure [88.201895692018141, 88.201895692018638] OK
+q=6 k=4 |S|=750 dense lambda=370.456369594028331  C enclosure [370.456369594026057, 370.456369594028672] OK
+ALL OK

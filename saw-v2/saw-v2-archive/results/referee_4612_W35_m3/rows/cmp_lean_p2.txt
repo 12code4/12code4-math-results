@@ -1,0 +1,4 @@
+class  3: 8 lines (spans 32..35), 8 bit-identical to the committed file
+class  6: 6 lines (spans 34..35), 6 bit-identical to the committed file
+class  8: 8 lines (spans 34..35), 8 bit-identical to the committed file
+>>> 22/22 lines bit-identical

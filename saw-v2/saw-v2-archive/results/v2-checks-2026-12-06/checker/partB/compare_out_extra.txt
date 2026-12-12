@@ -1,0 +1,65 @@
+=== zd 3 12 0: lean lattice Z^3 k 12 policy 0 states 46562 transitions 190647
+    reachable 46562
+    certified mu <= 890328970132/187535390085 = 4.7475250924 (rounded up)
+    claim 47475250925/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 47475250914/10000000000: refine passes 500; rows violating My <= claim*y: 33109 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 890328970132/187535390085: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 890328970131999/187535390085000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== tri 12 0: lean lattice tri0 k 12 policy 0 states 88065 transitions 304110
+    reachable 88065
+    certified mu <= 6734810899/1577199001 = 4.2701085245 (rounded up)
+    claim 42701085246/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 42701085235/10000000000: refine passes 500; rows violating My <= claim*y: 48876 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 6734810899/1577199001: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 6734810898999/1577199001000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== zd 5 8 3: lean lattice Z^5 k 8 policy 3 states 289 transitions 1411
+    reachable 289
+    certified mu <= 7306757233758/824102244069 = 8.8663236709 (rounded up)
+    claim 88663236710/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 88663236699/10000000000: refine passes 500; rows violating My <= claim*y: 207 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 7306757233758/824102244069: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 7306757233757999/824102244069000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== zd 6 7 3: lean lattice Z^6 k 7 policy 3 states 25 transitions 89
+    reachable 25
+    certified mu <= 10594706910140/971869891085 = 10.9013634514 (rounded up)
+    claim 109013634515/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 109013634504/10000000000: refine passes 500; rows violating My <= claim*y: 19 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 10594706910140/971869891085: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 10594706910139999/971869891085000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== zd 2 16 3: lean lattice Z^2 k 16 policy 3 states 58411 transitions 131146
+    reachable 58411
+    certified mu <= 2072668906/770775668 = 2.6890689368 (rounded up)
+    claim 26890689369/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 26890689358/10000000000: refine passes 500; rows violating My <= claim*y: 40667 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 2072668906/770775668: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 2072668905999/770775668000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== zd 3 6 3: lean lattice Z^3 k 6 policy 3 states 25 transitions 85
+    reachable 25
+    certified mu <= 3086617892945/643025607195 = 4.8001477055 (rounded up)
+    claim 48001477056/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 48001477045/10000000000: refine passes 500; rows violating My <= claim*y: 19 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 3086617892945/643025607195: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 3086617892944999/643025607195000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== tri 4 3: lean lattice tri0 k 4 policy 3 states 7 transitions 22
+    reachable 7
+    certified mu <= 2043581418674/458700859432 = 4.4551506209 (rounded up)
+    claim 44551506210/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 44551506199/10000000000: refine passes 500; rows violating My <= claim*y: 7 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 2043581418674/458700859432: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 2043581418673999/458700859432000: refine passes 2; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+=== zd 3 1 3: lean lattice Z^3 k 1 policy 3 states 1 transitions 1
+    reachable 1
+    certified mu <= 6597069766662/1099511627777 = 6.0000000000 (rounded up)
+    claim 60000000001/10000000000: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 59999999990/10000000000: refine passes 500; rows violating My <= claim*y: 1 -> NOT CERTIFIED BY OUR AUTOMATON
+    claim 6597069766662/1099511627777: refine passes 1; rows violating My <= claim*y: 0 -> CERTIFIED (exact, our automaton, our y)
+    claim 6597069766661999/1099511627777000: refine passes 500; rows violating My <= claim*y: 1 -> NOT CERTIFIED BY OUR AUTOMATON
+    exit codes orig 0 lean 0; outputs identical apart from header name/timing: True; header fields identical: True
+ALL CASES IDENTICAL

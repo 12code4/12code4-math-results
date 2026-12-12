@@ -1,0 +1,20 @@
+## (b) PT_POLICY=3 OMP_NUM_THREADS=1 pt_auto zd 3 14
+lattice Z^3 policy_alt 3 k 14 states 759774 transitions 3112381 build_cpu 1.9s
+a_n: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510 4468911678
+policy round 0: lam 4.738630774932, switched 1585145
+policy round 1: lam 4.735211871244, switched 259664
+policy round 2: lam 4.734864684236, switched 46192
+policy round 3: lam 4.734857528918, switched 6078
+policy round 4: lam 4.734857469929, switched 1119
+policy round 5: lam 4.734857468558, switched 268
+policy round 6: lam 4.734857468465, switched 112
+policy round 7: lam 4.734857468454, switched 26
+policy round 8: lam 4.734857468453, switched 1
+policy round 9: lam 4.734857468453, switched 0
+reachable states 759774
+a_n_final: 6 30 150 726 3534 16926 81390 387966 1853886 8809878 41934150 198842742 943974510
+refine_passes 1
+power_iter 51 float_lam 4.734857468453
+certified mu <= 141101647154/29800611337 = 4.7348574685 (rounded up)
+total_cpu 5.3s
+## rtime wall=5.6s user=5.3s maxrss=71MB rc=0

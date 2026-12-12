@@ -1,0 +1,12 @@
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=11/20  n=473: pieces with every grid point certified failing: [232]; 7 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B  c=11/20 n=473: piece 232: every grid point certified FAILING; 28.9 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B  c=11/20 n=474: certified PASS; 44.7 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B at checker A per-piece grid points (own search where needed)  c=11/20: every n in [475, 517] (43 values): not certified none; 330 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=57/100  n=445: pieces with every grid point certified failing: [223]; 5 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B  c=57/100 n=445: piece 223: every grid point certified FAILING; 27.1 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B  c=57/100 n=446: certified PASS; 22.7 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B at checker A per-piece grid points (own search where needed)  c=57/100: every n in [447, 517] (71 values): not certified none; 331 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker A  c=29/50  n=412: pieces with every grid point certified failing: [207]; 3 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B  c=29/50 n=412: piece 207: every grid point certified FAILING; 22.9 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B  c=29/50 n=413: certified PASS; 11.5 s
+D4P-VVu(S38, k<=n+1, H=1/200) checker B at checker A per-piece grid points (own search where needed)  c=29/50: every n in [414, 517] (104 values): not certified none; 227 s

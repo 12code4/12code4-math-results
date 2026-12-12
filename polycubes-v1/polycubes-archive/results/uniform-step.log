@@ -1,0 +1,231 @@
+# Uniform step (JOURNAL Entry 3): run log
+# date: 2026-12-07T05:07Z; machine: Claude Code cloud container, 4 cores, 15 GB RAM; python 3.13.18, python-flint 0.9.0, sympy 1.14.0
+# parent commit: 2a1da4f3 (results belong to the commit that adds this file)
+# method: exact rational series; exact Sturm counts (sympy, over Q); ball arithmetic (Arb via python-flint, 160 bits); exact rational certificates
+
+$ python3 src/uniform.py series 7
+c_0 = 1  (1.0000000000)
+c_1 = -3  (-3.0000000000)
+c_2 = 53/24  (2.2083333333)
+c_3 = 189/16  (11.8125000000)
+c_4 = 162263/1440  (112.6826388889)
+c_5 = -23385/16  (-1461.5625000000)
+c_6 = 26622397/4536  (5869.1351410935)
+[runtime .0376 s]
+
+$ python3 src/uniform.py constraint
+order = 2
+n1_degree = 27
+n1_at_0 = 6144
+n1_roots_in_0_quarter = 0
+den_roots = 0
+qm1_roots = 0
+expansion = s**2/2 - 15*s**3/4 + O(s**4)
+constraint lemma: verified exactly on (0, 1/4]
+[runtime 1.400 s]
+
+$ python3 src/uniform.py circle 13 15
+D0 = 13, r = 1/26, target 15: certified with 1776 arcs (finest pi/2^12); max arc bound <= 14.9998268569
+[runtime .5818 s]
+
+$ python3 src/uniform.py circle 13 149/10
+D0 = 13, r = 1/26, target 149/10: certified with 2674 arcs (finest pi/2^14); max arc bound <= 14.8999954414
+[runtime .8925 s]
+
+$ python3 src/uniform.py assemble results/certs-d2-12.json 3
+uniform step gives K <= 3 for d >= 180/19 (= 9.474); used for d >= 13: ok
+d= 2  certificate ok  1/x = 4.701912 <= (2d-3+3/(2d))e >= 4.756993 : ok   K_d <= 2.9189
+d= 3  certificate ok  1/x = 9.425874 <= (2d-3+3/(2d))e >= 9.513986 : ok   K_d <= 2.8055
+d= 4  certificate ok  1/x = 14.504793 <= (2d-3+3/(2d))e >= 14.610765 : ok   K_d <= 2.6881
+d= 5  certificate ok  1/x = 19.735432 <= (2d-3+3/(2d))e >= 19.843457 : ok   K_d <= 2.6026
+d= 6  certificate ok  1/x = 25.040112 <= (2d-3+3/(2d))e >= 25.144107 : ok   K_d <= 2.5409
+d= 7  certificate ok  1/x = 30.385562 <= (2d-3+3/(2d))e >= 30.483589 : ok   K_d <= 2.4951
+d= 8  certificate ok  1/x = 35.755613 <= (2d-3+3/(2d))e >= 35.847342 : ok   K_d <= 2.4601
+d= 9  certificate ok  1/x = 41.141572 <= (2d-3+3/(2d))e >= 41.227274 : ok   K_d <= 2.4325
+d=10  certificate ok  1/x = 46.538380 <= (2d-3+3/(2d))e >= 46.618533 : ok   K_d <= 2.4103
+d=11  certificate ok  1/x = 51.942906 <= (2d-3+3/(2d))e >= 52.018030 : ok   K_d <= 2.3920
+d=12  certificate ok  1/x = 57.353112 <= (2d-3+3/(2d))e >= 57.423704 : ok   K_d <= 2.3767
+ALL-D STATEMENT with K = 3: ok
+[runtime .2206 s]
+
+$ python3 src/uniform.py assemble results/certs-d2-12.json 73/25
+uniform step gives K <= 73/25 for d >= 4500/427 (= 10.539); used for d >= 13: ok
+d= 2  certificate ok  1/x = 4.701912 <= (2d-3+73/25/(2d))e >= 4.702628 : ok   K_d <= 2.9189
+d= 3  certificate ok  1/x = 9.425874 <= (2d-3+73/25/(2d))e >= 9.477743 : ok   K_d <= 2.8055
+d= 4  certificate ok  1/x = 14.504793 <= (2d-3+73/25/(2d))e >= 14.583582 : ok   K_d <= 2.6881
+d= 5  certificate ok  1/x = 19.735432 <= (2d-3+73/25/(2d))e >= 19.821711 : ok   K_d <= 2.6026
+d= 6  certificate ok  1/x = 25.040112 <= (2d-3+73/25/(2d))e >= 25.125985 : ok   K_d <= 2.5409
+d= 7  certificate ok  1/x = 30.385562 <= (2d-3+73/25/(2d))e >= 30.468056 : ok   K_d <= 2.4951
+d= 8  certificate ok  1/x = 35.755613 <= (2d-3+73/25/(2d))e >= 35.833750 : ok   K_d <= 2.4601
+d= 9  certificate ok  1/x = 41.141572 <= (2d-3+73/25/(2d))e >= 41.215193 : ok   K_d <= 2.4325
+d=10  certificate ok  1/x = 46.538380 <= (2d-3+73/25/(2d))e >= 46.607660 : ok   K_d <= 2.4103
+d=11  certificate ok  1/x = 51.942906 <= (2d-3+73/25/(2d))e >= 52.008145 : ok   K_d <= 2.3920
+d=12  certificate ok  1/x = 57.353112 <= (2d-3+73/25/(2d))e >= 57.414643 : ok   K_d <= 2.3767
+ALL-D STATEMENT with K = 73/25: ok
+[runtime .2244 s]
+
+$ python3 src/uniform.py table 13 40
+d   F_d/(Wq)        K_d = 2d(F_d/(Wq) - (2d-3)e)/e    uniform bound 53/24 + M3/(2d)
+13 62.8002246021 2.6756998 2.78525641025641 ok
+14 68.2133393023 2.6399840 2.744047619047619 ok
+15 73.6300112163 2.6090214 2.7083333333333335 ok
+16 79.0495011782 2.5819622 2.6770833333333335 ok
+17 84.4712586665 2.5581407 2.6495098039215685 ok
+18 89.8948659507 2.5370298 2.625 ok
+19 95.3200007722 2.5182074 2.6030701754385963 ok
+20 100.746410822 2.5013325 2.5833333333333335 ok
+21 106.173895918 2.4861269 2.5654761904761907 ok
+22 111.602295323 2.4723616 2.5492424242424243 ok
+23 117.031478561 2.4598469 2.5344202898550723 ok
+24 122.461338675 2.4484242 2.5208333333333335 ok
+25 127.891787185 2.4379600 2.5083333333333333 ok
+26 133.322750298 2.4283415 2.496794871794872 ok
+27 138.754165991 2.4194724 2.486111111111111 ok
+28 144.185981775 2.4112704 2.4761904761904763 ok
+29 149.618152936 2.4036645 2.4669540229885056 ok
+30 155.050641155 2.3965933 2.4583333333333335 ok
+31 160.483413407 2.3900034 2.450268817204301 ok
+32 165.916441086 2.3838482 2.4427083333333335 ok
+33 171.349699287 2.3780868 2.4356060606060606 ok
+34 176.783166232 2.3726833 2.428921568627451 ok
+35 182.216822795 2.3676059 2.4226190476190474 ok
+36 187.650652110 2.3628264 2.4166666666666665 ok
+37 193.084639250 2.3583198 2.411036036036036 ok
+38 198.518770955 2.3540636 2.405701754385965 ok
+39 203.953035408 2.3500379 2.4006410256410255 ok
+40 209.387422041 2.3462247 2.3958333333333335 ok
+[runtime .7730 s]
+
+# ---- added for JOURNAL Entry 4 (2026-12-07T05:37Z, same machine) ----
+
+$ python3 src/uniform.py circle 10 6250 6
+D0 = 10, r = 1/20, N = 6, target 6250: M_6(r) certified with 5805 arcs (finest pi/2^13); max arc bound <= 6249.56581650
+   d = 10: K <= 2.937032
+   d = 11: K <= 2.867499
+   d = 12: K <= 2.809262
+   d = 13: K <= 2.759871
+   d = 14: K <= 2.717525
+   d = 15: K <= 2.680870
+[runtime 1.729 s]
+
+$ python3 src/uniform.py table_ball 2 12
+d = 2..12: exact-sum K_d certified below 53/24 + 15/(2d) for all but 0 values; smallest margin >= 0.116067 at d = 12
+[runtime .0534 s]
+
+$ python3 src/uniform.py table_ball 13 600
+d = 13..600: exact-sum K_d certified below 53/24 + 15/(2d) for all but 0 values; smallest margin >= 0.00409931 at d = 600
+[runtime 1.446 s]
+
+$ python3 src/uniform.py assemble results/certs-d2-12.json 3
+uniform step gives K <= 3 for d >= 180/19 (= 9.474); used for d >= 13: ok
+d= 2  certificate ok  1/x = 4.701912 <= (2d-3+3/(2d))e >= 4.756993 : ok   K_d <= 2.9189
+d= 3  certificate ok  1/x = 9.425874 <= (2d-3+3/(2d))e >= 9.513986 : ok   K_d <= 2.8055
+d= 4  certificate ok  1/x = 14.504793 <= (2d-3+3/(2d))e >= 14.610765 : ok   K_d <= 2.6881
+d= 5  certificate ok  1/x = 19.735432 <= (2d-3+3/(2d))e >= 19.843457 : ok   K_d <= 2.6026
+d= 6  certificate ok  1/x = 25.040112 <= (2d-3+3/(2d))e >= 25.144107 : ok   K_d <= 2.5409
+d= 7  certificate ok  1/x = 30.385562 <= (2d-3+3/(2d))e >= 30.483589 : ok   K_d <= 2.4951
+d= 8  certificate ok  1/x = 35.755613 <= (2d-3+3/(2d))e >= 35.847342 : ok   K_d <= 2.4601
+d= 9  certificate ok  1/x = 41.141572 <= (2d-3+3/(2d))e >= 41.227274 : ok   K_d <= 2.4325
+d=10  certificate ok  1/x = 46.538380 <= (2d-3+3/(2d))e >= 46.618533 : ok   K_d <= 2.4103
+d=11  certificate ok  1/x = 51.942906 <= (2d-3+3/(2d))e >= 52.018030 : ok   K_d <= 2.3920
+d=12  certificate ok  1/x = 57.353112 <= (2d-3+3/(2d))e >= 57.423704 : ok   K_d <= 2.3767
+second route (simplified bound at W = s + 9s^2/2, q = 1 + s + 7s^2/2 - 10s^3, exact rationals; needs Lemma C):
+d= 2  F_d/(Wq) = 5.336101  K_d <= 3.8522  above target (certificate needed)
+d= 3  F_d/(Wq) = 9.864869  K_d <= 3.7745  above target (certificate needed)
+d= 4  F_d/(Wq) = 14.803956  K_d <= 3.5686  above target (certificate needed)
+d= 5  F_d/(Wq) = 19.945097  K_d <= 3.3739  above target (certificate needed)
+d= 6  F_d/(Wq) = 25.192312  K_d <= 3.2128  above target (certificate needed)
+d= 7  F_d/(Wq) = 30.499729  K_d <= 3.0831  above target (certificate needed)
+d= 8  F_d/(Wq) = 35.843726  K_d <= 2.9787  ok
+d= 9  F_d/(Wq) = 41.211250  K_d <= 2.8939  ok
+d=10  F_d/(Wq) = 46.594633  K_d <= 2.8241  ok
+d=11  F_d/(Wq) = 51.989131  K_d <= 2.7661  ok
+d=12  F_d/(Wq) = 57.391681  K_d <= 2.7173  ok
+ALL-D STATEMENT with K = 3: ok
+[runtime .2037 s]
+
+$ python3 src/grammar_rate.py 2 3 4   (floats, heuristic; d = 4 takes a few minutes)
+d 2 states 14 grammar growth rate ~ 4.6926 K_gram ~ 2.9052
+d 3 states 66 grammar growth rate ~ 9.404 K_gram ~ 2.7573
+d 4 states 278 grammar growth rate ~ 14.487 K_gram ~ 2.6359
+
+$ sh src/referee_uniform/run_all.sh   (helper's independent programs)
+== selftest ==
+max |f_ball - Taylor_219| over 128 points: 8.54e-59
+max |D_ball - Taylor_219| over 128 points: 4.11e-60
+max over 2000 sample points of |f - T2|/r^3 on |z| = 1/26 (direct formula): 14.878499734
+selftest OK
+== C3 Taylor ==
+method 1 (fmpq_series): c_0..c_7 = 1, -3, 53/24, 189/16, 162263/1440, -23385/16, 26622397/4536, -336639497/48384
+method 2 (sympy, direct differentiation): c_0..c_5 = 1, -3, 53/24, 189/16, 162263/1440, -23385/16
+C3: c_0..c_3 = 1, -3, 53/24, 189/16 confirmed exactly by both methods; c_4 = 162263/1440 = 112.682639
+== C4 circle (A + B) ==
+Method A: N = 70, rho = 1/8, margins on |s|<=rho (|q-1|,|qW|,|2W+qW^2|,|9s/2|) = 0.1992, 0.2342, 0.4364, 0.5625
+  M_rho = max_{|s|=rho}|f| <= 1.489352 (from 512 arcs)
+  tail <= 1.714e-32,  Lip <= 9.733240,  grid K = 32768,  Lip*pi/(2K) <= 4.666e-04
+  grid max of |g_N| in [14.878500587471, 14.878500587471] at theta = pi*12230/32768 = 1.172537
+  CERTIFIED:  14.878500587 <= M3 <= 14.878967169
+  M3 <= 15 certified: True
+  (method A time 0.9 s)
+Non-rigorous (mpmath, 70-term series): M3 = 14.87850058768532406965462 at arg z = +-1.17252529565;  |g(r)| = 14.3013365055, |g(-r)| = 4.96836018018
+Method B: upper half circle split into 407784 arcs (finest pi/2^21), every arc ball satisfies |f - T2|/r^3 <= 15; largest arc bound 14.999998; 6.1 s
+  CERTIFIED (plain ball evaluation):  M3 <= 15
+== C1/C5 on the definition of F_d, d = 13..60 ==
+ d | C5@def | C1 | f formula = def | (F_d/(Wq)/(2de) - T2)/s^3 | (f - T2)/s^3 | G corr/F_d
+ 13 | True | True | True | 12.151529 | 14.301337 | 1.000137653153
+ 14 | True | True | True | 12.086219 | 14.227480 | 1.000108837532
+ 15 | True | True | True | 12.020642 | 14.152560 | 1.000087451577
+ 16 | True | True | True | 11.956123 | 14.078381 | 1.000071267842
+ 20 | True | True | True | 11.719968 | 13.804873 | 1.000035158577
+ 30 | True | True | True | 11.295596 | 13.311163 | 1.000009815570
+ 40 | True | True | True | 11.031310 | 13.003951 | 1.000004001401
+ 50 | True | True | True | 10.854661 | 12.798968 | 1.000002003962
+ 60 | True | True | True | 10.729023 | 12.653387 | 1.000001142004
+range d = 13..60: failures: none
+information only, d = 2..12 (outside C5):
+  2 | True | True | True | 6.575337 | 6.767578 | 1.006120620235
+  3 | True | True | True | 9.396965 | 10.327974 | 1.007126144324
+  4 | True | True | True | 10.881888 | 12.378272 | 1.004293188162
+  5 | True | True | True | 11.655799 | 13.471261 | 1.002474261056
+  6 | True | True | True | 12.053664 | 14.041330 | 1.001489386797
+  7 | True | True | True | 12.247067 | 14.326854 | 1.000945717188
+  8 | True | True | True | 12.326137 | 14.454023 | 1.000630361520
+  9 | True | True | True | 12.339983 | 14.491179 | 1.000437938970
+ 10 | True | True | True | 12.316320 | 14.476557 | 1.000315064904
+ 11 | True | True | True | 12.271260 | 14.432210 | 1.000233443231
+ 12 | True | True | True | 12.214394 | 14.371181 | 1.000177349680
+== C6 constraint ==
+(i)   q - 1 = s(1 + 7s/2 - 10s^2), bracket concave, = 1 at 0 and 5/4 at 1/4: q > 1 on (0,1/4]
+(ii)  rho = 1/6: margins (|q-1|,|qW|,|2W+qW^2|) = 0.3102, 0.3821, 0.6948;  M = max_{|s|=rho}|D| <= 0.032754
+      d_3..d_8 = 1/2, -2, 3121/24, -1525/8, -27067/32, 2929297/480
+      on (0, 1/16]:  D/s^3 >= 3073/6242 - 0.066118 - 1.22e-28 = 0.426192 > 0 : True
+      sharper (arb Horner on 4096 subintervals): D/s^3 >= 0.492203 on (0, 1/16]
+(iii) [1/16, 1/4]: D > 0 on each of 269 dyadic intervals (max depth 11); crude lower bound D/s^3 >= 0.0017 there
+      non-rigorous: min of D/s^3 on (0,1/4] is 0.492218200465 at s = 0.007830477289; D(1/4)/(1/4)^3 = 4.855554487
+C6 certified on (0, 1/4]  (0.2 s)
+== extra: C5 on the real axis up to s = 1/4 ==
+(a) sup over 0 < s <= 1/26 of (f - T2)/s^3 <= 14.301792   [series, tail <= 1.7e-32]
+(b) on [1/26, 1/4]: f - T2 <= 15 s^3 on each of 18546 intervals (max depth 18); largest leaf bound 14.999985
+    non-rigorous (mpmath, numerical differentiation of G): sup over (0,1/4] of (f - T2)/s^3 = 14.49161574 at s = 0.054735626 (d = 9.13482)
+CERTIFIED: f(s) <= 1 - 3s + (53/24)s^2 + 15 s^3 for all real 0 < s <= 1/4  (0.8 s)
+
+$ python3 src/referee_uniform/review_lead.py
+T1  max |f_generic - f_ball| over 400 points: 1.89e-57
+T2  f_series(12) == referee series: True
+T5  exact_bound(d) == referee F_d/(Wq), d = 2..30: True
+T3  circle target 14879/1000: certified (expected certified)  2.6 s
+T3  circle target 148786/10000: certified (expected certified)  3.9 s
+T3  circle target 1487/100: refused (expected refused)  1.7 s
+T3  circle target 14: refused (expected refused)  0.4 s
+T4  arb(0,rho) radius ok; max |series f' - Taylor f'| at 40 points: 2.14e-45; box enclosure contains f': True
+    (box half-width 1e-3 at arg 1.17: enclosure radius of f' is 17.1, true |g'| there is about 0.06)
+T6  uniform.constraint(): {'order': 2, 'n1_degree': 27, 'n1_at_0': 6144, 'n1_roots_in_0_quarter': 0, 'den_roots': 0, 'qm1_roots': 0, 'expansion': 's**2/2 - 15*s**3/4 + O(s**4)'}
+    sympy num/den == flint num/den (cross-multiplied, exact): True ; degrees 29/20; den(0) = 12288
+    order k = 2, n1 degree 27, n1(0)/den(0) = 1/2
+    real roots of n1: [-0.4316, -0.175, 0.3405, 0.7341, 0.7632]  none in [0,1/4]: True
+    real roots of den: [-0.1864, 0.5364, 0.7323, 0.7659]  none in [0,1/4]: True
+    den factor degrees (with multiplicity): [(7, 1), (5, 1), (2, 4)]
+    sympy count_roots on [0,1] for x(x-1), (x-1)^2, x^2: (2, 1, 1) (closed interval, distinct roots)
+    floats: ln(W/(q-1)) - mu ln q >= E > 0 at s = 1/1000, 1/100, 1/26, 1/10, 1/5, 1/4: True
+T7  Entry 3 sec. 1 formulas at 60 random rational (a,b,c3): True ; Entry 1 parameters (0,-2,0): f = 1, -3, 83/6, -1063/16
+review_lead: all tests passed

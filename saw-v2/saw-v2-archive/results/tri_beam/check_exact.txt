@@ -1,0 +1,5 @@
+--bounds 10, 1 thread: pre-port bridges_tri.c (dccfd29) vs ported: 105 lines vs 105 lines: IDENTICAL
+--bounds 10 (all spans, all L <= 10): 105 lines vs 105 lines: IDENTICAL
+--run 11 (XC, LOW 11, CERT 11 l<11, CSUM, CERTIFIED): 13 lines vs 13 lines: IDENTICAL
+--run 12 (XC, LOW 12, CERT 12 l<12, CSUM, CERTIFIED): 14 lines vs 14 lines: IDENTICAL
+CHECK OK

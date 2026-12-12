@@ -1,0 +1,15 @@
+# R53 CPU ledger (core-s, child CPU via getrusage RUSAGE_CHILDREN; at most 2 drivers at once)
+5.40 audit rc 0 wall 5.4 tlim 600 Sat Nov 28 06:28:04 2026
+8.66 c_prune rc 0 wall 8.9 tlim 2400 Sat Nov 28 06:28:29 2026
+6.89 cmp_prune rc 0 wall 7.0 tlim 600 Sat Nov 28 06:28:42 2026
+3.99 dump rc 0 wall 4.0 tlim 600 Sat Nov 28 06:28:51 2026
+53.07 c_noprune rc 0 wall 53.7 tlim 2700 Sat Nov 28 06:29:28 2026
+7.91 cmp_noprune rc 0 wall 8.1 tlim 600 Sat Nov 28 06:29:46 2026
+407.56 dp_all_base rc 0 wall 410.8 tlim 2700 Sat Nov 28 06:35:49 2026
+2.49 cmpdp_base rc 0 wall 2.5 tlim 600 Sat Nov 28 06:36:02 2026
+458.92 dp_all_nobase rc 0 wall 462.9 tlim 2700 Sat Nov 28 06:37:45 2026
+2.34 cmpdp_nobase rc 0 wall 2.4 tlim 600 Sat Nov 28 06:37:59 2026
+1403.32 dp_h9a_zk rc 0 wall 1412.7 tlim 2400 Sat Nov 28 07:01:30 2026
+1404.09 dp_h9b_zk rc 0 wall 1413.6 tlim 2400 Sat Nov 28 07:01:31 2026
+8.29 post rc 0 wall 8.3 tlim 300 Sat Nov 28 07:02:05 2026
+30.00 unmetered shell work (gzip -t, sort | md5sum of survivor lists, awk splits, G compare), upper bound

@@ -1,0 +1,13 @@
+# ../lattices/4-6-12.lat: N = 5, 12 classes, degrees [3]
+class  0: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  1: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  2: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  3: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  4: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  5: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  6: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  7: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  8: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class  9: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class 10: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5
+class 11: simple cycles through it by length (each counted in both directions): 4: 1, 6: 1, 8: 4, 10: 5

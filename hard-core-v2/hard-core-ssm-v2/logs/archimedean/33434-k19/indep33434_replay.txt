@@ -1,0 +1,11 @@
+# 3-3-4-3-4.lat: N=3 classes=4 deg=5 maxstep=2 rank=0321; ccw order per class: [31420] [42130] [10423] [04213]
+autom 3-3-4-3-4.lat R=0321 K=19: states=86425796 (roots 4) edges=199113356 build=178.1s edge-into-root=0 max-nonroot-deg=4 deg-hist: 6439076 13957836 26345572 26268876 13414432 4
+  class 0: n a_n brute: 0:1/1 1:5/5 2:20/20 3:65/65 4:203/203 5:613/613 6:1825/1825 7:5387/5387 8:15777/15777 9:45911/45911 10:132911/132911 11:383367/383367 12:1102203/1102203 13:3160367/3160367 14:9041557/9041557
+    first n with a_n != c_n: -1; a_n < c_n anywhere: no; harness: 13890211 free nodes, rejected 0, state mismatch 0, degree violations 0
+  class 1: n a_n brute: 0:1/1 1:5/5 2:20/20 3:65/65 4:203/203 5:613/613 6:1825/1825 7:5387/5387 8:15777/15777 9:45911/45911 10:132911/132911 11:383367/383367 12:1102203/1102203 13:3160367/3160367 14:9041557/9041557
+    first n with a_n != c_n: -1; a_n < c_n anywhere: no; harness: 13890211 free nodes, rejected 0, state mismatch 0, degree violations 0
+  class 2: n a_n brute: 0:1/1 1:5/5 2:20/20 3:65/65 4:203/203 5:613/613 6:1825/1825 7:5387/5387 8:15777/15777 9:45911/45911 10:132911/132911 11:383367/383367 12:1102203/1102203 13:3160367/3160367 14:9041557/9041557
+    first n with a_n != c_n: -1; a_n < c_n anywhere: no; harness: 13890211 free nodes, rejected 0, state mismatch 0, degree violations 0
+  class 3: n a_n brute: 0:1/1 1:5/5 2:20/20 3:65/65 4:203/203 5:613/613 6:1825/1825 7:5387/5387 8:15777/15777 9:45911/45911 10:132911/132911 11:383367/383367 12:1102203/1102203 13:3160367/3160367 14:9041557/9041557
+    first n with a_n != c_n: -1; a_n < c_n anywhere: no; harness: 13890211 free nodes, rejected 0, state mismatch 0, degree violations 0
+  Perron(M') float bracket [2.845909120674, 2.845909120674] its=280

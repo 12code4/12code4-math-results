@@ -1,0 +1,9 @@
+m=4 k=5 p=0 sector size 1, buffer 65780 doubles
+start vector ones
+it 0  rayleigh 16892  cw_approx 16892  gap 0.000e+00  drq 1.000e+00  (0.0 s)
+stop: gap <= 1e-14
+m=4 k=5 p=0 rayleigh=16892
+CW_LOWER_approx 16892
+CW_UPPER_HEX 0x1.07fp+14
+CW_UPPER 16892
+W_le_approx 1.6269868906

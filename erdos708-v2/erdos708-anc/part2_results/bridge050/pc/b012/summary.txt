@@ -1,0 +1,2 @@
+START b012 2026-12-08T22:58:02Z lines=14515 procs=8 chunks=16 host=desktop commit=9b38b00a bin=a423b8f316f1d815
+END b012 2026-12-08T23:35:16Z wall=2234s summed_point_s=17699 keys=equal X_pos_lines=0 fails_lines=0 rcs=0  err_bytes=0

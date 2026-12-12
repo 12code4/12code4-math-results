@@ -1,0 +1,10 @@
+input up.txt: upper bound, n = 14, 12 units, K = 58
+gluing: 2521038 final states, error bound d = 1174, gamma_d = 6.364e-17 (11.3s)
+NC(14) = 2674440 partitions, 30421755 covers (C(2n,n-2) = 30421755) (16.5s)
+realised partitions 2521038 of NC(14); sum P - 1 = 8.890e-18, sum Q - 1 = -8.224e-17
+weights: source total (sum of -W over W<0) = 50942008509971074, sink capacity = 51001367184137679
+network: 2674442 nodes, 65881546 arcs (18.0s)
+max-flow: 50942008509971074 of 50942008509971074 (47 phases, 136.5s)
+flow re-check: 0 violations of in(x) - out(x) <= W_x over 2674439 nodes
+RESULT: VERIFIED -- sum_U (P-Q) >= 2^-58 sum_U W >= 0 for every up-set U of NC(14) (total 136.7s)
+peak RSS 1.43 GB

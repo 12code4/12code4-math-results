@@ -1,0 +1,436 @@
+# gamma2 types: 86790 (enumerated in 63.1 s), sigma1 = 35, M1 = 7 sigma1^2 = 8575
+# progress 0 / 86790, nodes 1, 63.1 s, {'stage_0': 1, 'closed_H8': 1}
+# progress 200 / 86790, nodes 201, 63.7 s, {'stage_0': 201, 'closed_H8': 42, 'closed_H7': 158, 'closed_H9': 1}
+# progress 400 / 86790, nodes 401, 64.3 s, {'stage_0': 401, 'closed_H8': 111, 'closed_H7': 289, 'closed_H9': 1}
+# progress 600 / 86790, nodes 601, 64.9 s, {'stage_0': 601, 'closed_H8': 177, 'closed_H7': 423, 'closed_H9': 1}
+# progress 800 / 86790, nodes 801, 65.5 s, {'stage_0': 801, 'closed_H8': 257, 'closed_H7': 542, 'closed_H9': 2}
+# progress 1000 / 86790, nodes 1001, 66.0 s, {'stage_0': 1001, 'closed_H8': 288, 'closed_H7': 711, 'closed_H9': 2}
+# progress 1200 / 86790, nodes 1201, 66.4 s, {'stage_0': 1201, 'closed_H8': 324, 'closed_H7': 875, 'closed_H9': 2}
+# progress 1400 / 86790, nodes 1401, 66.9 s, {'stage_0': 1401, 'closed_H8': 374, 'closed_H7': 1025, 'closed_H9': 2}
+# progress 1600 / 86790, nodes 1601, 67.5 s, {'stage_0': 1601, 'closed_H8': 448, 'closed_H7': 1151, 'closed_H9': 2}
+# progress 1800 / 86790, nodes 1801, 68.0 s, {'stage_0': 1801, 'closed_H8': 520, 'closed_H7': 1279, 'closed_H9': 2}
+# progress 2000 / 86790, nodes 2001, 68.6 s, {'stage_0': 2001, 'closed_H8': 568, 'closed_H7': 1431, 'closed_H9': 2}
+# progress 2200 / 86790, nodes 2201, 69.0 s, {'stage_0': 2201, 'closed_H8': 609, 'closed_H7': 1590, 'closed_H9': 2}
+# progress 2400 / 86790, nodes 2401, 69.8 s, {'stage_0': 2401, 'closed_H8': 675, 'closed_H7': 1724, 'closed_H9': 2}
+# progress 2600 / 86790, nodes 2601, 70.6 s, {'stage_0': 2601, 'closed_H8': 805, 'closed_H7': 1793, 'closed_H9': 3}
+# progress 2800 / 86790, nodes 2801, 71.2 s, {'stage_0': 2801, 'closed_H8': 941, 'closed_H7': 1857, 'closed_H9': 3}
+# progress 3000 / 86790, nodes 3001, 72.1 s, {'stage_0': 3001, 'closed_H8': 1084, 'closed_H7': 1914, 'closed_H9': 3}
+# progress 3200 / 86790, nodes 3201, 72.8 s, {'stage_0': 3201, 'closed_H8': 1188, 'closed_H7': 2010, 'closed_H9': 3}
+# progress 3400 / 86790, nodes 3401, 73.6 s, {'stage_0': 3401, 'closed_H8': 1299, 'closed_H7': 2099, 'closed_H9': 3}
+# progress 3600 / 86790, nodes 3601, 74.3 s, {'stage_0': 3601, 'closed_H8': 1349, 'closed_H7': 2249, 'closed_H9': 3}
+# progress 3800 / 86790, nodes 3801, 74.7 s, {'stage_0': 3801, 'closed_H8': 1362, 'closed_H7': 2436, 'closed_H9': 3}
+# progress 4000 / 86790, nodes 4001, 75.0 s, {'stage_0': 4001, 'closed_H8': 1375, 'closed_H7': 2623, 'closed_H9': 3}
+# progress 4200 / 86790, nodes 4201, 75.6 s, {'stage_0': 4201, 'closed_H8': 1407, 'closed_H7': 2791, 'closed_H9': 3}
+# progress 4400 / 86790, nodes 4401, 76.2 s, {'stage_0': 4401, 'closed_H8': 1474, 'closed_H7': 2924, 'closed_H9': 3}
+# progress 4600 / 86790, nodes 4601, 76.8 s, {'stage_0': 4601, 'closed_H8': 1542, 'closed_H7': 3056, 'closed_H9': 3}
+# progress 4800 / 86790, nodes 4801, 77.5 s, {'stage_0': 4801, 'closed_H8': 1568, 'closed_H7': 3230, 'closed_H9': 3}
+# progress 5000 / 86790, nodes 5001, 78.0 s, {'stage_0': 5001, 'closed_H8': 1598, 'closed_H7': 3400, 'closed_H9': 3}
+# progress 5200 / 86790, nodes 5201, 78.5 s, {'stage_0': 5201, 'closed_H8': 1624, 'closed_H7': 3574, 'closed_H9': 3}
+# progress 5400 / 86790, nodes 5401, 79.0 s, {'stage_0': 5401, 'closed_H8': 1659, 'closed_H7': 3738, 'closed_H9': 4}
+# progress 5600 / 86790, nodes 5601, 79.4 s, {'stage_0': 5601, 'closed_H8': 1694, 'closed_H7': 3902, 'closed_H9': 5}
+# progress 5800 / 86790, nodes 5801, 79.9 s, {'stage_0': 5801, 'closed_H8': 1726, 'closed_H7': 4070, 'closed_H9': 5}
+# progress 6000 / 86790, nodes 6001, 80.5 s, {'stage_0': 6001, 'closed_H8': 1839, 'closed_H7': 4157, 'closed_H9': 5}
+# progress 6200 / 86790, nodes 6201, 81.0 s, {'stage_0': 6201, 'closed_H8': 1907, 'closed_H7': 4289, 'closed_H9': 5}
+# progress 6400 / 86790, nodes 6401, 81.6 s, {'stage_0': 6401, 'closed_H8': 1974, 'closed_H7': 4422, 'closed_H9': 5}
+# progress 6600 / 86790, nodes 6601, 82.0 s, {'stage_0': 6601, 'closed_H8': 2003, 'closed_H7': 4593, 'closed_H9': 5}
+# progress 6800 / 86790, nodes 6801, 82.6 s, {'stage_0': 6801, 'closed_H8': 2079, 'closed_H7': 4717, 'closed_H9': 5}
+# progress 7000 / 86790, nodes 7001, 83.0 s, {'stage_0': 7001, 'closed_H8': 2185, 'closed_H7': 4810, 'closed_H9': 6}
+# progress 7200 / 86790, nodes 7201, 83.6 s, {'stage_0': 7201, 'closed_H8': 2315, 'closed_H7': 4880, 'closed_H9': 6}
+# progress 7400 / 86790, nodes 7401, 84.3 s, {'stage_0': 7401, 'closed_H8': 2450, 'closed_H7': 4945, 'closed_H9': 6}
+# progress 7600 / 86790, nodes 7601, 85.0 s, {'stage_0': 7601, 'closed_H8': 2573, 'closed_H7': 5022, 'closed_H9': 6}
+# progress 7800 / 86790, nodes 7801, 85.6 s, {'stage_0': 7801, 'closed_H8': 2653, 'closed_H7': 5142, 'closed_H9': 6}
+# progress 8000 / 86790, nodes 8001, 86.4 s, {'stage_0': 8001, 'closed_H8': 2745, 'closed_H7': 5250, 'closed_H9': 6}
+# progress 8200 / 86790, nodes 8201, 86.7 s, {'stage_0': 8201, 'closed_H8': 2760, 'closed_H7': 5435, 'closed_H9': 6}
+# progress 8400 / 86790, nodes 8401, 87.0 s, {'stage_0': 8401, 'closed_H8': 2775, 'closed_H7': 5620, 'closed_H9': 6}
+# progress 8600 / 86790, nodes 8601, 87.4 s, {'stage_0': 8601, 'closed_H8': 2792, 'closed_H7': 5803, 'closed_H9': 6}
+# progress 8800 / 86790, nodes 8801, 87.9 s, {'stage_0': 8801, 'closed_H8': 2874, 'closed_H7': 5921, 'closed_H9': 6}
+# progress 9000 / 86790, nodes 9001, 88.4 s, {'stage_0': 9001, 'closed_H8': 2933, 'closed_H7': 6062, 'closed_H9': 6}
+# progress 9200 / 86790, nodes 9201, 88.8 s, {'stage_0': 9201, 'closed_H8': 2959, 'closed_H7': 6236, 'closed_H9': 6}
+# progress 9400 / 86790, nodes 9401, 89.2 s, {'stage_0': 9401, 'closed_H8': 2998, 'closed_H7': 6397, 'closed_H9': 6}
+# progress 9600 / 86790, nodes 9601, 89.5 s, {'stage_0': 9601, 'closed_H8': 3019, 'closed_H7': 6576, 'closed_H9': 6}
+# progress 9800 / 86790, nodes 9801, 89.9 s, {'stage_0': 9801, 'closed_H8': 3042, 'closed_H7': 6752, 'closed_H9': 7}
+# progress 10000 / 86790, nodes 10001, 90.4 s, {'stage_0': 10001, 'closed_H8': 3097, 'closed_H7': 6896, 'closed_H9': 8}
+# progress 10200 / 86790, nodes 10201, 91.2 s, {'stage_0': 10201, 'closed_H8': 3182, 'closed_H7': 7011, 'closed_H9': 8}
+# progress 10400 / 86790, nodes 10401, 91.8 s, {'stage_0': 10401, 'closed_H8': 3248, 'closed_H7': 7145, 'closed_H9': 8}
+# progress 10600 / 86790, nodes 10601, 92.6 s, {'stage_0': 10601, 'closed_H8': 3323, 'closed_H7': 7270, 'closed_H9': 8}
+# progress 10800 / 86790, nodes 10801, 93.1 s, {'stage_0': 10801, 'closed_H8': 3352, 'closed_H7': 7441, 'closed_H9': 8}
+# progress 11000 / 86790, nodes 11001, 94.0 s, {'stage_0': 11001, 'closed_H8': 3414, 'closed_H7': 7579, 'closed_H9': 8}
+# progress 11200 / 86790, nodes 11201, 94.8 s, {'stage_0': 11201, 'closed_H8': 3529, 'closed_H7': 7663, 'closed_H9': 9}
+# progress 11400 / 86790, nodes 11401, 95.4 s, {'stage_0': 11401, 'closed_H8': 3645, 'closed_H7': 7747, 'closed_H9': 9}
+# progress 11600 / 86790, nodes 11601, 96.0 s, {'stage_0': 11601, 'closed_H8': 3770, 'closed_H7': 7822, 'closed_H9': 9}
+# progress 11800 / 86790, nodes 11801, 96.9 s, {'stage_0': 11801, 'closed_H8': 3897, 'closed_H7': 7895, 'closed_H9': 9}
+# progress 12000 / 86790, nodes 12001, 97.6 s, {'stage_0': 12001, 'closed_H8': 3984, 'closed_H7': 8008, 'closed_H9': 9}
+# progress 12200 / 86790, nodes 12201, 98.4 s, {'stage_0': 12201, 'closed_H8': 4056, 'closed_H7': 8136, 'closed_H9': 9}
+# progress 12400 / 86790, nodes 12401, 98.7 s, {'stage_0': 12401, 'closed_H8': 4074, 'closed_H7': 8318, 'closed_H9': 9}
+# progress 12600 / 86790, nodes 12601, 99.1 s, {'stage_0': 12601, 'closed_H8': 4087, 'closed_H7': 8505, 'closed_H9': 9}
+# progress 12800 / 86790, nodes 12801, 99.9 s, {'stage_0': 12801, 'closed_H8': 4137, 'closed_H7': 8655, 'closed_H9': 9}
+# progress 13000 / 86790, nodes 13001, 100.5 s, {'stage_0': 13001, 'closed_H8': 4179, 'closed_H7': 8813, 'closed_H9': 9}
+# progress 13200 / 86790, nodes 13201, 101.1 s, {'stage_0': 13201, 'closed_H8': 4237, 'closed_H7': 8955, 'closed_H9': 9}
+# progress 13400 / 86790, nodes 13401, 102.2 s, {'stage_0': 13401, 'closed_H8': 4284, 'closed_H7': 9108, 'closed_H9': 9}
+# progress 13600 / 86790, nodes 13601, 102.6 s, {'stage_0': 13601, 'closed_H8': 4305, 'closed_H7': 9287, 'closed_H9': 9}
+# progress 13800 / 86790, nodes 13801, 103.2 s, {'stage_0': 13801, 'closed_H8': 4349, 'closed_H7': 9442, 'closed_H9': 10}
+# progress 14000 / 86790, nodes 14001, 103.6 s, {'stage_0': 14001, 'closed_H8': 4410, 'closed_H7': 9581, 'closed_H9': 10}
+# progress 14200 / 86790, nodes 14201, 104.1 s, {'stage_0': 14201, 'closed_H8': 4471, 'closed_H7': 9720, 'closed_H9': 10}
+# progress 14400 / 86790, nodes 14401, 104.6 s, {'stage_0': 14401, 'closed_H8': 4519, 'closed_H7': 9872, 'closed_H9': 10}
+# progress 14600 / 86790, nodes 14601, 105.1 s, {'stage_0': 14601, 'closed_H8': 4566, 'closed_H7': 10025, 'closed_H9': 10}
+# progress 14800 / 86790, nodes 14801, 105.6 s, {'stage_0': 14801, 'closed_H8': 4626, 'closed_H7': 10165, 'closed_H9': 10}
+# progress 15000 / 86790, nodes 15001, 106.1 s, {'stage_0': 15001, 'closed_H8': 4712, 'closed_H7': 10279, 'closed_H9': 10}
+# progress 15200 / 86790, nodes 15201, 106.7 s, {'stage_0': 15201, 'closed_H8': 4833, 'closed_H7': 10358, 'closed_H9': 10}
+# progress 15400 / 86790, nodes 15401, 107.3 s, {'stage_0': 15401, 'closed_H8': 4939, 'closed_H7': 10452, 'closed_H9': 10}
+# progress 15600 / 86790, nodes 15601, 108.0 s, {'stage_0': 15601, 'closed_H8': 5046, 'closed_H7': 10545, 'closed_H9': 10}
+# progress 15800 / 86790, nodes 15801, 108.6 s, {'stage_0': 15801, 'closed_H8': 5162, 'closed_H7': 10629, 'closed_H9': 10}
+# progress 16000 / 86790, nodes 16001, 109.1 s, {'stage_0': 16001, 'closed_H8': 5249, 'closed_H7': 10742, 'closed_H9': 10}
+# progress 16200 / 86790, nodes 16201, 109.3 s, {'stage_0': 16201, 'closed_H8': 5267, 'closed_H7': 10924, 'closed_H9': 10}
+# progress 16400 / 86790, nodes 16401, 109.6 s, {'stage_0': 16401, 'closed_H8': 5285, 'closed_H7': 11106, 'closed_H9': 10}
+# progress 16600 / 86790, nodes 16601, 109.9 s, {'stage_0': 16601, 'closed_H8': 5310, 'closed_H7': 11281, 'closed_H9': 10}
+# progress 16800 / 86790, nodes 16801, 110.2 s, {'stage_0': 16801, 'closed_H8': 5368, 'closed_H7': 11423, 'closed_H9': 10}
+# progress 17000 / 86790, nodes 17001, 110.6 s, {'stage_0': 17001, 'closed_H8': 5419, 'closed_H7': 11572, 'closed_H9': 10}
+# progress 17200 / 86790, nodes 17201, 110.9 s, {'stage_0': 17201, 'closed_H8': 5459, 'closed_H7': 11732, 'closed_H9': 10}
+# progress 17400 / 86790, nodes 17401, 111.3 s, {'stage_0': 17401, 'closed_H8': 5485, 'closed_H7': 11906, 'closed_H9': 10}
+# progress 17600 / 86790, nodes 17601, 112.0 s, {'stage_0': 17601, 'closed_H8': 5565, 'closed_H7': 12024, 'closed_H9': 12}
+# progress 17800 / 86790, nodes 17801, 112.8 s, {'stage_0': 17801, 'closed_H8': 5680, 'closed_H7': 12109, 'closed_H9': 12}
+# progress 18000 / 86790, nodes 18001, 113.7 s, {'stage_0': 18001, 'closed_H8': 5783, 'closed_H7': 12206, 'closed_H9': 12}
+# progress 18200 / 86790, nodes 18201, 114.5 s, {'stage_0': 18201, 'closed_H8': 5835, 'closed_H7': 12354, 'closed_H9': 12}
+# progress 18400 / 86790, nodes 18401, 115.4 s, {'stage_0': 18401, 'closed_H8': 5930, 'closed_H7': 12459, 'closed_H9': 12}
+# progress 18600 / 86790, nodes 18601, 116.6 s, {'stage_0': 18601, 'closed_H8': 6035, 'closed_H7': 12554, 'closed_H9': 12}
+# progress 18800 / 86790, nodes 18801, 117.4 s, {'stage_0': 18801, 'closed_H8': 6184, 'closed_H7': 12596, 'closed_H9': 21}
+# progress 19000 / 86790, nodes 19001, 118.2 s, {'stage_0': 19001, 'closed_H8': 6343, 'closed_H7': 12637, 'closed_H9': 21}
+# progress 19200 / 86790, nodes 19201, 119.1 s, {'stage_0': 19201, 'closed_H8': 6491, 'closed_H7': 12685, 'closed_H9': 25}
+# progress 19400 / 86790, nodes 19401, 119.9 s, {'stage_0': 19401, 'closed_H8': 6581, 'closed_H7': 12795, 'closed_H9': 25}
+# progress 19600 / 86790, nodes 19601, 121.0 s, {'stage_0': 19601, 'closed_H8': 6723, 'closed_H7': 12853, 'closed_H9': 25}
+# progress 19800 / 86790, nodes 19801, 121.5 s, {'stage_0': 19801, 'closed_H8': 6743, 'closed_H7': 13033, 'closed_H9': 25}
+# progress 20000 / 86790, nodes 20001, 121.9 s, {'stage_0': 20001, 'closed_H8': 6759, 'closed_H7': 13217, 'closed_H9': 25}
+# progress 20200 / 86790, nodes 20201, 122.6 s, {'stage_0': 20201, 'closed_H8': 6836, 'closed_H7': 13337, 'closed_H9': 28}
+# progress 20400 / 86790, nodes 20401, 123.5 s, {'stage_0': 20401, 'closed_H8': 6899, 'closed_H7': 13474, 'closed_H9': 28}
+# progress 20600 / 86790, nodes 20601, 124.3 s, {'stage_0': 20601, 'closed_H8': 6967, 'closed_H7': 13604, 'closed_H9': 30}
+# progress 20800 / 86790, nodes 20801, 124.9 s, {'stage_0': 20801, 'closed_H8': 7016, 'closed_H7': 13755, 'closed_H9': 30}
+# progress 21000 / 86790, nodes 21001, 125.5 s, {'stage_0': 21001, 'closed_H8': 7047, 'closed_H7': 13924, 'closed_H9': 30}
+# progress 21200 / 86790, nodes 21201, 126.7 s, {'stage_0': 21201, 'closed_H8': 7162, 'closed_H7': 14007, 'closed_H9': 32}
+# progress 21400 / 86790, nodes 21401, 127.6 s, {'stage_0': 21401, 'closed_H8': 7234, 'closed_H7': 14135, 'closed_H9': 32}
+# progress 21600 / 86790, nodes 21601, 128.3 s, {'stage_0': 21601, 'closed_H8': 7277, 'closed_H7': 14292, 'closed_H9': 32}
+# progress 21800 / 86790, nodes 21801, 128.8 s, {'stage_0': 21801, 'closed_H8': 7310, 'closed_H7': 14459, 'closed_H9': 32}
+# progress 22000 / 86790, nodes 22001, 129.6 s, {'stage_0': 22001, 'closed_H8': 7378, 'closed_H7': 14590, 'closed_H9': 33}
+# progress 22200 / 86790, nodes 22201, 130.6 s, {'stage_0': 22201, 'closed_H8': 7501, 'closed_H7': 14658, 'closed_H9': 42}
+# progress 22400 / 86790, nodes 22401, 131.8 s, {'stage_0': 22401, 'closed_H8': 7575, 'closed_H7': 14782, 'closed_H9': 44}
+# progress 22600 / 86790, nodes 22601, 133.0 s, {'stage_0': 22601, 'closed_H8': 7702, 'closed_H7': 14842, 'closed_H9': 57}
+# progress 22800 / 86790, nodes 22801, 133.9 s, {'stage_0': 22801, 'closed_H8': 7821, 'closed_H7': 14912, 'closed_H9': 68}
+# progress 23000 / 86790, nodes 23001, 134.9 s, {'stage_0': 23001, 'closed_H8': 7951, 'closed_H7': 14939, 'closed_H9': 111}
+# progress 23200 / 86790, nodes 23201, 135.9 s, {'stage_0': 23201, 'closed_H8': 8086, 'closed_H7': 14991, 'closed_H9': 124}
+# progress 23400 / 86790, nodes 23401, 136.7 s, {'stage_0': 23401, 'closed_H8': 8233, 'closed_H7': 15030, 'closed_H9': 138}
+# progress 23600 / 86790, nodes 23601, 137.8 s, {'stage_0': 23601, 'closed_H8': 8364, 'closed_H7': 15078, 'closed_H9': 159}
+# progress 23800 / 86790, nodes 23801, 138.4 s, {'stage_0': 23801, 'closed_H8': 8474, 'closed_H7': 15155, 'closed_H9': 172}
+# progress 24000 / 86790, nodes 24001, 139.3 s, {'stage_0': 24001, 'closed_H8': 8630, 'closed_H7': 15186, 'closed_H9': 185}
+# progress 24200 / 86790, nodes 24201, 139.9 s, {'stage_0': 24201, 'closed_H8': 8676, 'closed_H7': 15340, 'closed_H9': 185}
+# progress 24400 / 86790, nodes 24401, 140.6 s, {'stage_0': 24401, 'closed_H8': 8748, 'closed_H7': 15467, 'closed_H9': 186}
+# progress 24600 / 86790, nodes 24601, 141.4 s, {'stage_0': 24601, 'closed_H8': 8858, 'closed_H7': 15556, 'closed_H9': 187}
+# progress 24800 / 86790, nodes 24801, 142.0 s, {'stage_0': 24801, 'closed_H8': 8930, 'closed_H7': 15682, 'closed_H9': 189}
+# progress 25000 / 86790, nodes 25001, 142.7 s, {'stage_0': 25001, 'closed_H8': 9000, 'closed_H7': 15812, 'closed_H9': 189}
+# progress 25200 / 86790, nodes 25201, 143.5 s, {'stage_0': 25201, 'closed_H8': 9086, 'closed_H7': 15924, 'closed_H9': 191}
+# progress 25400 / 86790, nodes 25401, 144.6 s, {'stage_0': 25401, 'closed_H8': 9156, 'closed_H7': 16051, 'closed_H9': 194}
+# progress 25600 / 86790, nodes 25601, 145.6 s, {'stage_0': 25601, 'closed_H8': 9281, 'closed_H7': 16111, 'closed_H9': 209}
+# progress 25800 / 86790, nodes 25801, 146.4 s, {'stage_0': 25801, 'closed_H8': 9403, 'closed_H7': 16172, 'closed_H9': 226}
+# progress 26000 / 86790, nodes 26001, 147.2 s, {'stage_0': 26001, 'closed_H8': 9540, 'closed_H7': 16223, 'closed_H9': 238}
+# progress 26200 / 86790, nodes 26201, 147.9 s, {'stage_0': 26201, 'closed_H8': 9677, 'closed_H7': 16260, 'closed_H9': 264}
+# progress 26400 / 86790, nodes 26401, 148.6 s, {'stage_0': 26401, 'closed_H8': 9801, 'closed_H7': 16321, 'closed_H9': 279}
+# progress 26600 / 86790, nodes 26601, 149.4 s, {'stage_0': 26601, 'closed_H8': 9940, 'closed_H7': 16377, 'closed_H9': 284}
+# progress 26800 / 86790, nodes 26801, 150.0 s, {'stage_0': 26801, 'closed_H8': 10029, 'closed_H7': 16477, 'closed_H9': 295}
+# progress 27000 / 86790, nodes 27001, 150.8 s, {'stage_0': 27001, 'closed_H8': 10162, 'closed_H7': 16539, 'closed_H9': 300}
+# progress 27200 / 86790, nodes 27201, 151.3 s, {'stage_0': 27201, 'closed_H8': 10225, 'closed_H7': 16676, 'closed_H9': 300}
+# progress 27400 / 86790, nodes 27401, 151.9 s, {'stage_0': 27401, 'closed_H8': 10291, 'closed_H7': 16809, 'closed_H9': 301}
+# progress 27600 / 86790, nodes 27601, 152.8 s, {'stage_0': 27601, 'closed_H8': 10370, 'closed_H7': 16928, 'closed_H9': 303}
+# progress 27800 / 86790, nodes 27801, 153.9 s, {'stage_0': 27801, 'closed_H8': 10467, 'closed_H7': 17030, 'closed_H9': 304}
+# progress 28000 / 86790, nodes 28001, 154.6 s, {'stage_0': 28001, 'closed_H8': 10529, 'closed_H7': 17168, 'closed_H9': 304}
+# progress 28200 / 86790, nodes 28201, 155.4 s, {'stage_0': 28201, 'closed_H8': 10637, 'closed_H7': 17259, 'closed_H9': 305}
+# progress 28400 / 86790, nodes 28401, 156.4 s, {'stage_0': 28401, 'closed_H8': 10748, 'closed_H7': 17342, 'closed_H9': 311}
+# progress 28600 / 86790, nodes 28601, 157.6 s, {'stage_0': 28601, 'closed_H8': 10857, 'closed_H7': 17433, 'closed_H9': 311}
+# progress 28800 / 86790, nodes 28801, 158.5 s, {'stage_0': 28801, 'closed_H8': 10952, 'closed_H7': 17538, 'closed_H9': 311}
+# progress 29000 / 86790, nodes 29001, 159.4 s, {'stage_0': 29001, 'closed_H8': 11060, 'closed_H7': 17627, 'closed_H9': 314}
+# progress 29200 / 86790, nodes 29201, 160.5 s, {'stage_0': 29201, 'closed_H8': 11174, 'closed_H7': 17713, 'closed_H9': 314}
+# progress 29400 / 86790, nodes 29401, 161.5 s, {'stage_0': 29401, 'closed_H8': 11253, 'closed_H7': 17834, 'closed_H9': 314}
+# progress 29600 / 86790, nodes 29601, 162.0 s, {'stage_0': 29601, 'closed_H8': 11308, 'closed_H7': 17979, 'closed_H9': 314}
+# progress 29800 / 86790, nodes 29801, 162.3 s, {'stage_0': 29801, 'closed_H8': 11324, 'closed_H7': 18163, 'closed_H9': 314}
+# progress 30000 / 86790, nodes 30001, 162.8 s, {'stage_0': 30001, 'closed_H8': 11387, 'closed_H7': 18299, 'closed_H9': 315}
+# progress 30200 / 86790, nodes 30201, 163.2 s, {'stage_0': 30201, 'closed_H8': 11433, 'closed_H7': 18452, 'closed_H9': 316}
+# progress 30400 / 86790, nodes 30401, 163.6 s, {'stage_0': 30401, 'closed_H8': 11484, 'closed_H7': 18601, 'closed_H9': 316}
+# progress 30600 / 86790, nodes 30601, 164.0 s, {'stage_0': 30601, 'closed_H8': 11557, 'closed_H7': 18728, 'closed_H9': 316}
+# progress 30800 / 86790, nodes 30801, 164.4 s, {'stage_0': 30801, 'closed_H8': 11608, 'closed_H7': 18877, 'closed_H9': 316}
+# progress 31000 / 86790, nodes 31001, 164.8 s, {'stage_0': 31001, 'closed_H8': 11656, 'closed_H7': 19029, 'closed_H9': 316}
+# progress 31200 / 86790, nodes 31201, 165.1 s, {'stage_0': 31201, 'closed_H8': 11708, 'closed_H7': 19177, 'closed_H9': 316}
+# progress 31400 / 86790, nodes 31401, 165.5 s, {'stage_0': 31401, 'closed_H8': 11746, 'closed_H7': 19339, 'closed_H9': 316}
+# progress 31600 / 86790, nodes 31601, 166.0 s, {'stage_0': 31601, 'closed_H8': 11843, 'closed_H7': 19442, 'closed_H9': 316}
+# progress 31800 / 86790, nodes 31801, 166.4 s, {'stage_0': 31801, 'closed_H8': 11864, 'closed_H7': 19621, 'closed_H9': 316}
+# progress 32000 / 86790, nodes 32001, 166.7 s, {'stage_0': 32001, 'closed_H8': 11885, 'closed_H7': 19800, 'closed_H9': 316}
+# progress 32200 / 86790, nodes 32201, 167.3 s, {'stage_0': 32201, 'closed_H8': 11940, 'closed_H7': 19945, 'closed_H9': 316}
+# progress 32400 / 86790, nodes 32401, 168.0 s, {'stage_0': 32401, 'closed_H8': 12047, 'closed_H7': 20036, 'closed_H9': 318}
+# progress 32600 / 86790, nodes 32601, 168.8 s, {'stage_0': 32601, 'closed_H8': 12172, 'closed_H7': 20106, 'closed_H9': 323}
+# progress 32800 / 86790, nodes 32801, 169.6 s, {'stage_0': 32801, 'closed_H8': 12295, 'closed_H7': 20183, 'closed_H9': 323}
+# progress 33000 / 86790, nodes 33001, 170.5 s, {'stage_0': 33001, 'closed_H8': 12413, 'closed_H7': 20263, 'closed_H9': 325}
+# progress 33200 / 86790, nodes 33201, 171.4 s, {'stage_0': 33201, 'closed_H8': 12527, 'closed_H7': 20348, 'closed_H9': 326}
+# progress 33400 / 86790, nodes 33401, 172.4 s, {'stage_0': 33401, 'closed_H8': 12632, 'closed_H7': 20443, 'closed_H9': 326}
+# progress 33600 / 86790, nodes 33601, 173.6 s, {'stage_0': 33601, 'closed_H8': 12720, 'closed_H7': 20555, 'closed_H9': 326}
+# progress 33800 / 86790, nodes 33801, 174.4 s, {'stage_0': 33801, 'closed_H8': 12779, 'closed_H7': 20696, 'closed_H9': 326}
+# progress 34000 / 86790, nodes 34001, 174.8 s, {'stage_0': 34001, 'closed_H8': 12795, 'closed_H7': 20880, 'closed_H9': 326}
+# progress 34200 / 86790, nodes 34201, 175.4 s, {'stage_0': 34201, 'closed_H8': 12869, 'closed_H7': 21005, 'closed_H9': 327}
+# progress 34400 / 86790, nodes 34401, 176.1 s, {'stage_0': 34401, 'closed_H8': 12997, 'closed_H7': 21070, 'closed_H9': 334}
+# progress 34600 / 86790, nodes 34601, 177.0 s, {'stage_0': 34601, 'closed_H8': 13133, 'closed_H7': 21121, 'closed_H9': 347}
+# progress 34800 / 86790, nodes 34801, 177.9 s, {'stage_0': 34801, 'closed_H8': 13266, 'closed_H7': 21158, 'closed_H9': 377}
+# progress 35000 / 86790, nodes 35001, 179.1 s, {'stage_0': 35001, 'closed_H8': 13413, 'closed_H7': 21184, 'closed_H9': 404}
+# progress 35200 / 86790, nodes 35201, 180.3 s, {'stage_0': 35201, 'closed_H8': 13527, 'closed_H7': 21259, 'closed_H9': 415}
+# progress 35400 / 86790, nodes 35401, 181.2 s, {'stage_0': 35401, 'closed_H8': 13641, 'closed_H7': 21344, 'closed_H9': 416}
+# progress 35600 / 86790, nodes 35601, 182.3 s, {'stage_0': 35601, 'closed_H8': 13779, 'closed_H7': 21406, 'closed_H9': 416}
+# progress 35800 / 86790, nodes 35801, 183.3 s, {'stage_0': 35801, 'closed_H8': 13915, 'closed_H7': 21461, 'closed_H9': 425}
+# progress 36000 / 86790, nodes 36001, 184.3 s, {'stage_0': 36001, 'closed_H8': 14044, 'closed_H7': 21524, 'closed_H9': 433}
+# progress 36200 / 86790, nodes 36201, 185.3 s, {'stage_0': 36201, 'closed_H8': 14178, 'closed_H7': 21584, 'closed_H9': 439}
+# progress 36400 / 86790, nodes 36401, 186.3 s, {'stage_0': 36401, 'closed_H8': 14312, 'closed_H7': 21640, 'closed_H9': 449}
+# progress 36600 / 86790, nodes 36601, 187.2 s, {'stage_0': 36601, 'closed_H8': 14439, 'closed_H7': 21704, 'closed_H9': 458}
+# progress 36800 / 86790, nodes 36801, 188.0 s, {'stage_0': 36801, 'closed_H8': 14579, 'closed_H7': 21760, 'closed_H9': 462}
+# progress 37000 / 86790, nodes 37001, 188.7 s, {'stage_0': 37001, 'closed_H8': 14718, 'closed_H7': 21816, 'closed_H9': 467}
+# progress 37200 / 86790, nodes 37201, 189.3 s, {'stage_0': 37201, 'closed_H8': 14853, 'closed_H7': 21873, 'closed_H9': 475}
+# progress 37400 / 86790, nodes 37401, 190.1 s, {'stage_0': 37401, 'closed_H8': 14998, 'closed_H7': 21921, 'closed_H9': 482}
+# progress 37600 / 86790, nodes 37601, 191.8 s, {'stage_0': 37601, 'closed_H8': 15133, 'closed_H7': 21969, 'closed_H9': 499}
+# progress 37800 / 86790, nodes 37801, 192.7 s, {'stage_0': 37801, 'closed_H8': 15266, 'closed_H7': 22030, 'closed_H9': 505}
+# progress 38000 / 86790, nodes 38001, 193.7 s, {'stage_0': 38001, 'closed_H8': 15409, 'closed_H7': 22080, 'closed_H9': 512}
+# progress 38200 / 86790, nodes 38201, 194.6 s, {'stage_0': 38201, 'closed_H8': 15542, 'closed_H7': 22142, 'closed_H9': 517}
+# progress 38400 / 86790, nodes 38401, 195.2 s, {'stage_0': 38401, 'closed_H8': 15659, 'closed_H7': 22222, 'closed_H9': 520}
+# progress 38600 / 86790, nodes 38601, 195.7 s, {'stage_0': 38601, 'closed_H8': 15748, 'closed_H7': 22333, 'closed_H9': 520}
+# progress 38800 / 86790, nodes 38801, 196.3 s, {'stage_0': 38801, 'closed_H8': 15859, 'closed_H7': 22421, 'closed_H9': 521}
+# progress 39000 / 86790, nodes 39001, 197.3 s, {'stage_0': 39001, 'closed_H8': 15992, 'closed_H7': 22486, 'closed_H9': 523}
+# progress 39200 / 86790, nodes 39201, 198.4 s, {'stage_0': 39201, 'closed_H8': 16135, 'closed_H7': 22537, 'closed_H9': 529}
+# progress 39400 / 86790, nodes 39401, 199.5 s, {'stage_0': 39401, 'closed_H8': 16282, 'closed_H7': 22578, 'closed_H9': 541}
+# progress 39600 / 86790, nodes 39601, 200.6 s, {'stage_0': 39601, 'closed_H8': 16411, 'closed_H7': 22634, 'closed_H9': 556}
+# progress 39800 / 86790, nodes 39801, 201.4 s, {'stage_0': 39801, 'closed_H8': 16546, 'closed_H7': 22698, 'closed_H9': 557}
+# progress 40000 / 86790, nodes 40001, 202.1 s, {'stage_0': 40001, 'closed_H8': 16662, 'closed_H7': 22782, 'closed_H9': 557}
+# progress 40200 / 86790, nodes 40201, 202.9 s, {'stage_0': 40201, 'closed_H8': 16784, 'closed_H7': 22855, 'closed_H9': 562}
+# progress 40400 / 86790, nodes 40401, 203.8 s, {'stage_0': 40401, 'closed_H8': 16905, 'closed_H7': 22922, 'closed_H9': 574}
+# progress 40600 / 86790, nodes 40601, 204.7 s, {'stage_0': 40601, 'closed_H8': 17031, 'closed_H7': 22989, 'closed_H9': 581}
+# progress 40800 / 86790, nodes 40801, 205.4 s, {'stage_0': 40801, 'closed_H8': 17126, 'closed_H7': 23094, 'closed_H9': 581}
+# progress 41000 / 86790, nodes 41001, 206.1 s, {'stage_0': 41001, 'closed_H8': 17273, 'closed_H7': 23142, 'closed_H9': 586}
+# progress 41200 / 86790, nodes 41201, 206.9 s, {'stage_0': 41201, 'closed_H8': 17416, 'closed_H7': 23195, 'closed_H9': 590}
+# progress 41400 / 86790, nodes 41401, 207.6 s, {'stage_0': 41401, 'closed_H8': 17548, 'closed_H7': 23262, 'closed_H9': 591}
+# progress 41600 / 86790, nodes 41601, 208.2 s, {'stage_0': 41601, 'closed_H8': 17681, 'closed_H7': 23312, 'closed_H9': 608}
+# progress 41800 / 86790, nodes 41801, 208.8 s, {'stage_0': 41801, 'closed_H8': 17792, 'closed_H7': 23397, 'closed_H9': 612}
+# progress 42000 / 86790, nodes 42001, 209.6 s, {'stage_0': 42001, 'closed_H8': 17906, 'closed_H7': 23481, 'closed_H9': 614}
+# progress 42200 / 86790, nodes 42201, 210.5 s, {'stage_0': 42201, 'closed_H8': 18040, 'closed_H7': 23541, 'closed_H9': 620}
+# progress 42400 / 86790, nodes 42401, 211.8 s, {'stage_0': 42401, 'closed_H8': 18161, 'closed_H7': 23612, 'closed_H9': 628}
+# progress 42600 / 86790, nodes 42601, 212.7 s, {'stage_0': 42601, 'closed_H8': 18273, 'closed_H7': 23700, 'closed_H9': 628}
+# progress 42800 / 86790, nodes 42801, 213.6 s, {'stage_0': 42801, 'closed_H8': 18391, 'closed_H7': 23779, 'closed_H9': 631}
+# progress 43000 / 86790, nodes 43001, 214.3 s, {'stage_0': 43001, 'closed_H8': 18520, 'closed_H7': 23843, 'closed_H9': 638}
+# progress 43200 / 86790, nodes 43201, 215.1 s, {'stage_0': 43201, 'closed_H8': 18622, 'closed_H7': 23941, 'closed_H9': 638}
+# progress 43400 / 86790, nodes 43401, 216.2 s, {'stage_0': 43401, 'closed_H8': 18760, 'closed_H7': 23986, 'closed_H9': 655}
+# progress 43600 / 86790, nodes 43601, 217.4 s, {'stage_0': 43601, 'closed_H8': 18892, 'closed_H7': 24048, 'closed_H9': 661}
+# progress 43800 / 86790, nodes 43801, 218.3 s, {'stage_0': 43801, 'closed_H8': 18999, 'closed_H7': 24140, 'closed_H9': 662}
+# progress 44000 / 86790, nodes 44001, 218.9 s, {'stage_0': 44001, 'closed_H8': 19058, 'closed_H7': 24281, 'closed_H9': 662}
+# progress 44200 / 86790, nodes 44201, 219.4 s, {'stage_0': 44201, 'closed_H8': 19107, 'closed_H7': 24432, 'closed_H9': 662}
+# progress 44400 / 86790, nodes 44401, 219.8 s, {'stage_0': 44401, 'closed_H8': 19145, 'closed_H7': 24594, 'closed_H9': 662}
+# progress 44600 / 86790, nodes 44601, 220.4 s, {'stage_0': 44601, 'closed_H8': 19198, 'closed_H7': 24741, 'closed_H9': 662}
+# progress 44800 / 86790, nodes 44801, 220.9 s, {'stage_0': 44801, 'closed_H8': 19247, 'closed_H7': 24892, 'closed_H9': 662}
+# progress 45000 / 86790, nodes 45001, 221.3 s, {'stage_0': 45001, 'closed_H8': 19285, 'closed_H7': 25054, 'closed_H9': 662}
+# progress 45200 / 86790, nodes 45201, 221.9 s, {'stage_0': 45201, 'closed_H8': 19338, 'closed_H7': 25201, 'closed_H9': 662}
+# progress 45400 / 86790, nodes 45401, 222.5 s, {'stage_0': 45401, 'closed_H8': 19385, 'closed_H7': 25354, 'closed_H9': 662}
+# progress 45600 / 86790, nodes 45601, 223.4 s, {'stage_0': 45601, 'closed_H8': 19478, 'closed_H7': 25461, 'closed_H9': 662}
+# progress 45800 / 86790, nodes 45801, 224.0 s, {'stage_0': 45801, 'closed_H8': 19532, 'closed_H7': 25607, 'closed_H9': 662}
+# progress 46000 / 86790, nodes 46001, 224.6 s, {'stage_0': 46001, 'closed_H8': 19561, 'closed_H7': 25778, 'closed_H9': 662}
+# progress 46200 / 86790, nodes 46201, 225.2 s, {'stage_0': 46201, 'closed_H8': 19626, 'closed_H7': 25913, 'closed_H9': 662}
+# progress 46400 / 86790, nodes 46401, 225.7 s, {'stage_0': 46401, 'closed_H8': 19707, 'closed_H7': 26032, 'closed_H9': 662}
+# progress 46600 / 86790, nodes 46601, 226.1 s, {'stage_0': 46601, 'closed_H8': 19738, 'closed_H7': 26201, 'closed_H9': 662}
+# progress 46800 / 86790, nodes 46801, 226.5 s, {'stage_0': 46801, 'closed_H8': 19759, 'closed_H7': 26380, 'closed_H9': 662}
+# progress 47000 / 86790, nodes 47001, 227.2 s, {'stage_0': 47001, 'closed_H8': 19822, 'closed_H7': 26517, 'closed_H9': 662}
+# progress 47200 / 86790, nodes 47201, 227.6 s, {'stage_0': 47201, 'closed_H8': 19856, 'closed_H7': 26683, 'closed_H9': 662}
+# progress 47400 / 86790, nodes 47401, 227.9 s, {'stage_0': 47401, 'closed_H8': 19868, 'closed_H7': 26871, 'closed_H9': 662}
+# progress 47600 / 86790, nodes 47601, 228.3 s, {'stage_0': 47601, 'closed_H8': 19886, 'closed_H7': 27053, 'closed_H9': 662}
+# progress 47800 / 86790, nodes 47801, 228.6 s, {'stage_0': 47801, 'closed_H8': 19912, 'closed_H7': 27227, 'closed_H9': 662}
+# progress 48000 / 86790, nodes 48001, 229.0 s, {'stage_0': 48001, 'closed_H8': 19940, 'closed_H7': 27399, 'closed_H9': 662}
+# progress 48200 / 86790, nodes 48201, 229.3 s, {'stage_0': 48201, 'closed_H8': 19953, 'closed_H7': 27586, 'closed_H9': 662}
+# progress 48400 / 86790, nodes 48401, 230.0 s, {'stage_0': 48401, 'closed_H8': 20052, 'closed_H7': 27687, 'closed_H9': 662}
+# progress 48600 / 86790, nodes 48601, 230.4 s, {'stage_0': 48601, 'closed_H8': 20090, 'closed_H7': 27849, 'closed_H9': 662}
+# progress 48800 / 86790, nodes 48801, 230.7 s, {'stage_0': 48801, 'closed_H8': 20102, 'closed_H7': 28037, 'closed_H9': 662}
+# progress 49000 / 86790, nodes 49001, 231.5 s, {'stage_0': 49001, 'closed_H8': 20179, 'closed_H7': 28139, 'closed_H9': 683}
+# progress 49200 / 86790, nodes 49201, 232.6 s, {'stage_0': 49201, 'closed_H8': 20311, 'closed_H7': 28182, 'closed_H9': 708}
+# progress 49400 / 86790, nodes 49401, 233.6 s, {'stage_0': 49401, 'closed_H8': 20425, 'closed_H7': 28254, 'closed_H9': 722}
+# progress 49600 / 86790, nodes 49601, 234.3 s, {'stage_0': 49601, 'closed_H8': 20542, 'closed_H7': 28337, 'closed_H9': 722}
+# progress 49800 / 86790, nodes 49801, 235.1 s, {'stage_0': 49801, 'closed_H8': 20663, 'closed_H7': 28416, 'closed_H9': 722}
+# progress 50000 / 86790, nodes 50001, 235.9 s, {'stage_0': 50001, 'closed_H8': 20769, 'closed_H7': 28510, 'closed_H9': 722}
+# progress 50200 / 86790, nodes 50201, 236.9 s, {'stage_0': 50201, 'closed_H8': 20906, 'closed_H7': 28562, 'closed_H9': 733}
+# progress 50400 / 86790, nodes 50401, 238.0 s, {'stage_0': 50400, 'closed_H8': 20997, 'closed_H7': 28652, 'closed_H9': 752, 'stage_1': 1}
+# progress 50600 / 86790, nodes 50601, 239.2 s, {'stage_0': 50600, 'closed_H8': 21129, 'closed_H7': 28690, 'closed_H9': 782, 'stage_1': 1}
+# progress 50800 / 86790, nodes 50801, 240.0 s, {'stage_0': 50800, 'closed_H8': 21234, 'closed_H7': 28763, 'closed_H9': 804, 'stage_1': 1}
+# progress 51000 / 86790, nodes 51001, 240.8 s, {'stage_0': 51000, 'closed_H8': 21334, 'closed_H7': 28863, 'closed_H9': 804, 'stage_1': 1}
+# progress 51200 / 86790, nodes 51201, 241.7 s, {'stage_0': 51200, 'closed_H8': 21447, 'closed_H7': 28921, 'closed_H9': 833, 'stage_1': 1}
+# progress 51400 / 86790, nodes 51401, 242.5 s, {'stage_0': 51400, 'closed_H8': 21584, 'closed_H7': 28966, 'closed_H9': 851, 'stage_1': 1}
+# progress 51600 / 86790, nodes 51601, 243.6 s, {'stage_0': 51600, 'closed_H8': 21682, 'closed_H7': 29068, 'closed_H9': 851, 'stage_1': 1}
+# progress 51800 / 86790, nodes 51801, 244.6 s, {'stage_0': 51800, 'closed_H8': 21811, 'closed_H7': 29137, 'closed_H9': 853, 'stage_1': 1}
+# progress 52000 / 86790, nodes 52001, 245.4 s, {'stage_0': 52000, 'closed_H8': 21904, 'closed_H7': 29244, 'closed_H9': 853, 'stage_1': 1}
+# progress 52200 / 86790, nodes 52201, 246.2 s, {'stage_0': 52200, 'closed_H8': 22020, 'closed_H7': 29328, 'closed_H9': 853, 'stage_1': 1}
+# progress 52400 / 86790, nodes 52401, 247.4 s, {'stage_0': 52399, 'closed_H8': 22138, 'closed_H7': 29389, 'closed_H9': 874, 'stage_1': 2}
+# progress 52600 / 86790, nodes 52601, 248.6 s, {'stage_0': 52599, 'closed_H8': 22254, 'closed_H7': 29445, 'closed_H9': 902, 'stage_1': 2}
+# progress 52800 / 86790, nodes 52801, 249.4 s, {'stage_0': 52799, 'closed_H8': 22349, 'closed_H7': 29550, 'closed_H9': 902, 'stage_1': 2}
+# progress 53000 / 86790, nodes 53001, 250.3 s, {'stage_0': 52999, 'closed_H8': 22461, 'closed_H7': 29638, 'closed_H9': 902, 'stage_1': 2}
+# progress 53200 / 86790, nodes 53201, 251.2 s, {'stage_0': 53199, 'closed_H8': 22599, 'closed_H7': 29679, 'closed_H9': 923, 'stage_1': 2}
+# progress 53400 / 86790, nodes 53401, 252.1 s, {'stage_0': 53399, 'closed_H8': 22743, 'closed_H7': 29714, 'closed_H9': 944, 'stage_1': 2}
+# progress 53600 / 86790, nodes 53601, 252.8 s, {'stage_0': 53599, 'closed_H8': 22842, 'closed_H7': 29812, 'closed_H9': 947, 'stage_1': 2}
+# progress 53800 / 86790, nodes 53801, 254.0 s, {'stage_0': 53799, 'closed_H8': 22966, 'closed_H7': 29887, 'closed_H9': 948, 'stage_1': 2}
+# progress 54000 / 86790, nodes 54001, 254.7 s, {'stage_0': 53999, 'closed_H8': 23065, 'closed_H7': 29988, 'closed_H9': 948, 'stage_1': 2}
+# progress 54200 / 86790, nodes 54201, 256.1 s, {'stage_0': 54198, 'closed_H8': 23180, 'closed_H7': 30054, 'closed_H9': 967, 'stage_1': 3}
+# progress 54400 / 86790, nodes 54401, 257.4 s, {'stage_0': 54398, 'closed_H8': 23289, 'closed_H7': 30131, 'closed_H9': 981, 'stage_1': 3}
+# progress 54600 / 86790, nodes 54601, 258.4 s, {'stage_0': 54598, 'closed_H8': 23391, 'closed_H7': 30229, 'closed_H9': 981, 'stage_1': 3}
+# progress 54800 / 86790, nodes 54801, 259.6 s, {'stage_0': 54798, 'closed_H8': 23496, 'closed_H7': 30324, 'closed_H9': 981, 'stage_1': 3}
+# progress 55000 / 86790, nodes 55001, 260.6 s, {'stage_0': 54998, 'closed_H8': 23614, 'closed_H7': 30404, 'closed_H9': 983, 'stage_1': 3}
+# progress 55200 / 86790, nodes 55201, 262.0 s, {'stage_0': 55198, 'closed_H8': 23749, 'closed_H7': 30430, 'closed_H9': 1022, 'stage_1': 3}
+# progress 55400 / 86790, nodes 55401, 263.1 s, {'stage_0': 55398, 'closed_H8': 23873, 'closed_H7': 30501, 'closed_H9': 1027, 'stage_1': 3}
+# progress 55600 / 86790, nodes 55601, 264.1 s, {'stage_0': 55598, 'closed_H8': 23969, 'closed_H7': 30604, 'closed_H9': 1028, 'stage_1': 3}
+# progress 55800 / 86790, nodes 55801, 265.0 s, {'stage_0': 55798, 'closed_H8': 24072, 'closed_H7': 30701, 'closed_H9': 1028, 'stage_1': 3}
+# progress 56000 / 86790, nodes 56001, 266.0 s, {'stage_0': 55997, 'closed_H8': 24171, 'closed_H7': 30786, 'closed_H9': 1044, 'stage_1': 4}
+# progress 56200 / 86790, nodes 56201, 266.6 s, {'stage_0': 56197, 'closed_H8': 24238, 'closed_H7': 30919, 'closed_H9': 1044, 'stage_1': 4}
+# progress 56400 / 86790, nodes 56401, 267.4 s, {'stage_0': 56397, 'closed_H8': 24333, 'closed_H7': 31024, 'closed_H9': 1044, 'stage_1': 4}
+# progress 56600 / 86790, nodes 56601, 268.2 s, {'stage_0': 56597, 'closed_H8': 24425, 'closed_H7': 31130, 'closed_H9': 1046, 'stage_1': 4}
+# progress 56800 / 86790, nodes 56801, 269.0 s, {'stage_0': 56797, 'closed_H8': 24531, 'closed_H7': 31220, 'closed_H9': 1050, 'stage_1': 4}
+# progress 57000 / 86790, nodes 57001, 269.8 s, {'stage_0': 56997, 'closed_H8': 24678, 'closed_H7': 31251, 'closed_H9': 1072, 'stage_1': 4}
+# progress 57200 / 86790, nodes 57201, 270.5 s, {'stage_0': 57197, 'closed_H8': 24744, 'closed_H7': 31384, 'closed_H9': 1073, 'stage_1': 4}
+# progress 57400 / 86790, nodes 57401, 271.1 s, {'stage_0': 57397, 'closed_H8': 24797, 'closed_H7': 31527, 'closed_H9': 1077, 'stage_1': 4}
+# progress 57600 / 86790, nodes 57601, 273.4 s, {'stage_0': 57596, 'closed_H8': 24910, 'closed_H7': 31597, 'closed_H9': 1094, 'stage_1': 5}
+# progress 57800 / 86790, nodes 57801, 274.6 s, {'stage_0': 57796, 'closed_H8': 25040, 'closed_H7': 31659, 'closed_H9': 1102, 'stage_1': 5}
+# progress 58000 / 86790, nodes 58001, 275.7 s, {'stage_0': 57996, 'closed_H8': 25181, 'closed_H7': 31714, 'closed_H9': 1106, 'stage_1': 5}
+# progress 58200 / 86790, nodes 58201, 277.1 s, {'stage_0': 58196, 'closed_H8': 25316, 'closed_H7': 31775, 'closed_H9': 1110, 'stage_1': 5}
+# progress 58400 / 86790, nodes 58401, 278.2 s, {'stage_0': 58396, 'closed_H8': 25432, 'closed_H7': 31855, 'closed_H9': 1114, 'stage_1': 5}
+# progress 58600 / 86790, nodes 58601, 279.7 s, {'stage_0': 58596, 'closed_H8': 25561, 'closed_H7': 31867, 'closed_H9': 1173, 'stage_1': 5}
+# progress 58800 / 86790, nodes 58801, 280.7 s, {'stage_0': 58796, 'closed_H8': 25675, 'closed_H7': 31953, 'closed_H9': 1173, 'stage_1': 5}
+# progress 59000 / 86790, nodes 59001, 281.7 s, {'stage_0': 58996, 'closed_H8': 25799, 'closed_H7': 32029, 'closed_H9': 1173, 'stage_1': 5}
+# progress 59200 / 86790, nodes 59201, 282.4 s, {'stage_0': 59196, 'closed_H8': 25847, 'closed_H7': 32181, 'closed_H9': 1173, 'stage_1': 5}
+# progress 59400 / 86790, nodes 59401, 283.3 s, {'stage_0': 59396, 'closed_H8': 25905, 'closed_H7': 32304, 'closed_H9': 1192, 'stage_1': 5}
+# progress 59600 / 86790, nodes 59601, 284.2 s, {'stage_0': 59596, 'closed_H8': 26042, 'closed_H7': 32346, 'closed_H9': 1213, 'stage_1': 5}
+# progress 59800 / 86790, nodes 59801, 285.0 s, {'stage_0': 59796, 'closed_H8': 26163, 'closed_H7': 32416, 'closed_H9': 1222, 'stage_1': 5}
+# progress 60000 / 86790, nodes 60001, 285.7 s, {'stage_0': 59996, 'closed_H8': 26277, 'closed_H7': 32499, 'closed_H9': 1225, 'stage_1': 5}
+# progress 60200 / 86790, nodes 60201, 287.0 s, {'stage_0': 60196, 'closed_H8': 26380, 'closed_H7': 32592, 'closed_H9': 1229, 'stage_1': 5}
+# progress 60400 / 86790, nodes 60401, 288.1 s, {'stage_0': 60396, 'closed_H8': 26492, 'closed_H7': 32672, 'closed_H9': 1237, 'stage_1': 5}
+# progress 60600 / 86790, nodes 60601, 288.7 s, {'stage_0': 60596, 'closed_H8': 26561, 'closed_H7': 32803, 'closed_H9': 1237, 'stage_1': 5}
+# progress 60800 / 86790, nodes 60801, 289.7 s, {'stage_0': 60796, 'closed_H8': 26631, 'closed_H7': 32929, 'closed_H9': 1241, 'stage_1': 5}
+# progress 61000 / 86790, nodes 61001, 290.9 s, {'stage_0': 60996, 'closed_H8': 26769, 'closed_H7': 32985, 'closed_H9': 1247, 'stage_1': 5}
+# progress 61200 / 86790, nodes 61201, 291.7 s, {'stage_0': 61196, 'closed_H8': 26858, 'closed_H7': 33096, 'closed_H9': 1247, 'stage_1': 5}
+# progress 61400 / 86790, nodes 61401, 292.4 s, {'stage_0': 61396, 'closed_H8': 26924, 'closed_H7': 33222, 'closed_H9': 1255, 'stage_1': 5}
+# progress 61600 / 86790, nodes 61601, 293.3 s, {'stage_0': 61596, 'closed_H8': 27057, 'closed_H7': 33268, 'closed_H9': 1276, 'stage_1': 5}
+# progress 61800 / 86790, nodes 61801, 294.0 s, {'stage_0': 61796, 'closed_H8': 27172, 'closed_H7': 33350, 'closed_H9': 1279, 'stage_1': 5}
+# progress 62000 / 86790, nodes 62001, 294.7 s, {'stage_0': 61996, 'closed_H8': 27282, 'closed_H7': 33440, 'closed_H9': 1279, 'stage_1': 5}
+# progress 62200 / 86790, nodes 62201, 295.3 s, {'stage_0': 62196, 'closed_H8': 27336, 'closed_H7': 33586, 'closed_H9': 1279, 'stage_1': 5}
+# progress 62400 / 86790, nodes 62401, 296.3 s, {'stage_0': 62396, 'closed_H8': 27418, 'closed_H7': 33698, 'closed_H9': 1285, 'stage_1': 5}
+# progress 62600 / 86790, nodes 62601, 297.5 s, {'stage_0': 62596, 'closed_H8': 27552, 'closed_H7': 33758, 'closed_H9': 1291, 'stage_1': 5}
+# progress 62800 / 86790, nodes 62801, 298.6 s, {'stage_0': 62796, 'closed_H8': 27628, 'closed_H7': 33882, 'closed_H9': 1291, 'stage_1': 5}
+# progress 63000 / 86790, nodes 63001, 299.9 s, {'stage_0': 62996, 'closed_H8': 27762, 'closed_H7': 33921, 'closed_H9': 1318, 'stage_1': 5}
+# progress 63200 / 86790, nodes 63201, 300.7 s, {'stage_0': 63196, 'closed_H8': 27835, 'closed_H7': 34048, 'closed_H9': 1318, 'stage_1': 5}
+# progress 63400 / 86790, nodes 63401, 301.7 s, {'stage_0': 63396, 'closed_H8': 27905, 'closed_H7': 34174, 'closed_H9': 1322, 'stage_1': 5}
+# progress 63600 / 86790, nodes 63601, 303.0 s, {'stage_0': 63596, 'closed_H8': 28041, 'closed_H7': 34235, 'closed_H9': 1325, 'stage_1': 5}
+# progress 63800 / 86790, nodes 63801, 303.8 s, {'stage_0': 63796, 'closed_H8': 28120, 'closed_H7': 34348, 'closed_H9': 1333, 'stage_1': 5}
+# progress 64000 / 86790, nodes 64001, 304.5 s, {'stage_0': 63996, 'closed_H8': 28228, 'closed_H7': 34428, 'closed_H9': 1345, 'stage_1': 5}
+# progress 64200 / 86790, nodes 64201, 305.1 s, {'stage_0': 64196, 'closed_H8': 28276, 'closed_H7': 34580, 'closed_H9': 1345, 'stage_1': 5}
+# progress 64400 / 86790, nodes 64401, 306.5 s, {'stage_0': 64396, 'closed_H8': 28422, 'closed_H7': 34609, 'closed_H9': 1370, 'stage_1': 5}
+# progress 64600 / 86790, nodes 64601, 307.2 s, {'stage_0': 64596, 'closed_H8': 28472, 'closed_H7': 34759, 'closed_H9': 1370, 'stage_1': 5}
+# progress 64800 / 86790, nodes 64801, 307.9 s, {'stage_0': 64796, 'closed_H8': 28537, 'closed_H7': 34894, 'closed_H9': 1370, 'stage_1': 5}
+# progress 65000 / 86790, nodes 65001, 308.5 s, {'stage_0': 64996, 'closed_H8': 28587, 'closed_H7': 35044, 'closed_H9': 1370, 'stage_1': 5}
+# progress 65200 / 86790, nodes 65201, 309.1 s, {'stage_0': 65196, 'closed_H8': 28636, 'closed_H7': 35195, 'closed_H9': 1370, 'stage_1': 5}
+# progress 65400 / 86790, nodes 65401, 312.1 s, {'stage_0': 65389, 'closed_H8': 28705, 'closed_H7': 35250, 'closed_H9': 1446, 'stage_1': 12}
+# progress 65600 / 86790, nodes 65601, 313.8 s, {'stage_0': 65588, 'closed_H8': 28810, 'closed_H7': 35315, 'closed_H9': 1476, 'stage_1': 13}
+# progress 65800 / 86790, nodes 65801, 314.6 s, {'stage_0': 65788, 'closed_H8': 28936, 'closed_H7': 35341, 'closed_H9': 1524, 'stage_1': 13}
+# progress 66000 / 86790, nodes 66001, 315.4 s, {'stage_0': 65988, 'closed_H8': 29057, 'closed_H7': 35404, 'closed_H9': 1540, 'stage_1': 13}
+# progress 66200 / 86790, nodes 66201, 316.3 s, {'stage_0': 66188, 'closed_H8': 29175, 'closed_H7': 35463, 'closed_H9': 1563, 'stage_1': 13}
+# progress 66400 / 86790, nodes 66401, 317.2 s, {'stage_0': 66388, 'closed_H8': 29332, 'closed_H7': 35472, 'closed_H9': 1597, 'stage_1': 13}
+# progress 66600 / 86790, nodes 66601, 318.0 s, {'stage_0': 66588, 'closed_H8': 29453, 'closed_H7': 35539, 'closed_H9': 1609, 'stage_1': 13}
+# progress 66800 / 86790, nodes 66801, 318.9 s, {'stage_0': 66788, 'closed_H8': 29587, 'closed_H7': 35601, 'closed_H9': 1613, 'stage_1': 13}
+# progress 67000 / 86790, nodes 67001, 320.0 s, {'stage_0': 66988, 'closed_H8': 29696, 'closed_H7': 35688, 'closed_H9': 1617, 'stage_1': 13}
+# progress 67200 / 86790, nodes 67201, 320.9 s, {'stage_0': 67188, 'closed_H8': 29805, 'closed_H7': 35772, 'closed_H9': 1624, 'stage_1': 13}
+# progress 67400 / 86790, nodes 67401, 321.5 s, {'stage_0': 67388, 'closed_H8': 29886, 'closed_H7': 35890, 'closed_H9': 1625, 'stage_1': 13}
+# progress 67600 / 86790, nodes 67601, 322.7 s, {'stage_0': 67588, 'closed_H8': 30015, 'closed_H7': 35954, 'closed_H9': 1632, 'stage_1': 13}
+# progress 67800 / 86790, nodes 67801, 324.2 s, {'stage_0': 67785, 'closed_H8': 30129, 'closed_H7': 36007, 'closed_H9': 1665, 'stage_1': 16}
+# progress 68000 / 86790, nodes 68001, 326.5 s, {'stage_0': 67982, 'closed_H8': 30230, 'closed_H7': 36081, 'closed_H9': 1690, 'stage_1': 19}
+# progress 68200 / 86790, nodes 68201, 327.1 s, {'stage_0': 68182, 'closed_H8': 30309, 'closed_H7': 36202, 'closed_H9': 1690, 'stage_1': 19}
+# progress 68400 / 86790, nodes 68401, 327.7 s, {'stage_0': 68382, 'closed_H8': 30369, 'closed_H7': 36342, 'closed_H9': 1690, 'stage_1': 19}
+# progress 68600 / 86790, nodes 68601, 328.2 s, {'stage_0': 68582, 'closed_H8': 30406, 'closed_H7': 36505, 'closed_H9': 1690, 'stage_1': 19}
+# progress 68800 / 86790, nodes 68801, 329.6 s, {'stage_0': 68780, 'closed_H8': 30477, 'closed_H7': 36603, 'closed_H9': 1721, 'stage_1': 21}
+# progress 69000 / 86790, nodes 69001, 331.4 s, {'stage_0': 68977, 'closed_H8': 30580, 'closed_H7': 36628, 'closed_H9': 1793, 'stage_1': 24}
+# progress 69200 / 86790, nodes 69201, 332.1 s, {'stage_0': 69177, 'closed_H8': 30705, 'closed_H7': 36673, 'closed_H9': 1823, 'stage_1': 24}
+# progress 69400 / 86790, nodes 69401, 333.0 s, {'stage_0': 69377, 'closed_H8': 30843, 'closed_H7': 36710, 'closed_H9': 1848, 'stage_1': 24}
+# progress 69600 / 86790, nodes 69601, 333.7 s, {'stage_0': 69577, 'closed_H8': 30961, 'closed_H7': 36775, 'closed_H9': 1865, 'stage_1': 24}
+# progress 69800 / 86790, nodes 69801, 334.5 s, {'stage_0': 69777, 'closed_H8': 31101, 'closed_H7': 36822, 'closed_H9': 1878, 'stage_1': 24}
+# progress 70000 / 86790, nodes 70001, 335.2 s, {'stage_0': 69977, 'closed_H8': 31228, 'closed_H7': 36857, 'closed_H9': 1916, 'stage_1': 24}
+# progress 70200 / 86790, nodes 70201, 336.1 s, {'stage_0': 70177, 'closed_H8': 31362, 'closed_H7': 36905, 'closed_H9': 1934, 'stage_1': 24}
+# progress 70400 / 86790, nodes 70401, 336.9 s, {'stage_0': 70377, 'closed_H8': 31504, 'closed_H7': 36960, 'closed_H9': 1937, 'stage_1': 24}
+# progress 70600 / 86790, nodes 70601, 337.5 s, {'stage_0': 70577, 'closed_H8': 31605, 'closed_H7': 37057, 'closed_H9': 1939, 'stage_1': 24}
+# progress 70800 / 86790, nodes 70801, 338.4 s, {'stage_0': 70777, 'closed_H8': 31710, 'closed_H7': 37145, 'closed_H9': 1946, 'stage_1': 24}
+# progress 71000 / 86790, nodes 71001, 339.4 s, {'stage_0': 70977, 'closed_H8': 31836, 'closed_H7': 37204, 'closed_H9': 1961, 'stage_1': 24}
+# progress 71200 / 86790, nodes 71201, 341.6 s, {'stage_0': 71174, 'closed_H8': 31947, 'closed_H7': 37263, 'closed_H9': 1991, 'stage_1': 27}
+# progress 71400 / 86790, nodes 71401, 342.5 s, {'stage_0': 71374, 'closed_H8': 32031, 'closed_H7': 37376, 'closed_H9': 1994, 'stage_1': 27}
+# progress 71600 / 86790, nodes 71601, 343.3 s, {'stage_0': 71574, 'closed_H8': 32094, 'closed_H7': 37513, 'closed_H9': 1994, 'stage_1': 27}
+# progress 71800 / 86790, nodes 71801, 343.9 s, {'stage_0': 71774, 'closed_H8': 32127, 'closed_H7': 37680, 'closed_H9': 1994, 'stage_1': 27}
+# progress 72000 / 86790, nodes 72001, 345.7 s, {'stage_0': 71971, 'closed_H8': 32205, 'closed_H7': 37768, 'closed_H9': 2028, 'stage_1': 30}
+# progress 72200 / 86790, nodes 72201, 348.8 s, {'stage_0': 72167, 'closed_H8': 32311, 'closed_H7': 37810, 'closed_H9': 2080, 'stage_1': 34}
+# progress 72400 / 86790, nodes 72401, 349.7 s, {'stage_0': 72367, 'closed_H8': 32431, 'closed_H7': 37858, 'closed_H9': 2112, 'stage_1': 34}
+# progress 72600 / 86790, nodes 72601, 350.7 s, {'stage_0': 72567, 'closed_H8': 32558, 'closed_H7': 37914, 'closed_H9': 2129, 'stage_1': 34}
+# progress 72800 / 86790, nodes 72801, 351.6 s, {'stage_0': 72767, 'closed_H8': 32668, 'closed_H7': 37994, 'closed_H9': 2139, 'stage_1': 34}
+# progress 73000 / 86790, nodes 73001, 352.4 s, {'stage_0': 72967, 'closed_H8': 32782, 'closed_H7': 38071, 'closed_H9': 2148, 'stage_1': 34}
+# progress 73200 / 86790, nodes 73201, 353.1 s, {'stage_0': 73167, 'closed_H8': 32906, 'closed_H7': 38147, 'closed_H9': 2148, 'stage_1': 34}
+# progress 73400 / 86790, nodes 73401, 354.4 s, {'stage_0': 73367, 'closed_H8': 33046, 'closed_H7': 38171, 'closed_H9': 2184, 'stage_1': 34}
+# progress 73600 / 86790, nodes 73601, 355.3 s, {'stage_0': 73567, 'closed_H8': 33147, 'closed_H7': 38266, 'closed_H9': 2188, 'stage_1': 34}
+# progress 73800 / 86790, nodes 73801, 356.1 s, {'stage_0': 73767, 'closed_H8': 33252, 'closed_H7': 38358, 'closed_H9': 2191, 'stage_1': 34}
+# progress 74000 / 86790, nodes 74001, 357.8 s, {'stage_0': 73964, 'closed_H8': 33362, 'closed_H7': 38427, 'closed_H9': 2212, 'stage_1': 37}
+# progress 74200 / 86790, nodes 74201, 359.6 s, {'stage_0': 74162, 'closed_H8': 33456, 'closed_H7': 38510, 'closed_H9': 2235, 'stage_1': 39}
+# progress 74400 / 86790, nodes 74401, 360.1 s, {'stage_0': 74362, 'closed_H8': 33523, 'closed_H7': 38643, 'closed_H9': 2235, 'stage_1': 39}
+# progress 74600 / 86790, nodes 74601, 360.6 s, {'stage_0': 74562, 'closed_H8': 33571, 'closed_H7': 38795, 'closed_H9': 2235, 'stage_1': 39}
+# progress 74800 / 86790, nodes 74801, 361.1 s, {'stage_0': 74762, 'closed_H8': 33623, 'closed_H7': 38941, 'closed_H9': 2237, 'stage_1': 39}
+# progress 75000 / 86790, nodes 75001, 362.5 s, {'stage_0': 74959, 'closed_H8': 33744, 'closed_H7': 38950, 'closed_H9': 2307, 'stage_1': 42}
+# progress 75200 / 86790, nodes 75201, 363.2 s, {'stage_0': 75159, 'closed_H8': 33866, 'closed_H7': 38995, 'closed_H9': 2340, 'stage_1': 42}
+# progress 75400 / 86790, nodes 75401, 364.0 s, {'stage_0': 75359, 'closed_H8': 33999, 'closed_H7': 39051, 'closed_H9': 2351, 'stage_1': 42}
+# progress 75600 / 86790, nodes 75601, 364.7 s, {'stage_0': 75559, 'closed_H8': 34119, 'closed_H7': 39120, 'closed_H9': 2362, 'stage_1': 42}
+# progress 75800 / 86790, nodes 75801, 365.3 s, {'stage_0': 75759, 'closed_H8': 34238, 'closed_H7': 39194, 'closed_H9': 2369, 'stage_1': 42}
+# progress 76000 / 86790, nodes 76001, 365.9 s, {'stage_0': 75959, 'closed_H8': 34345, 'closed_H7': 39285, 'closed_H9': 2371, 'stage_1': 42}
+# progress 76200 / 86790, nodes 76201, 366.7 s, {'stage_0': 76159, 'closed_H8': 34450, 'closed_H7': 39377, 'closed_H9': 2374, 'stage_1': 42}
+# progress 76400 / 86790, nodes 76401, 367.4 s, {'stage_0': 76359, 'closed_H8': 34580, 'closed_H7': 39416, 'closed_H9': 2405, 'stage_1': 42}
+# progress 76600 / 86790, nodes 76601, 368.3 s, {'stage_0': 76559, 'closed_H8': 34701, 'closed_H7': 39492, 'closed_H9': 2408, 'stage_1': 42}
+# progress 76800 / 86790, nodes 76801, 369.0 s, {'stage_0': 76759, 'closed_H8': 34798, 'closed_H7': 39575, 'closed_H9': 2428, 'stage_1': 42}
+# progress 77000 / 86790, nodes 77001, 370.1 s, {'stage_0': 76958, 'closed_H8': 34917, 'closed_H7': 39648, 'closed_H9': 2436, 'stage_1': 43}
+# progress 77200 / 86790, nodes 77201, 370.9 s, {'stage_0': 77158, 'closed_H8': 34994, 'closed_H7': 39771, 'closed_H9': 2436, 'stage_1': 43}
+# progress 77400 / 86790, nodes 77401, 371.9 s, {'stage_0': 77358, 'closed_H8': 35067, 'closed_H7': 39888, 'closed_H9': 2446, 'stage_1': 43}
+# progress 77600 / 86790, nodes 77601, 378.3 s, {'stage_0': 77553, 'closed_H8': 35163, 'closed_H7': 39896, 'closed_H9': 2542, 'stage_1': 48}
+# progress 77800 / 86790, nodes 77801, 380.7 s, {'stage_0': 77752, 'closed_H8': 35295, 'closed_H7': 39932, 'closed_H9': 2574, 'stage_1': 49}
+# progress 78000 / 86790, nodes 78001, 381.9 s, {'stage_0': 77952, 'closed_H8': 35421, 'closed_H7': 39968, 'closed_H9': 2612, 'stage_1': 49}
+# progress 78200 / 86790, nodes 78201, 383.1 s, {'stage_0': 78152, 'closed_H8': 35564, 'closed_H7': 40004, 'closed_H9': 2633, 'stage_1': 49}
+# progress 78400 / 86790, nodes 78401, 384.3 s, {'stage_0': 78352, 'closed_H8': 35702, 'closed_H7': 40045, 'closed_H9': 2654, 'stage_1': 49}
+# progress 78600 / 86790, nodes 78601, 385.6 s, {'stage_0': 78552, 'closed_H8': 35838, 'closed_H7': 40090, 'closed_H9': 2673, 'stage_1': 49}
+# progress 78800 / 86790, nodes 78801, 386.6 s, {'stage_0': 78752, 'closed_H8': 35949, 'closed_H7': 40172, 'closed_H9': 2680, 'stage_1': 49}
+# progress 79000 / 86790, nodes 79001, 388.0 s, {'stage_0': 78952, 'closed_H8': 36084, 'closed_H7': 40204, 'closed_H9': 2713, 'stage_1': 49}
+# progress 79200 / 86790, nodes 79201, 392.6 s, {'stage_0': 79147, 'closed_H8': 36194, 'closed_H7': 40257, 'closed_H9': 2750, 'stage_1': 54}
+# progress 79400 / 86790, nodes 79401, 393.3 s, {'stage_0': 79347, 'closed_H8': 36265, 'closed_H7': 40385, 'closed_H9': 2751, 'stage_1': 54}
+# progress 79600 / 86790, nodes 79601, 394.0 s, {'stage_0': 79547, 'closed_H8': 36337, 'closed_H7': 40509, 'closed_H9': 2755, 'stage_1': 54}
+# progress 79800 / 86790, nodes 79801, 394.8 s, {'stage_0': 79747, 'closed_H8': 36451, 'closed_H7': 40587, 'closed_H9': 2763, 'stage_1': 54}
+# progress 80000 / 86790, nodes 80001, 395.6 s, {'stage_0': 79947, 'closed_H8': 36528, 'closed_H7': 40707, 'closed_H9': 2766, 'stage_1': 54}
+# progress 80200 / 86790, nodes 80201, 396.6 s, {'stage_0': 80147, 'closed_H8': 36655, 'closed_H7': 40757, 'closed_H9': 2789, 'stage_1': 54}
+# progress 80400 / 86790, nodes 80401, 398.0 s, {'stage_0': 80345, 'closed_H8': 36772, 'closed_H7': 40791, 'closed_H9': 2838, 'stage_1': 56}
+# progress 80600 / 86790, nodes 80601, 399.2 s, {'stage_0': 80544, 'closed_H8': 36891, 'closed_H7': 40824, 'closed_H9': 2886, 'stage_1': 57}
+# progress 80800 / 86790, nodes 80801, 400.9 s, {'stage_0': 80742, 'closed_H8': 37005, 'closed_H7': 40866, 'closed_H9': 2930, 'stage_1': 59}
+# progress 81000 / 86790, nodes 81001, 402.8 s, {'stage_0': 80941, 'closed_H8': 37132, 'closed_H7': 40903, 'closed_H9': 2966, 'stage_1': 60}
+# progress 81200 / 86790, nodes 81201, 403.6 s, {'stage_0': 81141, 'closed_H8': 37230, 'closed_H7': 41003, 'closed_H9': 2968, 'stage_1': 60}
+# progress 81400 / 86790, nodes 81401, 404.2 s, {'stage_0': 81341, 'closed_H8': 37316, 'closed_H7': 41115, 'closed_H9': 2970, 'stage_1': 60}
+# progress 81600 / 86790, nodes 81601, 404.9 s, {'stage_0': 81541, 'closed_H8': 37413, 'closed_H7': 41218, 'closed_H9': 2970, 'stage_1': 60}
+# progress 81800 / 86790, nodes 81801, 405.5 s, {'stage_0': 81741, 'closed_H8': 37486, 'closed_H7': 41345, 'closed_H9': 2970, 'stage_1': 60}
+# progress 82000 / 86790, nodes 82001, 406.3 s, {'stage_0': 81941, 'closed_H8': 37611, 'closed_H7': 41407, 'closed_H9': 2983, 'stage_1': 60}
+# progress 82200 / 86790, nodes 82201, 407.1 s, {'stage_0': 82141, 'closed_H8': 37730, 'closed_H7': 41469, 'closed_H9': 3002, 'stage_1': 60}
+# progress 82400 / 86790, nodes 82401, 408.0 s, {'stage_0': 82341, 'closed_H8': 37858, 'closed_H7': 41524, 'closed_H9': 3019, 'stage_1': 60}
+# progress 82600 / 86790, nodes 82601, 408.8 s, {'stage_0': 82541, 'closed_H8': 37981, 'closed_H7': 41591, 'closed_H9': 3029, 'stage_1': 60}
+# progress 82800 / 86790, nodes 82801, 409.7 s, {'stage_0': 82741, 'closed_H8': 38101, 'closed_H7': 41656, 'closed_H9': 3044, 'stage_1': 60}
+# progress 83000 / 86790, nodes 83001, 410.5 s, {'stage_0': 82941, 'closed_H8': 38196, 'closed_H7': 41759, 'closed_H9': 3046, 'stage_1': 60}
+# progress 83200 / 86790, nodes 83201, 411.2 s, {'stage_0': 83141, 'closed_H8': 38275, 'closed_H7': 41880, 'closed_H9': 3046, 'stage_1': 60}
+# progress 83400 / 86790, nodes 83401, 412.2 s, {'stage_0': 83341, 'closed_H8': 38399, 'closed_H7': 41948, 'closed_H9': 3054, 'stage_1': 60}
+# progress 83600 / 86790, nodes 83601, 413.2 s, {'stage_0': 83541, 'closed_H8': 38513, 'closed_H7': 42020, 'closed_H9': 3068, 'stage_1': 60}
+# progress 83800 / 86790, nodes 83801, 414.2 s, {'stage_0': 83741, 'closed_H8': 38642, 'closed_H7': 42078, 'closed_H9': 3081, 'stage_1': 60}
+# progress 84000 / 86790, nodes 84001, 415.3 s, {'stage_0': 83941, 'closed_H8': 38772, 'closed_H7': 42138, 'closed_H9': 3091, 'stage_1': 60}
+# progress 84200 / 86790, nodes 84201, 416.1 s, {'stage_0': 84141, 'closed_H8': 38868, 'closed_H7': 42237, 'closed_H9': 3096, 'stage_1': 60}
+# progress 84400 / 86790, nodes 84401, 416.7 s, {'stage_0': 84341, 'closed_H8': 38956, 'closed_H7': 42348, 'closed_H9': 3097, 'stage_1': 60}
+# progress 84600 / 86790, nodes 84601, 417.3 s, {'stage_0': 84541, 'closed_H8': 39062, 'closed_H7': 42438, 'closed_H9': 3101, 'stage_1': 60}
+# progress 84800 / 86790, nodes 84801, 417.9 s, {'stage_0': 84741, 'closed_H8': 39172, 'closed_H7': 42521, 'closed_H9': 3108, 'stage_1': 60}
+# progress 85000 / 86790, nodes 85001, 418.5 s, {'stage_0': 84941, 'closed_H8': 39280, 'closed_H7': 42605, 'closed_H9': 3116, 'stage_1': 60}
+# progress 85200 / 86790, nodes 85201, 419.3 s, {'stage_0': 85141, 'closed_H8': 39414, 'closed_H7': 42666, 'closed_H9': 3121, 'stage_1': 60}
+# progress 85400 / 86790, nodes 85401, 420.4 s, {'stage_0': 85341, 'closed_H8': 39555, 'closed_H7': 42706, 'closed_H9': 3140, 'stage_1': 60}
+# progress 85600 / 86790, nodes 85601, 421.4 s, {'stage_0': 85541, 'closed_H8': 39684, 'closed_H7': 42742, 'closed_H9': 3175, 'stage_1': 60}
+# progress 85800 / 86790, nodes 85801, 422.4 s, {'stage_0': 85741, 'closed_H8': 39825, 'closed_H7': 42782, 'closed_H9': 3194, 'stage_1': 60}
+# progress 86000 / 86790, nodes 86001, 423.8 s, {'stage_0': 85941, 'closed_H8': 39958, 'closed_H7': 42805, 'closed_H9': 3238, 'stage_1': 60}
+# progress 86200 / 86790, nodes 86201, 425.6 s, {'stage_0': 86140, 'closed_H8': 40084, 'closed_H7': 42831, 'closed_H9': 3286, 'stage_1': 61}
+# progress 86400 / 86790, nodes 86401, 427.2 s, {'stage_0': 86338, 'closed_H8': 40199, 'closed_H7': 42856, 'closed_H9': 3346, 'stage_1': 63}
+# progress 86600 / 86790, nodes 86601, 430.1 s, {'stage_0': 86535, 'closed_H8': 40321, 'closed_H7': 42880, 'closed_H9': 3400, 'stage_1': 66}
+# done: types 86790, failing types 0, nodes 86790, stats {'closed_H7': 42889, 'closed_H8': 40436, 'closed_H9': 3465, 'stage_0': 86723, 'stage_1': 67}, time 432.4 s

@@ -1,0 +1,67 @@
+# gamma2 types: 12815 (enumerated in 21.4 s), sigma1 = 35, M1 = 7 sigma1^2 = 8575
+# progress 0 / 12815, nodes 1, 21.4 s, {'stage_0': 1, 'closed_H8': 1}
+# progress 200 / 12815, nodes 201, 22.0 s, {'stage_0': 201, 'closed_H8': 64, 'closed_H7': 137}
+# progress 400 / 12815, nodes 401, 22.7 s, {'stage_0': 401, 'closed_H8': 167, 'closed_H7': 234}
+# progress 600 / 12815, nodes 601, 23.1 s, {'stage_0': 601, 'closed_H8': 191, 'closed_H7': 410}
+# progress 800 / 12815, nodes 801, 23.5 s, {'stage_0': 801, 'closed_H8': 266, 'closed_H7': 535}
+# progress 1000 / 12815, nodes 1001, 24.0 s, {'stage_0': 1001, 'closed_H8': 364, 'closed_H7': 637}
+# progress 1200 / 12815, nodes 1201, 24.5 s, {'stage_0': 1201, 'closed_H8': 407, 'closed_H7': 794}
+# progress 1400 / 12815, nodes 1401, 25.0 s, {'stage_0': 1401, 'closed_H8': 466, 'closed_H7': 935}
+# progress 1600 / 12815, nodes 1601, 25.6 s, {'stage_0': 1601, 'closed_H8': 546, 'closed_H7': 1055}
+# progress 1800 / 12815, nodes 1801, 26.0 s, {'stage_0': 1801, 'closed_H8': 596, 'closed_H7': 1205}
+# progress 2000 / 12815, nodes 2001, 26.4 s, {'stage_0': 2001, 'closed_H8': 655, 'closed_H7': 1346}
+# progress 2200 / 12815, nodes 2201, 26.7 s, {'stage_0': 2201, 'closed_H8': 739, 'closed_H7': 1462}
+# progress 2400 / 12815, nodes 2401, 27.0 s, {'stage_0': 2401, 'closed_H8': 781, 'closed_H7': 1620}
+# progress 2600 / 12815, nodes 2601, 27.6 s, {'stage_0': 2601, 'closed_H8': 880, 'closed_H7': 1721}
+# progress 2800 / 12815, nodes 2801, 28.3 s, {'stage_0': 2801, 'closed_H8': 999, 'closed_H7': 1802}
+# progress 3000 / 12815, nodes 3001, 28.8 s, {'stage_0': 3001, 'closed_H8': 1067, 'closed_H7': 1934}
+# progress 3200 / 12815, nodes 3201, 29.4 s, {'stage_0': 3201, 'closed_H8': 1157, 'closed_H7': 2034, 'closed_H9': 10}
+# progress 3400 / 12815, nodes 3401, 30.1 s, {'stage_0': 3401, 'closed_H8': 1294, 'closed_H7': 2084, 'closed_H9': 23}
+# progress 3600 / 12815, nodes 3601, 30.8 s, {'stage_0': 3601, 'closed_H8': 1401, 'closed_H7': 2163, 'closed_H9': 37}
+# progress 3800 / 12815, nodes 3801, 31.4 s, {'stage_0': 3801, 'closed_H8': 1523, 'closed_H7': 2235, 'closed_H9': 43}
+# progress 4000 / 12815, nodes 4001, 32.2 s, {'stage_0': 4001, 'closed_H8': 1639, 'closed_H7': 2311, 'closed_H9': 51}
+# progress 4200 / 12815, nodes 4201, 32.8 s, {'stage_0': 4201, 'closed_H8': 1708, 'closed_H7': 2441, 'closed_H9': 52}
+# progress 4400 / 12815, nodes 4401, 33.5 s, {'stage_0': 4401, 'closed_H8': 1815, 'closed_H7': 2534, 'closed_H9': 52}
+# progress 4600 / 12815, nodes 4601, 34.0 s, {'stage_0': 4601, 'closed_H8': 1866, 'closed_H7': 2683, 'closed_H9': 52}
+# progress 4800 / 12815, nodes 4801, 34.5 s, {'stage_0': 4801, 'closed_H8': 1932, 'closed_H7': 2817, 'closed_H9': 52}
+# progress 5000 / 12815, nodes 5001, 35.4 s, {'stage_0': 5001, 'closed_H8': 2042, 'closed_H7': 2907, 'closed_H9': 52}
+# progress 5200 / 12815, nodes 5201, 36.1 s, {'stage_0': 5201, 'closed_H8': 2149, 'closed_H7': 3000, 'closed_H9': 52}
+# progress 5400 / 12815, nodes 5401, 36.7 s, {'stage_0': 5401, 'closed_H8': 2271, 'closed_H7': 3069, 'closed_H9': 61}
+# progress 5600 / 12815, nodes 5601, 37.4 s, {'stage_0': 5601, 'closed_H8': 2369, 'closed_H7': 3168, 'closed_H9': 64}
+# progress 5800 / 12815, nodes 5801, 37.8 s, {'stage_0': 5801, 'closed_H8': 2404, 'closed_H7': 3333, 'closed_H9': 64}
+# progress 6000 / 12815, nodes 6001, 38.4 s, {'stage_0': 6001, 'closed_H8': 2458, 'closed_H7': 3479, 'closed_H9': 64}
+# progress 6200 / 12815, nodes 6201, 38.9 s, {'stage_0': 6201, 'closed_H8': 2502, 'closed_H7': 3635, 'closed_H9': 64}
+# progress 6400 / 12815, nodes 6401, 39.3 s, {'stage_0': 6401, 'closed_H8': 2523, 'closed_H7': 3814, 'closed_H9': 64}
+# progress 6600 / 12815, nodes 6601, 39.7 s, {'stage_0': 6601, 'closed_H8': 2557, 'closed_H7': 3980, 'closed_H9': 64}
+# progress 6800 / 12815, nodes 6801, 40.8 s, {'stage_0': 6798, 'closed_H8': 2630, 'closed_H7': 4070, 'closed_H9': 101, 'stage_1': 3}
+# progress 7000 / 12815, nodes 7001, 42.0 s, {'stage_0': 6996, 'closed_H8': 2723, 'closed_H7': 4154, 'closed_H9': 124, 'stage_1': 5}
+# progress 7200 / 12815, nodes 7201, 42.5 s, {'stage_0': 7196, 'closed_H8': 2814, 'closed_H7': 4234, 'closed_H9': 153, 'stage_1': 5}
+# progress 7400 / 12815, nodes 7401, 43.2 s, {'stage_0': 7396, 'closed_H8': 2907, 'closed_H7': 4317, 'closed_H9': 177, 'stage_1': 5}
+# progress 7600 / 12815, nodes 7601, 43.9 s, {'stage_0': 7596, 'closed_H8': 2999, 'closed_H7': 4425, 'closed_H9': 177, 'stage_1': 5}
+# progress 7800 / 12815, nodes 7801, 44.7 s, {'stage_0': 7796, 'closed_H8': 3097, 'closed_H7': 4523, 'closed_H9': 181, 'stage_1': 5}
+# progress 8000 / 12815, nodes 8001, 45.5 s, {'stage_0': 7996, 'closed_H8': 3186, 'closed_H7': 4629, 'closed_H9': 186, 'stage_1': 5}
+# progress 8200 / 12815, nodes 8201, 46.2 s, {'stage_0': 8196, 'closed_H8': 3278, 'closed_H7': 4735, 'closed_H9': 188, 'stage_1': 5}
+# progress 8400 / 12815, nodes 8401, 47.0 s, {'stage_0': 8396, 'closed_H8': 3374, 'closed_H7': 4839, 'closed_H9': 188, 'stage_1': 5}
+# progress 8600 / 12815, nodes 8601, 47.7 s, {'stage_0': 8596, 'closed_H8': 3480, 'closed_H7': 4928, 'closed_H9': 193, 'stage_1': 5}
+# progress 8800 / 12815, nodes 8801, 48.6 s, {'stage_0': 8796, 'closed_H8': 3576, 'closed_H7': 5028, 'closed_H9': 197, 'stage_1': 5}
+# progress 9000 / 12815, nodes 9001, 49.4 s, {'stage_0': 8996, 'closed_H8': 3678, 'closed_H7': 5121, 'closed_H9': 202, 'stage_1': 5}
+# progress 9200 / 12815, nodes 9201, 50.0 s, {'stage_0': 9196, 'closed_H8': 3748, 'closed_H7': 5249, 'closed_H9': 204, 'stage_1': 5}
+# progress 9400 / 12815, nodes 9401, 50.6 s, {'stage_0': 9396, 'closed_H8': 3821, 'closed_H7': 5371, 'closed_H9': 209, 'stage_1': 5}
+# progress 9600 / 12815, nodes 9601, 51.4 s, {'stage_0': 9596, 'closed_H8': 3922, 'closed_H7': 5468, 'closed_H9': 211, 'stage_1': 5}
+# progress 9800 / 12815, nodes 9801, 52.2 s, {'stage_0': 9796, 'closed_H8': 4035, 'closed_H7': 5550, 'closed_H9': 216, 'stage_1': 5}
+# progress 10000 / 12815, nodes 10001, 53.6 s, {'stage_0': 9993, 'closed_H8': 4141, 'closed_H7': 5616, 'closed_H9': 244, 'stage_1': 8}
+# progress 10200 / 12815, nodes 10201, 55.3 s, {'stage_0': 10190, 'closed_H8': 4218, 'closed_H7': 5689, 'closed_H9': 294, 'stage_1': 11}
+# progress 10400 / 12815, nodes 10401, 56.1 s, {'stage_0': 10389, 'closed_H8': 4355, 'closed_H7': 5721, 'closed_H9': 325, 'stage_1': 12}
+# progress 10600 / 12815, nodes 10601, 56.9 s, {'stage_0': 10588, 'closed_H8': 4447, 'closed_H7': 5790, 'closed_H9': 364, 'stage_1': 13}
+# progress 10800 / 12815, nodes 10801, 57.6 s, {'stage_0': 10787, 'closed_H8': 4586, 'closed_H7': 5827, 'closed_H9': 388, 'stage_1': 14}
+# progress 11000 / 12815, nodes 11001, 58.6 s, {'stage_0': 10986, 'closed_H8': 4698, 'closed_H7': 5880, 'closed_H9': 423, 'stage_1': 15}
+# progress 11200 / 12815, nodes 11201, 59.5 s, {'stage_0': 11184, 'closed_H8': 4794, 'closed_H7': 5959, 'closed_H9': 448, 'stage_1': 17}
+# progress 11400 / 12815, nodes 11401, 60.1 s, {'stage_0': 11383, 'closed_H8': 4921, 'closed_H7': 6000, 'closed_H9': 480, 'stage_1': 18}
+# progress 11600 / 12815, nodes 11601, 61.5 s, {'stage_0': 11582, 'closed_H8': 5033, 'closed_H7': 6043, 'closed_H9': 525, 'stage_1': 19}
+# progress 11800 / 12815, nodes 11801, 62.6 s, {'stage_0': 11781, 'closed_H8': 5141, 'closed_H7': 6117, 'closed_H9': 543, 'stage_1': 20}
+# progress 12000 / 12815, nodes 12001, 63.5 s, {'stage_0': 11980, 'closed_H8': 5267, 'closed_H7': 6153, 'closed_H9': 581, 'stage_1': 21}
+# progress 12200 / 12815, nodes 12201, 64.1 s, {'stage_0': 12180, 'closed_H8': 5351, 'closed_H7': 6260, 'closed_H9': 590, 'stage_1': 21}
+# progress 12400 / 12815, nodes 12401, 64.8 s, {'stage_0': 12380, 'closed_H8': 5444, 'closed_H7': 6359, 'closed_H9': 598, 'stage_1': 21}
+# progress 12600 / 12815, nodes 12601, 65.5 s, {'stage_0': 12580, 'closed_H8': 5545, 'closed_H7': 6451, 'closed_H9': 605, 'stage_1': 21}
+# progress 12800 / 12815, nodes 12801, 66.4 s, {'stage_0': 12780, 'closed_H8': 5674, 'closed_H7': 6474, 'closed_H9': 653, 'stage_1': 21}
+# done: types 12815, failing types 0, nodes 12815, stats {'closed_H7': 6474, 'closed_H8': 5681, 'closed_H9': 660, 'stage_0': 12794, 'stage_1': 21}, time 66.5 s

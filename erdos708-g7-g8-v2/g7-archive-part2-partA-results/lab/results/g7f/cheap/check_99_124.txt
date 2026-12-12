@@ -1,0 +1,24 @@
+# RESULT: integer --check (Theorem F3, src/g7f_front3.py --check, commit 7a476a4) of every composite M in [99, 124] from the committed gzipped files cmpB, prod0, prod1 (merged) with seeds strip/main.cert.txt.gz and front2/prod.cert.txt.gz: every fine point of 99-118, 120, 122, 124 has a valid F/G line (invalid 0, uncovered 0). M = 119 (aborted twice), 121 and 123 (not reached) have no lines, hence the overall verdict line. Runtime 45 s; machine: cloud container, 1 core; 2026-11-27.
+M 99 fine 49375 lines 49375 (with pieces 2166) invalid 0 uncovered 0
+M 100 fine 52039 lines 52039 (with pieces 1262) invalid 0 uncovered 0
+M 102 fine 47576 lines 47576 (with pieces 838) invalid 0 uncovered 0
+M 104 fine 52818 lines 52818 (with pieces 3620) invalid 0 uncovered 0
+M 105 fine 53390 lines 53390 (with pieces 1920) invalid 0 uncovered 0
+M 106 fine 210 lines 210 (with pieces 0) invalid 0 uncovered 0
+M 108 fine 55010 lines 55010 (with pieces 2423) invalid 0 uncovered 0
+M 110 fine 55051 lines 55051 (with pieces 12963) invalid 0 uncovered 0
+M 111 fine 7443 lines 7443 (with pieces 1168) invalid 0 uncovered 0
+M 112 fine 52294 lines 52294 (with pieces 7729) invalid 0 uncovered 0
+M 114 fine 52236 lines 52236 (with pieces 10141) invalid 0 uncovered 0
+M 115 fine 40341 lines 40341 (with pieces 6083) invalid 0 uncovered 0
+M 116 fine 30087 lines 30087 (with pieces 5715) invalid 0 uncovered 0
+M 117 fine 60116 lines 60116 (with pieces 7546) invalid 0 uncovered 0
+M 118 fine 1 lines 1 (with pieces 0) invalid 0 uncovered 0
+M 119 fine 61792 lines 0 (with pieces 0) invalid 0 uncovered 61792
+M 120 fine 67491 lines 67491 (with pieces 10687) invalid 0 uncovered 0
+M 121 fine 68400 lines 0 (with pieces 0) invalid 0 uncovered 68400
+M 122 fine 7 lines 7 (with pieces 2) invalid 0 uncovered 0
+M 123 fine 14475 lines 0 (with pieces 0) invalid 0 uncovered 14475
+M 124 fine 42498 lines 42498 (with pieces 5591) invalid 0 uncovered 0
+verdict NOT CERTIFIED
+elapsed 45 s

@@ -1,0 +1,2 @@
+# r50_zvdp /tmp/claude-0/-home-user-math-lab/a6ecceac-fe07-57d3-b3fa-bd6b9ad64c75/scratchpad/r53/allsurv207.txt base 1 zk_only 0: 1613809 sets; histogram H:stage0/1/2/3/none: H7:277247/4/0/0/0 H8:1011888/8116/0/0/0 H9:313921/2633/0/0/0 cpu 407.6
+# r50_zvdp /tmp/claude-0/-home-user-math-lab/a6ecceac-fe07-57d3-b3fa-bd6b9ad64c75/scratchpad/r53/allsurv207.txt base 0 zk_only 0: 1613809 sets; histogram H:stage0/1/2/3/none: H7:277247/7/0/0/0 H8:1009551/10401/0/0/0 H9:313334/3269/0/0/0 cpu 458.9
