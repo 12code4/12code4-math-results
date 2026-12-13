@@ -1,0 +1,7 @@
+coupling k=3 p=0.697: violations=0 over 6000 steps; alive at end 20/20
+coupling k=6 p=0.697: violations=0 over 6000 steps; alive at end 20/20
+coupling k=6 p=0.8: violations=0 over 6000 steps; alive at end 20/20
+coupling k=10 p=0.7: violations=0 over 6000 steps; alive at end 20/20
+one-step MC k=3 p~0.697: max |z| over states = 0.88
+one-step MC k=5 p~0.697: max |z| over states = 1.63
+one-step MC k=5 p~0.3: max |z| over states = 1.96
