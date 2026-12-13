@@ -1,0 +1,6 @@
+M = 195: criterion fails at y = 10: N = 20 > floor(M/y) = 19
+M = 196: criterion fails at y = 10: N = 20 > floor(M/y) = 19
+M = 197: criterion fails at y = 10: N = 20 > floor(M/y) = 19
+criterion holds for every M in [2, 194]
+number of M <= 400 where it fails: 206; where it holds: 193
+M >= first failure where it still holds: []

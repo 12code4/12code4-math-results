@@ -1,0 +1,3 @@
+M from 100 through 2400 step 1: rows accepted by F1 1166469, by F2 1693612, by exact LP 13868 (72836 linear programs, each with a verified dual certificate)
+M with at least one row not accepted: 0
+runtime 5492.2 s

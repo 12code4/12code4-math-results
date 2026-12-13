@@ -1,0 +1,15 @@
+M from 2401 through 2401 step 1: rows accepted by F1 970, by F2 1424, by exact LP 6 (34 linear programs, each with a verified dual certificate)
+M with at least one row not accepted: 0
+runtime 3.2 s
+M from 2500 through 2500 step 1: rows accepted by F1 995, by F2 1497, by exact LP 7 (41 linear programs, each with a verified dual certificate)
+M with at least one row not accepted: 0
+runtime 4.7 s
+M from 2809 through 2809 step 1: rows accepted by F1 1123, by F2 1672, by exact LP 13 (75 linear programs, each with a verified dual certificate)
+M with at least one row not accepted: 0
+runtime 6.7 s
+M from 4096 through 4096 step 1: rows accepted by F1 1584, by F2 2501, by exact LP 10 (58 linear programs, each with a verified dual certificate)
+M with at least one row not accepted: 0
+runtime 7.3 s
+M from 5041 through 5041 step 1: rows accepted by F1 1956, by F2 3062, by exact LP 22 (134 linear programs, each with a verified dual certificate)
+M with at least one row not accepted: 0
+runtime 18.1 s

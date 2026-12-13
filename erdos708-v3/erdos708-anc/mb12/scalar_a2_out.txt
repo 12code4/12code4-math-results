@@ -1,0 +1,4 @@
+N from 9 through 2000000: checked 1999992, vacuous (b0 > pi(N)) 0, failures 0
+minimum of 64*margin = 16, first attained at N = 13
+T cross-checked against the direct definition for N <= 20000
+runtime 5.0 s

@@ -1,0 +1,4 @@
+seed 1: 3000 trials, M in [2,60], violations 0, smallest slack 0 (M=3, x0=2)
+seed 2: 400 trials, M in [2,400], violations 0, smallest slack 0 (M=38, x0=46)
+seed 3: 6000 trials, M in [2,40], violations 0, smallest slack 0 (M=2, x0=7)
+seed 4: 150 trials, M in [2,1000], violations 0, smallest slack 0 (M=2, x0=743904722801005484857009237828)
