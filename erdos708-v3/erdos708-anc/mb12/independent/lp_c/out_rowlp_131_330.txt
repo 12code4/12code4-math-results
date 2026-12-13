@@ -1,0 +1,1 @@
+M list of 200 values (131..330): F1 19973, F2 24938, LP rows 989; largest LP optimum overall (2.0, 131, 96); failing M: []

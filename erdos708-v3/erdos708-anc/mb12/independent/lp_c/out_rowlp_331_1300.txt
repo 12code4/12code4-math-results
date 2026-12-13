@@ -1,0 +1,1 @@
+M list of 970 values (331..1300): F1 327358, F2 456793, LP rows 5914; largest LP optimum overall (2.0, 331, 242); failing M: []

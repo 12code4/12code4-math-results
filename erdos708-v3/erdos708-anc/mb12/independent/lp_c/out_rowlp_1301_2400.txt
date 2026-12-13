@@ -1,0 +1,1 @@
+M list of 1100 values (1301..2400): F1 817720, F2 1209945, LP rows 6785; largest LP optimum overall (2.0, 1301, 722); failing M: []
