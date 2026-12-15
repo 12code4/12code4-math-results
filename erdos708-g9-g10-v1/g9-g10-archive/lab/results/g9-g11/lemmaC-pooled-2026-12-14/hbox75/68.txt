@@ -1,0 +1,2 @@
+ID 68 rc=0 secs=185 set: 289 323 403 442 527 578 589 646 663 (capped pre-pass, finished)
+SET 0 M 663 N=2^3[8]*3^1[3]*13^3[169]*17^9[289]*19^3[361]*31^3[31] order=19,17,13,31,2,3 totnodes=5746303 OK nodes=5650623 leaves=0 mirrorskip=180 t=132.06

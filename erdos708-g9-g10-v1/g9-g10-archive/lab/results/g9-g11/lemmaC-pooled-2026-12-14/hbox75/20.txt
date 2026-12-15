@@ -1,0 +1,2 @@
+ID 20 rc=0 secs=110 set: 1517 1591 1681 1763 1849 3034 3182 3362 3526 (capped pre-pass, finished)
+SET 0 M 3526 N=2^4[16]*37^4[1369]*41^8[1681]*43^6[1849] order=43,41,37,2 totnodes=1643019 OK nodes=1555851 leaves=0 mirrorskip=924 t=71.66

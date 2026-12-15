@@ -1,0 +1,11 @@
+SET 1 M 527 N=2^1[2]*3^2[9]*11^3[121]*13^6[169]*17^3[289]*29^3[29]*31^3[31] order=11,2,3,29,31,13,17 totnodes=167076 OK nodes=33124 leaves=0 mirrorskip=60 t=5.91
+SET 4 M 507 N=2^6[64]*3^3[27]*11^7[121]*13^8[169]*19^3[361] order=13,2,11,19,3 totnodes=5526 OK nodes=5526 leaves=0 mirrorskip=84 t=0.11
+SET 7 M 507 N=2^6[64]*3^2[9]*11^6[121]*13^9[169]*19^3[361] order=13,2,11,19,3 totnodes=854 OK nodes=854 leaves=0 mirrorskip=84 t=0.02
+SET 10 M 507 N=2^5[32]*3^3[27]*11^8[121]*13^7[169]*23^3[45] order=13,2,23,11,3 totnodes=42294 OK nodes=2806 leaves=0 mirrorskip=84 t=2.05
+SET 13 M 507 N=2^5[32]*3^2[9]*11^6[121]*13^6[169]*17^6[289] order=17,2,11,13,3 totnodes=1298 OK nodes=1298 leaves=0 mirrorskip=144 t=0.01
+SET 16 M 507 N=2^4[16]*3^2[9]*11^4[121]*13^11[169]*17^3[289] order=13,2,11,17,3 totnodes=86 OK nodes=86 leaves=0 mirrorskip=84 t=0.00
+SET 19 M 507 N=2^4[16]*3^2[9]*11^4[121]*13^7[169]*19^3[361]*23^4[45] order=13,3,2,23,11,19 totnodes=36899 OK nodes=13091 leaves=0 mirrorskip=84 t=1.53
+SET 22 M 507 N=2^4[16]*3^2[9]*11^3[121]*13^8[169]*17^4[289]*23^3[45] order=23,3,2,11,13,17 totnodes=452815 OK nodes=296847 leaves=0 mirrorskip=22 t=39.76
+SET 25 M 507 N=2^4[16]*3^1[3]*11^3[121]*13^7[169]*19^4[361]*23^4[45] order=23,3,2,11,13,19 totnodes=355133 OK nodes=65085 leaves=0 mirrorskip=22 t=25.03
+SET 28 M 507 N=2^3[8]*3^3[27]*11^6[121]*13^6[169]*17^6[289] order=17,3,11,13,2 totnodes=146 OK nodes=146 leaves=0 mirrorskip=144 t=0.00
+SET 31 M 507 N=2^3[8]*3^2[9]*11^4[121]*13^6[169]*17^4[289]*23^4[45] order=17,3,23,11,13,2 totnodes=69886 OK nodes=50366 leaves=0 mirrorskip=144 t=2.65

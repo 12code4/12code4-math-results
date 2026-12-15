@@ -1,0 +1,10 @@
++ env KILL_RANK=201 'WCERT=424009119343 452308086358 452366100622 452366100622' OMP_NUM_THREADS=4 ./pt_kill_w zd 2 26
+lattice Z^2 k 26 states 93605397 transitions 188496306 build_cpu 135.9s
+a_n: 4 12 36 92 244 612 1564 3876 9720 23976 59560 146352 361412 885584 2178032 5325240
+weighted float rho 0.999750845978 (iters 201)
+refine_passes 7
+max_i (A M x)_i / x_i ~ 0.999751090877 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS
+
+real	3m50.249s
+user	6m52.229s
+sys	0m3.123s

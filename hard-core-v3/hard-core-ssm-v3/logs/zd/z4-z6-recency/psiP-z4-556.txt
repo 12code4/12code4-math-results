@@ -1,0 +1,16 @@
+# psi_bounds.py lam=139/250 q=93/50 Dmax=7 tol=2e-06 (python-flint arb, 80 bits)
+# alpha(1): closed form upper 0.128468019735614; 1D B&B upper 0.128468276437837 (closed-form value 0.128468019735614)
+# family j=1: rigorous sup <= 0.146768204774831, best point 0.146767932397433, rel gap 1.86e-06, boxes 460, alive 409, 0.0s
+# family j=2: rigorous sup <= 0.153124270899966, best point 0.153123973622729, rel gap 1.94e-06, boxes 524, alive 457, 0.0s
+# family j=3: rigorous sup <= 0.155861871357312, best point 0.155861570981928, rel gap 1.93e-06, boxes 620, alive 529, 0.0s
+# family j=4: rigorous sup <= 0.157111011389388, best point 0.157110768767568, rel gap 1.54e-06, boxes 736, alive 616, 0.0s
+# family j=5: rigorous sup <= 0.157641245052726, best point 0.157640996700505, rel gap 1.58e-06, boxes 844, alive 697, 0.0s
+# family j=6: rigorous sup <= 0.157788799485244, best point 0.157788522357783, rel gap 1.76e-06, boxes 924, alive 757, 0.0s
+1 141252081497
+2 161373347738
+3 168361916350
+4 171371939885
+5 172745383875
+6 173328381953
+7 173490619767
+# total 0.6s

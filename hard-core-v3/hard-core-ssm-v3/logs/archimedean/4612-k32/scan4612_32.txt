@@ -1,0 +1,13 @@
+# 4-6-12.lat: N=5 classes=12 deg=3 maxstep=1 rank=01; ccw order per class: [120] [021] [102] [210] [210] [201] [201] [102] [210] [210] [021] [012]
+autom 4-6-12.lat R=01 K=32: states=51914556 (roots 12) edges=79207200 build=87.6s edge-into-root=0 max-nonroot-deg=2 deg-hist: 3506298 17609328 30798918 12
+  LAMSTAR 4-6-12.lat K=32 q=1.40800 lam*=6.13768689 (261s)
+  LAMSTAR 4-6-12.lat K=32 q=1.41200 lam*=6.13527600 (361s)
+  LAMSTAR 4-6-12.lat K=32 q=1.41600 lam*=6.13287284 (465s)
+# 4-6-12.lat: N=5 classes=12 deg=3 maxstep=1 rank=01; ccw order per class: [120] [021] [102] [210] [210] [201] [201] [102] [210] [210] [021] [012]
+autom 4-6-12.lat R=01 K=32: states=51914556 (roots 12) edges=79207200 build=85.2s edge-into-root=0 max-nonroot-deg=2 deg-hist: 3506298 17609328 30798918 12
+  LAMSTAR 4-6-12.lat K=32 q=1.40300 lam*=6.11226496 (181s)
+  LAMSTAR 4-6-12.lat K=32 q=1.40400 lam*=6.12142808 (204s)
+  LAMSTAR 4-6-12.lat K=32 q=1.40500 lam*=6.13059776 (223s)
+  LAMSTAR 4-6-12.lat K=32 q=1.40600 lam*=6.13889526 (304s)
+  LAMSTAR 4-6-12.lat K=32 q=1.40700 lam*=6.13829083 (397s)
+  LAMSTAR 4-6-12.lat K=32 q=1.40800 lam*=6.13768690 (484s)

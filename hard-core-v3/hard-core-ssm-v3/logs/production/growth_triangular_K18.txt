@@ -1,0 +1,10 @@
++ env KILL_RANK=03421 OMP_NUM_THREADS=4 ./pt_lattice_w tri 18
+kill_rank 03421 lattice tri k 18 policy 0 dmax 3 classes 1 bits 3 states 72575575 transitions 191307264
+reachable states 72575575
+refine_passes 6
+float_lam 3.285163582657
+certified mu <= 10142209364/3087276815 = 3.2851635833 (rounded up)
+
+real	3m11.432s
+user	3m57.330s
+sys	0m2.513s

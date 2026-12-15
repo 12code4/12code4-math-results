@@ -1,0 +1,28 @@
+== 4 1 3 0 2 1
+n=12 unsplit_peak_log2=18.814 runs=1 A=[] B=[] peak_run_elems=460800 (0.00 GiB) work_elems=4.807e+06
+n=12 unsplit_peak_log2=18.814 runs=16 A=[4, 0] B=[2, 11] peak_run_elems=51200 (0.00 GiB) work_elems=7.547e+06
+symmetry <u,Tv>==<Tu,v>: True
+complement (Tv~)(~b)==(Tv)(b): True
+plan independence (other order, 2+2 split bits): True
+T(0,0) = 334712 exact: True  via u: 334712 True
+== 8 1 2 2 1 1
+n=16 unsplit_peak_log2=22.814 runs=1 A=[] B=[] peak_run_elems=7372800 (0.05 GiB) work_elems=1.225e+08
+n=16 unsplit_peak_log2=22.814 runs=16 A=[10, 1] B=[14, 6] peak_run_elems=460800 (0.00 GiB) work_elems=1.463e+08
+symmetry <u,Tv>==<Tu,v>: True
+complement (Tv~)(~b)==(Tv)(b): True
+plan independence (other order, 2+2 split bits): True
+T(0,0) = 17131032 exact: True  via u: 17131032 True
+== 10 1 2 2 1 1
+n=20 unsplit_peak_log2=26.814 runs=1 A=[] B=[] peak_run_elems=117964800 (0.88 GiB) work_elems=2.730e+09
+n=20 unsplit_peak_log2=26.814 runs=16 A=[13, 2] B=[18, 7] peak_run_elems=15237120 (0.11 GiB) work_elems=3.494e+09
+symmetry <u,Tv>==<Tu,v>: True
+complement (Tv~)(~b)==(Tv)(b): True
+plan independence (other order, 2+2 split bits): True
+T(0,0) = 909491672 exact: True  via u: 909491672 True
+== 16 3 1 7 0 1
+n=16 unsplit_peak_log2=25.984 runs=1 A=[] B=[] peak_run_elems=66355200 (0.49 GiB) work_elems=6.924e+08
+n=16 unsplit_peak_log2=26.154 runs=16 A=[1, 10] B=[6, 12] peak_run_elems=8294400 (0.06 GiB) work_elems=1.193e+09
+symmetry <u,Tv>==<Tu,v>: True
+complement (Tv~)(~b)==(Tv)(b): True
+plan independence (other order, 2+2 split bits): True
+T(0,0) = 13056196 exact: True  via u: 13056196 True

@@ -1,0 +1,18 @@
+r13rw d=4 K=16 ranks="9 0 1 6 2 3 4 5 9 0 1 5 6 2 3 4 0" walks=20000 maxlen=500: steps 9943141, free children tested 61943969, trapped walks 249, steps with trimmed memory 9735884
+  soundness violations (free child rejected by step_fn): 0
+  time 59 s
+r13rw d=4 K=6 ranks="9 0 1 6 2 3 4 5 9 0 1 5 6 2 3 4 0" walks=20000 maxlen=500: steps 9943141, free children tested 61943969, trapped walks 249, steps with trimmed memory 9876197
+  soundness violations (free child rejected by step_fn): 0
+  time 45 s
+r13rw d=5 K=14 ranks="9 0 1 7 8 2 3 4 5 6 9 0 1 7 8 2 6 3 4 5 0" walks=20000 maxlen=500: steps 10000000, free children tested 83088823, trapped walks 0, steps with trimmed memory 9826464
+  soundness violations (free child rejected by step_fn): 0
+  time 79 s
+r13rw d=5 K=6 ranks="9 0 1 7 8 2 3 4 5 6 9 0 1 7 8 2 6 3 4 5 0" walks=20000 maxlen=500: steps 10000000, free children tested 83088823, trapped walks 0, steps with trimmed memory 9934205
+  soundness violations (free child rejected by step_fn): 0
+  time 65 s
+r13rw d=6 K=14 ranks="19 0 10 9 1 2 8 3 4 5 6 7 19 0 10 8 9 1 7 2 3 4 5 6 0" walks=20000 maxlen=500: steps 10000000, free children tested 103624527, trapped walks 0, steps with trimmed memory 9830416
+  soundness violations (free child rejected by step_fn): 0
+  time 95 s
+r13rw d=6 K=6 ranks="19 0 10 9 1 2 8 3 4 5 6 7 19 0 10 8 9 1 7 2 3 4 5 6 0" walks=20000 maxlen=500: steps 10000000, free children tested 103624527, trapped walks 0, steps with trimmed memory 9935300
+  soundness violations (free child rejected by step_fn): 0
+  time 79 s

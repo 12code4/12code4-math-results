@@ -1,0 +1,14 @@
+G table [1, 2, 3, 4, 6, 7, 8, 9, 10]
+k=2: G_(k-1)=1 (set, p) pairs tested=258 violations=0
+k=3: G_(k-1)=2 (set, p) pairs tested=1173 violations=0
+k=4: G_(k-1)=3 (set, p) pairs tested=3682 violations=0
+k=5: G_(k-1)=4 (set, p) pairs tested=11193 violations=0
+k=6: G_(k-1)=6 (set, p) pairs tested=19110 violations=0
+k=7: G_(k-1)=7 (set, p) pairs tested=24024 violations=0
+k=8: G_(k-1)=8 (set, p) pairs tested=34320 violations=0
+k=9: G_(k-1)=9 (set, p) pairs tested=38610 violations=0
+G table [1, 2, 3, 5, 6]
+k=2: G_(k-1)=1 (set, p) pairs tested=622 violations=0
+k=3: G_(k-1)=2 (set, p) pairs tested=4571 violations=0
+k=4: G_(k-1)=3 (set, p) pairs tested=23476 violations=0
+k=5: G_(k-1)=5 (set, p) pairs tested=89243 violations=0

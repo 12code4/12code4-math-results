@@ -1,0 +1,5 @@
+[8, 16, 24, 27, 32, 36, 40, 42, 44] maxh 9 T=mh-1: FAIL T=mh: OK ILP h on FAIL window 9 consistent
+[8, 16, 20, 24, 30, 32, 40, 44, 45] maxh 9 T=mh-1: FAIL T=mh: OK ILP h on FAIL window 9 consistent
+[16, 20, 24, 32, 36, 40, 42, 44, 45] maxh 9 T=mh-1: FAIL T=mh: OK ILP h on FAIL window 9 consistent
+[16, 20, 24, 28, 30, 32, 36, 40, 42] maxh 9 T=mh-1: FAIL T=mh: OK ILP h on FAIL window 9 consistent
+[12, 18, 24, 27, 32, 36, 40, 42, 44] maxh 9 T=mh-1: FAIL T=mh: OK ILP h on FAIL window 9 consistent

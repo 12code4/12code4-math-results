@@ -1,0 +1,20 @@
+g(9) = 12, middle band M 165-538: first-checker run on lines 246-389 of undecided_D_rev.txt (144 demand sets)
+
+Command:  gcc -O2 -o g7fw2 problems/erdos-708/src/g7f_window2.c   (commit f3030a9, no warnings)
+          sed -n '246,389p' undecided_D_rev.txt > part.txt
+          ./g7fw2 12 --part K 4 < part.txt > w2_L246_389_pK.txt     for K = 0..3
+Machine:  cloud VM, 4 cores (one process per core)
+Started:  2026-12-13T23:47:02Z   Finished: 2026-12-14T01:28:51Z (wall 6109 s)
+
+Result [verified, this checker, these 144 sets only]: 144 OK, 0 FAIL, 0 CAP, 0 ERROR, 0 SKIP.
+Every one of the 144 input sets appears exactly once in the four output files (checked by diff).
+Checker's own stderr totals per part:
+  p0: sets 36 ok 36 fail 0 cap 0 time 5463.57
+  p1: sets 36 ok 36 fail 0 cap 0 time 4502.90
+  p2: sets 36 ok 36 fail 0 cap 0 time 1469.79
+  p3: sets 36 ok 36 fail 0 cap 0 time 6090.09
+Total 17526.4 core-seconds (4.87 core-hours).
+Slowest cases:
+  D 437 2 3 3 1 11 5 13 3 17 3 19 3 23 4   OK 196930396 nodes  2049.9 s
+  D 442 2 3 3 1 11 5 13 3 17 3 19 3 23 4   OK 192388472 nodes  2013.7 s
+  D 437 2 2 3 1 11 4 13 3 17 4 19 3 23 4   OK 293170569 nodes  1848.1 s

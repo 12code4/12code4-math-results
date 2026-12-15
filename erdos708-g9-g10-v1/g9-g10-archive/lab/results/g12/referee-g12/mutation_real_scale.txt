@@ -1,0 +1,9 @@
+Real-scale mutation test (FAIL at T = h-1 on actual representatives): NOT completed.
+- g7f_window2 --max (no W' bound) on 16 representatives: no answer within 600 s (killed by timeout).
+- ref_mut.py 12 (descending dec T = 18, 17, ...): killed at 500 s with no line finished.
+  Example, D_anti line 100 (M = 48): g7f dec OK at T = 18..13 (T = 13: 4.7 s), T = 12 > 20 s (killed);
+  hexact dec 13 on the same set > 30 s (killed).  So h <= 13 there, and T = h-1 is expensive.
+- Scan of 400 random representatives (seed 99): g7f dec 17 --cap 300000: ok 397, fail 0, cap 3 (79 s);
+  dec 16: 206 lines processed before the 240 s timeout, 0 FAIL (scan_T17.txt, scan_T16.txt).
+  [heuristic] Most representatives have h <= 16, well below 18.
+Small-scale mutation tests (FAIL at h-1) are in REPORT.txt item 4 (500 random sets, all pass).

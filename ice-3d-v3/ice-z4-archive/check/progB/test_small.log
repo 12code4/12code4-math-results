@@ -1,0 +1,33 @@
+0full: moduli=2 dim=2 L=(4, 0, 2) n=8 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+0splitA1B2: moduli=3 dim=2 L=(4, 0, 2) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+0splitA3: moduli=2 dim=2 L=(4, 0, 2) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+0splitB3: moduli=2 dim=2 L=(4, 0, 2) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+1full: moduli=2 dim=2 L=(3, 1, 2) n=6 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+1splitA1B2: moduli=3 dim=2 L=(3, 1, 2) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+1splitA3: moduli=2 dim=2 L=(3, 1, 2) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+1splitB3: moduli=2 dim=2 L=(3, 1, 2) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+2full: moduli=2 dim=2 L=(2, 1, 3) n=6 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+2splitA1B2: moduli=3 dim=2 L=(2, 1, 3) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+2splitA3: moduli=2 dim=2 L=(2, 1, 3) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+2splitB3: moduli=2 dim=2 L=(2, 1, 3) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=72
+3full: moduli=2 dim=2 L=(4, 1, 2) n=8 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+3splitA1B2: moduli=3 dim=2 L=(4, 1, 2) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+3splitA3: moduli=2 dim=2 L=(4, 1, 2) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+3splitB3: moduli=2 dim=2 L=(4, 1, 2) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+4full: moduli=2 dim=2 L=(8, 3, 1) n=8 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+4splitA1B2: moduli=3 dim=2 L=(8, 3, 1) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+4splitA3: moduli=2 dim=2 L=(8, 3, 1) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+4splitB3: moduli=2 dim=2 L=(8, 3, 1) n=8 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=75
+5full: moduli=2 dim=2 L=(3, 0, 3) n=9 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=76
+5splitA1B2: moduli=3 dim=2 L=(3, 0, 3) n=9 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=76
+5splitA3: moduli=2 dim=2 L=(3, 0, 3) n=9 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=76
+5splitB3: moduli=2 dim=2 L=(3, 0, 3) n=9 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=76
+6full: moduli=2 dim=3 L=(2, 1, 2, 1, 1, 1) n=4 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=73
+6splitA1B2: moduli=3 dim=3 L=(2, 1, 2, 1, 1, 1) n=4 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=73
+6splitA3: moduli=2 dim=3 L=(2, 1, 2, 1, 1, 1) n=4 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=73
+6splitB3: moduli=2 dim=3 L=(2, 1, 2, 1, 1, 1) n=4 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=73
+7full: moduli=2 dim=3 L=(3, 1, 2, 2, 1, 1) n=6 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=77
+7splitA1B2: moduli=3 dim=3 L=(3, 1, 2, 2, 1, 1) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=77
+7splitA3: moduli=2 dim=3 L=(3, 1, 2, 2, 1, 1) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=77
+7splitB3: moduli=2 dim=3 L=(3, 1, 2, 2, 1, 1) n=6 runs=8 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=77
+8full: moduli=2 dim=3 L=(4, 1, 2, 2, 1, 1) n=8 runs=1 TV_exact_match=True sector_max_match=True T=T^t:True T(~a,~b)=T(a,b):True popcount_conserved:True maxbits(TV)=81

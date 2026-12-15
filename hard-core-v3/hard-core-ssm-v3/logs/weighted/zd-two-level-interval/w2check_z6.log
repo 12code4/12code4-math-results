@@ -1,0 +1,20 @@
+dump z6k14.bin: states 4360800 transitions 33137172 root state 0 (degree 12, unique) edges-into-root 0  deg hist: 0:0 1:0 2:0 3:0 4:0 5:1025 6:18692 7:120438 8:421404 9:1151655 10:1791403 11:856182 12:1
+lam_hi = 379/1250  LAM=[0.30319999999999997,0.30320000000000008]  L=[0.26482277830569778,0.264822778305699]  theta=1-2^-20  hint=yes
+lam_lo = 121/400  LAMLO=[0.30249999999999994,0.30250000000000005]  (Theorem W2-I, interval mode)
+per child degree n: rigorous a_n lower bound | rigorous V_end upper bound | n*L.hi
+  n= 1  a_lo=0.20883826193659372  Vend_ub=0.26659687094270695  nL=0.26482277830569906
+  n= 2  a_lo=0.16407919278588654  Vend_ub=0.5308823655880921  nL=0.52964555661139812
+  n= 3  a_lo=0.12830213676855418  Vend_ub=0.79516786023347752  nL=0.79446833491709712
+  n= 4  a_lo=0.099938398463741668  Vend_ub=1.0594533548788629  nL=1.0592911132227962
+  n= 5  a_lo=0.077574650633562225  Vend_ub=1.3241138915284951  nL=1.3241138915284953
+  n= 6  a_lo=0.060056014458344957  Vend_ub=1.5889366698341942  nL=1.5889366698341942
+  n= 7  a_lo=0.046401996875321691  Vend_ub=1.8537594481398931  nL=1.8537594481398931
+  n= 8  a_lo=0.035796804635825699  Vend_ub=2.118582226445592  nL=2.1185822264455925
+  n= 9  a_lo=0.02758204256381655  Vend_ub=2.3834050047512911  nL=2.3834050047512916
+  n=10  a_lo=0.021232432982054416  Vend_ub=2.6482277830569898  nL=2.6482277830569907
+  n=11  a_lo=0.01633262538877335  Vend_ub=2.9130505613626885  nL=2.9130505613626894
+condition states 4360799  fails 0  (z<=0 or nonfinite at condition state: 0; nonfinite/negative z anywhere: 0)  Phi2=0 exactly: 0  states needing pattern B&B 0 (nodes 0)
+max rigorous ratio bound/z_s = 0.999593140897 at state 104589 ; max float single-mu dual ratio = 0.999593140895 ; max rel (rigorous-float)/float (single mu) = 1.99e-12
+max float (single-mu dual - best primal feasible)/dual = 1.39e-16 at state 4302231
+ratio histogram: <.99 0 | <.999 0 | <.9999 4360799 | <.99999 0 | <theta 0 | >=theta 0
+VERDICT PASS   runtime 1993.8 s

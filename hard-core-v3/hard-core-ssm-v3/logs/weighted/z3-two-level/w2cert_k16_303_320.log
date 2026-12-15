@@ -1,0 +1,6 @@
+dump d16.bin: states 4520222 transitions 16741091 roots 1 bad-edges(incl. into roots) 0 bad-z 0
+lambda_hi 0.94687500000000002 L [0.66622552299368087, 0.66622552299368099] grid 2^-20 (3492943 points) theta = 1-2^-20
+condition states 4508184  Phi2 = 0 exactly 882  mu-retries 0  B&B nodes 936173224
+ratio histogram: <.99 0 | <.999 0 | <.9999 0 | <.99999 4507302 | <=theta 0 | FAIL 0
+max rigorous bound/z_s = 0.999961176564 at state 1974649
+VERDICT PASS  failing states 0  (wall 838.7 s)

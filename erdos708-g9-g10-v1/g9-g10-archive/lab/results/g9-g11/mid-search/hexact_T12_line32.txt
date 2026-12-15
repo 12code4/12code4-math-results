@@ -1,0 +1,3 @@
+# hexact (src/refg8_hexact_m2_claude.c, gcc -O2) dec 12 on line 32 of undecided_sets_rev.txt; start 2026-12-14T04:22:17Z
+# restarted after container reboot (first run killed ~07:16Z, no verdict after ~2h54m); restart 2026-12-14T07:19:44Z
+# killed again by a container restart (~15:40Z), no verdict after ~8h20m; not restarted: A_32 is decided by hbox and by both ask-game programs (askgame_T12_389.txt, askref_T12_389.txt)

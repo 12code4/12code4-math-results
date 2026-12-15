@@ -1,0 +1,10 @@
+dump d=3 K=18 states=63450713 transitions=234246979 max non-root degree=5 threads=2
+float power iteration: rho = 1.000467514725 after 120 iterations
+round 0: 63239013 rows failed, raised
+round 1: 63239013 rows failed, raised
+EXACT CERTIFICATE NOT FOUND after 2 rounds (63239013 rows failing, max ratio 1.003373144)
+Collatz-Wielandt LOWER bound on rho(diag(P/2^40)M'): 1.000467515 (support 63239013 states)
+
+real	8m24.306s
+user	12m23.805s
+sys	0m1.803s

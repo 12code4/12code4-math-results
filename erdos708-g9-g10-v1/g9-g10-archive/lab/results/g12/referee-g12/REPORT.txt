@@ -1,0 +1,116 @@
+REFEREE REPORT: GX(12,16,18), claim "g(12) <= 18 if g(11) <= 16"          2026-12-14
+Fresh AI referee (Claude), did not build any of the pipeline.  Own code only in this directory;
+the two lab checkers were only *run* (rebuilt from src/ with gcc -O2), never used to produce my
+reference data.  CPU used: about 33 core-minutes, one core at a time.  Nothing committed or posted.
+
+FILES (this directory)
+  ref_gs.py         GS(L;r) from the W' definition via per-d thresholds; H_p from gamma_k.
+  cmp_prep.py       compares with ../prep_n12_r16.txt; Lemma GS sanity check.
+  ref_enum.c        own enumerator + TV + min-M-per-e + maximal-pair (antichain) computation.
+  cmp_reps.py       compares rep/anti with mine; validates every set; D-file line by line; w2 output.
+  ref_brute.c       lemma-free brute force max_x h (full period prod p^{e_p}, knapsack DP per window).
+  ref_spot.py       random small-set tests of both checkers against ref_brute.
+  ref_window.c      exact h at one given window (DP), used for witness checks.
+  ref_mut.py        real-scale mutation attempt (too expensive, see mutation_real_scale.txt).
+  my_prep_n12_r16.txt, my_counts.txt, enum_run.log, hashes.txt (sha256 of my_rep/my_anti, deleted
+  after comparison; regenerate with: gcc -O2 -o ref_enum ref_enum.c &&
+  ./ref_enum 12 18 my_prep_n12_r16.txt my_counts.txt my_rep.txt my_anti.txt, 61 s).
+  sample_D.txt / sample_w2_rerun.txt / sample_hex_rerun.txt, scan_T17.txt, scan_T16.txt.
+
+-------------------------------------------------------------------------------------------------
+1. LOGIC (relay + Corollary crit + reductions)                                  VERDICT: HOLDS
+-------------------------------------------------------------------------------------------------
+Re-derived from paper/small-values/main.tex (Lemma peel, GS, TV, dom, relay, Cor. crit, lines
+~199-330):
+- Relay: a not in GS(M;16) is W'-packable at (16,2) relative to L = M = |I|; u = h(A\a, I) <=
+  g(11) <= 16 (sub-window of length max(A\a) <= M); packability passes to u <= 16; peel(b) with
+  Q | a (since e_p(A) - v_p(prod R) <= v_p(a)) gives h <= u+2 <= 18.  Peel(a): piece i goes on one
+  of >= u+i multiples of q_(i) avoiding R and the i-1 earlier pieces; prime pieces: add unused
+  multiples of p, which exist unless all multiples are already used, in which case (K) finishes.
+  Correct.  A containing 1 is also fine (1 not in GS, kappa(1)=0).
+- Only M with M in GS(M;16), |GS(M;16)| >= 12, M < 16*17*18 = 4896 matter: correct (M in A).
+- TV (window-free, L = M) disposes of TV_M(A) <= 18: correct.
+- Dedupe (least M per e): residue set (M,e) is dominated by (M_e <= M, e); Lemma dom (Phi
+  nondecreasing in e, nonincreasing in L) is applied in the right direction.
+- Antichain (gx_antichain_claude.py): an element is dropped only if a KEPT element has M' <= M and
+  e' >= e, so every dropped pair is dominated (transitivity).  Sorting by (-sum e, M) makes the
+  output exactly the set of maximal pairs (a maximal pair is never dropped; a non-maximal pair is
+  dominated by a maximal one with strictly larger sum since e's are distinct after dedupe).  My
+  independent pairwise computation gives the identical set (item 3).
+- Checkers decide h <= T for every window of length max A' = M' (windows x >= 0; CRT makes every
+  residue combination occur).  hexact's pattern pruning (R3) drops pattern r when some s <= r
+  pointwise: correct direction for the adversary.  hexact cap K = min(e, J), p^J >= M; g7f cap
+  min(E, floor(log_p M)+1): both exact (at most one position reaches the cap, adversary can make
+  it exactly the cap by CRT).
+Conclusion: (every residue set dominated by a representative) + (each representative h <= 18 on
+every window) + g(11) <= 16  =>  g(12) <= 18.  Conditional on g(11) <= 16 and on the checkers.
+
+-------------------------------------------------------------------------------------------------
+2. GS(M;16), H_p and the set count                                              VERDICT: HOLDS
+-------------------------------------------------------------------------------------------------
+- Own GS: d is packable iff L >= t(d), t(d) = min over factorisations d = a*b of the cap thresholds
+  of the composite pieces ((r+1)*q_(1), (r+2)*q_(2)); prime/1 pieces free.  (Reduction to exact
+  factorisations: shrinking pieces to divisors keeps the sorted caps.)
+- Over all 2 <= M < 4896: exactly 108 values of M with M in GS and |GS| >= 12, min 40, max 455
+  (so "M below 456" is right), max |GS| = 36.  All 108 GS lists identical to prep_n12_r16.txt.
+- All 10,481 H_p entries in the prep file equal my H_p (gamma_k definition); no Emax shortfall.
+- Sum_M C(|GS(M;16)|-1, 11) = 3,101,561,553: matches.
+- Max prime factor of any GS element = 13 (so primes > 13 never occur; nothing wrongly excluded).
+- Lemma GS sanity: t(d) <= max(d, 4896) for all d < 3*4896 (no GS element for L >= 4896 there).
+
+-------------------------------------------------------------------------------------------------
+3. Independent re-derivation of the representatives                           VERDICT: HOLDS
+-------------------------------------------------------------------------------------------------
+- ref_enum.c (own C, own GS/H tables): 3,101,561,553 sets, residue 9,575,842, 94,411 distinct e,
+  71,543 maximal pairs; 61 s on one core.  Per-M lines (sets, TV>18) byte-identical to
+  ../tvres_n12_r16.log (108 lines).
+- The 94,411 (M,e) pairs of ../rep_n12_r16.txt = my least-M-per-e pairs exactly.
+- The 71,543 (M,e) pairs of ../anti_n12_r16.txt = my maximal pairs exactly; anti subset of rep.
+- Every line of rep (94,411) and anti (71,543): 12 distinct elements, sorted, max = M, all in
+  GS(M;16) (my lists); no duplicates in either file; M range of anti 42..429.
+- P5 (gx_tv_claude.c array bounds): this run needs k <= 36 (MAXG 64), n-1 = 11 (<= 16, sel[16]),
+  np = 6 (MAXP 16), Emax <= 54 (MAXE 128); and my enumerator reproduces its output exactly, so P5
+  cannot have affected the run.
+- P4 (g7f_window2.c 8-element set-line truncation, now src/g7f_window2.c:490-491 prints ERROR):
+  the first checker was run on D lines only; all 71,543 output lines in ../w2_n12_T18.txt are D
+  lines with OK, and none is ERROR/SKIP.  Cannot affect this run.
+
+-------------------------------------------------------------------------------------------------
+4. Checker spot checks                                                          VERDICT: HOLDS
+-------------------------------------------------------------------------------------------------
+- Brute force (ref_brute.c, lemma-free) on 500 random small sets (2 runs, seeds 12 and 13: 300 +
+  200 sets, M <= 40, n <= 8, period <= 4e5, 40% drawn from 7-smooth numbers), h from 2 to 8:
+  hexact max = brute h on 500/500; hexact dec h OK and dec h-1 FAIL on 1,000/1,000;
+  g7f_window2 S-lines and D-lines: OK at h, FAIL at h-1 on 2,000/2,000.  0 disagreements.
+- g7f_window2 18 rebuilt from current src (unchanged since 5e03aca, git status clean) on 220 D
+  lines of D_anti (200 random, seed 708, + the 20 slowest stored): output identical to stored
+  w2_n12_T18.txt including node counts (220/220 OK).
+- hexact dec 18 on 30 random representatives already in hex_n12_T18_p{0,1}.txt: identical lines
+  (30/30, node counts too); on 6 not-yet-run representatives: 6 OK.
+- Stored hexact output: 41,137 OK, 0 FAIL, all sets in anti; p0/p1 are exactly the even/odd lines
+  of anti; OK lines are exact in-order prefixes (21,803 and 19,334); hex_rest/rest_p{0,1} are
+  exactly the remaining lines and the A_/B_ chunks partition them (no gap, no overlap).
+- Limitation: a real-scale mutation test (FAIL at T = h-1 on actual representatives) was too
+  expensive (mutation_real_scale.txt): representatives seem to have h well below 18 (a 400-set
+  scan: 0 FAIL at T = 17, 0 FAIL at T = 16 on 206 of them), and dec at T = h-1 ~ 12-13 takes
+  > 20 s per set.  Not a defect; referee2 did this at the (11,14,16) scale.
+
+-------------------------------------------------------------------------------------------------
+5. Other checks                                                                 VERDICT: HOLDS
+-------------------------------------------------------------------------------------------------
+- D_anti_n12_r16.txt vs anti_n12_r16.txt, line by line (71,543): each D line has M = max of its
+  set, the tag after '#' equals the anti line, and the (p, e_p) list is exactly the factorisation
+  of the product (all primes with e_p > 0, none extra).
+- w2_n12_T18.txt: 71,543 D lines in the same order, each echoing the same demand (so the parser
+  read every prime) followed by OK; summary "ok 71543 fail 0 cap 0"; T = 18 recorded in header.
+- No M outside the prepared range; no duplicate or missing representative.
+Minor record-keeping (no effect on the claim):
+- hex_n12_T18_p{0,1}.err contain only "Terminated" (the runs were stopped deliberately,
+  hex_rest/README.md explains); a later reader may take this for a crash.
+- The claim still needs the second checker on the 30,406 sets in hex_rest/ (not my concern here);
+  until then g(12) <= 18 | g(11) <= 16 rests on one exact checker (g7f_window2) for those sets.
+
+OVERALL: no error found.  "g(12) <= 18 if g(11) <= 16" HOLDS given g7f_window2's correctness on
+all 71,543 representatives (verified by rerun on 220), with the hexact confirmation complete for
+41,137 and pending for 30,406.  Tags: [verified] for items 2, 3, 5; [proved] (re-derived by hand)
+for item 1; item 4 [verified] at small scale and by identical reruns.

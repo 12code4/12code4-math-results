@@ -1,0 +1,4 @@
+dump g3464_24.bin: states 105768342 transitions 205278720, states by degree: 0:9397596 1:28444206 2:26945112 3:40981422 4:6
+weighted float rho 1.000075479148
+refine_passes 6
+max_i (A M x)_i / x_i ~ 1.000075665927 ; exact check A M x <= (1 - 2^-20) x on ALL states: FAIL

@@ -1,0 +1,18 @@
+# kagome36.lat: N=2 classes=3 deg=4 maxstep=1 rank=021; ccw order per class: [2130] [1302] [0312]
+autom kagome36.lat R=021 K=24: states=37960467 (roots 3) edges=72916314 build=55.2s edge-into-root=0 max-nonroot-deg=3 deg-hist: 2979504 6624018 18778542 9578400 3
+  P/2^40: 0.421765113448 0.450818848965 0.451047857016
+  weighted Perron float bracket [0.999818882338, 0.999818882338] its=480 time 99.0s
+  refine 0: max ratio 1.3531435710 exact failures 72354 raised 73836
+  refine 1: max ratio 1.8032753959 exact failures 140298 raised 141216
+  refine 2: max ratio 1.8032753959 exact failures 132984 raised 135276
+  refine 3: max ratio 2.7049130938 exact failures 74400 raised 75576
+  refine 4: max ratio 2.7049130938 exact failures 13440 raised 13980
+  refine 5: max ratio 1.8032753959 exact failures 1740 raised 2508
+  refine 6: max ratio 1.8032753959 exact failures 126 raised 330
+  refine 7: max ratio 0.9998188833 exact failures 0 raised 0
+  WCERT kagome36.lat R=021 K=24 P=463735646426,495680566458,495932363473: PASS failures=0 non-root states=37960464 max ratio=0.999818883 (state 12198466 deg 2) xmax=2^40.00 time=158.6s
+  maxrss 2926 MB
+
+real	2m38.712s
+user	4m6.279s
+sys	0m1.450s

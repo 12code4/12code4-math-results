@@ -1,0 +1,9 @@
+n r 9 11 my feasible M: 48 prep: 48 same keys: True
+GS mismatches: []
+H entries compared: 2424 mismatches: 0 time 15.0s
+n r 10 12 my feasible M: 56 prep: 56 same keys: True
+GS mismatches: []
+H entries compared: 3322 mismatches: 0 time 26.7s
+n r 11 14 my feasible M: 89 prep: 89 same keys: True
+GS mismatches: []
+H entries compared: 6431 mismatches: 0 time 100.7s

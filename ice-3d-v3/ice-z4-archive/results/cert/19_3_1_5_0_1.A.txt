@@ -1,0 +1,22 @@
+peak 179159040
+CERT p=0 maxratio_up=221684256 minv=4.61e+18
+CERT p=1 maxratio_up=2642510188 minv=4.61e+18
+CERT p=2 maxratio_up=15880575594.545109 minv=4.2e+18
+CERT p=3 maxratio_up=63654258923.004623 minv=3.85e+18
+CERT p=4 maxratio_up=190145116811.59256 minv=3.35e+18
+CERT p=5 maxratio_up=448637924819.64514 minv=2.94e+18
+CERT p=6 maxratio_up=865488270170.98523 minv=2.5e+18
+CERT p=7 maxratio_up=1395128516108.5439 minv=2.14e+18
+CERT p=8 maxratio_up=1905134318444.8147 minv=1.9e+18
+CERT p=9 maxratio_up=2222025267178.6567 minv=1.76e+18
+CERT p=10 maxratio_up=2222025267178.6567 minv=1.76e+18
+CERT p=11 maxratio_up=1905134318444.8147 minv=1.9e+18
+CERT p=12 maxratio_up=1395128516108.5439 minv=2.14e+18
+CERT p=13 maxratio_up=865488270170.98523 minv=2.5e+18
+CERT p=14 maxratio_up=448637924819.64514 minv=2.94e+18
+CERT p=15 maxratio_up=190145116811.59256 minv=3.35e+18
+CERT p=16 maxratio_up=63654258923.004623 minv=3.85e+18
+CERT p=17 maxratio_up=15880575594.545109 minv=4.2e+18
+CERT p=18 maxratio_up=2642510188 minv=4.61e+18
+CERT p=19 maxratio_up=221684256 minv=4.61e+18
+split A=0 B=1

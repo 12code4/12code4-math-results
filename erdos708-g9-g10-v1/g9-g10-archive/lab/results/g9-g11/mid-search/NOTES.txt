@@ -1,0 +1,248 @@
+OWN EXACT SEARCH FOR THE MIDDLE BAND OF g(9) <= 12   (165 <= M <= 538)
+Claude (subagent), 2026-12-13.  Erdos #708, lab repo problems/erdos-708/, branch
+claude/project-thread-dzrrsq, HEAD 4ffabf207d6ebe51a147050a3e42438b0f41572d (new files not committed).
+Conditional on g(7) <= 9 and g(8) <= 11 (lab results) and g(1..6) = 1, 2, 4, 5, 6, 8.
+No third-party code was read for use, compiled, run or copied.  Their notes were read earlier for
+ideas only (see small-search/NOTES.txt); every rule below is stated and proved here.
+Machine: this cloud container (Linux "vm", 4 x Intel Xeon @ 2.10 GHz, shared with other jobs, load
+4-5), at most 2 of our processes at a time.
+
+Code (problems/erdos-708/src/g9g11/):
+  g9mid_search_claude.c       the search (C, no dependencies; cc -O2 -march=native)
+  run_mid_search_claude.sh    resumable 2-worker driver (one M per job, largest M first)
+  g9mid_validate_claude.sh    brute-force validation driver (worlds of small-search/validation.txt)
+  g9mid_h3core_claude.py      data test of the core inequality of Lemma H3
+  reused unchanged: g9small_dedupe_claude.py, g9small_brute_claude.py, g9small_validate_claude.py
+Exact checkers (lab code): /tmp/hexact = src/refg8_hexact_m2_claude.c (dec 12),
+                           /tmp/g7fw2  = src/g7f_window2.c (12, demand lines).
+
+Notation, the W' kappa, and the inherited lemmas SAT (SAT1, SAT2), ZK-gcd, PEEL, TV, CERT, ELEM,
+GRP2, RELAY (i)/(ii), OPT, DOM are exactly those of small-search/NOTES.txt sections 0-1, all
+[proved] there (from preprint verify-g7/preprint/main.tex Sec. 2: Lemma K, Def W', Lemma W', peel,
+TV).  In particular kappa(G; u) is monotone (nondecreasing in u, nonincreasing under G' | G), and
+the slot rule is the sound one: the i-th composite piece needs floor(M/q_(i)) >= u + i (GAP-1).
+Write n = 9, T = 12, g(k) = gt[k], k_E = T - g(n-1) = 1, k_R = T - 2 - g(n-2) = 1.
+"a is good in B": kappa(g_B(a); T-2) <= 2; by RELAY then h(B \ a) >= T-1 for a counterexample B.
+NG = {x in [2, M] : kappa(x; T-2) > 2} (the "not-good numbers").  If x notin NG then every
+occurrence of x in any B is good (g_B(x) | x).  For 165 <= M <= 538, NG is a subset of
+{125, 128, 147, 160, 162, 175, 189, 200, 243, 245, 250, 343}, at most 6 of them <= M, and no element
+of NG has a prime factor >= 11 [verified, exhaustive kappa computation, the program's own table].
+
+------------------------------------------------------------------------------------------
+1. SEARCH STATE AND NEW LEMMAS
+------------------------------------------------------------------------------------------
+DFS as in g9small: B = {M} + 8 further elements chosen in DECREASING order.  At a node:
+  C = chosen elements (M in C), x = last chosen;
+  K = undecided candidates (all < x); every y in [2, M] \ (C u K) is known OUT of B;
+  F subset K = forced elements (known IN B, not yet chosen), D = C u F (known in B);
+  Kf = K \ F, r = n - |D| = number of future elements Y = B \ D, and Y subset Kf.
+Invariant (completeness): every SATURATED counterexample B with C subset B and B \ C subset K
+reaching the node is still enumerated below it.  Each rule below either kills the node (no such B
+exists), shrinks K (removed y is in no such B), adds to F (element in every such B), or raises the
+lower bound minx for the next chosen element x' = max(B \ C).  All are consequences of the lemmas,
+so the enumeration is complete for saturated counterexamples; Lemma SAT then makes it complete.
+
+Lemma F (forcing by SAT2) [proved].  An improver of a pair {a, b} subset D \ {M} is {c, d} with
+c != d in [2, M-1] \ {a, b}, ab | cd, c + d > a + b.  For a saturated B through the node:
+ (F1) if c, d are both OUT, there is no such B;
+ (F2) if exactly one end is OUT, the other end is in B (forced); a forced f must lie in K (else
+      it is OUT), its multiples in (f, M] are in B (SAT1) and must lie in D u K, forced elements
+      are pairwise GRP2-adjacent and GRP2-adjacent to D, and |F| <= n - |C|;
+ (F3) the improvers with both ends in Kf ("pending") each contain an element of Y; a family of
+      pairwise disjoint pending improvers needs that many distinct elements of Y, so a greedy
+      matching of the pending improvers has size <= r;
+ (F4) x' = max(B \ C) >= max F and x' >= min(c, d) for every pending improver.
+Proof.  SAT2 says no improver of a pair of B \ {M} has both ends outside B; c, d != M because M
+is in B.  (F1), (F2) are this with OUT = not in B; SAT1 and GRP2 hold for every pair of B.  (F3):
+each pending improver needs an end in B, and its ends are not in D, hence in Y; disjoint improvers
+cannot share that end.  (F4): F and the in-B end of each pending improver lie in B \ C, all of
+whose elements are <= x'.                                                                QED
+Implementation: incremental.  Along a branch D only grows and K only shrinks, so an improver that
+has an end in D stays satisfied; at a child only the parent's pending improvers and the improvers
+of NEW pairs (x with D, and each newly forced element with the D before it) are classified (F1/F2/
+pending); forced elements are closed under SAT1 and re-checked against the child's K.  Pending
+lists are capped at 2^22 entries (dropping an entry only weakens the test; drop = 0 in every run).
+Exact at the leaf: with r = 0 and K \ F empty, every improver of a pair of B is either satisfied or
+has both ends OUT, so F kills every leaf that violates SAT2 (the separate leaf SAT2 test of
+g9small is therefore redundant; option -leafsat2 re-enables it; identical output at M = 165).
+
+Lemma SF (SAT2 domain filter) [proved].  After choosing x: if y in Kf and some improver {c, d} of
+{y, x} has both ends OUT (not in D and not in K), then y notin B.  Proof: otherwise {x, y} subset
+B \ {M} has an improver with both ends outside B, contradicting SAT2.  Removed y count as OUT for
+the following y (they are proven OUT).                                                   QED
+
+Lemma PC (static pair consistency) [proved].  Before the DFS, for each GRP2-adjacent pair of
+candidates a < b < M put A = candidates adjacent to a, b and M.  In a saturated counterexample B
+containing a, b (and M) every element of B \ {a, b, M} lies in A.  Hence the pair is impossible if
+(i) a multiple of a or b in (., M) (other than a, b) is outside A (SAT1); (ii) an improver of
+{a, b} has both ends outside A (SAT2); (iii) with R = SAT1-multiples plus the ends forced by
+improvers with one end outside A, closed under SAT1: R not subset A, or R not pairwise adjacent,
+or |R| + (greedy matching of the improvers with no end in R) > n - 3.  Element level: a candidate
+x is impossible if x is not adjacent to M, or a multiple of x below M is not adjacent to x, or x
+has more than n - 2 multiples below M.  Impossible pairs are deleted from the pair graph,
+impossible elements from the candidates, and the whole test is iterated to a fixed point.
+Proof: as Lemma F with OUT = outside A; |B \ {a, b, M}| = n - 3; element level: SAT1 + GRP2 +
+|B| = n.  Iteration: by induction every pair of a saturated counterexample survives each round,
+so A computed from the reduced graph still contains B \ {a, b, M}.                       QED
+
+Lemma OPT' (top-r valuation bound) [proved].  e_p(Y) <= fut_p := sum_{j >= 1} min(r, #{y in Kf :
+p^j | y}).  Proof: e_p(Y) = sum_j #{y in Y : p^j | y}, |Y| = r, Y subset Kf.  So for a in D,
+g_B(a) | g+(a) = prod_{p | a} p^min(v_p(a), e_p(D \ a) + fut_p), and ELEM / RELAY are tested with
+g+ (Lemma OPT, sharper bound; forced elements are counted exactly in D).                QED
+Note: "a in D is good" is concluded only when kappa(g+(a); T-2) <= 2, which implies it for the
+true g_B(a) | g+(a); so goodness is certain, never assumed.
+
+Lemma FR (future relay) [proved].  If r > |NG cap Kf| then every B through the node has a good
+element y in Y, hence h(B \ y) >= T - 1 with B \ y = D u (r - 1 elements of Kf).  Consequently
+ (a) every b in D has kappa(g+_{r-1}(b); g(n-2)) > k_R, where g+_{r-1} is g+ computed with r - 1
+     in place of r in fut_p;
+ (b) every pair of D satisfies RELAY (ii): kappa(bc; g(n-3)) > T - 2 - g(n-3).
+Proof.  At most |NG cap Kf| elements of Y are in NG, so some y in Y is not, and then y is good.
+RELAY for B' = B \ y: (i) gives (a) because g_{B'}(b) divides g+_{r-1}(b) (Y \ y is an
+(r-1)-subset of Kf, Lemma OPT'), (ii) gives (b) since D subset B'.                       QED
+
+Lemma RQ (requirement sets) [proved].  For b in D let g0(b) = prod_{p | b} p^min(v_p(b),
+e_p(D \ b)) (no future contribution).  Call p | b deficient if e_p(D \ b) < v_p(b), and
+R(b) = Kf cap {multiples of deficient primes of b}.
+ (R1) If kappa(g0(b); g(n-1)) <= k_E, then Y meets R(b).
+ (R2) If some good a in D shares no prime with b and kappa(g0(b); g(n-2)) <= k_R, then Y meets R(b).
+ (R3) If a in D is good, a shares a prime with b, and the analogous g0 computed with e_p(D \ {a, b})
+      has kappa(.; g(n-2)) <= k_R, then Y meets R_a(b) (deficiency w.r.t. e_p(D \ {a, b})).
+Consequences: requirement sets that are pairwise disjoint need distinct elements of Y (greedy
+packing of disjoint sets, sum of multiplicities <= r); for r = 1 the single future element lies
+in the intersection of all requirement sets (children restricted to that intersection plus F);
+x' >= the k-th smallest element of a requirement set that needs k elements of Y.
+Proof.  If Y contains no multiple of a deficient prime of b, then for every p | b: either p is not
+deficient (min(v_p(b), e_p(B \ b)) = v_p(b) = the value in g0), or e_p(B \ b) = e_p(D \ b); so
+g_B(b) = g0(b), and ELEM (R1) resp. RELAY (i) in B \ a (R2: for p | b, e_p(B \ {a, b}) =
+e_p(B \ b) as p notdivides a; R3: computed directly) is violated.  Packing: each set needs its own
+element of Y when the sets are disjoint.  x' = max(B \ C) >= every element of Y.         QED
+
+Lemma H3 (three holders) [proved].  Assume |NG cap [2, M]| <= n - 2 and k_R >= 1.  Let p be a prime,
+p > g(n-2), such that no multiple of p in [2, M] lies in NG.  If p divides an element of a
+counterexample B, then p divides at least 3 elements of B.
+Proof.  Let H = {elements of B divisible by p}, 1 <= |H| <= 2, b in H.  Choose a in B \ {b}: if
+|H| = 2, a = the other element of H (a multiple of p, so a notin NG, hence good); if |H| = 1, any
+good a != b (B has n elements, at most n - 2 in NG, so at least two are good).  By RELAY
+h(B \ a) >= T - 1.  In S = B \ a, b is the only multiple of p, so g_S(b) divides b / p^{v_p(b)},
+which is <= M/p.  Hence kappa(g_S(b); g(n-2)) <= 1: g_S(b) = 1 needs no piece, a prime is one free
+piece, and a composite g_S(b) is one composite piece with floor(M/g_S(b)) >= p >= g(n-2) + 1 =
+u + 1 (slot i = 1).  ZK-gcd with h' = h(S \ b) <= g(n-2) (|S \ b| = n - 2) and monotonicity of
+kappa in u: h(S) <= g(n-2) + 1 = T - 2 - k_R + 1 <= T - 2, a contradiction.             QED
+In the search: for every such p dividing an element of D with h = #(holders in D) < 3, the set
+Kf cap {multiples of p} is a requirement set of multiplicity 3 - h (packed together with RQ).
+For 165 <= M <= 538 the hypothesis |NG cap [2, M]| <= 7 holds (<= 6) and every prime p >= 11 has
+all its multiples outside NG (NG has no prime factor >= 11), so H3 applies to all p >= 11.
+
+Lemma PCERT [proved].  CERT generalised to D plus r unknown elements Y subset Kf (base
+g(|S| + r) <= t; ZK step with g+ using fut_p of Lemma OPT'; PEEL of subsets of D; TV only for
+r = 0).  For r = 0 it is exactly Lemma CERT (gmax = 4).  It is run with iterative deepening on the
+peel size (gmax = 2, then 3, then 4); each pass uses a subfamily of the steps of Lemma CERT, so a
+"true" in any pass is a valid certificate, and the last pass is the full CERT, so the outcome
+equals one full CERT pass.  In the production run it is used ONLY at leaves (r = 0, option
+-pclevel 0); internal-node PCERT exists in the code but is off (weak and slow).
+Exact caches (speed only): kappa table kt[u][g] for g <= M (capped at 15 > T, only compared with
+values <= T); pair kappa cache (exact value, capped at 15); 3-4-element peel cache with monotone
+lower/upper bounds in k, keyed by the full sorted tuple and u; the W' memo is keyed by the full
+exponent vector (6 bits per prime, all exponents < 64).  Every cache is cleared for each M.
+Rule DF (candidate domain filter) is implemented but OFF (default), not used anywhere here.
+
+------------------------------------------------------------------------------------------
+2. SEARCH ORDER (g9mid_search_claude.c, defaults)
+------------------------------------------------------------------------------------------
+For each M: ELEM(M) as in g9small (M prime or kappa(M; 11) <= 1 => nothing to search).
+Candidates: ELEM-candidates; pair graph GRP2; relay pair graph; improver lists of all adjacent
+candidate pairs; Lemma PC to a fixed point.  DFS (decreasing order) from C = {M}:
+  x in K, x < last, x >= minx; SAT1 for x (its multiples already chosen); K := K cap adj(x) cap
+  [2, x-1]; Lemma F (incremental; kill / force / pending / minx); Lemma SF filter on Kf; then
+  ctest: ELEM and RELAY (i), (ii) with g+ (Lemma OPT'), Lemma FR, Lemma RQ + Lemma H3 packing
+  (kill, minx, r = 1 intersection); recurse.
+Leaf (n elements): PCERT with r = 0 (= CERT, gmax 4).  Every survivor is printed "L M a1 .. a9".
+A leaf is NOT claimed to be a counterexample; it is decided by the two exact checkers (Lemma DOM).
+
+Lemma SATk (maximal-sum swaps; post-filter on leaves) [proved].  In Lemma SAT the representative
+B* is of maximal element sum in F(A); since F(B*) is a subset of F(A) (prod A | prod B* | prod B'),
+B* is also of maximal sum in F(B*).  So a leaf B can be dropped if some B' in F(B) (9-set in
+[2, M], M in B', prod B | prod B') has larger sum.  Writing S = B \ B', S' = B' \ B: M notin S,
+|S| = |S'|, and prod B | prod B' iff prod S | prod S' (cancel prod(B cap B')).  The filter
+g9mid_satk_claude.c searches swaps with |S| <= 3 exhaustively (|S| = 1, 2 are SAT1, SAT2, already
+enforced) and prints an explicit witness (S -> S') for each dropped leaf.  Every witness was
+re-checked independently in Python (exact integers: S subset B \ {M}, S' disjoint from B, distinct,
+in [2, M-1], prod S | prod S', sum S' > sum S, and B' in F(B) with larger sum): 148 of 148 OK.
+Swaps with 4 <= |S| <= 8 were tried with a node budget on the first 134 leaves: no further kill
+(budget hit often), so they are not used.
+
+------------------------------------------------------------------------------------------
+3. VALIDATION
+------------------------------------------------------------------------------------------
+(a) Against the old search (g9small_search_claude.c), same leaf printing:
+  13 <= M <= 164: new leaves = old leaves exactly (4,624 leaves, sorted md5
+     9e880fb3516898b34b940085422e3d85 for both; old leaves_13_164.txt in small-search/).
+     So no new rule removed a set that survives the old certificate [verified, exhaustive
+     comparison, 13 <= M <= 164].  New code: 75 s CPU for 13..164 (old: 691 s).
+  M = 165: 7 leaves, identical (md5 05dfd9bc...; old 2,464,587 nodes / 49.5 s, new 56,667 / 1.8 s).
+  M = 180, 250: 0 leaves in both (old: 3.9e6 nodes / 90 s and 2.1e7 nodes / 458 s; new: 72,737 /
+     1.8 s and 124,463 / 4.4 s).  Also M = 165 with -oldcert -leafsat2: identical.
+  Identity means domination trivially holds; nothing had to be explained away.
+(b) Brute-force worlds (validation_brute.txt; same worlds and checker as small-search
+  validation.txt: every k-set with max <= Mmax, exact max-window h by hexact max; local g-table =
+  brute-force maxima; search run with and without saturation; g9small_validate_claude.py):
+  all 39 (world, T) pairs PASS [verified]: every bad set is a -nosat leaf, every saturated bad set
+  is a leaf of the default run (which uses F, PC, SF, OPT', FR, RQ, H3, PCERT), Lemma SAT on data.
+  Mutation tests: MUT1 (GAP-1 slot cap) caught in 3 worlds, BADG (false g(4) <= 4) caught.
+  LIMIT (important): -muth3 (require 4 holders) and -mutfr (FR without its hypothesis) are NOT
+  caught (12 of 12 runs PASS).  Reason: Lemmas FR, H3 and the relay branches of RQ need
+  k_R = T - 2 - G(n-2) >= 1 while bad sets need T + 1 <= G(n); this needs G(n) >= G(n-2) + 4,
+  which no brute-force world has (and, with true values, only n = 9, T = 12 would have).  So these
+  rules are vacuous in every world where bad sets exist; their soundness rests on the proofs
+  above, plus (a) and the data test (c).  The F/PC/SF/OPT' rules are exercised in the worlds.
+(c) Core of Lemma H3 on brute data (h3core_data_test.txt, g9mid_h3core_claude.py): for every k-set
+  S (Mmax = 18, k <= 9; Mmax = 26, k <= 5) and prime p > G(k-1) dividing exactly one element:
+  h(S) <= G(k-1) + 1; 250,282 (set, p) pairs, 0 violations [verified].  Non-vacuous where
+  G(k) >= G(k-1) + 2 (k = 5 at Mmax 18: 11,193 pairs; k = 4 at Mmax 26: 23,476 pairs).
+
+------------------------------------------------------------------------------------------
+4. RUN AND RESULTS (2026-12-13, cloud container, 2 processes)
+------------------------------------------------------------------------------------------
+Source sha256 (src/g9g11/): g9mid_search_claude.c 1a025bf4...135bb (production binary built
+from a copy differing only in one comment line; the disassembly is identical), run_mid_search_
+claude.sh b6a7e48e..., g9mid_satk_claude.c 5beafa34..., g9mid_validate_claude.sh 899af0b0...,
+g9mid_h3core_claude.py 20af0825....  Build cc -O2 -march=native; defaults (n 9, T 12, gmax 4).
+Search 165 <= M <= 538 [verified, exhaustive under the lemmas of sections 1-2; one implementation]:
+  374 values of M; 61 killed by ELEM(M) (nothing to search); 72.9e6 DFS nodes in all;
+  2,712 s CPU (slowest M = 525: 52 s; 165-299: 267 s, 300-419: 747 s, 420-538: 1,698 s);
+  755 leaves, all distinct (M, e), antichain 750 (leaves_165_538.txt, sha256 39cbe956...).
+  Per-M runtime / nodes / leaves: runtime_per_M.txt; full counters: search_stats_165_538.txt.
+  Leaves per M: 165:7 168:5 175:1 176:1 182:1 187:1 189:2 190:1 195:4 196:3 198:2 209:3 210:1
+  216:2 220:4 221:16 224:1 231:13 234:1 238:33 240:3 242:22 247:1 255:2 266:2 273:3 286:61
+  289:1 308:2 322:2 323:4 325:3 338:2 363:1 364:1 374:3 391:7 418:8 429:33 437:26 442:88
+  476:4 484:35 493:29 494:85 506:122 507:49 527:38 529:12 532:4.  Every other M: 0 leaves.
+Lemma SATk (|S| <= 3) drops 148 leaves (witnesses in satk3_filter.txt, all re-verified);
+  607 leaves remain (leaves_after_satk3.txt).
+Exact check, g7f_window2 12 (Lemma DOM, per distinct (M, e)): 278 vectors decided, 278 OK,
+  0 FAIL, 0 CAP (g7fw2_T12_decided.txt; 8,869 s CPU; up to 985 s for one vector at M = 418).
+  This covers every remaining leaf with M <= 429, 12 of 21 at M = 437, all 3 at M = 532 and 7 of 9 at M = 529
+  (plus some SATk-dropped ones).  NOT decided: 389 vectors (undecided_D.txt, the same sets one
+  per line in undecided_sets.txt), at M = 437:9 442:69 476:3 484:30 493:26 494:69 506:108 507:41
+  527:32 529:2.  These leaves are built from products of two or three primes 11..43; the time per
+  vector of g7f_window2 at these M is 1 s to > 1,000 s (about 1 vector per minute on 2 cores), so
+  the rest needs roughly 6-10 core-hours (estimate [heuristic]).
+hexact dec 12: NOT run on the band.  A test on 6 sets at M = 506 did not finish the first set in
+  300 s; hexact looks slower than g7f_window2 here, so the band needs a batch job for it.
+Status of the claim:
+  For every M in [165, 538] OTHER than 437, 442, 476, 484, 493, 494, 506, 507, 527, 529, every
+  9-set A with max A = M has h(A, I) <= 12 on every window I of length M [verified: exhaustive
+  search under the lemmas of this file + g7f_window2 on every remaining leaf; conditional on
+  g(7) <= 9, g(8) <= 11; one search implementation, ONE exact checker (hexact not run), unrefereed].
+  For the 10 listed M the search is complete but 389 leaves are undecided.  Not upgraded to
+  [proved].  No FAIL was seen anywhere.
+
+------------------------------------------------------------------------------------------
+5. TO FINISH (for the lead)
+------------------------------------------------------------------------------------------
+  g7f_window2:  /tmp/g7fw2 12 --part K N < undecided_D.txt      (split over N jobs)
+  hexact:       /tmp/hexact dec 12 < <the 607 sets of leaves_after_satk3.txt, numbers only>
+                (or at least undecided_sets.txt, and the 218 sets decided by g7 only)
+  Any FAIL line is a potential counterexample to g(9) <= 12 (the g7 output gives the residues).
+  A cheaper leaf certificate for products of large primes would help; neither gmax 6/8 in CERT
+  (no change at M = 506) nor swaps with |S| = 4..8 (no kill in 134 leaves) did.

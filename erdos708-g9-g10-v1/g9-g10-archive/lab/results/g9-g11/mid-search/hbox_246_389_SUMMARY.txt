@@ -1,0 +1,18 @@
+g(9) = 12, middle band M 165-538: independent second checker (hbox) on lines 246-389 of undecided_sets_rev.txt (144 sets)
+
+Command:  gcc -O2 -march=native -o hbox problems/erdos-708/src/g9g11/hbox_check_claude.c   (commit a28db4b, no warnings)
+          sed -n '246,389p' undecided_sets_rev.txt > part.txt
+          ./hbox 12 --auto --part K 4 < part.txt > hbox_246_389_pK.txt     for K = 0..3
+SET k in the output = 0-based line index of part.txt (global line = 246 + k).
+Machine:  cloud VM, 4 cores (one process per core)
+Started:  2026-12-14T01:56:27Z   Last part finished: 2026-12-14T02:04:42Z
+No case ran over 30 minutes, so no part was split.
+
+Result [verified, this checker, these 144 sets only]: 144 OK, 0 FAIL, 0 SKIP.
+Each SET index 0..143 appears exactly once; the M printed for each SET equals max of the corresponding line of part.txt.
+Stderr: no messages other than node counts; all four processes exited rc=0.
+Total 1609.4 core-seconds (sum of per-set t=); wall per part 405, 495, 372, 341 s.
+Slowest cases:
+  SET 1   (line 247) M 494  t=212.66 s  nodes 2,424,321
+  SET 131 (line 377) M 442  t=137.44 s  nodes 1,540,728
+  SET 134 (line 380) M 442  t=98.34 s   nodes 1,602,174

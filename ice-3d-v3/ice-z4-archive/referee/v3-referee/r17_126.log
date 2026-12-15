@@ -1,0 +1,8 @@
+done True (0, 1) 6.6
+done True (0, 0) 6.7
+done True (1, 1) 6.8
+done True (1, 0) 6.9
+done False (0, 0) 6.5
+done False (0, 1) 6.6
+done False (1, 0) 6.5
+done False (1, 1) 6.6

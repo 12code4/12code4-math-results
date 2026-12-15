@@ -1,0 +1,40 @@
+rule recency: turn {'S': 9, 'F2': 1, 'B2': 3, 'F3': 5, 'B3': 7, 'O': 4}  straight {'S': 9, 'F2': 5, 'B2': 7, 'F3': 1, 'B3': 3, 'O': 0, 'P': 0}
+selftest (canon complete invariant, step_fn equivariant) ok  [0.6 s]
+(i)  c_n, n = 1..10 (no symmetry): [6, 30, 150, 702, 3222, 14310, 63678, 279822, 1230654, 5375454]
+(iii) soundness asserted for 20904084 (walk, child, K) triples, K in [10, 12, 14]: ok  [121.5 s]
+(iii') 300 random walks of T^rho up to length 120 (longest 120): 439632 (child, K) checks ok  [1.7 s]
+(ii) lumped suffix automaton
+  K = 10
+    states (incl. root)        : 1906
+    transitions (state,target) : 7157
+    sum of multiplicities      : 7408
+    out-degree multiset        : 1:19, 2:130, 3:419, 4:819, 5:518, 6:1
+    max stored length          : 9
+    a_n, n = 1..10            : [6, 30, 150, 702, 3222, 14310, 63726, 280542, 1239198, 5455134]
+    Perron eigenvalue (power it, 102 its): 4.4068921503   [Collatz-Wielandt on support: 4.406892 .. 4.406892]
+    time                       : 0.0 s
+    a_n - c_n, n = 1..10       : [0, 0, 0, 0, 0, 0, 48, 720, 8544, 79680]
+  K = 12
+    states (incl. root)        : 22327
+    transitions (state,target) : 83846
+    sum of multiplicities      : 84824
+    out-degree multiset        : 0:23, 1:386, 2:1880, 3:5161, 4:9191, 5:5685, 6:1
+    max stored length          : 11
+    a_n, n = 1..12            : [6, 30, 150, 702, 3222, 14310, 63678, 279870, 1231374, 5383374, 23577990, 103052622]
+    Perron eigenvalue (power it, 102 its): 4.3736434573   [Collatz-Wielandt on support: 4.373643 .. 4.373643]
+    time                       : 2.1 s
+    a_n - c_n, n = 1..10       : [0, 0, 0, 0, 0, 0, 0, 48, 720, 7920]
+  K = 14
+    states (incl. root)        : 284883
+    transitions (state,target) : 1063292
+    sum of multiplicities      : 1067421
+    out-degree multiset        : 0:581, 1:6455, 2:26690, 3:67029, 4:114142, 5:69985, 6:1
+    max stored length          : 13
+    a_n, n = 1..14            : [6, 30, 150, 702, 3222, 14310, 63678, 279822, 1230702, 5376174, 23498334, 102305718, 445901766, 1940803062]
+    Perron eigenvalue (power it, 102 its): 4.3546181182   [Collatz-Wielandt on support: 4.354618 .. 4.354618]
+    time                       : 13.4 s
+    a_n - c_n, n = 1..10       : [0, 0, 0, 0, 0, 0, 0, 0, 48, 720]
+
+real	2m19.537s
+user	2m23.379s
+sys	0m0.131s

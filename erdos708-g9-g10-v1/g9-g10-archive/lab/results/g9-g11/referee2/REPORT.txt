@@ -1,0 +1,196 @@
+Erdős #708, referee 2 of Journal Entries 271-272 (g(10), g(11) by the relay)
+Date: 2026-12-13.  Referee: Claude (fresh adversarial referee; did not write any of the work).
+Machine: cloud container, 4 shared cores; at most 2 processes at a time; about 47 CPU-minutes in all.
+Nothing was committed, pushed, posted or sent.  Only lab code and my own code were run.
+Verdicts were written before reading the earlier report (results/g9-g11/referee/REPORT.txt).
+
+=====================================================================================
+VERDICTS
+=====================================================================================
+(C1) g(10) <= 15, unconditional: HOLDS.
+     Given g(9) <= 13 (GX(9,11,13), rechecked below, which uses g(8) = 11 as given). My own enumerator
+     reproduces exactly the 6,340 (e -> least M) representatives. My own build of g7f_window2 at T = 15
+     reproduces the stored output line for line, node counts included; hexact dec 15 matches on a
+     random 50.
+(C2) g(11) <= 17, unconditional: HOLDS (given C1).
+     Same tests: exact match of the 7,167 representatives; full g7f_window2 rerun at T = 17 identical
+     to the stored output; hexact dec 17 identical on a random 50.
+(C3) g(10) <= 14 if g(9) <= 12: HOLDS (as a conditional statement).
+     Every (M, e) of my own residue (13,508 distinct e) is dominated by one of the 9,719 checked
+     representatives. The full g7f_window2 rerun at T = 14 is identical to the stored output, and
+     hexact dec 14 is identical on a random 30.
+(C4) g(11) <= 16 if g(10) <= 14: HOLDS (as a conditional statement).
+     My residue is exactly the stored tvres_n11_r14.txt as a multiset of (M, e), and the 60,008
+     representatives match exactly. All 60,008 are dominated by the 42,203-set antichain. The full
+     g7f_window2 rerun at T = 16 on all 60,008 is identical to the stored output. hexanti dec 16:
+     all 42,203 antichain sets appear with OK and 0 FAIL, 0 errors; random 30 rerun identical.
+     So under g(9) <= 12 the chain gives g(10) = 14 and g(11) <= 16.
+Lower bound g(10) >= 14: HOLDS.
+     K_{2,5} = {59,61,67,71,73} x {79,83}, M = 6059, rebuilt with own code from the window recipe of
+     notes/large-n-lower-opus.md Sec. 1. Lemma H gives h >= 14 on the window (no-hub 15, hub 14), and
+     (H1) was checked by brute force over the window. The ILP optimum on that window is 14, with a
+     14-element cover checked by big-integer divisibility.
+Lower bound g(11) >= 15: HOLDS.
+     The same set plus 158 = 2*79, same window, with the prime 2 dropped from the hub set (this can
+     only lower the bound). Lemma H gives h >= 15 (16, 15). The ILP optimum is 15, and the cover
+     checks out.
+
+No error affecting any claim was found. The problems below are about provenance and fragility.
+
+=====================================================================================
+WHAT I CHECKED, AND HOW
+=====================================================================================
+1. Relay lemma and parameters (by reading Entry 271, preprint verify-g7/preprint/main.tex, Sec. 2
+   (Def. W', Lemmas W, peel, GS) and Sec. 6 (relay RY), and the code).
+   - Re-derived: if a is not in GS(M; r), it is W'-packable at (r, 2) w.r.t. L = M. Packability is
+     monotone in u, so it is also packable at (u, 2) with u = h(A\a, I) <= g(n-1) <= r. The peel
+     lemma then gives h <= r + 2. For a = M, h(A\M, I) <= g(n-1) holds by eq. (sub), because |I| = M
+     >= max(A\M). Lemma W's prime-piece step uses (K) correctly (each added t lowers the deficit by
+     >= 1, and the deficit after placing the q's is <= m).
+   - Lemma GS (GS(L; r) is empty for L >= r(r+1)(r+2)): re-derived. One case is not written out: when
+     u > d/u, the smaller piece d/u needs floor(L/(d/u)) >= r+2. It holds because d/u < u < r(r+1)
+     <= L/(r+2). This is only exposition.
+   - Theorem TV (h <= sum_p H_p(e_p)): re-derived by level domination: every window of length M has
+     at least floor(M/p^j) multiples of p^j. Taking the union of per-prime picks is valid.
+   - Dominance: h depends only on (M, e), it is nonincreasing in e, and the max over windows is
+     nonincreasing in the window length, since every window contains a shorter sub-window. Both
+     reductions (least M per e; the full antichain) are sound.
+   - Parameters: C1 = GX(10,13,15), C2 = GX(11,15,17), C3 = GX(10,12,14), C4 = GX(11,14,16), with
+     T = r + 2. The code keeps TV > T (gx_tv_claude.c:17), and the checkers decide "h <= T". No
+     off-by-one. The prep loops over M < r(r+1)(r+2) (gx_prep_claude.py:14).
+   - The windows used by both checkers are {x+1, ..., x+M}, x >= 0, i.e. all windows.
+
+2. GS lists and H tables, from the definition (gs_def_referee2.py).
+   For every L up to r(r+1)(r+2) + 200, the script computes L*(d) = the least L at which d becomes
+   W'-packable at (r, 2), by enumerating every admissible piece list (s = 0, 1, 2) directly. It uses
+   no divisor-split shortcut, no smoothness filter and no lab code. Sanity check: it reproduces the
+   preprint's Table 1 for GS(M; 7) exactly. Results, for (r, n) = (11,9), (12,10), (13,10), (14,11),
+   (15,11):
+   - The set of M with M in GS(M; r) and |GS| >= n equals the prep files' (48 / 56 / 77 / 89 / 101 M).
+   - The GS lists are identical.
+   - Every element is r-smooth.
+   - Every H_p(e) table entry agrees with my own level-count H_p.
+   - Each Emax covers the n largest exponents.
+   - GS is empty from L = 1452 / 1573 / 2366 / 2535 / 2704 up to the check limit, below r(r+1)(r+2).
+   0 mismatches. (0.2-0.7 s each.)
+
+3. Completeness of the enumeration (enum_prep_referee2.py, enum_referee2.c, cmp_rep_referee2.py,
+   dom_referee2.py). My own C enumerator uses iterative combinations, with GS and H_p from item 2.
+   It lists every n-set A in GS(M; r) with max A = M and keeps TV > T.
+     run           sets         TV>T       distinct e   vs stored representatives
+     (9,11,13)     232,036      7,391      1,365        all dominated by the 1,126 reps
+     (10,12,14)    2,030,219    267,383    13,508       all dominated by the 9,719 reps
+     (10,13,15)    14,335,181   91,520     6,340        e -> least M map identical (C1)
+     (11,14,16)    85,255,509   3,178,146  60,008       identical map; all dominated by the 42,203 antichain
+     (11,15,17)    319,149,157  127,461    7,167        e -> least M map identical (C2)
+   All set and residue totals equal the tvres_*.log totals. tvres_n11_r14.txt, read as a multiset of
+   (M, e), equals my residue, and its SHA-256 matches LARGE-FILES-SHA256.txt (so do the hashes of
+   tvres_n10_r12.txt and in_n10.txt). The parts anti_n11_p00..p02 together equal anti_n11.txt, and
+   every D_*.txt equals my own conversion of the matching rep file.
+   Enumeration CPU: about 35 s in all.
+
+4. Checker correctness (brute_h_referee2.py; hwin_referee2.py).
+   The brute force uses no lab lemma. For each prime it takes ALL distinct residue patterns
+   min(v_p(x+i), e_p) mod p^{e_p} (no dominance pruning, no capping below e_p), combines them by CRT
+   (full product), and computes the exact min cover over all 2^M subsets. It was run on 457 random
+   sets with M <= 15: n = 2..8, including 5- and 7-smooth sets with h up to 7. Sets with more than
+   3,000-20,000 pattern combinations were skipped.
+   - For every set: hexact 'max' = g7f_window2 '--max' (D-line mode) = brute force.
+   - Mutation test: both checkers say OK at T = h and FAIL at T = h - 1, on every set.
+   0 disagreements. At real scale, on 14 representatives of C1/C2 with M <= 60, g7f --max gave the
+   exact max; 2 of them were also confirmed by hexact max, the others timed out. At T = max - 1 both
+   checkers FAIL all 14. Every hexact FAIL witness window was confirmed by an independent ILP on that
+   window, with a big-integer-checked cover: h on the window >= max.
+   Reading both checkers found no unsound step:
+   - capping at fl+1 (g7f) and at min(e, J) (hexact) only lowers valuations, so OK is safe;
+   - the minimal-pattern pruning (Lemma F / R3) and the class-forbid rule are exact;
+   - the W' tail bound gives up as "not packable" (safe);
+   - the knapsack in hexact is a correct 0/1 DP.
+
+5. Reruns of the representatives with my own builds (/tmp/ref2_w2 from g7f_window2.c,
+   /tmp/ref2_hex from refg8_hexact_m2_claude.c, cc -O2).
+   g7f_window2, full reruns. Output identical to the stored output, line for line, node counts
+   included. This also pins down the T each stored file was run at.
+     C1 T=15: 6,340 OK (65 s)
+     C2 T=17: 7,167 OK (145 s)
+     C3 T=14: 9,719 OK (82 s)
+     C4 T=16: 60,008 OK (711 s)
+     GX(9,11,13) T=13: 1,126 OK (3 s)
+   g7f_window2, random samples of 300 for C3 and C4: identical.
+   hexact, random samples; identical to the stored lines, node counts included:
+     dec 15: 50 C1 representatives
+     dec 17: 50 C2 representatives
+     dec 14: 30 C3 representatives
+     dec 16: 30 C4 antichain sets
+   Every representative of C1-C4 (and of GX(9,11,13)) appears with OK in both stored checker outputs
+   (outputs_referee2.py). There are no FAIL, CAP or SKIP lines, and the hexrep .err files are empty.
+
+6. Lower-bound witnesses: witness_referee2.py (see the verdicts). Window start x = b0 - 3030, with
+   b0 = 50401884072720604664530627644136406, defined mod 83931298458182196394387955888986531 (CRT of
+   b0 = p(p-1)/2 mod p^2 for 79 and 83, and q^2 - q mod q^3 for the five light primes), M = 6059.
+
+=====================================================================================
+PROBLEMS FOUND (none affects C1-C4 or the lower bounds)
+=====================================================================================
+P1 (provenance). results/g9-g11/w2rep_n10_r13_T15.err holds only "/usr/bin/time: No such file or
+   directory". The run summary line was lost, and no stored file records which T the output used.
+   My T = 15 rerun matches it exactly, so the content is right. Fix: regenerate the .err, and record
+   the command line and T beside each checker output.
+P2 (provenance). No checker output file states its threshold. T is known only from the file name
+   (and for hexrep_n10_dec14_p*, w2rep_n10_T14, w2rep_n11_T16_p* the names were the only record). My
+   reruns confirm the T in every name. Fix: write a header line with program, T and date.
+P3 (reproducibility). The residues tvres_n10_r13.txt and tvres_n11_r15.txt (the C1 and C2 inputs to
+   the dedupe) are neither committed nor hashed in LARGE-FILES-SHA256.txt; only their logs are. They
+   take 1 s and 22 s to regenerate, and my regenerated residues match the stored representatives
+   exactly. Fix: list them with hashes, or say they are regenerated.
+P4 (fragility). src/g7f_window2.c:490 silently truncates an 'R'/'S' set line to its first 8
+   elements ("if (n == 8) break;"). The g9-g11 pipeline uses D-line mode (gx_tod_claude.py), so it
+   is not affected. But feeding n >= 9 sets directly in S/R form would check the wrong demand
+   without any warning. Fix: error out when n > 8, or lift the limit.
+P5 (fragility). src/g9g11/gx_tv_claude.c:7-11 uses fixed arrays (MAXG 64, MAXE 128, sel[16]) with no
+   bounds checks. The present runs need at most |GS| = 32 and Emax = 45, so they are safe, but
+   larger r or n could overflow silently. Fix: add asserts.
+P6 (bookkeeping). Entry 272 still says the GX(11,14,16) hexact antichain run is "34,768 done ...
+   still running". It has now finished: 42,203 OK, 0 FAIL. Entry 271's table and STATUS.md need
+   updating, and C4's tag can move to "two implementations".
+P7 (exposition). Lemma GS proof (preprint Sec. 2): add the case u > d/u, as noted in item 1.
+Notes. The hexact runtime figure in Entry 271 (about 0.35 s per set) is pessimistic here (about 0.2 s
+per set at T = 15/17). The exact 'max' mode is much slower than 'dec' on n = 10/11 sets: a few
+minutes per set. My first, uncapped brute-force run at M = 15 cost about 10 CPU-minutes before I
+capped it.
+
+=====================================================================================
+CPU
+=====================================================================================
+About 47 CPU-minutes:
+- g7f_window2 reruns: about 17 min
+- abandoned hexact dec 13 / max runs: about 15 min
+- uncapped brute-force run: about 10 min
+- everything else: about 5 min
+Scripts (all in this folder):
+- gs_def_referee2.py
+- enum_prep_referee2.py
+- enum_referee2.c
+- cmp_rep_referee2.py
+- dom_referee2.py
+- outputs_referee2.py
+- brute_h_referee2.py
+- hwin_referee2.py
+- witness_referee2.py
+Builds and scratch files are in /tmp (/tmp/ref2_*, /tmp/ref2/).
+
+=====================================================================================
+COMPARISON WITH THE EARLIER REFEREE (read after writing the verdicts above)
+=====================================================================================
+- No disagreement. Referee 1 found the relay lemma, the GS and H_p tables, the TV enumeration, the
+  dedupe and the witnesses sound for (9,11,13), (10,12,14) and (11,14,16). Its GX11 check was
+  partial (14,588 of 60,008).
+- This report adds:
+  - the first independent checks of the two unconditional runs, (10,13,15) and (11,15,17), with
+    exact matches;
+  - a complete independent enumeration and representative match for (11,14,16);
+  - full g7f_window2 reruns at the stated T for all four runs;
+  - brute-force and mutation tests of both exact checkers;
+  - problems P1-P7.
+- Its g(10) witness start 50401884072720604664530627644133377 is the first element of my window,
+  x + 1 = b0 - 3029. Same window.

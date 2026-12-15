@@ -1,0 +1,45 @@
+dump z4k16.bin: states 57807058 transitions 320132342 root state 0 (degree 8, unique) edges-into-root 0  deg hist: 0:752 1:28963 2:329403 3:1887371 4:6327767 5:14820487 6:22512243 7:11900071 8:1
+lam_hi = 559/1000  LAM=[0.55899999999999994,0.55900000000000016]  L=[0.44404459007563885,0.44404459007564012]  theta=1-2^-20  hint=yes
+lam_lo = 139/250  LAMLO=[0.55599999999999994,0.55600000000000016]  (Theorem W2-I, interval mode)
+per child degree n: rigorous a_n lower bound | rigorous V_end upper bound | n*L.hi
+  n= 1  a_lo=0.30551694008781455  Vend_ub=0.44749960466071809  nL=0.44404459007564018
+  n= 2  a_lo=0.20672491305184432  Vend_ub=0.88961803041691845  nL=0.88808918015128036
+  n= 3  a_lo=0.13760976971912636  Vend_ub=1.3321337702269209  nL=1.3321337702269205
+  n= 4  a_lo=0.090416109440671119  Vend_ub=1.7761783603025612  nL=1.7761783603025607
+  n= 5  a_lo=0.058928084657999869  Vend_ub=2.2202229503782016  nL=2.2202229503782012
+  n= 6  a_lo=0.038195713177478559  Vend_ub=2.6642675404538414  nL=2.664267540453841
+  n= 7  a_lo=0.024667296581960242  Vend_ub=3.1083121305294816  nL=3.1083121305294812
+SHARD 0/4: states [0, 14451764) of 57807058
+  .. 500000 states, 146 s
+  .. 1000000 states, 282 s
+  .. 1500000 states, 415 s
+  .. 2000000 states, 553 s
+  .. 2500000 states, 684 s
+  .. 3000000 states, 809 s
+  .. 3500000 states, 939 s
+  .. 4000000 states, 1076 s
+  .. 4500000 states, 1210 s
+  .. 5000000 states, 1342 s
+  .. 5500000 states, 1472 s
+  .. 6000000 states, 1601 s
+  .. 6500000 states, 1724 s
+  .. 7000000 states, 1852 s
+  .. 7500000 states, 1979 s
+  .. 8000000 states, 2108 s
+  .. 8500000 states, 2233 s
+  .. 9000000 states, 2352 s
+  .. 9500000 states, 2475 s
+  .. 10000000 states, 2602 s
+  .. 10500000 states, 2729 s
+  .. 11000000 states, 2852 s
+  .. 11500000 states, 2976 s
+  .. 12000000 states, 3099 s
+  .. 12500000 states, 3220 s
+  .. 13000000 states, 3346 s
+  .. 13500000 states, 3474 s
+  .. 14000000 states, 3595 s
+condition states 14451763  fails 0  (z<=0 or nonfinite at condition state: 0; nonfinite/negative z anywhere: 0)  Phi2=0 exactly: 0  states needing pattern B&B 0 (nodes 0)
+max rigorous ratio bound/z_s = 0.999935303375 at state 10353373 ; max float single-mu dual ratio = 0.999935303374 ; max rel (rigorous-float)/float (single mu) = 2e-12
+max float (single-mu dual - best primal feasible)/dual = 0.00276 at state 9370222
+ratio histogram: <.99 0 | <.999 0 | <.9999 14432325 | <.99999 19438 | <theta 0 | >=theta 0
+VERDICT PASS   runtime 3708.0 s

@@ -1,0 +1,12 @@
+BISECT lam 0.560000 CW 1.004748124 -> above  (59 s total)
+BISECT lam 0.550000 CW 0.998960792 -> below  (76 s total)
+BISECT lam 0.555000 CW 0.998780736 -> below  (83 s total)
+BISECT lam 0.557500 CW 1.000979989 -> above  (123 s total)
+BISECT lam 0.556250 CW 0.999807323 -> below  (128 s total)
+BISECT lam 0.556875 CW 1.000036777 -> above  (166 s total)
+BISECT lam 0.556563 CW 0.999852699 -> below  (171 s total)
+RESULT LEVELS 2: lam* in [0.556563, 0.556875]
+real	2m51.445s
+RESULT LEVELS 1: lam* in [0.554375, 0.554688]
+
+[exited with code 0]

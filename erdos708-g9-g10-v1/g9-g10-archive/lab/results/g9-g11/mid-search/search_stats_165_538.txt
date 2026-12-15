@@ -1,0 +1,748 @@
+S M=165 sdead=190/2 nodes=56667 adj=8731 force=150546 c1=60236 c2=28412 fr=10754 rq=21849 sf=25082/1912142 df=0/0 leaves_dfs=15575 sat2=0 cert=15568 out=7 secs=1.69 drop=0 pc=15568/15575 depth 1 23 237 1191 3738 8297 13099 14506 15575
+M=165 wall=1.74 host=vm
+S M=166 sdead=2/3 nodes=1 adj=6 force=0 c1=9 c2=0 fr=0 rq=0 sf=8/76 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.13 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=166 wall=0.15 host=vm
+S M=167 ELEM(M) kills all
+M=167 wall=0.12 host=vm
+S M=168 sdead=205/2 nodes=79617 adj=12314 force=209527 c1=77240 c2=30298 fr=13826 rq=26683 sf=32563/2268610 df=0/0 leaves_dfs=22449 sat2=0 cert=22444 out=5 secs=2.17 drop=0 pc=22444/22449 depth 1 26 289 1607 5471 11648 17819 20307 22449
+M=168 wall=2.22 host=vm
+S M=169 sdead=239/3 nodes=34117 adj=8543 force=110761 c1=72693 c2=24471 fr=7417 rq=18102 sf=21728/1731061 df=0/0 leaves_dfs=6257 sat2=0 cert=6257 out=0 secs=1.01 drop=0 pc=6257/6257 depth 1 25 283 1396 3974 7216 8475 6490 6257
+M=169 wall=1.06 host=vm
+S M=170 sdead=239/3 nodes=36355 adj=7381 force=125754 c1=72129 c2=21280 fr=6896 rq=19398 sf=23825/1814076 df=0/0 leaves_dfs=8369 sat2=0 cert=8369 out=0 secs=1.00 drop=0 pc=8369/8369 depth 1 23 237 1137 3314 6477 8722 8075 8369
+M=170 wall=1.03 host=vm
+S M=171 sdead=226/3 nodes=30287 adj=4672 force=103789 c1=63828 c2=16926 fr=6293 rq=18254 sf=21047/1663181 df=0/0 leaves_dfs=5956 sat2=0 cert=5956 out=0 secs=0.77 drop=0 pc=5956/5956 depth 1 25 261 1151 3187 5828 7535 6343 5956
+M=171 wall=0.81 host=vm
+S M=172 sdead=31/3 nodes=1 adj=0 force=0 c1=30 c2=0 fr=0 rq=0 sf=18/721 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.13 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=172 wall=0.16 host=vm
+S M=173 ELEM(M) kills all
+M=173 wall=0.12 host=vm
+S M=174 sdead=175/3 nodes=8592 adj=304 force=22632 c1=9445 c2=3861 fr=1457 rq=11355 sf=2176/390553 df=0/0 leaves_dfs=1345 sat2=0 cert=1345 out=0 secs=0.33 drop=0 pc=1345/1345 depth 1 25 247 785 1573 1941 1567 1108 1345
+M=174 wall=0.35 host=vm
+S M=175 sdead=243/3 nodes=67607 adj=8753 force=241936 c1=104009 c2=27598 fr=13325 rq=31931 sf=36987/2904744 df=0/0 leaves_dfs=16689 sat2=0 cert=16688 out=1 secs=2.97 drop=0 pc=16688/16689 depth 1 27 314 1762 5769 11578 15878 15589 16689
+M=175 wall=3.02 host=vm
+S M=176 sdead=266/3 nodes=62068 adj=8953 force=239542 c1=104236 c2=30165 fr=13100 rq=34443 sf=37439/2993111 df=0/0 leaves_dfs=15882 sat2=0 cert=15881 out=1 secs=2.00 drop=0 pc=15881/15882 depth 1 25 302 1709 5296 10178 14198 14477 15882
+M=176 wall=2.05 host=vm
+S M=177 sdead=12/2 nodes=1 adj=0 force=0 c1=28 c2=0 fr=0 rq=0 sf=18/561 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.14 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=177 wall=0.16 host=vm
+S M=178 sdead=2/3 nodes=1 adj=6 force=0 c1=15 c2=0 fr=0 rq=0 sf=7/95 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.14 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=178 wall=0.17 host=vm
+S M=179 ELEM(M) kills all
+M=179 wall=0.14 host=vm
+S M=180 sdead=177/3 nodes=72737 adj=10306 force=226187 c1=90653 c2=28775 fr=12201 rq=32701 sf=33875/2316564 df=0/0 leaves_dfs=20176 sat2=0 cert=20176 out=0 secs=2.47 drop=0 pc=20176/20176 depth 1 29 309 1686 5660 11424 16070 17382 20176
+M=180 wall=2.50 host=vm
+S M=181 ELEM(M) kills all
+M=181 wall=0.16 host=vm
+S M=182 sdead=216/3 nodes=46784 adj=9575 force=174452 c1=81613 c2=34359 fr=8937 rq=36275 sf=28436/2038297 df=0/0 leaves_dfs=8806 sat2=0 cert=8805 out=1 secs=1.32 drop=0 pc=8805/8806 depth 1 28 317 1623 4875 9109 11673 10352 8806
+M=182 wall=1.35 host=vm
+S M=183 sdead=3/2 nodes=1 adj=1 force=0 c1=25 c2=0 fr=0 rq=0 sf=15/386 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.14 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=183 wall=0.17 host=vm
+S M=184 sdead=221/3 nodes=28882 adj=1256 force=100099 c1=36323 c2=14392 fr=4711 rq=20837 sf=13469/1000490 df=0/0 leaves_dfs=5859 sat2=0 cert=5859 out=0 secs=0.84 drop=0 pc=5859/5859 depth 1 27 293 1322 3442 5788 6625 5525 5859
+M=184 wall=0.87 host=vm
+S M=185 sdead=179/3 nodes=1 adj=0 force=0 c1=17 c2=1 fr=0 rq=20 sf=18/1124 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.14 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=185 wall=0.17 host=vm
+S M=186 sdead=101/3 nodes=8012 adj=292 force=15752 c1=4233 c2=3180 fr=854 rq=6509 sf=1851/183113 df=0/0 leaves_dfs=1665 sat2=0 cert=1665 out=0 secs=0.33 drop=0 pc=1665/1665 depth 1 16 124 410 968 1638 1739 1451 1665
+M=186 wall=0.37 host=vm
+S M=187 sdead=234/3 nodes=38680 adj=5601 force=161664 c1=57407 c2=25048 fr=7208 rq=29634 sf=20478/1665091 df=0/0 leaves_dfs=8730 sat2=0 cert=8729 out=1 secs=1.52 drop=0 pc=8729/8730 depth 1 27 278 1267 3577 6880 9202 8718 8730
+M=187 wall=1.55 host=vm
+S M=188 sdead=35/3 nodes=1 adj=0 force=0 c1=35 c2=0 fr=0 rq=0 sf=19/772 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.19 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=188 wall=0.22 host=vm
+S M=189 sdead=245/3 nodes=88985 adj=7476 force=318442 c1=88941 c2=38785 fr=13973 rq=42919 sf=37972/2734454 df=0/0 leaves_dfs=23335 sat2=0 cert=23333 out=2 secs=4.03 drop=0 pc=23333/23335 depth 1 32 373 2128 7137 14456 20301 21222 23335
+M=189 wall=4.10 host=vm
+S M=190 sdead=265/3 nodes=57240 adj=4730 force=207154 c1=59099 c2=27517 fr=8948 rq=32614 sf=25483/1960619 df=0/0 leaves_dfs=13531 sat2=0 cert=13530 out=1 secs=2.14 drop=0 pc=13530/13531 depth 1 30 355 1734 5036 9746 13340 13467 13531
+M=190 wall=2.17 host=vm
+S M=191 ELEM(M) kills all
+M=191 wall=0.15 host=vm
+S M=192 sdead=270/3 nodes=95223 adj=10417 force=361551 c1=109838 c2=39151 fr=15823 rq=47691 sf=43948/3045647 df=0/0 leaves_dfs=24229 sat2=0 cert=24229 out=0 secs=2.80 drop=0 pc=24229/24229 depth 1 34 416 2376 7873 15932 22198 22164 24229
+M=192 wall=2.84 host=vm
+S M=193 ELEM(M) kills all
+M=193 wall=0.13 host=vm
+S M=194 sdead=0/2 nodes=1 adj=7 force=0 c1=14 c2=0 fr=0 rq=0 sf=5/41 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.15 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=194 wall=0.18 host=vm
+S M=195 sdead=284/3 nodes=83154 adj=8873 force=283787 c1=114294 c2=40286 fr=12328 rq=53871 sf=38824/3049666 df=0/0 leaves_dfs=21037 sat2=0 cert=21033 out=4 secs=2.49 drop=0 pc=21033/21037 depth 1 30 357 1981 6455 13210 19100 20983 21037
+M=195 wall=2.54 host=vm
+S M=196 sdead=304/3 nodes=99267 adj=10204 force=355353 c1=149818 c2=41133 fr=16964 rq=58168 sf=45149/3609639 df=0/0 leaves_dfs=24701 sat2=0 cert=24698 out=3 secs=2.97 drop=0 pc=24698/24701 depth 1 33 399 2360 8127 16615 23343 23688 24701
+M=196 wall=3.02 host=vm
+S M=197 ELEM(M) kills all
+M=197 wall=0.14 host=vm
+S M=198 sdead=345/3 nodes=107123 adj=10637 force=365955 c1=152675 c2=52410 fr=16150 rq=65401 sf=48960/3889313 df=0/0 leaves_dfs=29200 sat2=0 cert=29198 out=2 secs=3.00 drop=0 pc=29198/29200 depth 1 31 375 2210 7642 15754 24278 27632 29200
+M=198 wall=3.04 host=vm
+S M=199 ELEM(M) kills all
+M=199 wall=0.13 host=vm
+S M=200 sdead=272/3 nodes=97704 adj=13023 force=369487 c1=164964 c2=41420 fr=15563 rq=54533 sf=53279/3873445 df=0/0 leaves_dfs=24831 sat2=0 cert=24831 out=0 secs=5.29 drop=0 pc=24831/24831 depth 1 32 402 2441 8525 16310 22152 23010 24831
+M=200 wall=5.34 host=vm
+S M=201 sdead=9/2 nodes=1 adj=1 force=0 c1=26 c2=0 fr=0 rq=0 sf=18/518 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.15 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=201 wall=0.18 host=vm
+S M=202 sdead=1/2 nodes=1 adj=7 force=0 c1=11 c2=0 fr=0 rq=0 sf=2/20 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.17 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=202 wall=0.20 host=vm
+S M=203 sdead=291/3 nodes=18030 adj=394 force=56166 c1=23772 c2=11866 fr=2637 rq=21280 sf=4726/728964 df=0/0 leaves_dfs=3093 sat2=0 cert=3093 out=0 secs=0.65 drop=0 pc=3093/3093 depth 1 25 269 1057 2618 3821 4016 3130 3093
+M=203 wall=0.68 host=vm
+S M=204 sdead=278/3 nodes=76170 adj=9414 force=272524 c1=127784 c2=36447 fr=11208 rq=42030 sf=36296/3094207 df=0/0 leaves_dfs=19294 sat2=0 cert=19294 out=0 secs=2.10 drop=0 pc=19294/19294 depth 1 30 363 1874 5975 12332 17767 18534 19294
+M=204 wall=2.16 host=vm
+S M=205 sdead=185/3 nodes=1 adj=0 force=0 c1=36 c2=0 fr=0 rq=0 sf=21/1196 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.18 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=205 wall=0.20 host=vm
+S M=206 sdead=1/2 nodes=1 adj=7 force=0 c1=12 c2=0 fr=0 rq=0 sf=2/20 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.18 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=206 wall=0.21 host=vm
+S M=207 sdead=274/3 nodes=44449 adj=2103 force=178405 c1=77472 c2=25585 fr=6617 rq=35497 sf=24634/2244807 df=0/0 leaves_dfs=9227 sat2=0 cert=9227 out=0 secs=1.23 drop=0 pc=9227/9227 depth 1 29 343 1633 4666 8490 10631 9429 9227
+M=207 wall=1.26 host=vm
+S M=208 sdead=336/3 nodes=97737 adj=16644 force=390594 c1=172125 c2=47004 fr=14794 rq=64186 sf=49822/4365374 df=0/0 leaves_dfs=23757 sat2=0 cert=23757 out=0 secs=2.81 drop=0 pc=23757/23757 depth 1 33 411 2354 8099 16450 23095 23537 23757
+M=208 wall=2.85 host=vm
+S M=209 sdead=362/3 nodes=57211 adj=6782 force=228568 c1=123116 c2=33293 fr=8453 rq=42360 sf=31133/2953966 df=0/0 leaves_dfs=12118 sat2=0 cert=12115 out=3 secs=1.61 drop=0 pc=12115/12118 depth 1 30 352 1723 5110 10114 14377 13386 12118
+M=209 wall=1.64 host=vm
+S M=210 sdead=332/3 nodes=151771 adj=22526 force=507416 c1=190736 c2=64761 fr=13739 rq=71708 sf=59727/5140419 df=0/0 leaves_dfs=42961 sat2=0 cert=42960 out=1 secs=4.03 drop=0 pc=42960/42961 depth 1 38 477 2881 10191 21836 33896 39490 42961
+M=210 wall=4.12 host=vm
+S M=211 ELEM(M) kills all
+M=211 wall=0.14 host=vm
+S M=212 sdead=20/2 nodes=1 adj=0 force=0 c1=34 c2=0 fr=0 rq=0 sf=21/820 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.17 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=212 wall=0.20 host=vm
+S M=213 sdead=2/2 nodes=1 adj=3 force=0 c1=25 c2=0 fr=0 rq=0 sf=15/331 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.17 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=213 wall=0.19 host=vm
+S M=214 sdead=1/2 nodes=1 adj=7 force=0 c1=12 c2=0 fr=0 rq=0 sf=2/17 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.18 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=214 wall=0.21 host=vm
+S M=215 sdead=209/3 nodes=1 adj=0 force=0 c1=41 c2=0 fr=0 rq=0 sf=19/1216 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.17 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=215 wall=0.19 host=vm
+S M=216 sdead=361/3 nodes=126721 adj=19077 force=465267 c1=189290 c2=52214 fr=16316 rq=70384 sf=58846/4889680 df=0/0 leaves_dfs=31613 sat2=0 cert=31611 out=2 secs=3.57 drop=0 pc=31611/31613 depth 1 37 498 3065 10514 21104 29724 30165 31613
+M=216 wall=3.62 host=vm
+S M=217 sdead=370/3 nodes=19033 adj=441 force=65910 c1=24016 c2=12634 fr=2304 rq=22454 sf=4274/769957 df=0/0 leaves_dfs=3203 sat2=0 cert=3203 out=0 secs=0.71 drop=0 pc=3203/3203 depth 1 27 308 1156 2685 3961 4345 3347 3203
+M=217 wall=0.73 host=vm
+S M=218 sdead=1/2 nodes=1 adj=7 force=0 c1=13 c2=0 fr=0 rq=0 sf=2/17 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.21 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=218 wall=0.24 host=vm
+S M=219 sdead=2/2 nodes=1 adj=3 force=0 c1=26 c2=0 fr=0 rq=0 sf=15/356 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.18 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=219 wall=0.22 host=vm
+S M=220 sdead=248/3 nodes=121099 adj=12299 force=417526 c1=166823 c2=78107 fr=14461 rq=74848 sf=54089/4787675 df=0/0 leaves_dfs=30266 sat2=0 cert=30262 out=4 secs=4.07 drop=0 pc=30262/30266 depth 1 33 445 2700 9476 19213 28998 29967 30266
+M=220 wall=4.14 host=vm
+S M=221 sdead=283/3 nodes=64492 adj=8032 force=237629 c1=130598 c2=45386 fr=11277 rq=58067 sf=32930/3504228 df=0/0 leaves_dfs=13270 sat2=0 cert=13254 out=16 secs=2.18 drop=0 pc=13254/13270 depth 1 32 377 1939 5785 11345 16458 15285 13270
+M=221 wall=2.21 host=vm
+S M=222 sdead=77/3 nodes=764 adj=0 force=659 c1=766 c2=740 fr=0 rq=1867 sf=18/27124 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.20 drop=0 pc=0/0 depth 1 19 142 272 275 54 1 0 0
+M=222 wall=0.22 host=vm
+S M=223 ELEM(M) kills all
+M=223 wall=0.15 host=vm
+S M=224 sdead=234/3 nodes=151590 adj=13806 force=536080 c1=183574 c2=78694 fr=17694 rq=89249 sf=63891/5532494 df=0/0 leaves_dfs=38470 sat2=0 cert=38469 out=1 secs=4.96 drop=0 pc=38469/38470 depth 1 41 560 3404 12006 24580 35743 36785 38470
+M=224 wall=5.01 host=vm
+S M=225 sdead=300/3 nodes=141688 adj=12735 force=499425 c1=215342 c2=74699 fr=20511 rq=96611 sf=63812/5868259 df=0/0 leaves_dfs=31937 sat2=0 cert=31937 out=0 secs=4.02 drop=0 pc=31937/31937 depth 1 42 583 3630 12712 25197 34870 32716 31937
+M=225 wall=4.08 host=vm
+S M=226 sdead=4/2 nodes=1 adj=7 force=0 c1=5 c2=0 fr=0 rq=0 sf=2/9 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.18 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=226 wall=0.20 host=vm
+S M=227 ELEM(M) kills all
+M=227 wall=0.14 host=vm
+S M=228 sdead=236/3 nodes=104149 adj=9201 force=363946 c1=155857 c2=53911 fr=14630 rq=68222 sf=50883/4387038 df=0/0 leaves_dfs=24017 sat2=0 cert=24017 out=0 secs=2.89 drop=0 pc=24017/24017 depth 1 34 475 2562 8354 17617 26013 25076 24017
+M=228 wall=2.94 host=vm
+S M=229 ELEM(M) kills all
+M=229 wall=0.14 host=vm
+S M=230 sdead=277/3 nodes=78386 adj=9106 force=292984 c1=124430 c2=50276 fr=11344 rq=59144 sf=36126/3662856 df=0/0 leaves_dfs=16557 sat2=0 cert=16557 out=0 secs=2.26 drop=0 pc=16557/16557 depth 1 34 449 2341 7292 14500 19680 17532 16557
+M=230 wall=2.30 host=vm
+S M=231 sdead=257/3 nodes=158451 adj=6955 force=544353 c1=215222 c2=94651 fr=24054 rq=87703 sf=62130/6291795 df=0/0 leaves_dfs=42070 sat2=0 cert=42057 out=13 secs=4.31 drop=0 pc=42057/42070 depth 1 39 549 3338 11536 23819 36679 40420 42070
+M=231 wall=4.36 host=vm
+S M=232 sdead=193/3 nodes=46100 adj=2187 force=202698 c1=67214 c2=30590 fr=8380 rq=42117 sf=16324/2251145 df=0/0 leaves_dfs=9074 sat2=0 cert=9074 out=0 secs=1.39 drop=0 pc=9074/9074 depth 1 34 435 1976 5421 9327 11018 8814 9074
+M=232 wall=1.42 host=vm
+S M=233 ELEM(M) kills all
+M=233 wall=0.14 host=vm
+S M=234 sdead=288/3 nodes=157047 adj=11181 force=607931 c1=243384 c2=83618 fr=22629 rq=92899 sf=59918/6752781 df=0/0 leaves_dfs=39390 sat2=0 cert=39389 out=1 secs=4.40 drop=0 pc=39389/39390 depth 1 34 515 3133 10998 23745 37951 41280 39390
+M=234 wall=4.44 host=vm
+S M=235 sdead=181/3 nodes=1 adj=0 force=0 c1=48 c2=0 fr=0 rq=0 sf=19/1421 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.19 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=235 wall=0.22 host=vm
+S M=236 sdead=21/3 nodes=1 adj=1 force=0 c1=37 c2=0 fr=0 rq=0 sf=24/888 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.20 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=236 wall=0.22 host=vm
+S M=237 sdead=3/2 nodes=1 adj=3 force=0 c1=30 c2=0 fr=0 rq=0 sf=14/397 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.19 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=237 wall=0.22 host=vm
+S M=238 sdead=356/3 nodes=147988 adj=9883 force=505034 c1=187314 c2=77606 fr=19446 rq=86665 sf=49055/5822521 df=0/0 leaves_dfs=40961 sat2=0 cert=40928 out=33 secs=4.48 drop=0 pc=40928/40961 depth 1 39 543 3000 9646 20406 33360 40032 40961
+M=238 wall=4.53 host=vm
+S M=239 ELEM(M) kills all
+M=239 wall=0.15 host=vm
+S M=240 sdead=250/3 nodes=203592 adj=13829 force=703990 c1=248224 c2=83227 fr=25920 rq=105826 sf=70563/6948124 df=0/0 leaves_dfs=59053 sat2=0 cert=59050 out=3 secs=6.11 drop=0 pc=59050/59053 depth 1 43 589 3784 13392 28777 45160 52793 59053
+M=240 wall=6.18 host=vm
+S M=241 ELEM(M) kills all
+M=241 wall=0.13 host=vm
+S M=242 sdead=331/3 nodes=122799 adj=9649 force=503417 c1=237533 c2=102273 fr=25249 rq=82984 sf=54925/6192913 df=0/0 leaves_dfs=28150 sat2=0 cert=28128 out=22 secs=3.93 drop=0 pc=28128/28150 depth 1 38 532 3333 11195 21624 29428 28498 28150
+M=242 wall=4.00 host=vm
+S M=243 sdead=339/3 nodes=117325 adj=11429 force=610056 c1=304162 c2=88476 fr=26153 rq=98110 sf=66258/7425025 df=0/0 leaves_dfs=22154 sat2=0 cert=22154 out=0 secs=5.52 drop=0 pc=22154/22154 depth 1 38 548 3629 12848 24124 29918 24065 22154
+M=243 wall=5.59 host=vm
+S M=244 sdead=7/2 nodes=1 adj=1 force=0 c1=35 c2=0 fr=0 rq=0 sf=21/617 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.26 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=244 wall=0.29 host=vm
+S M=245 sdead=351/3 nodes=154346 adj=14238 force=715155 c1=347056 c2=98777 fr=33139 rq=120168 sf=78721/9078493 df=0/0 leaves_dfs=31118 sat2=0 cert=31118 out=0 secs=7.33 drop=0 pc=31118/31118 depth 1 38 554 3820 14705 29689 39625 34796 31118
+M=245 wall=7.43 host=vm
+S M=246 sdead=104/3 nodes=1 adj=0 force=0 c1=25 c2=1 fr=0 rq=21 sf=23/1593 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.24 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=246 wall=0.26 host=vm
+S M=247 sdead=375/3 nodes=81877 adj=8458 force=391948 c1=222923 c2=69900 fr=18937 rq=88613 sf=55099/6339367 df=0/0 leaves_dfs=13956 sat2=0 cert=13955 out=1 secs=3.31 drop=0 pc=13955/13956 depth 1 33 416 2354 7745 15769 22586 19017 13956
+M=247 wall=3.34 host=vm
+S M=248 sdead=251/3 nodes=38512 adj=1250 force=168327 c1=74380 c2=28870 fr=6517 rq=50154 sf=19186/2733777 df=0/0 leaves_dfs=6153 sat2=0 cert=6153 out=0 secs=1.61 drop=0 pc=6153/6153 depth 1 32 400 1975 5585 8807 8936 6623 6153
+M=248 wall=1.66 host=vm
+S M=249 sdead=0/2 nodes=1 adj=3 force=0 c1=24 c2=0 fr=0 rq=0 sf=16/379 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.24 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=249 wall=0.27 host=vm
+S M=250 sdead=251/3 nodes=124463 adj=15413 force=770934 c1=381775 c2=93932 fr=31525 rq=133749 sf=89377/10346814 df=0/0 leaves_dfs=18520 sat2=0 cert=18520 out=0 secs=5.30 drop=0 pc=18520/18520 depth 1 41 567 3794 14618 29386 34886 22650 18520
+M=250 wall=5.39 host=vm
+S M=251 ELEM(M) kills all
+M=251 wall=0.14 host=vm
+S M=252 sdead=248/3 nodes=198368 adj=19379 force=902961 c1=414063 c2=110329 fr=43742 rq=152080 sf=113931/12100498 df=0/0 leaves_dfs=45025 sat2=0 cert=45025 out=0 secs=5.99 drop=0 pc=45025/45025 depth 1 40 588 4040 16399 35594 50870 45811 45025
+M=252 wall=6.09 host=vm
+S M=253 sdead=272/3 nodes=65557 adj=7048 force=374325 c1=228256 c2=67653 fr=15007 rq=74507 sf=56207/6269883 df=0/0 leaves_dfs=8970 sat2=0 cert=8970 out=0 secs=1.90 drop=0 pc=8970/8970 depth 1 34 446 2464 8029 15681 18276 11656 8970
+M=253 wall=1.93 host=vm
+S M=254 sdead=2/2 nodes=1 adj=7 force=0 c1=5 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.20 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=254 wall=0.22 host=vm
+S M=255 sdead=280/3 nodes=149223 adj=17514 force=675994 c1=400479 c2=102444 fr=28252 rq=140312 sf=79911/11100428 df=0/0 leaves_dfs=34579 sat2=0 cert=34577 out=2 secs=4.88 drop=0 pc=34577/34579 depth 1 37 518 3273 12045 25492 37844 35434 34579
+M=255 wall=4.98 host=vm
+S M=256 sdead=297/3 nodes=159526 adj=23736 force=972762 c1=557478 c2=122776 fr=40893 rq=154486 sf=115179/14427050 df=0/0 leaves_dfs=27364 sat2=0 cert=27364 out=0 secs=4.74 drop=0 pc=27364/27364 depth 1 41 622 4300 16919 35192 45199 29888 27364
+M=256 wall=4.80 host=vm
+S M=257 ELEM(M) kills all
+M=257 wall=0.16 host=vm
+S M=258 sdead=118/3 nodes=1 adj=0 force=0 c1=22 c2=1 fr=0 rq=25 sf=27/1944 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.23 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=258 wall=0.25 host=vm
+S M=259 sdead=274/3 nodes=14930 adj=119 force=47471 c1=24301 c2=10510 fr=2429 rq=38630 sf=3606/1274303 df=0/0 leaves_dfs=1453 sat2=0 cert=1453 out=0 secs=0.65 drop=0 pc=1453/1453 depth 1 32 386 1500 3589 3626 2718 1625 1453
+M=259 wall=0.68 host=vm
+S M=260 sdead=245/3 nodes=168988 adj=11259 force=890843 c1=434731 c2=129079 fr=36861 rq=184541 sf=118240/13791660 df=0/0 leaves_dfs=30942 sat2=0 cert=30942 out=0 secs=4.86 drop=0 pc=30942/30942 depth 1 37 529 3590 14510 32468 48524 38387 30942
+M=260 wall=4.93 host=vm
+S M=261 sdead=251/3 nodes=61267 adj=6525 force=346551 c1=156786 c2=58550 fr=15653 rq=90517 sf=44905/6412830 df=0/0 leaves_dfs=9472 sat2=0 cert=9472 out=0 secs=2.07 drop=0 pc=9472/9472 depth 1 36 475 2573 8297 14697 15455 10261 9472
+M=261 wall=2.13 host=vm
+S M=262 sdead=2/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.21 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=262 wall=0.23 host=vm
+S M=263 ELEM(M) kills all
+M=263 wall=0.14 host=vm
+S M=264 sdead=216/3 nodes=198448 adj=17704 force=1064250 c1=500831 c2=193358 fr=35940 rq=190362 sf=120298/15577219 df=0/0 leaves_dfs=41853 sat2=0 cert=41853 out=0 secs=5.47 drop=0 pc=41853/41853 depth 1 38 560 3784 15627 34546 53448 48591 41853
+M=264 wall=5.55 host=vm
+S M=265 sdead=43/3 nodes=1 adj=0 force=0 c1=45 c2=0 fr=0 rq=0 sf=27/1465 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.21 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=265 wall=0.23 host=vm
+S M=266 sdead=251/3 nodes=169092 adj=16085 force=743584 c1=371129 c2=117956 fr=29136 rq=159224 sf=89540/11750818 df=0/0 leaves_dfs=39082 sat2=0 cert=39080 out=2 secs=4.73 drop=0 pc=39080/39082 depth 1 38 576 3541 13052 28239 42681 41882 39082
+M=266 wall=4.81 host=vm
+S M=267 sdead=0/2 nodes=1 adj=3 force=0 c1=26 c2=0 fr=0 rq=0 sf=14/316 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.22 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=267 wall=0.25 host=vm
+S M=268 sdead=6/2 nodes=1 adj=3 force=0 c1=36 c2=0 fr=0 rq=0 sf=23/764 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.24 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=268 wall=0.27 host=vm
+S M=269 ELEM(M) kills all
+M=269 wall=0.16 host=vm
+S M=270 sdead=246/3 nodes=239770 adj=33467 force=1210186 c1=491263 c2=163514 fr=50161 rq=225717 sf=145345/16926694 df=0/0 leaves_dfs=51208 sat2=0 cert=51208 out=0 secs=6.49 drop=0 pc=51208/51208 depth 1 43 687 4924 20072 43839 63560 55436 51208
+M=270 wall=6.55 host=vm
+S M=271 ELEM(M) kills all
+M=271 wall=0.15 host=vm
+S M=272 sdead=282/4 nodes=176160 adj=27877 force=945700 c1=476295 c2=143334 fr=44719 rq=205164 sf=105951/15372214 df=0/0 leaves_dfs=37670 sat2=0 cert=37670 out=0 secs=5.62 drop=0 pc=37670/37670 depth 1 40 606 3981 15432 31715 46078 40637 37670
+M=272 wall=5.71 host=vm
+S M=273 sdead=300/4 nodes=231725 adj=24992 force=1053699 c1=491890 c2=169416 fr=46437 rq=238732 sf=132060/17096875 df=0/0 leaves_dfs=51830 sat2=0 cert=51827 out=3 secs=6.45 drop=0 pc=51827/51830 depth 1 39 624 4394 17471 38347 59988 59031 51830
+M=273 wall=6.53 host=vm
+S M=274 sdead=0/2 nodes=1 adj=7 force=0 c1=1 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.23 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=274 wall=0.26 host=vm
+S M=275 sdead=298/4 nodes=186212 adj=31704 force=1181722 c1=572704 c2=200177 fr=123556 rq=167877 sf=161569/19286657 df=0/0 leaves_dfs=36097 sat2=0 cert=36097 out=0 secs=5.35 drop=0 pc=36097/36097 depth 1 39 607 4303 17666 36140 51790 39569 36097
+M=275 wall=5.39 host=vm
+S M=276 sdead=304/4 nodes=158407 adj=24869 force=810503 c1=338796 c2=105231 fr=64188 rq=113156 sf=128413/12195537 df=0/0 leaves_dfs=36598 sat2=0 cert=36598 out=0 secs=4.33 drop=0 pc=36598/36598 depth 1 40 605 3683 13025 27651 40393 36411 36598
+M=276 wall=4.39 host=vm
+S M=277 ELEM(M) kills all
+M=277 wall=0.14 host=vm
+S M=278 sdead=0/2 nodes=1 adj=7 force=0 c1=1 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.22 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=278 wall=0.24 host=vm
+S M=279 sdead=228/4 nodes=73166 adj=7153 force=491194 c1=201185 c2=63265 fr=38155 rq=89493 sf=67477/8458127 df=0/0 leaves_dfs=12789 sat2=0 cert=12789 out=0 secs=2.39 drop=0 pc=12789/12789 depth 1 39 560 3074 9593 16524 17826 12760 12789
+M=279 wall=2.42 host=vm
+S M=280 sdead=249/4 nodes=306472 adj=63896 force=1613835 c1=615495 c2=188659 fr=135257 rq=183060 sf=186849/19522583 df=0/0 leaves_dfs=76900 sat2=0 cert=76900 out=0 secs=8.22 drop=0 pc=76900/76900 depth 1 45 719 5279 22103 49517 77164 74744 76900
+M=280 wall=8.33 host=vm
+S M=281 ELEM(M) kills all
+M=281 wall=0.16 host=vm
+S M=282 sdead=99/3 nodes=1 adj=0 force=0 c1=25 c2=1 fr=0 rq=26 sf=30/1875 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.24 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=282 wall=0.26 host=vm
+S M=283 ELEM(M) kills all
+M=283 wall=0.17 host=vm
+S M=284 sdead=3/2 nodes=1 adj=5 force=0 c1=32 c2=0 fr=0 rq=0 sf=20/533 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.28 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=284 wall=0.31 host=vm
+S M=285 sdead=297/4 nodes=212312 adj=33687 force=1086811 c1=451292 c2=152354 fr=95784 rq=153997 sf=138017/15557279 df=0/0 leaves_dfs=54868 sat2=0 cert=54868 out=0 secs=6.40 drop=0 pc=54868/54868 depth 1 40 623 4032 15180 32934 51291 53343 54868
+M=285 wall=6.45 host=vm
+S M=286 sdead=293/4 nodes=204952 adj=26442 force=1277278 c1=512507 c2=201204 fr=109477 rq=185684 sf=159744/18612538 df=0/0 leaves_dfs=50805 sat2=0 cert=50744 out=61 secs=6.93 drop=0 pc=50744/50805 depth 1 39 590 3937 15502 33109 51061 49908 50805
+M=286 wall=7.00 host=vm
+S M=287 sdead=171/4 nodes=14149 adj=206 force=47425 c1=9812 c2=7268 fr=5835 rq=19059 sf=2990/507673 df=0/0 leaves_dfs=2302 sat2=0 cert=2302 out=0 secs=0.62 drop=0 pc=2302/2302 depth 1 22 229 840 2086 3189 3212 2268 2302
+M=287 wall=0.65 host=vm
+S M=288 sdead=264/3 nodes=323755 adj=49884 force=1831413 c1=624340 c2=196299 fr=150891 rq=218963 sf=197538/21325640 df=0/0 leaves_dfs=83815 sat2=0 cert=83815 out=0 secs=9.95 drop=0 pc=83815/83815 depth 1 47 790 5834 23941 52125 79476 77726 83815
+M=288 wall=10.03 host=vm
+S M=289 sdead=297/3 nodes=151714 adj=27025 force=1160927 c1=635507 c2=178832 fr=86168 rq=148843 sf=135545/18173909 df=0/0 leaves_dfs=23571 sat2=0 cert=23570 out=1 secs=5.40 drop=0 pc=23570/23571 depth 1 43 721 4874 18434 35273 41634 27163 23571
+M=289 wall=5.47 host=vm
+S M=290 sdead=296/3 nodes=104946 adj=21580 force=740012 c1=258584 c2=89219 fr=48890 rq=114102 sf=92351/10602531 df=0/0 leaves_dfs=21129 sat2=0 cert=21129 out=0 secs=4.27 drop=0 pc=21129/21129 depth 1 40 613 3508 11335 21351 25872 21097 21129
+M=290 wall=4.31 host=vm
+S M=291 sdead=2/2 nodes=1 adj=5 force=0 c1=24 c2=0 fr=0 rq=0 sf=10/209 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.35 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=291 wall=0.39 host=vm
+S M=292 sdead=3/2 nodes=1 adj=5 force=0 c1=31 c2=0 fr=0 rq=0 sf=24/626 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.29 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=292 wall=0.32 host=vm
+S M=293 ELEM(M) kills all
+M=293 wall=0.19 host=vm
+S M=294 sdead=306/3 nodes=260338 adj=37322 force=1749777 c1=732058 c2=179346 fr=143350 rq=218164 sf=204679/24585679 df=0/0 leaves_dfs=53999 sat2=0 cert=53999 out=0 secs=9.79 drop=0 pc=53999/53999 depth 1 46 789 5875 24224 50784 68908 55712 53999
+M=294 wall=9.87 host=vm
+S M=295 sdead=69/3 nodes=1 adj=0 force=0 c1=50 c2=0 fr=0 rq=0 sf=30/1766 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.28 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=295 wall=0.31 host=vm
+S M=296 sdead=261/3 nodes=45615 adj=1446 force=271465 c1=99551 c2=30752 fr=21191 rq=82471 sf=17516/5036724 df=0/0 leaves_dfs=6142 sat2=0 cert=6142 out=0 secs=1.87 drop=0 pc=6142/6142 depth 1 39 587 2848 8151 11713 9604 6530 6142
+M=296 wall=1.91 host=vm
+S M=297 sdead=352/3 nodes=230645 adj=20530 force=1775053 c1=665118 c2=212516 fr=128145 rq=215245 sf=203501/25639033 df=0/0 leaves_dfs=51960 sat2=0 cert=51960 out=0 secs=8.76 drop=0 pc=51960/51960 depth 1 43 687 5009 20905 43134 59560 49346 51960
+M=297 wall=8.85 host=vm
+S M=298 sdead=2/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.27 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=298 wall=0.30 host=vm
+S M=299 sdead=364/3 nodes=117204 adj=12432 force=823629 c1=385109 c2=103989 fr=69845 rq=155167 sf=124588/14831335 df=0/0 leaves_dfs=22484 sat2=0 cert=22484 out=0 secs=4.57 drop=0 pc=22484/22484 depth 1 46 695 3869 12557 23709 30361 23482 22484
+M=299 wall=4.66 host=vm
+S M=300 sdead=242/3 nodes=272006 adj=36475 force=2091428 c1=778799 c2=180265 fr=152739 rq=239315 sf=259889/27363323 df=0/0 leaves_dfs=58276 sat2=0 cert=58276 out=0 secs=7.88 drop=0 pc=58276/58276 depth 1 49 843 6274 25945 53073 71317 56228 58276
+M=300 wall=7.95 host=vm
+S M=301 sdead=172/3 nodes=1648 adj=0 force=1374 c1=1324 c2=1619 fr=203 rq=4910 sf=28/82590 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.31 drop=0 pc=0/0 depth 1 23 235 506 710 161 12 0 0
+M=301 wall=0.34 host=vm
+S M=302 sdead=2/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.26 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=302 wall=0.28 host=vm
+S M=303 sdead=4/2 nodes=1 adj=5 force=0 c1=21 c2=0 fr=0 rq=0 sf=5/81 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.26 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=303 wall=0.28 host=vm
+S M=304 sdead=289/3 nodes=206954 adj=27270 force=1557874 c1=634396 c2=153441 fr=118419 rq=203851 sf=185988/22136024 df=0/0 leaves_dfs=44665 sat2=0 cert=44665 out=0 secs=6.41 drop=0 pc=44665/44665 depth 1 44 754 5141 19748 39972 53150 43479 44665
+M=304 wall=6.52 host=vm
+S M=305 sdead=49/2 nodes=1 adj=0 force=0 c1=48 c2=0 fr=0 rq=0 sf=28/1406 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.27 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=305 wall=0.30 host=vm
+S M=306 sdead=313/3 nodes=180043 adj=22055 force=1782310 c1=673523 c2=201470 fr=122331 rq=219685 sf=205432/23523377 df=0/0 leaves_dfs=21447 sat2=0 cert=21447 out=0 secs=6.16 drop=0 pc=21447/21447 depth 1 48 843 5631 21458 43512 56047 31056 21447
+M=306 wall=6.22 host=vm
+S M=307 ELEM(M) kills all
+M=307 wall=0.18 host=vm
+S M=308 sdead=281/3 nodes=318701 adj=27965 force=2387740 c1=800934 c2=264679 fr=158406 rq=273249 sf=253653/29723221 df=0/0 leaves_dfs=75414 sat2=0 cert=75412 out=2 secs=10.02 drop=0 pc=75412/75414 depth 1 48 835 6287 26619 56008 80859 72630 75414
+M=308 wall=10.13 host=vm
+S M=309 sdead=5/2 nodes=1 adj=5 force=0 c1=22 c2=0 fr=0 rq=0 sf=6/114 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.32 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=309 wall=0.35 host=vm
+S M=310 sdead=275/3 nodes=120497 adj=16302 force=1009372 c1=314802 c2=110446 fr=60272 rq=142164 sf=124306/13323566 df=0/0 leaves_dfs=21708 sat2=0 cert=21708 out=0 secs=4.41 drop=0 pc=21708/21708 depth 1 44 739 4217 13897 26209 30926 22756 21708
+M=310 wall=4.47 host=vm
+S M=311 ELEM(M) kills all
+M=311 wall=0.20 host=vm
+S M=312 sdead=283/3 nodes=306338 adj=27199 force=2315212 c1=868867 c2=214890 fr=148747 rq=273449 sf=251129/30311438 df=0/0 leaves_dfs=73824 sat2=0 cert=73824 out=0 secs=10.18 drop=0 pc=73824/73824 depth 1 51 869 6347 25807 52529 76787 70123 73824
+M=312 wall=10.29 host=vm
+S M=313 ELEM(M) kills all
+M=313 wall=0.22 host=vm
+S M=314 sdead=2/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.34 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=314 wall=0.37 host=vm
+S M=315 sdead=326/3 nodes=401071 adj=37447 force=2599375 c1=962559 c2=254144 fr=171970 rq=301921 sf=272553/33727828 df=0/0 leaves_dfs=99230 sat2=0 cert=99230 out=0 secs=11.93 drop=0 pc=99230/99230 depth 1 53 947 7371 31391 67189 99041 95848 99230
+M=315 wall=12.09 host=vm
+S M=316 sdead=2/2 nodes=1 adj=3 force=0 c1=39 c2=0 fr=0 rq=0 sf=21/689 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.35 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=316 wall=0.38 host=vm
+S M=317 ELEM(M) kills all
+M=317 wall=0.24 host=vm
+S M=318 sdead=78/3 nodes=1 adj=0 force=0 c1=55 c2=0 fr=0 rq=0 sf=31/1908 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.39 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=318 wall=0.42 host=vm
+S M=319 sdead=392/3 nodes=141956 adj=13051 force=1149083 c1=455588 c2=124470 fr=66806 rq=165105 sf=140506/17410977 df=0/0 leaves_dfs=27831 sat2=0 cert=27831 out=0 secs=5.76 drop=0 pc=27831/27831 depth 1 44 736 4251 14730 29237 36871 28255 27831
+M=319 wall=5.82 host=vm
+S M=320 sdead=379/3 nodes=352073 adj=101168 force=2548252 c1=864331 c2=248869 fr=160486 rq=290634 sf=212803/28848126 df=0/0 leaves_dfs=81646 sat2=0 cert=81646 out=0 secs=13.31 drop=0 pc=81646/81646 depth 1 50 915 7264 30919 65201 90892 75185 81646
+M=320 wall=13.40 host=vm
+S M=321 sdead=3/2 nodes=1 adj=5 force=0 c1=23 c2=0 fr=0 rq=0 sf=7/99 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.34 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=321 wall=0.36 host=vm
+S M=322 sdead=428/3 nodes=242065 adj=66322 force=1410676 c1=582138 c2=161019 fr=92005 rq=216298 sf=133345/19694890 df=0/0 leaves_dfs=60251 sat2=0 cert=60249 out=2 secs=9.42 drop=0 pc=60249/60251 depth 1 51 867 5483 19331 40963 58822 56296 60251
+M=322 wall=9.51 host=vm
+S M=323 sdead=437/3 nodes=147554 adj=70644 force=1329260 c1=662189 c2=173411 fr=100338 rq=199638 sf=128396/19963590 df=0/0 leaves_dfs=19651 sat2=0 cert=19647 out=4 secs=5.65 drop=0 pc=19647/19651 depth 1 46 743 4675 16448 34080 46423 25487 19651
+M=323 wall=5.73 host=vm
+S M=324 sdead=397/3 nodes=377392 adj=122215 force=2797287 c1=1120806 c2=246906 fr=175627 rq=330258 sf=229159/32874890 df=0/0 leaves_dfs=79671 sat2=0 cert=79671 out=0 secs=12.62 drop=0 pc=79671/79671 depth 1 54 1012 8055 33838 72883 101825 80053 79671
+M=324 wall=12.72 host=vm
+S M=325 sdead=435/3 nodes=312332 adj=119174 force=2539788 c1=1219892 c2=248219 fr=179373 rq=368038 sf=185945/35356448 df=0/0 leaves_dfs=58339 sat2=0 cert=58336 out=3 secs=10.99 drop=0 pc=58336/58339 depth 1 50 937 7255 30795 63547 88060 63348 58339
+M=325 wall=11.14 host=vm
+S M=326 sdead=1/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.32 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=326 wall=0.34 host=vm
+S M=327 sdead=3/2 nodes=1 adj=5 force=0 c1=26 c2=0 fr=0 rq=0 sf=8/144 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.32 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=327 wall=0.34 host=vm
+S M=328 sdead=196/3 nodes=45563 adj=449 force=237765 c1=84218 c2=33980 fr=19419 rq=100593 sf=11569/4347024 df=0/0 leaves_dfs=6743 sat2=0 cert=6743 out=0 secs=2.10 drop=0 pc=6743/6743 depth 1 38 575 2694 7549 11155 10257 6551 6743
+M=328 wall=2.13 host=vm
+S M=329 sdead=266/3 nodes=1944 adj=0 force=1418 c1=1215 c2=2011 fr=156 rq=6258 sf=27/97388 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.42 drop=0 pc=0/0 depth 1 25 265 602 890 156 5 0 0
+M=329 wall=0.44 host=vm
+S M=330 sdead=280/3 nodes=470391 adj=73521 force=3248704 c1=907431 c2=372311 fr=189081 rq=416260 sf=242868/37320726 df=0/0 leaves_dfs=120153 sat2=0 cert=120153 out=0 secs=14.43 drop=0 pc=120153/120153 depth 1 50 973 7763 34618 76009 118092 112732 120153
+M=330 wall=14.61 host=vm
+S M=331 ELEM(M) kills all
+M=331 wall=0.20 host=vm
+S M=332 sdead=0/2 nodes=1 adj=6 force=0 c1=34 c2=0 fr=0 rq=0 sf=15/419 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.38 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=332 wall=0.41 host=vm
+S M=333 sdead=255/3 nodes=92356 adj=2102 force=714519 c1=200173 c2=87054 fr=46659 rq=162418 sf=35450/9227182 df=0/0 leaves_dfs=14042 sat2=0 cert=14042 out=0 secs=3.97 drop=0 pc=14042/14042 depth 1 47 790 4372 13569 22437 22328 14770 14042
+M=333 wall=4.07 host=vm
+S M=334 sdead=1/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.40 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=334 wall=0.43 host=vm
+S M=335 sdead=36/2 nodes=1 adj=0 force=0 c1=57 c2=0 fr=0 rq=0 sf=25/1465 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.35 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=335 wall=0.37 host=vm
+S M=336 sdead=293/3 nodes=540331 adj=91662 force=3528428 c1=947904 c2=322398 fr=228981 rq=458538 sf=248135/36886510 df=0/0 leaves_dfs=134655 sat2=0 cert=134655 out=0 secs=17.95 drop=0 pc=134655/134655 depth 1 58 1138 9380 41375 91309 135885 126530 134655
+M=336 wall=18.15 host=vm
+S M=337 ELEM(M) kills all
+M=337 wall=0.20 host=vm
+S M=338 sdead=363/3 nodes=292899 adj=74763 force=2468097 c1=995971 c2=239021 fr=195868 rq=367331 sf=188450/34142245 df=0/0 leaves_dfs=48151 sat2=0 cert=48149 out=2 secs=10.13 drop=0 pc=48149/48151 depth 1 55 1076 8238 33505 66073 82388 53412 48151
+M=338 wall=10.25 host=vm
+S M=339 sdead=2/2 nodes=1 adj=6 force=0 c1=15 c2=0 fr=0 rq=0 sf=5/73 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.36 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=339 wall=0.40 host=vm
+S M=340 sdead=265/3 nodes=304234 adj=82162 force=2662469 c1=806685 c2=253903 fr=185830 rq=420326 sf=269153/32828903 df=0/0 leaves_dfs=48616 sat2=0 cert=48616 out=0 secs=9.35 drop=0 pc=48616/48616 depth 1 53 1062 7860 32702 66073 90236 57631 48616
+M=340 wall=9.47 host=vm
+S M=341 sdead=274/3 nodes=155626 adj=26207 force=1233248 c1=409350 c2=112826 fr=64853 rq=220855 sf=116565/15581841 df=0/0 leaves_dfs=25805 sat2=0 cert=25805 out=0 secs=4.61 drop=0 pc=25805/25805 depth 1 51 938 5649 19483 36313 40065 27321 25805
+M=341 wall=4.68 host=vm
+S M=342 sdead=304/3 nodes=386814 adj=97141 force=2772238 c1=916089 c2=245222 fr=172736 rq=423330 sf=229525/33678084 df=0/0 leaves_dfs=81667 sat2=0 cert=81667 out=0 secs=12.65 drop=0 pc=81667/81667 depth 1 55 1133 8383 34045 71267 102938 87325 81667
+M=342 wall=12.81 host=vm
+S M=343 sdead=324/3 nodes=350514 adj=108114 force=3287979 c1=1156489 c2=251556 fr=197784 rq=481836 sf=322356/40917030 df=0/0 leaves_dfs=49842 sat2=0 cert=49842 out=0 secs=17.47 drop=0 pc=49842/49842 depth 1 56 1181 10029 43241 86470 100772 58922 49842
+M=343 wall=17.71 host=vm
+S M=344 sdead=125/3 nodes=44596 adj=864 force=266046 c1=87989 c2=38987 fr=19518 rq=113307 sf=13151/4843899 df=0/0 leaves_dfs=5337 sat2=0 cert=5337 out=0 secs=2.29 drop=0 pc=5337/5337 depth 1 40 661 2931 8092 11727 10239 5568 5337
+M=344 wall=2.35 host=vm
+S M=345 sdead=333/3 nodes=287196 adj=60959 force=2311155 c1=758510 c2=204437 fr=122002 rq=363067 sf=257970/30246991 df=0/0 leaves_dfs=63144 sat2=0 cert=63144 out=0 secs=11.97 drop=0 pc=63144/63144 depth 1 55 1101 7465 27546 55900 72366 59618 63144
+M=345 wall=12.11 host=vm
+S M=346 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.40 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=346 wall=0.43 host=vm
+S M=347 ELEM(M) kills all
+M=347 wall=0.25 host=vm
+S M=348 sdead=279/3 nodes=209920 adj=41973 force=1713773 c1=499545 c2=121785 fr=84285 rq=267759 sf=196294/21372376 df=0/0 leaves_dfs=42797 sat2=0 cert=42797 out=0 secs=8.26 drop=0 pc=42797/42797 depth 1 53 1009 6186 21427 43053 54764 40630 42797
+M=348 wall=8.35 host=vm
+S M=349 ELEM(M) kills all
+M=349 wall=0.18 host=vm
+S M=350 sdead=248/3 nodes=395585 adj=96011 force=3876677 c1=1181841 c2=281463 fr=181692 rq=490983 sf=400822/42600041 df=0/0 leaves_dfs=78457 sat2=0 cert=78457 out=0 secs=14.68 drop=0 pc=78457/78457 depth 1 52 1047 9042 40312 84044 107764 74866 78457
+M=350 wall=14.90 host=vm
+S M=351 sdead=283/3 nodes=330074 adj=102263 force=3782446 c1=1314144 c2=300840 fr=187837 rq=524086 sf=394243/45103737 df=0/0 leaves_dfs=43746 sat2=0 cert=43746 out=0 secs=13.66 drop=0 pc=43746/43746 depth 1 50 1019 8757 39505 83034 101302 52660 43746
+M=351 wall=13.84 host=vm
+S M=352 sdead=232/3 nodes=423131 adj=89343 force=4242663 c1=1310391 c2=387786 fr=195740 rq=545756 sf=445635/47847745 df=0/0 leaves_dfs=82032 sat2=0 cert=82032 out=0 secs=15.64 drop=0 pc=82032/82032 depth 1 51 1019 8868 41135 89465 121238 79322 82032
+M=352 wall=15.82 host=vm
+S M=353 ELEM(M) kills all
+M=353 wall=0.29 host=vm
+S M=354 sdead=61/3 nodes=1 adj=1 force=0 c1=63 c2=0 fr=0 rq=0 sf=34/2109 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.36 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=354 wall=0.39 host=vm
+S M=355 sdead=12/2 nodes=1 adj=0 force=0 c1=51 c2=0 fr=0 rq=0 sf=26/1213 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.42 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=355 wall=0.46 host=vm
+S M=356 sdead=4/2 nodes=1 adj=7 force=0 c1=38 c2=0 fr=0 rq=0 sf=10/400 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.37 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=356 wall=0.40 host=vm
+S M=357 sdead=350/3 nodes=375533 adj=91456 force=3261485 c1=1132553 c2=337132 fr=166344 rq=530330 sf=355891/44407753 df=0/0 leaves_dfs=70410 sat2=0 cert=70410 out=0 secs=14.31 drop=0 pc=70410/70410 depth 1 50 983 7774 34276 77219 109377 75443 70410
+M=357 wall=14.51 host=vm
+S M=358 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.42 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=358 wall=0.45 host=vm
+S M=359 ELEM(M) kills all
+M=359 wall=0.22 host=vm
+S M=360 sdead=230/3 nodes=559463 adj=152422 force=4529310 c1=1499197 c2=392802 fr=229060 rq=668334 sf=445606/52752028 df=0/0 leaves_dfs=122383 sat2=0 cert=122383 out=0 secs=19.76 drop=0 pc=122383/122383 depth 1 54 1125 10017 46931 105946 152642 120364 122383
+M=360 wall=19.92 host=vm
+S M=361 sdead=314/4 nodes=256823 adj=106927 force=2516975 c1=1274027 c2=328289 fr=165046 rq=374983 sf=285904/39581591 df=0/0 leaves_dfs=32012 sat2=0 cert=32012 out=0 secs=9.62 drop=0 pc=32012/32012 depth 1 54 1111 8576 35234 68343 73840 37652 32012
+M=361 wall=9.76 host=vm
+S M=362 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.40 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=362 wall=0.43 host=vm
+S M=363 sdead=271/4 nodes=318424 adj=104807 force=3476590 c1=1536131 c2=415990 fr=191242 rq=516063 sf=394866/52605339 df=0/0 leaves_dfs=45583 sat2=0 cert=45582 out=1 secs=12.01 drop=0 pc=45582/45583 depth 1 50 987 8209 38012 78780 97453 49349 45583
+M=363 wall=12.18 host=vm
+S M=364 sdead=291/4 nodes=347290 adj=117841 force=3719113 c1=1592715 c2=401205 fr=192529 rq=665921 sf=451263/58933973 df=0/0 leaves_dfs=55480 sat2=0 cert=55479 out=1 secs=12.80 drop=0 pc=55479/55480 depth 1 48 972 8215 38733 81060 102623 60158 55480
+M=364 wall=13.02 host=vm
+S M=365 sdead=14/3 nodes=1 adj=1 force=0 c1=51 c2=0 fr=0 rq=0 sf=28/1350 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.38 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=365 wall=0.41 host=vm
+S M=366 sdead=38/3 nodes=1 adj=0 force=0 c1=57 c2=0 fr=0 rq=0 sf=35/1733 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.37 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=366 wall=0.40 host=vm
+S M=367 ELEM(M) kills all
+M=367 wall=0.22 host=vm
+S M=368 sdead=326/4 nodes=272354 adj=92804 force=2875319 c1=1174734 c2=279031 fr=150050 rq=505152 sf=335975/44843707 df=0/0 leaves_dfs=47696 sat2=0 cert=47696 out=0 secs=10.37 drop=0 pc=47696/47696 depth 1 51 1020 7511 30617 62046 76637 46775 47696
+M=368 wall=10.50 host=vm
+S M=369 sdead=185/4 nodes=72933 adj=2870 force=671514 c1=233421 c2=75493 fr=44171 rq=227418 sf=42272/12544051 df=0/0 leaves_dfs=7983 sat2=0 cert=7983 out=0 secs=3.31 drop=0 pc=7983/7983 depth 1 49 886 4688 14182 20537 16153 8454 7983
+M=369 wall=3.39 host=vm
+S M=370 sdead=300/4 nodes=123301 adj=14948 force=1296509 c1=407403 c2=122667 fr=58943 rq=268683 sf=116345/18553027 df=0/0 leaves_dfs=17181 sat2=0 cert=17181 out=0 secs=4.65 drop=0 pc=17181/17181 depth 1 48 886 5404 18436 32161 30952 18232 17181
+M=370 wall=4.73 host=vm
+S M=371 sdead=164/3 nodes=1 adj=0 force=0 c1=41 c2=1 fr=0 rq=30 sf=33/3062 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.38 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=371 wall=0.41 host=vm
+S M=372 sdead=321/4 nodes=197870 adj=50163 force=1898679 c1=621202 c2=164830 fr=76807 rq=313110 sf=201599/28692030 df=0/0 leaves_dfs=33880 sat2=0 cert=33880 out=0 secs=6.56 drop=0 pc=33880/33880 depth 1 50 951 6191 22907 44585 53433 35872 33880
+M=372 wall=6.66 host=vm
+S M=373 ELEM(M) kills all
+M=373 wall=0.19 host=vm
+S M=374 sdead=338/4 nodes=279191 adj=73019 force=3509537 c1=1156987 c2=431291 fr=144332 rq=592504 sf=374779/55731681 df=0/0 leaves_dfs=37516 sat2=0 cert=37513 out=3 secs=11.11 drop=0 pc=37513/37516 depth 1 52 990 7230 30146 65223 89313 48720 37516
+M=374 wall=11.23 host=vm
+S M=375 sdead=322/4 nodes=350074 adj=122915 force=4647932 c1=1728716 c2=393246 fr=182229 rq=666337 sf=469484/70304924 df=0/0 leaves_dfs=48601 sat2=0 cert=48601 out=0 secs=14.05 drop=0 pc=48601/48601 depth 1 56 1165 9864 44101 90101 103853 52332 48601
+M=375 wall=14.25 host=vm
+S M=376 sdead=145/4 nodes=31268 adj=438 force=172385 c1=60644 c2=24590 fr=18485 rq=116105 sf=4759/4380431 df=0/0 leaves_dfs=2352 sat2=0 cert=2352 out=0 secs=1.64 drop=0 pc=2352/2352 depth 1 43 725 3166 8503 8986 5166 2326 2352
+M=376 wall=1.69 host=vm
+S M=377 sdead=354/4 nodes=161660 adj=29256 force=1984894 c1=775418 c2=188377 fr=81085 rq=370370 sf=249950/35938027 df=0/0 leaves_dfs=22033 sat2=0 cert=22033 out=0 secs=6.65 drop=0 pc=22033/22033 depth 1 50 925 5806 20837 40533 46054 25421 22033
+M=377 wall=6.74 host=vm
+S M=378 sdead=355/4 nodes=480429 adj=84096 force=5815673 c1=1730379 c2=432598 fr=228274 rq=795319 sf=595235/78708652 df=0/0 leaves_dfs=81633 sat2=0 cert=81633 out=0 secs=16.90 drop=0 pc=81633/81633 depth 1 57 1210 10577 49826 109260 142476 85389 81633
+M=378 wall=17.08 host=vm
+S M=379 ELEM(M) kills all
+M=379 wall=0.23 host=vm
+S M=380 sdead=294/4 nodes=289218 adj=92842 force=4423003 c1=1275762 c2=463124 fr=140672 rq=725309 sf=490272/60681293 df=0/0 leaves_dfs=21260 sat2=0 cert=21260 out=0 secs=11.94 drop=0 pc=21260/21260 depth 1 59 1238 9515 39970 82991 100243 33941 21260
+M=380 wall=12.12 host=vm
+S M=381 sdead=4/2 nodes=1 adj=7 force=0 c1=15 c2=0 fr=0 rq=0 sf=1/9 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.44 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=381 wall=0.49 host=vm
+S M=382 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.43 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=382 wall=0.46 host=vm
+S M=383 ELEM(M) kills all
+M=383 wall=0.22 host=vm
+S M=384 sdead=285/4 nodes=460518 adj=136692 force=5837549 c1=1860620 c2=498158 fr=237364 rq=858151 sf=553976/77495699 df=0/0 leaves_dfs=67470 sat2=0 cert=67470 out=0 secs=17.41 drop=0 pc=67470/67470 depth 1 59 1268 11283 52566 113589 142235 72047 67470
+M=384 wall=17.65 host=vm
+S M=385 sdead=273/4 nodes=493010 adj=132458 force=5349372 c1=2017350 c2=696119 fr=515185 rq=691954 sf=551787/85386957 df=0/0 leaves_dfs=83580 sat2=0 cert=83580 out=0 secs=17.68 drop=0 pc=83580/83580 depth 1 55 1122 9838 48877 110567 149617 89353 83580
+M=385 wall=17.92 host=vm
+S M=386 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.40 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=386 wall=0.42 host=vm
+S M=387 sdead=151/4 nodes=82739 adj=2067 force=933629 c1=296836 c2=95562 fr=87491 rq=250473 sf=55823/16341358 df=0/0 leaves_dfs=7473 sat2=0 cert=7473 out=0 secs=3.69 drop=0 pc=7473/7473 depth 1 50 955 5348 17011 24786 18793 8322 7473
+M=387 wall=3.77 host=vm
+S M=388 sdead=2/3 nodes=1 adj=7 force=0 c1=31 c2=0 fr=0 rq=0 sf=11/241 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.43 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=388 wall=0.46 host=vm
+S M=389 ELEM(M) kills all
+M=389 wall=0.25 host=vm
+S M=390 sdead=190/3 nodes=522476 adj=170052 force=6362358 c1=2127991 c2=639367 fr=573822 rq=756993 sf=626647/88947086 df=0/0 leaves_dfs=91514 sat2=0 cert=91514 out=0 secs=18.21 drop=0 pc=91514/91514 depth 1 54 1124 10014 51355 114707 159649 94058 91514
+M=390 wall=18.46 host=vm
+S M=391 sdead=262/3 nodes=234555 adj=88251 force=3111135 c1=1213473 c2=363714 fr=310603 rq=444138 sf=325039/48555250 df=0/0 leaves_dfs=33446 sat2=0 cert=33439 out=7 secs=9.87 drop=0 pc=33439/33446 depth 1 50 930 6543 25590 55420 75140 37435 33446
+M=391 wall=10.06 host=vm
+S M=392 sdead=264/3 nodes=541788 adj=199423 force=6706654 c1=2319963 c2=647861 fr=661398 rq=831347 sf=697348/94566917 df=0/0 leaves_dfs=82282 sat2=0 cert=82282 out=0 secs=19.86 drop=0 pc=82282/82282 depth 1 59 1286 11940 59186 131564 168983 86487 82282
+M=392 wall=20.05 host=vm
+S M=393 sdead=3/2 nodes=1 adj=7 force=0 c1=6 c2=0 fr=0 rq=0 sf=2/8 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.46 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=393 wall=0.49 host=vm
+S M=394 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.43 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=394 wall=0.46 host=vm
+S M=395 sdead=5/2 nodes=1 adj=1 force=0 c1=57 c2=0 fr=0 rq=0 sf=27/1344 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.43 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=395 wall=0.46 host=vm
+S M=396 sdead=205/3 nodes=645555 adj=207497 force=6924885 c1=2337834 c2=755615 fr=674614 rq=877725 sf=664130/95353066 df=0/0 leaves_dfs=125065 sat2=0 cert=125065 out=0 secs=21.69 drop=0 pc=125065/125065 depth 1 59 1257 11559 58441 132681 188419 128073 125065
+M=396 wall=21.98 host=vm
+S M=397 ELEM(M) kills all
+M=397 wall=0.26 host=vm
+S M=398 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.44 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=398 wall=0.47 host=vm
+S M=399 sdead=302/3 nodes=469094 adj=169604 force=5430045 c1=2048923 c2=707284 fr=592688 rq=885767 sf=553061/86205904 df=0/0 leaves_dfs=68413 sat2=0 cert=68413 out=0 secs=17.82 drop=0 pc=68413/68413 depth 1 60 1326 10883 50130 110648 148215 79418 68413
+M=399 wall=18.04 host=vm
+S M=400 sdead=133/2 nodes=620252 adj=202170 force=7224718 c1=2654918 c2=833080 fr=776911 rq=923764 sf=688938/96018194 df=0/0 leaves_dfs=107095 sat2=0 cert=107095 out=0 secs=23.01 drop=0 pc=107095/107095 depth 1 62 1351 12621 62796 140035 188667 107624 107095
+M=400 wall=23.34 host=vm
+S M=401 ELEM(M) kills all
+M=401 wall=0.23 host=vm
+S M=402 sdead=14/2 nodes=1 adj=3 force=0 c1=62 c2=0 fr=0 rq=0 sf=31/1570 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.43 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=402 wall=0.45 host=vm
+S M=403 sdead=239/3 nodes=240050 adj=84471 force=2671573 c1=1278425 c2=334209 fr=276033 rq=487175 sf=289575/46105926 df=0/0 leaves_dfs=32983 sat2=0 cert=32983 out=0 secs=9.10 drop=0 pc=32983/32983 depth 1 55 1069 7301 28455 59732 70764 39690 32983
+M=403 wall=9.23 host=vm
+S M=404 sdead=5/2 nodes=1 adj=7 force=0 c1=29 c2=0 fr=0 rq=0 sf=2/78 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.42 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=404 wall=0.45 host=vm
+S M=405 sdead=176/3 nodes=676794 adj=227762 force=7946970 c1=3107565 c2=850949 fr=850656 rq=987809 sf=730542/108739126 df=0/0 leaves_dfs=106366 sat2=0 cert=106366 out=0 secs=24.59 drop=0 pc=106366/106366 depth 1 59 1363 13197 67701 157658 214967 115482 106366
+M=405 wall=24.91 host=vm
+S M=406 sdead=259/3 nodes=393641 adj=124306 force=3656913 c1=1590837 c2=451482 fr=391954 rq=607614 sf=375504/58956509 df=0/0 leaves_dfs=80859 sat2=0 cert=80859 out=0 secs=13.55 drop=0 pc=80859/80859 depth 1 58 1230 8894 35949 77741 108502 80407 80859
+M=406 wall=13.73 host=vm
+S M=407 sdead=249/3 nodes=229450 adj=51240 force=2654788 c1=923040 c2=255620 fr=226949 rq=454829 sf=246889/39427415 df=0/0 leaves_dfs=33046 sat2=0 cert=33046 out=0 secs=7.75 drop=0 pc=33046/33046 depth 1 55 1087 7411 29124 59075 63892 35759 33046
+M=407 wall=7.88 host=vm
+S M=408 sdead=163/3 nodes=635949 adj=226861 force=7881109 c1=2873943 c2=690960 fr=785718 rq=942714 sf=694593/106817701 df=0/0 leaves_dfs=116265 sat2=0 cert=116265 out=0 secs=21.13 drop=0 pc=116265/116265 depth 1 58 1287 11158 54524 128216 200065 124375 116265
+M=408 wall=21.38 host=vm
+S M=409 ELEM(M) kills all
+M=409 wall=0.25 host=vm
+S M=410 sdead=123/3 nodes=190889 adj=11354 force=2070207 c1=602955 c2=193729 fr=171211 rq=398502 sf=147916/28941187 df=0/0 leaves_dfs=26090 sat2=0 cert=26090 out=0 secs=6.76 drop=0 pc=26090/26090 depth 1 55 1140 7500 27833 50891 49593 27786 26090
+M=410 wall=6.84 host=vm
+S M=411 sdead=5/2 nodes=1 adj=7 force=0 c1=9 c2=0 fr=0 rq=0 sf=2/14 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.45 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=411 wall=0.48 host=vm
+S M=412 sdead=5/2 nodes=1 adj=7 force=0 c1=32 c2=0 fr=0 rq=0 sf=3/93 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.45 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=412 wall=0.48 host=vm
+S M=413 sdead=163/3 nodes=1 adj=2 force=0 c1=45 c2=1 fr=0 rq=31 sf=39/3490 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.46 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=413 wall=0.49 host=vm
+S M=414 sdead=282/3 nodes=573823 adj=141592 force=6334994 c1=2371145 c2=602725 fr=598160 rq=756832 sf=519959/89272275 df=0/0 leaves_dfs=104068 sat2=0 cert=104068 out=0 secs=21.05 drop=0 pc=104068/104068 depth 1 59 1315 10618 48896 118696 176761 113409 104068
+M=414 wall=21.35 host=vm
+S M=415 sdead=1/2 nodes=1 adj=1 force=0 c1=55 c2=0 fr=0 rq=0 sf=24/1149 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.48 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=415 wall=0.51 host=vm
+S M=416 sdead=244/3 nodes=696821 adj=196828 force=9516508 c1=3398336 c2=770719 fr=870023 rq=1027986 sf=756173/127836902 df=0/0 leaves_dfs=109098 sat2=0 cert=109098 out=0 secs=25.90 drop=0 pc=109098/109098 depth 1 59 1332 12689 66354 159349 230521 117418 109098
+M=416 wall=26.19 host=vm
+S M=417 sdead=5/2 nodes=1 adj=7 force=0 c1=9 c2=0 fr=0 rq=0 sf=3/19 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.52 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=417 wall=0.54 host=vm
+S M=418 sdead=300/3 nodes=549757 adj=114464 force=7521364 c1=2702627 c2=907036 fr=700476 rq=989230 sf=617692/112089176 df=0/0 leaves_dfs=83431 sat2=0 cert=83423 out=8 secs=22.56 drop=0 pc=83423/83431 depth 1 59 1306 10847 51697 124348 182444 95624 83431
+M=418 wall=22.93 host=vm
+S M=419 ELEM(M) kills all
+M=419 wall=0.25 host=vm
+S M=420 sdead=159/3 nodes=987430 adj=368899 force=10252521 c1=3926550 c2=857763 fr=772458 rq=946906 sf=768000/120943838 df=0/0 leaves_dfs=225400 sat2=0 cert=225400 out=0 secs=32.00 drop=0 pc=225400/225400 depth 1 65 1540 14544 73998 178649 280588 212645 225400
+M=420 wall=32.44 host=vm
+S M=421 ELEM(M) kills all
+M=421 wall=0.26 host=vm
+S M=422 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.50 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=422 wall=0.52 host=vm
+S M=423 sdead=150/3 nodes=76475 adj=1105 force=697607 c1=294458 c2=79166 fr=68341 rq=244547 sf=27779/12496422 df=0/0 leaves_dfs=7851 sat2=0 cert=7851 out=0 secs=3.89 drop=0 pc=7851/7851 depth 1 54 1157 6090 17941 20563 15357 7461 7851
+M=423 wall=3.96 host=vm
+S M=424 sdead=116/3 nodes=2392 adj=4 force=2052 c1=495 c2=2326 fr=108 rq=9566 sf=39/100143 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.61 drop=0 pc=0/0 depth 1 27 311 751 1125 172 5 0 0
+M=424 wall=0.64 host=vm
+S M=425 sdead=247/3 nodes=572580 adj=219589 force=8150267 c1=3054162 c2=688549 fr=641856 rq=877022 sf=587204/103246450 df=0/0 leaves_dfs=88432 sat2=0 cert=88432 out=0 secs=22.23 drop=0 pc=88432/88432 depth 1 61 1455 12568 58952 127886 185578 97647 88432
+M=425 wall=22.56 host=vm
+S M=426 sdead=10/2 nodes=1 adj=5 force=0 c1=61 c2=0 fr=0 rq=0 sf=28/1312 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.56 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=426 wall=0.60 host=vm
+S M=427 sdead=155/3 nodes=1 adj=1 force=0 c1=76 c2=0 fr=0 rq=0 sf=35/2849 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.60 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=427 wall=0.64 host=vm
+S M=428 sdead=1/2 nodes=1 adj=7 force=0 c1=32 c2=0 fr=0 rq=0 sf=1/69 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.58 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=428 wall=0.61 host=vm
+S M=429 sdead=287/3 nodes=709040 adj=195501 force=9264218 c1=3072725 c2=960653 fr=642611 rq=942448 sf=668604/112917032 df=0/0 leaves_dfs=136828 sat2=0 cert=136795 out=33 secs=27.14 drop=0 pc=136795/136828 depth 1 58 1361 12406 62468 139343 216792 139783 136828
+M=429 wall=27.55 host=vm
+S M=430 sdead=155/3 nodes=180412 adj=30389 force=2099141 c1=594636 c2=194094 fr=142429 rq=382648 sf=131732/25854117 df=0/0 leaves_dfs=27367 sat2=0 cert=27367 out=0 secs=7.82 drop=0 pc=27367/27367 depth 1 59 1303 7801 26164 43992 45386 28339 27367
+M=430 wall=7.94 host=vm
+S M=431 ELEM(M) kills all
+M=431 wall=0.29 host=vm
+S M=432 sdead=194/3 nodes=900546 adj=321555 force=11319325 c1=3428691 c2=908013 fr=804353 rq=1097577 sf=811210/123710641 df=0/0 leaves_dfs=176264 sat2=0 cert=176264 out=0 secs=32.97 drop=0 pc=176264/176264 depth 1 68 1719 16450 81625 183620 266671 174128 176264
+M=432 wall=33.50 host=vm
+S M=433 ELEM(M) kills all
+M=433 wall=0.30 host=vm
+S M=434 sdead=319/3 nodes=464395 adj=136285 force=4610352 c1=1689681 c2=475766 fr=314433 rq=565932 sf=385932/62140067 df=0/0 leaves_dfs=105925 sat2=0 cert=105925 out=0 secs=16.96 drop=0 pc=105925/105925 depth 1 64 1512 10210 38877 84126 121012 102668 105925
+M=434 wall=17.23 host=vm
+S M=435 sdead=243/3 nodes=515169 adj=138033 force=5203843 c1=1766325 c2=509807 fr=357612 rq=627592 sf=431731/69064826 df=0/0 leaves_dfs=120822 sat2=0 cert=120822 out=0 secs=18.80 drop=0 pc=120822/120822 depth 1 67 1610 11412 43936 93121 132365 111835 120822
+M=435 wall=18.98 host=vm
+S M=436 sdead=6/2 nodes=1 adj=7 force=0 c1=35 c2=0 fr=0 rq=0 sf=1/90 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.60 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=436 wall=0.63 host=vm
+S M=437 sdead=340/3 nodes=367486 adj=92734 force=5398174 c1=1953290 c2=506582 fr=391791 rq=606741 sf=450355/70755801 df=0/0 leaves_dfs=53046 sat2=0 cert=53020 out=26 secs=16.42 drop=0 pc=53020/53046 depth 1 58 1220 9111 36714 83186 122616 61534 53046
+M=437 wall=16.60 host=vm
+S M=438 sdead=13/2 nodes=1 adj=5 force=0 c1=66 c2=0 fr=0 rq=0 sf=27/1414 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.57 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=438 wall=0.60 host=vm
+S M=439 ELEM(M) kills all
+M=439 wall=0.28 host=vm
+S M=440 sdead=109/3 nodes=1036894 adj=239267 force=12014298 c1=3238668 c2=1111804 fr=738524 rq=1089748 sf=865851/120841426 df=0/0 leaves_dfs=254476 sat2=0 cert=254476 out=0 secs=35.06 drop=0 pc=254476/254476 depth 1 68 1744 15988 77326 178859 283052 225380 254476
+M=440 wall=35.49 host=vm
+S M=441 sdead=286/3 nodes=903797 adj=296493 force=12096453 c1=3741953 c2=951760 fr=834992 rq=1176444 sf=919332/128154563 df=0/0 leaves_dfs=160256 sat2=0 cert=160256 out=0 secs=33.49 drop=0 pc=160256/160256 depth 1 71 1861 18000 87764 195661 279956 160227 160256
+M=441 wall=34.07 host=vm
+S M=442 sdead=228/3 nodes=546060 adj=228623 force=8034664 c1=2730372 c2=811972 fr=547754 rq=974945 sf=657996/99795197 df=0/0 leaves_dfs=90256 sat2=0 cert=90168 out=88 secs=25.16 drop=0 pc=90168/90256 depth 1 61 1473 11764 54264 116480 170657 101104 90256
+M=442 wall=25.61 host=vm
+S M=443 ELEM(M) kills all
+M=443 wall=0.32 host=vm
+S M=444 sdead=180/3 nodes=368978 adj=139272 force=4128948 c1=1267754 c2=346026 fr=232820 rq=513851 sf=320370/47581004 df=0/0 leaves_dfs=72833 sat2=0 cert=72833 out=0 secs=12.36 drop=0 pc=72833/72833 depth 1 66 1583 10539 38311 75411 96535 73699 72833
+M=444 wall=12.51 host=vm
+S M=445 sdead=0/2 nodes=1 adj=1 force=0 c1=63 c2=0 fr=0 rq=0 sf=21/1246 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.60 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=445 wall=0.62 host=vm
+S M=446 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.57 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=446 wall=0.60 host=vm
+S M=447 sdead=4/2 nodes=1 adj=8 force=0 c1=9 c2=0 fr=0 rq=0 sf=1/13 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.57 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=447 wall=0.60 host=vm
+S M=448 sdead=202/3 nodes=1031291 adj=255730 force=12682427 c1=3962932 c2=1014356 fr=751171 rq=1211131 sf=949103/135571372 df=0/0 leaves_dfs=217444 sat2=0 cert=217444 out=0 secs=34.39 drop=0 pc=217444/217444 depth 1 73 1962 18808 91001 204384 297849 199769 217444
+M=448 wall=34.91 host=vm
+S M=449 ELEM(M) kills all
+M=449 wall=0.27 host=vm
+S M=450 sdead=129/3 nodes=979641 adj=246269 force=12135472 c1=4146456 c2=997155 fr=783036 rq=1260658 sf=902932/124088978 df=0/0 leaves_dfs=191435 sat2=0 cert=191435 out=0 secs=32.77 drop=0 pc=191435/191435 depth 1 73 1881 18254 88983 200375 291673 186966 191435
+M=450 wall=33.22 host=vm
+S M=451 sdead=190/3 nodes=254933 adj=41048 force=3090109 c1=1037490 c2=289023 fr=189549 rq=534152 sf=224100/38576020 df=0/0 leaves_dfs=38475 sat2=0 cert=38475 out=0 secs=10.40 drop=0 pc=38475/38475 depth 1 65 1534 9920 35312 63068 65956 40602 38475
+M=451 wall=10.57 host=vm
+S M=452 sdead=14/2 nodes=1 adj=8 force=0 c1=19 c2=0 fr=0 rq=0 sf=3/34 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.63 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=452 wall=0.66 host=vm
+S M=453 sdead=2/2 nodes=1 adj=7 force=0 c1=3 c2=0 fr=0 rq=0 sf=2/5 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.61 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=453 wall=0.64 host=vm
+S M=454 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.61 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=454 wall=0.65 host=vm
+S M=455 sdead=240/3 nodes=1074145 adj=207165 force=12118113 c1=4035788 c2=1181967 fr=753404 rq=1324209 sf=835783/130825914 df=0/0 leaves_dfs=234454 sat2=0 cert=234454 out=0 secs=35.28 drop=0 pc=234454/234454 depth 1 67 1818 17553 86465 198512 304712 230563 234454
+M=455 wall=35.73 host=vm
+S M=456 sdead=193/3 nodes=815650 adj=237785 force=10622049 c1=3788664 c2=877229 fr=652901 rq=1301789 sf=858040/121633067 df=0/0 leaves_dfs=155906 sat2=0 cert=155906 out=0 secs=28.79 drop=0 pc=155906/155906 depth 1 68 1800 15557 72938 161659 246947 160774 155906
+M=456 wall=29.25 host=vm
+S M=457 ELEM(M) kills all
+M=457 wall=0.28 host=vm
+S M=458 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.61 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=458 wall=0.64 host=vm
+S M=459 sdead=270/3 nodes=758459 adj=177164 force=10195218 c1=3970845 c2=924361 fr=712335 rq=1390875 sf=866337/132782973 df=0/0 leaves_dfs=134112 sat2=0 cert=134112 out=0 secs=29.89 drop=0 pc=134112/134112 depth 1 70 1855 16098 74347 160275 230963 140738 134112
+M=459 wall=30.36 host=vm
+S M=460 sdead=138/3 nodes=739780 adj=253009 force=8620827 c1=3041396 c2=782643 fr=601265 rq=1227032 sf=809711/99667934 df=0/0 leaves_dfs=137440 sat2=0 cert=137440 out=0 secs=27.21 drop=0 pc=137440/137440 depth 1 71 1879 15468 69373 150833 221152 143563 137440
+M=460 wall=27.54 host=vm
+S M=461 ELEM(M) kills all
+M=461 wall=0.30 host=vm
+S M=462 sdead=168/3 nodes=1332846 adj=378609 force=13990147 c1=4719502 c2=1316802 fr=852025 rq=1705514 sf=1054963/144031012 df=0/0 leaves_dfs=345361 sat2=0 cert=345361 out=0 secs=45.41 drop=0 pc=345361/345361 depth 1 71 1947 19230 96929 220985 350670 297652 345361
+M=462 wall=46.19 host=vm
+S M=463 ELEM(M) kills all
+M=463 wall=0.69 host=vm
+S M=464 sdead=195/3 nodes=654818 adj=233280 force=7213768 c1=2775854 c2=670862 fr=454940 rq=1018584 sf=575728/81217233 df=0/0 leaves_dfs=143985 sat2=0 cert=143985 out=0 secs=25.09 drop=0 pc=143985/143985 depth 1 77 1938 14814 60505 128947 175296 129255 143985
+M=464 wall=25.64 host=vm
+S M=465 sdead=161/3 nodes=628949 adj=226351 force=6343421 c1=2430501 c2=639129 fr=361172 rq=866720 sf=469999/70942241 df=0/0 leaves_dfs=155127 sat2=0 cert=155127 out=0 secs=21.02 drop=0 pc=155127/155127 depth 1 73 1823 13393 52506 111767 156144 138115 155127
+M=465 wall=21.20 host=vm
+S M=466 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.60 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=466 wall=0.64 host=vm
+S M=467 ELEM(M) kills all
+M=467 wall=0.36 host=vm
+S M=468 sdead=137/3 nodes=1151919 adj=393457 force=13150417 c1=4662460 c2=1084298 fr=717339 rq=1687726 sf=963812/135097053 df=0/0 leaves_dfs=280622 sat2=0 cert=280622 out=0 secs=40.81 drop=0 pc=280622/280622 depth 1 71 1954 18939 91761 204351 309184 245036 280622
+M=468 wall=41.49 host=vm
+S M=469 sdead=156/3 nodes=1 adj=0 force=0 c1=87 c2=0 fr=0 rq=0 sf=33/3097 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.59 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=469 wall=0.62 host=vm
+S M=470 sdead=119/3 nodes=200149 adj=15531 force=2115746 c1=682222 c2=191988 fr=114131 rq=521855 sf=77333/25873930 df=0/0 leaves_dfs=31520 sat2=0 cert=31520 out=0 secs=8.85 drop=0 pc=31520/31520 depth 1 67 1652 10116 32557 47421 46069 30746 31520
+M=470 wall=9.01 host=vm
+S M=471 sdead=0/2 nodes=1 adj=7 force=0 c1=5 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.66 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=471 wall=0.70 host=vm
+S M=472 sdead=80/3 nodes=3125 adj=4 force=2754 c1=4490 c2=3062 fr=25 rq=15643 sf=38/201728 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.73 drop=0 pc=0/0 depth 1 29 370 917 1518 274 16 0 0
+M=472 wall=0.76 host=vm
+S M=473 sdead=243/3 nodes=293612 adj=55123 force=3674299 c1=1105146 c2=300131 fr=180539 rq=662266 sf=220447/41747935 df=0/0 leaves_dfs=52859 sat2=0 cert=52859 out=0 secs=11.33 drop=0 pc=52859/52859 depth 1 68 1677 10731 37916 67764 72021 50575 52859
+M=473 wall=11.49 host=vm
+S M=474 sdead=5/2 nodes=1 adj=6 force=0 c1=73 c2=0 fr=0 rq=0 sf=19/1280 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.61 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=474 wall=0.63 host=vm
+S M=475 sdead=287/3 nodes=772886 adj=258417 force=11745867 c1=3948651 c2=928817 fr=642796 rq=1606345 sf=818549/132158815 df=0/0 leaves_dfs=123687 sat2=0 cert=123687 out=0 secs=31.22 drop=0 pc=123687/123687 depth 1 73 2055 17859 81349 172097 240756 135009 123687
+M=475 wall=31.72 host=vm
+S M=476 sdead=298/3 nodes=1064982 adj=303038 force=13150595 c1=4255245 c2=1092017 fr=740053 rq=1838178 sf=988496/151170642 df=0/0 leaves_dfs=242835 sat2=0 cert=242831 out=4 secs=38.57 drop=0 pc=242831/242835 depth 1 74 2054 18714 88634 195313 292678 224679 242835
+M=476 wall=39.11 host=vm
+S M=477 sdead=117/3 nodes=76132 adj=1253 force=571851 c1=159417 c2=82463 fr=33907 rq=255716 sf=12942/8040287 df=0/0 leaves_dfs=11796 sat2=0 cert=11796 out=0 secs=3.68 drop=0 pc=11796/11796 depth 1 51 1053 4964 13594 17778 15778 11117 11796
+M=477 wall=3.73 host=vm
+S M=478 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.66 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=478 wall=0.70 host=vm
+S M=479 ELEM(M) kills all
+M=479 wall=0.34 host=vm
+S M=480 sdead=155/3 nodes=1436761 adj=556296 force=16064090 c1=4734627 c2=1289089 fr=873855 rq=2019089 sf=1074557/157570018 df=0/0 leaves_dfs=351026 sat2=0 cert=351026 out=0 secs=44.49 drop=0 pc=351026/351026 depth 1 82 2196 22317 112630 259841 387471 301197 351026
+M=480 wall=45.14 host=vm
+S M=481 sdead=336/3 nodes=412787 adj=168446 force=4605970 c1=1792820 c2=517226 fr=283750 rq=880133 sf=383690/65264683 df=0/0 leaves_dfs=77284 sat2=0 cert=77284 out=0 secs=13.96 drop=0 pc=77284/77284 depth 1 73 1766 11965 44627 88299 109141 79631 77284
+M=481 wall=14.09 host=vm
+S M=482 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.60 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=482 wall=0.62 host=vm
+S M=483 sdead=305/3 nodes=977644 adj=292990 force=10458241 c1=3584481 c2=982134 fr=648898 rq=1703127 sf=817288/129323919 df=0/0 leaves_dfs=203595 sat2=0 cert=203595 out=0 secs=32.07 drop=0 pc=203595/203595 depth 1 73 2015 17667 80982 184429 280245 208637 203595
+M=483 wall=32.58 host=vm
+S M=484 sdead=301/3 nodes=1121157 adj=507239 force=15028787 c1=5063859 c2=1686826 fr=832791 rq=1915285 sf=1043401/170502909 df=0/0 leaves_dfs=203741 sat2=0 cert=203706 out=35 secs=39.06 drop=0 pc=203706/203741 depth 1 80 2242 22412 111084 246555 338946 196096 203741
+M=484 wall=40.09 host=vm
+S M=485 sdead=1/2 nodes=1 adj=0 force=0 c1=64 c2=0 fr=0 rq=0 sf=16/998 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.62 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=485 wall=0.64 host=vm
+S M=486 sdead=230/2 nodes=1027843 adj=614696 force=15549618 c1=5935131 c2=1307439 fr=812346 rq=2113828 sf=1088721/187937022 df=0/0 leaves_dfs=152174 sat2=0 cert=152174 out=0 secs=39.49 drop=0 pc=152174/152174 depth 1 79 2166 22057 113046 249435 327143 161742 152174
+M=486 wall=40.26 host=vm
+S M=487 ELEM(M) kills all
+M=487 wall=0.34 host=vm
+S M=488 sdead=51/3 nodes=1 adj=1 force=0 c1=59 c2=1 fr=0 rq=32 sf=37/2968 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.63 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=488 wall=0.66 host=vm
+S M=489 sdead=0/2 nodes=1 adj=7 force=0 c1=7 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.64 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=489 wall=0.66 host=vm
+S M=490 sdead=180/3 nodes=1112428 adj=565634 force=16535258 c1=5358834 c2=1335510 fr=932744 rq=2402380 sf=1384370/190125868 df=0/0 leaves_dfs=175696 sat2=0 cert=175696 out=0 secs=42.55 drop=0 pc=175696/175696 depth 1 75 2108 22098 117012 265536 350714 179188 175696
+M=490 wall=43.02 host=vm
+S M=491 ELEM(M) kills all
+M=491 wall=0.31 host=vm
+S M=492 sdead=173/3 nodes=366016 adj=203996 force=4842497 c1=1544822 c2=450795 fr=246740 rq=895093 sf=398491/64716698 df=0/0 leaves_dfs=57436 sat2=0 cert=57436 out=0 secs=14.01 drop=0 pc=57436/57436 depth 1 69 1710 12221 46229 86650 98391 63309 57436
+M=492 wall=14.21 host=vm
+S M=493 sdead=218/3 nodes=464430 adj=208898 force=7497855 c1=2928536 c2=701022 fr=455681 rq=1217505 sf=635008/103867208 df=0/0 leaves_dfs=59981 sat2=0 cert=59952 out=29 secs=19.71 drop=0 pc=59952/59981 depth 1 72 1659 12447 52182 115340 152568 70180 59981
+M=493 wall=19.92 host=vm
+S M=494 sdead=216/3 nodes=707333 adj=359521 force=11892476 c1=4222696 c2=1077675 fr=569821 rq=1948029 sf=1017574/161271009 df=0/0 leaves_dfs=103636 sat2=0 cert=103551 out=85 secs=30.64 drop=0 pc=103551/103636 depth 1 69 1748 14686 70411 160904 235904 119974 103636
+M=494 wall=30.95 host=vm
+S M=495 sdead=163/2 nodes=1378677 adj=517491 force=17519619 c1=5370465 c2=1789799 fr=855559 rq=2592964 sf=1479507/198281246 df=0/0 leaves_dfs=263338 sat2=0 cert=263338 out=0 secs=45.45 drop=0 pc=263338/263338 depth 1 80 2190 22136 114941 274830 415816 285345 263338
+M=495 wall=45.81 host=vm
+S M=496 sdead=200/3 nodes=694919 adj=333154 force=9179050 c1=3092451 c2=820500 fr=480185 rq=1423334 sf=815493/109409406 df=0/0 leaves_dfs=125210 sat2=0 cert=125210 out=0 secs=24.35 drop=0 pc=125210/125210 depth 1 79 2046 16229 68959 152992 203430 125973 125210
+M=496 wall=24.60 host=vm
+S M=497 sdead=14/2 nodes=1 adj=1 force=0 c1=89 c2=0 fr=0 rq=0 sf=28/2751 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.64 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=497 wall=0.66 host=vm
+S M=498 sdead=4/2 nodes=1 adj=7 force=0 c1=65 c2=0 fr=0 rq=0 sf=20/1142 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.64 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=498 wall=0.66 host=vm
+S M=499 ELEM(M) kills all
+M=499 wall=0.30 host=vm
+S M=500 sdead=175/3 nodes=966652 adj=441198 force=16104272 c1=5246462 c2=1291972 fr=672085 rq=2375075 sf=1387611/173956034 df=0/0 leaves_dfs=141663 sat2=0 cert=141663 out=0 secs=36.77 drop=0 pc=141663/141663 depth 1 76 2061 20538 104843 238495 312037 146938 141663
+M=500 wall=37.11 host=vm
+S M=501 sdead=0/2 nodes=1 adj=7 force=0 c1=6 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.64 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=501 wall=0.66 host=vm
+S M=502 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.66 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=502 wall=0.69 host=vm
+S M=503 ELEM(M) kills all
+M=503 wall=0.31 host=vm
+S M=504 sdead=174/3 nodes=1507450 adj=589998 force=19251761 c1=5879330 c2=1658243 fr=956174 rq=2924786 sf=1654173/203329510 df=0/0 leaves_dfs=295214 sat2=0 cert=295214 out=0 secs=48.48 drop=0 pc=295214/295214 depth 1 82 2216 23168 126048 309496 461357 289868 295214
+M=504 wall=48.91 host=vm
+S M=505 sdead=18/2 nodes=1 adj=0 force=0 c1=54 c2=0 fr=0 rq=0 sf=10/522 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.76 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=505 wall=0.78 host=vm
+S M=506 sdead=185/3 nodes=803071 adj=400865 force=11313657 c1=4003225 c2=1299496 fr=602306 rq=2284113 sf=1023071/151903392 df=0/0 leaves_dfs=126513 sat2=0 cert=126391 out=122 secs=33.25 drop=0 pc=126391/126513 depth 1 76 1915 16617 78376 177521 257254 144798 126513
+M=506 wall=33.51 host=vm
+S M=507 sdead=211/3 nodes=1008899 adj=509346 force=15856849 c1=6244695 c2=1309777 fr=698220 rq=2498416 sf=1411240/200042886 df=0/0 leaves_dfs=144966 sat2=0 cert=144917 out=49 secs=40.03 drop=0 pc=144917/144966 depth 1 73 1942 19817 103003 239219 336498 163380 144966
+M=507 wall=40.51 host=vm
+S M=508 sdead=5/2 nodes=1 adj=7 force=0 c1=11 c2=0 fr=0 rq=0 sf=3/18 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.69 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=508 wall=0.71 host=vm
+S M=509 ELEM(M) kills all
+M=509 wall=0.33 host=vm
+S M=510 sdead=161/3 nodes=1003712 adj=398189 force=14434964 c1=5170300 c2=1361730 fr=600512 rq=2797307 sf=1396680/176922468 df=0/0 leaves_dfs=184664 sat2=0 cert=184664 out=0 secs=38.65 drop=0 pc=184664/184664 depth 1 75 1978 18834 96381 211256 306348 184175 184664
+M=510 wall=39.01 host=vm
+S M=511 sdead=16/2 nodes=1 adj=1 force=0 c1=87 c2=0 fr=0 rq=0 sf=29/2770 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.66 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=511 wall=0.69 host=vm
+S M=512 sdead=211/3 nodes=951050 adj=453063 force=16974828 c1=6502816 c2=1495754 fr=664404 rq=2822685 sf=1625155/210477743 df=0/0 leaves_dfs=108496 sat2=0 cert=108496 out=0 secs=39.79 drop=0 pc=108496/108496 depth 1 79 2131 22040 116161 252975 326332 122835 108496
+M=512 wall=40.22 host=vm
+S M=513 sdead=210/3 nodes=837507 adj=310799 force=13753175 c1=6007557 c2=1447708 fr=556926 rq=3020036 sf=1609929/215690479 df=0/0 leaves_dfs=105952 sat2=0 cert=105952 out=0 secs=37.49 drop=0 pc=105952/105952 depth 1 70 1885 17872 91955 206170 285709 127893 105952
+M=513 wall=37.90 host=vm
+S M=514 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.67 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=514 wall=0.70 host=vm
+S M=515 sdead=20/2 nodes=1 adj=0 force=0 c1=52 c2=0 fr=0 rq=0 sf=11/563 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.68 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=515 wall=0.70 host=vm
+S M=516 sdead=189/3 nodes=327253 adj=89434 force=4433843 c1=1525671 c2=439110 fr=145341 rq=1068119 sf=328961/66043703 df=0/0 leaves_dfs=48801 sat2=0 cert=48801 out=0 secs=13.44 drop=0 pc=48801/48801 depth 1 64 1553 11162 42902 79300 86871 56599 48801
+M=516 wall=13.64 host=vm
+S M=517 sdead=182/3 nodes=202808 adj=16803 force=2912084 c1=986615 c2=296614 fr=97395 rq=891932 sf=156432/49599961 df=0/0 leaves_dfs=21976 sat2=0 cert=21976 out=0 secs=9.48 drop=0 pc=21976/21976 depth 1 61 1424 9552 34532 56574 50846 27842 21976
+M=517 wall=9.56 host=vm
+S M=518 sdead=215/3 nodes=511588 adj=155711 force=7102729 c1=2466511 c2=652002 fr=260666 rq=1378795 sf=585487/96625716 df=0/0 leaves_dfs=91864 sat2=0 cert=91864 out=0 secs=20.04 drop=0 pc=91864/91864 depth 1 73 1894 14167 56973 112843 140507 93266 91864
+M=518 wall=20.37 host=vm
+S M=519 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.70 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=519 wall=0.72 host=vm
+S M=520 sdead=161/3 nodes=1198843 adj=304619 force=18822482 c1=6649452 c2=1847720 fr=680495 rq=3328927 sf=1684722/236633394 df=0/0 leaves_dfs=190480 sat2=0 cert=190480 out=0 secs=46.44 drop=0 pc=190480/190480 depth 1 76 2002 20612 112084 263498 391371 218719 190480
+M=520 wall=46.87 host=vm
+S M=521 ELEM(M) kills all
+M=521 wall=0.32 host=vm
+S M=522 sdead=200/3 nodes=869031 adj=163949 force=12186473 c1=4566225 c2=1030951 fr=483399 rq=1933122 sf=1043270/147783210 df=0/0 leaves_dfs=144740 sat2=0 cert=144740 out=0 secs=30.72 drop=0 pc=144740/144740 depth 1 75 1998 17015 80065 188166 275712 161259 144740
+M=522 wall=30.96 host=vm
+S M=523 ELEM(M) kills all
+M=523 wall=0.33 host=vm
+S M=524 sdead=2/2 nodes=1 adj=8 force=0 c1=6 c2=0 fr=0 rq=0 sf=0/3 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.71 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=524 wall=0.74 host=vm
+S M=525 sdead=175/3 nodes=1386152 adj=345884 force=21235767 c1=7758447 c2=1698173 fr=830610 rq=3616743 sf=1836808/264018096 df=0/0 leaves_dfs=234603 sat2=0 cert=234603 out=0 secs=52.12 drop=0 pc=234603/234603 depth 1 80 2215 23583 127396 303135 444832 250307 234603
+M=525 wall=52.56 host=vm
+S M=526 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.71 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=526 wall=0.72 host=vm
+S M=527 sdead=209/3 nodes=519926 adj=133195 force=8780314 c1=3874708 c2=810071 fr=371102 rq=1568376 sf=780198/121100375 df=0/0 leaves_dfs=63688 sat2=0 cert=63650 out=38 secs=22.23 drop=0 pc=63650/63688 depth 1 73 1749 13898 60324 133264 171850 75079 63688
+M=527 wall=22.43 host=vm
+S M=528 sdead=144/3 nodes=1389650 adj=369198 force=20667361 c1=7319123 c2=1916899 fr=740809 rq=3539488 sf=1741216/246305482 df=0/0 leaves_dfs=254656 sat2=0 cert=254656 out=0 secs=51.61 drop=0 pc=254656/254656 depth 1 79 2157 22700 123663 292466 431554 262374 254656
+M=528 wall=52.10 host=vm
+S M=529 sdead=169/3 nodes=599471 adj=260974 force=11680152 c1=5531496 c2=1464111 fr=656042 rq=1630419 sf=1112035/180377976 df=0/0 leaves_dfs=55835 sat2=0 cert=55823 out=12 secs=27.85 drop=0 pc=55823/55835 depth 1 80 2149 19136 89679 177975 190147 64469 55835
+M=529 wall=28.14 host=vm
+S M=530 sdead=97/3 nodes=142496 adj=4901 force=1627605 c1=587029 c2=192324 fr=57586 rq=657236 sf=45494/32665811 df=0/0 leaves_dfs=16226 sat2=0 cert=16226 out=0 secs=7.27 drop=0 pc=16226/16226 depth 1 60 1394 8527 28453 38290 30287 19258 16226
+M=530 wall=7.38 host=vm
+S M=531 sdead=95/3 nodes=48588 adj=273 force=333039 c1=128941 c2=44206 fr=11539 rq=267618 sf=5720/8429089 df=0/0 leaves_dfs=2983 sat2=0 cert=2983 out=0 secs=2.95 drop=0 pc=2983/2983 depth 1 51 1044 5070 14559 13182 7922 3776 2983
+M=531 wall=3.00 host=vm
+S M=532 sdead=193/3 nodes=1036712 adj=280412 force=17362894 c1=6369378 c2=1439738 fr=655614 rq=3148356 sf=1461171/230713336 df=0/0 leaves_dfs=151127 sat2=0 cert=151123 out=4 secs=43.00 drop=0 pc=151123/151127 depth 1 77 2204 21642 111215 244292 336412 169742 151127
+M=532 wall=43.46 host=vm
+S M=533 sdead=178/3 nodes=323588 adj=82194 force=5601624 c1=2209107 c2=568709 fr=180115 rq=1207835 sf=470010/90264623 df=0/0 leaves_dfs=42761 sat2=0 cert=42761 out=0 secs=15.00 drop=0 pc=42761/42761 depth 1 71 1699 11728 45734 85224 87519 48851 42761
+M=533 wall=15.19 host=vm
+S M=534 sdead=0/2 nodes=1 adj=5 force=0 c1=68 c2=0 fr=0 rq=0 sf=17/1030 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.77 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=534 wall=0.81 host=vm
+S M=535 sdead=20/2 nodes=1 adj=0 force=0 c1=59 c2=0 fr=0 rq=0 sf=11/625 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.77 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=535 wall=0.79 host=vm
+S M=536 sdead=44/3 nodes=1 adj=1 force=0 c1=58 c2=1 fr=0 rq=38 sf=40/3568 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.80 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=536 wall=0.84 host=vm
+S M=537 sdead=0/2 nodes=1 adj=7 force=0 c1=2 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.79 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=537 wall=0.82 host=vm
+S M=538 sdead=0/2 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=1.05 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+M=538 wall=1.06 host=vm

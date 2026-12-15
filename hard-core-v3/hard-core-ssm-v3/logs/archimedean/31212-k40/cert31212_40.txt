@@ -1,0 +1,8 @@
+dump g31212_40.bin: states 52510896 transitions 72995682, states by degree: 0:5403246 1:21219624 2:25888020 3:6
+weighted float rho 0.999937547455
+refine_passes 9
+max_i (A M x)_i / x_i ~ 0.999937549881 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS
+
+real	0m57.685s
+user	2m56.004s
+sys	0m1.217s

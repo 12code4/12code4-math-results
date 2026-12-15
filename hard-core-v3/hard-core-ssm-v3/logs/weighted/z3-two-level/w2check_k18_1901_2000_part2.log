@@ -1,0 +1,12 @@
+dump /tmp/d18.bin: states 63450713 transitions 234160709 roots 1 edges-into-roots 0  deg hist: 0:196244 1:1668665 2:6351489 3:15589524 4:25117192 5:14527598 6:1
+lam = 1901/2000  LAM=[0.9504999999999999,0.95050000000000012]  L=[0.66808574996457371,0.6680857499645747]  theta=1-2^-20  hint=yes
+state range [31725358, 47588037) of 63450713
+condition states 15822513  fails 0  (z<=0 or nonfinite at condition state: 0; nonfinite/negative z anywhere: 0)  Phi2=0 exactly: 5111  states needing pattern B&B 0 (nodes 0)
+max rigorous ratio bound/z_s = 0.999852735190 at state 34060790 ; max float single-mu dual ratio = 0.999852735188 ; max rel (rigorous-float)/float (single mu) = 2.65e-12
+max float (single-mu dual - best primal feasible)/dual = 0.00473 at state 32048058
+ratio histogram: <.99 5118 | <.999 0 | <.9999 15817395 | <.99999 0 | <theta 0 | >=theta 0
+VERDICT PASS   runtime 2491.9 s
+
+real	41m31.962s
+user	40m30.884s
+sys	0m1.051s

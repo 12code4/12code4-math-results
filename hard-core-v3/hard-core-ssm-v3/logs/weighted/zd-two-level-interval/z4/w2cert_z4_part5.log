@@ -1,0 +1,9 @@
+dump z4k16.bin: states 57807058 transitions 320132342 roots 1 bad-edges(incl. into roots) 0 bad-z 0
+root degree 8; interval: yes (log(lam_hi/lam_lo) <= 0.0053811789045167839, log(1+lam_lo) <= 0.44211842575619986)
+lambda_hi 0.55900000000000005 L [0.44404459007563946, 0.44404459007563951] grid 2^-14 (50929 points) theta = 1-2^-20
+condition states 7225849  Phi2 = 0 exactly 0  mu-retries 0  B&B nodes 2058376264
+ratio histogram: <.99 0 | <.999 0 | <.9999 7207263 | <.99999 18586 | <=theta 0 | FAIL 0
+max rigorous bound/z_s = 0.999938446605 at state 42415917
+state range [36129411, 43355293) of 57807058
+VERDICT RANGE-PASS (certificate only with parts covering all states)  failing states 0  (wall 1070.7 s)
+threads 2

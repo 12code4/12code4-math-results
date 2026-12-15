@@ -1,0 +1,2 @@
+ID 52 rc=0 secs=34 set: 841 899 961 1189 1271 1682 1798 1922 2378 (capped pre-pass, finished)
+SET 0 M 2378 N=2^4[16]*29^8[841]*31^7[961]*41^3[1681] order=29,31,41,2 totnodes=532235 OK nodes=405003 leaves=0 mirrorskip=420 t=24.55

@@ -1,0 +1,21 @@
+dump d16.bin: 4520222 states, 16741091 transitions, LEVELS 3, threads 4, load 0.0 s
+it 0 CW-upper 1.022193164  (lower 1.022193164)  per-level 1.007343660  argmax 4369349 deg 1  111.7 s
+it 1 CW-upper 1.004004327  (lower 1.004004327)  per-level 1.001332998  argmax 4369349 deg 1  119.4 s
+it 2 CW-upper 1.000408421  (lower 1.000408421)  per-level 1.000136122  argmax 4369349 deg 1  104.1 s
+it 3 CW-upper 0.999703163  (lower 0.999703163)  per-level 0.999901044  argmax 4115189 deg 1  108.5 s
+it 4 CW-upper 0.999560103  (lower 0.999560103)  per-level 0.999853346  argmax 4115189 deg 1  117.4 s
+it 5 CW-upper 0.999520611  (lower 0.999520611)  per-level 0.999840178  argmax 4115189 deg 1  95.6 s
+it 6 CW-upper 0.999510647  (lower 0.999510647)  per-level 0.999836856  argmax 4115189 deg 1  84.1 s
+it 7 CW-upper 0.999508305  (lower 0.999508305)  per-level 0.999836075  argmax 4115189 deg 1  85.4 s
+it 8 CW-upper 0.999507785  (lower 0.999507785)  per-level 0.999835901  argmax 4115189 deg 1  87.1 s
+it 9 CW-upper 0.999507689  (lower 0.999507689)  per-level 0.999835869  argmax 2771164 deg 1  92.3 s
+it 10 CW-upper 0.999507655  (lower 0.999507655)  per-level 0.999835858  argmax 2771164 deg 1  92.9 s
+it 11 CW-upper 0.999507643  (lower 0.999507643)  per-level 0.999835854  argmax 2771164 deg 1  93.2 s
+it 12 CW-upper 0.999507639  (lower 0.999507639)  per-level 0.999835853  argmax 2771894 deg 1  97.6 s
+it 13 CW-upper 0.999507638  (lower 0.999507638)  per-level 0.999835852  argmax 2771729 deg 1  102.4 s
+it 14 CW-upper 0.999507637  (lower 0.999507637)  per-level 0.999835852  argmax 2771729 deg 1  96.5 s
+it 15 CW-upper 0.999507637  (lower 0.999507637)  per-level 0.999835852  argmax 2771729 deg 1  88.8 s
+it 16 CW-upper 0.999507637  (lower 0.999507637)  per-level 0.999835852  argmax 2771729 deg 1  82.1 s
+it 17 CW-upper 0.999507637  (lower 0.999507637)  per-level 0.999835852  argmax 2771729 deg 1  78.1 s
+it 18 CW-upper 0.999507637  (lower 0.999507637)  per-level 0.999835852  argmax 2771729 deg 1  76.0 s
+FINAL lam 0.953800 LEVELS 3 CW-upper 0.999507637 of the saved z (per level 0.999835852) total 1813.7 s

@@ -1,0 +1,2 @@
+Stopped on purpose on 2026-12-14 at 03:40 UTC after 21,803 (p0) / 19,334 (p1) sets, all OK; the rest runs from hex_rest/ (see hex_rest/README.md). "Terminated" below is that stop, not a crash.
+Terminated

@@ -1,0 +1,38 @@
+== EO counter self-check ==
+Z2/<(5,0),(2,1)> n=5 edges=10 eps(dp)=24 eps(brute)=24
+C3xC3 torus: dp=148 brute=148
+Z4 index-9 Lee code: minl1=3 n=9 eps=3230080 (expect 3230080 = regular tournaments on 9)
+
+== Lemma C: 2-lift chains, eps(G_{j+1}) <= eps(G_j)^2 ==
+  basis [[5, 0], [2, 1]]  n=5 minl1=3 eps=24  eps^(1/n)=1.888175
+  basis [[10, 0], [2, 1]]  n=10 minl1=3 eps=248  eps^(1/n)=1.735582
+  basis [[10, 0], [4, 2]]  n=20 minl1=6 eps=16248  eps^(1/n)=1.623828
+  basis [[20, 0], [4, 2]]  n=40 minl1=6 eps=110135304  eps^(1/n)=1.588723
+  check n=5->10: eps2=248 <= eps1^2=576  ok (ratio 0.4306)
+  check n=10->20: eps2=16248 <= eps1^2=61504  ok (ratio 0.2642)
+  check n=20->40: eps2=110135304 <= eps1^2=263997504  ok (ratio 0.4172)
+  basis [[7, 0, 0], [2, 1, 0], [3, 0, 1]]  n=7 minl1=3 eps=2640  eps^(1/n)=3.081772
+  basis [[14, 0, 0], [2, 1, 0], [3, 0, 1]]  n=14 minl1=3 eps=2381648  eps^(1/n)=2.854245
+  basis [[14, 0, 0], [4, 2, 0], [3, 0, 1]]  n=28 minl1=4 eps=1022261184512  eps^(1/n)=2.684806
+  check n=7->14: eps2=2381648 <= eps1^2=6969600  ok (ratio 0.3417)
+  check n=14->28: eps2=1022261184512 <= eps1^2=5672247195904  ok (ratio 0.1802)
+  basis [[9, 0, 0, 0], [7, 1, 0, 0], [6, 0, 1, 0], [5, 0, 0, 1]]  n=9 minl1=3 eps=3230080  eps^(1/n)=5.287446
+  basis [[18, 0, 0, 0], [7, 1, 0, 0], [6, 0, 1, 0], [5, 0, 0, 1]]  n=18 minl1=3 eps=2985366499328  eps^(1/n)=4.932367
+  check n=9->18: eps2=2985366499328 <= eps1^2=10433416806400  ok (ratio 0.2861)
+
+== 2D: every admissible quotient value >= Lieb (4/3)^(3/2)=1.539601 ==
+  61 admissible 2D quotients of index 5..16 checked, all >= Lieb
+
+== Theorem T: tr(T_Lambda^N) = eps(G(Lambda x NZ)) ==
+  Lambda=[[5, 0], [2, 1]] n=5  T symmetric, rho^(1/n)=2.655307
+    N=3: tr(T^N)=5745408  eps(G(Lam x NZ))=5745408  MATCH ; eps^(1/nN)=2.822418
+    N=4: tr(T^N)=691731712  eps(G(Lam x NZ))=691731712  MATCH ; eps^(1/nN)=2.766922
+  Lambda=[[7, 0, 0], [2, 1, 0], [3, 0, 1]] n=7  T symmetric, rho^(1/n)=4.637695
+    N=3: tr(T^N)=263023761223680  eps(G(Lam x NZ))=263023761223680  MATCH ; eps^(1/nN)=4.860338
+
+total 32.1s
+
+== layer graph of the certificate: eps(C_Lambda) should equal T(0,0)=214460608 ==
+  eps(G(Lambda_19)) = 214460608
+total 34.4s
+EXIT 0

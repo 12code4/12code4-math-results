@@ -1,0 +1,9 @@
+n=63450713 (incl. root) K=18  P1..P5 = 218070616337 244401442449 251966523702 254229208569 254483546545
+non-root degree counts 0..5: 196244 1668665 6351489 15589524 25117192 14527598 ; root degree 6
+iter 25: ratio over states with x>1e-280: min 1.000470790585 max 1.000513361401
+iter 50: ratio over states with x>1e-280: min 1.000486963592 max 1.000486963808
+iter 57: ratio over states with x>1e-280: min 1.000486963768 max 1.000486963776
+float vector: max 1, min positive 1.819e-04, exact zeros 211699 ; float rho in [1.000486963768, 1.000486963776] restricted to positive support (lower bound valid, upper bound only if no zeros matter)
+lowering sweep 1: lowered 0 entries
+EXACT LOWER CHECK: y >= 0 with 63239013 positive entries, violations of P_deg (My)_s >= 2^40 y_s: 0, min ratio on support 1.000486963768
+RESULT: FAILS -- exact proof that rho(diag(P/2^40) M') >= 1, no certificate exists for these P on this automaton

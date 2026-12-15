@@ -1,0 +1,138 @@
+OWN EXACT SEARCH FOR THE SMALL RANGE OF g(9) <= 12   (13 <= M <= 164)
+Claude (subagent), 2026-12-13.  Erdos #708, lab repo problems/erdos-708/.
+Conditional on g(7) <= 9 and g(8) <= 11 (lab results) and g(3)..g(6) = 4, 5, 6, 8.
+No third-party code was run or compiled.  Their notes (g9-small-exact.md, g9-shared-gcd.md,
+g9-multiplicative-saturation.md) were read for ideas; every rule below is re-derived here.
+
+Code (problems/erdos-708/src/g9g11/):
+  g9small_search_claude.c     the search (C, no dependencies)
+  g9small_dedupe_claude.py    leaves -> distinct demand vectors (M, e) and their antichain
+  g9small_brute_claude.py     brute force: exact max-window h of every k-set with max <= Mmax
+  g9small_validate_claude.py  compares search leaves with the brute force
+  run_small_search.sh         resumable driver (search by M blocks, dedupe, both exact checkers)
+Exact checkers (lab code): /tmp/hexact  = src/refg8_hexact_m2_claude.c   (dec T),
+                           /tmp/g7fw2   = src/g7f_window2.c              (T, demand lines).
+
+------------------------------------------------------------------------------------------
+0. NOTATION
+------------------------------------------------------------------------------------------
+B = 9-set of distinct integers in [2, M], max B = M; I = window of M consecutive positive
+integers; h(S, I) = least |C|, C subset I, prod S | prod C.  e_p(S) = v_p(prod S).
+kappa(G; u) = kappa_M(G; u): least k such that G | q_1..q_s p_1..p_m, s + m <= k, p_j primes,
+q_i composite, sorted decreasingly with floor(M/q_(i)) >= u + i   (preprint Def. W').
+For a in S: g_S(a) = prod_{p | a} p^min(v_p(a), e_p(S \ a))   ("gcd part").
+gt[k] = proven bound for g(k): 1, 2, 4, 5, 6, 8, 9, 11 for k = 1..8.
+"Counterexample" = (B, I) with h(B, I) >= 13.
+
+Facts used from the preprint (verify-g7/preprint/main.tex Sec. 2, all [proved] there):
+ (K)   e_p(S) <= sum_{t in I} v_p(t), and I has >= floor(M/d) multiples of d.
+ (W')  If R subset I, |R| = u, and the residual of S w.r.t. R is W'-packable at (u, k), then
+       h(S, I) <= u + k.  NB the i-th composite piece needs floor(M/q_(i)) >= u + i: the u
+       positions of R AND the i-1 positions of earlier pieces are excluded.  This is the
+       sound slot count (it is exactly the "+ i" missing in the third party's GAP-1 test).
+ (sub) h(S, I) <= g(|S|) whenever |I| >= max S.
+ kappa is monotone: kappa(G; u) <= kappa(G; u') for u <= u', and kappa(G'; u) <= kappa(G; u)
+       for G' | G (W' packability passes to divisors).
+
+------------------------------------------------------------------------------------------
+1. LEMMAS  (each [proved])
+------------------------------------------------------------------------------------------
+Lemma SAT (saturation) [proved].  If a counterexample with max M exists, one exists with
+max M that also satisfies
+  SAT1  x in B, 2 <= k, kx <= M  =>  kx in B;
+  SAT2  there are no a, b in B \ {M} and c != d in [2, M] \ B with ab | cd and c + d > a + b.
+Proof.  Let (A, I) be a counterexample, F = {9-sets B subset [2, M] : M in B, prod A | prod B}.
+A in F.  For B in F every C subset I with prod B | prod C has prod A | prod C, so
+h(B, I) >= h(A, I) >= 13.  Take B in F of maximal element sum.  If SAT1 fails for x, y = kx,
+then x != M (since y > x, y <= M) and B' = B - x + y is a 9-set in [2, M] containing M with
+prod B' = k prod B, so B' in F and sum B' > sum B.  If SAT2 fails, B' = B - {a, b} + {c, d}
+is a 9-set (c != d, both outside B) in [2, M] containing M (a, b != M), prod B | prod B'
+because ab | cd, so B' in F with larger sum.  Both contradict maximality.            QED
+(The pair version keeps the maximum: replacing M could move the set to a smaller M, which
+ we do not use.)
+
+Lemma ZK-gcd [proved].  For a in S and h' = h(S \ a, I):
+   h(S, I) <= h' + max(1, kappa(g_S(a); h')).
+Proof.  Let C be an optimal cover of S \ a and z in I a multiple of a (|I| >= a).  If z not in
+C, C + z covers S.  Otherwise for each p: v_p(prod C) >= e_p(S \ a) (C covers S \ a) and
+v_p(prod C) >= v_p(z) >= v_p(a).  The deficit D_p = max(0, e_p(S) - v_p(prod C)) is therefore
+<= min(v_p(a), e_p(S \ a)), so the residual divides g_S(a); apply (W') with R = C.     QED
+(Same statement as the third party's g9-shared-gcd.md; re-derived.)
+
+Lemma PEEL [proved; preprint Lemma peel].  For T' subset S nonempty, h' = h(S \ T', I):
+   h(S, I) <= h' + kappa(prod T'; h').                     (residual divides prod T'; (W'))
+
+Lemma TV [proved; lab Theorem TV].  h(S, I) <= TV(S) = sum_p H_p(e_p(S)), where with
+g_k = max{j : floor(M/p^j) >= k},  H_p(e) = least m with g_1 + .. + g_m >= e.
+Proof.  I has >= floor(M/p^j) multiples of p^j, so the k-th largest v_p in I is >= g_k; the
+H_p(e_p) positions of largest v_p cover p; the union over p covers S.                  QED
+
+Lemma CERT (dynamic programme) [proved].  Fix B and M.  Define cert(S, t) for S subset B by:
+cert(S, t) is true if t >= 0 and one of
+  (a) S empty;  (b) gt[|S|] <= t;  (c) TV(S) <= t;
+  (d) some a in S, j >= 1 with cert(S \ a, t - j) and kappa(g_S(a); t - j) <= j;
+  (e) some T' subset S, 2 <= |T'| <= gmax (default 4), T' != S, j >= 1 with
+      cert(S \ T', t - j) and kappa(prod T'; t - j) <= j.
+Then cert(S, t) implies h(S, I) <= t for every window I of length M.
+Proof.  Induction on |S|: (b) is (sub) (max S <= M = |I|), (c) Lemma TV, (d) Lemma ZK-gcd with
+h' <= t - j and monotonicity of kappa in u (max(1, kappa) <= j as j >= 1), (e) Lemma PEEL.
+cert(., t) is monotone in t; in (d)/(e) the loop over j stops at the first j with
+cert(S \ ., t - j) false (all larger j fail too).                                       QED
+Consequence: a counterexample B has cert(B, 12) false.  Special cases used before the leaf,
+on partial sets during the DFS:
+ ELEM  (d) with S = B, j = 1: every a in B has kappa(g_B(a); 11) >= 2, i.e. g_B(a) is
+       composite and floor(M/g_B(a)) <= 11.  In particular a is composite and, since
+       g_B(a) | a, kappa(a; 11) >= 2.   [also M itself]
+ GRP2  (e) with |T'| = 2, j = 3: every pair {a, b} subset B has kappa(ab; 9) >= 4
+       (h(B \ {a,b}) <= g(7) = 9).  This depends only on (a, b, M): a pair graph.
+ RELAY If kappa(g_B(a); 10) <= 2 ("a good") then h(B \ a, I) >= 11 (else (d), j = 2).  Then
+       in S = B \ a:  (i) every b in S has kappa(g_S(b); 9) >= 2 (else h(S) <= 9 + 1 = 10 by
+       ZK-gcd with g(7) = 9);  (ii) every pair {b, c} subset S has kappa(bc; 8) >= 3 (else
+       h(S) <= g(6) + 2 = 10 by PEEL).  [This is the relay fact of the brief, in gcd form.]
+
+Lemma OPT (optimistic completion) [proved].  During the DFS a partial set P subset B is known
+together with a candidate set K such that B \ P subset K and |B \ P| = r.  For every prime p,
+e_p(B) <= e_p(P) + r * max_{y in K} v_p(y) =: e+_p.  Hence for a in P,
+g_B(a) divides g+(a) = prod p^min(v_p(a), e+_p - v_p(a)), and kappa(g_B(a); u) <=
+kappa(g+(a); u).  So ELEM and RELAY may be tested with g+ in place of g: if kappa(g+(a); 11)
+<= 1, B is not a counterexample; if kappa(g+(a); 10) <= 2 then a IS good (true g_B(a) divides
+g+(a)), and (i) with the analogous g+ for S = B \ a, and (ii) (which depends on b, c only),
+apply.                                                                                QED
+
+Lemma DOM (demand vectors) [proved].  h(B, I) depends only on M = |I| and e = (e_p(B))_p.  If
+"h <= 12 on every window of length M'" holds for e', it holds for every (M, e) with M >= M'
+and e <= e' pointwise (a window of length M contains one of length M', and a cover of e'
+covers e).  So the leaves are checked per distinct (M, e), or only on the antichain of
+maximal (M, e) (largest e, smallest M).
+
+Computing kappa(G; u) <= k exactly: composite pieces are chosen in decreasing order, the i-th
+with q <= M/(u + i) (equivalent to floor(M/q) >= u + i), each dividing what is left of G
+(WLOG: replacing a piece by its gcd with the remaining G keeps every cap, since the i-th
+largest of the new pieces is <= the i-th largest of the old ones), then the remaining prime
+factors are free pieces.  Exhaustive with the bound s + Omega(rest) and a sound Omega cut.
+Results are memoised by the exact exponent vector (no hashing collisions possible: the key is
+the full vector).
+
+------------------------------------------------------------------------------------------
+2. SEARCH ORDER (g9small_search_claude.c)
+------------------------------------------------------------------------------------------
+For each M: if M fails ELEM (M prime, or kappa(M; 11) <= 1) there is nothing to search.
+Candidates: x in [2, M-1] with kappa(x; 11) >= 2 (ELEM; primes excluded).  Pair graph GRP2
+and relay pair graph RELAY(ii) precomputed.  DFS over B = {M} + 8 candidates chosen in
+DECREASING order; every number above the last chosen one and every number not in the current
+candidate set K is then known to be outside B.  At each node:
+  - new x must be adjacent (GRP2) to all chosen;  K := K cap adj(x) cap [2, x-1];
+  - SAT1: every multiple of x in (x, M] must already be chosen;
+  - SAT2 with known exclusions: for every chosen pair a < b < M, the precomputed list of
+    {c, d} (ab | cd, c + d > a + b, c != d in [2, M-1]) is scanned; both c, d known outside
+    => prune;
+  - ELEM and RELAY with Lemma OPT (r = slots left, K as above);
+  at a leaf (9 elements): SAT2 again exactly, then cert(B, 12) (gmax = 4).
+A leaf that survives is printed; it is NOT claimed to be a counterexample.  Every saturated
+counterexample satisfies every test, so it is a printed leaf (completeness = the lemmas above).
+Then (Lemma DOM) the distinct (M, e) of the leaves are decided by g7f_window2 12 and the
+antichain (or all of them) by hexact dec 12.  If every leaf is OK, no counterexample with
+13 <= M <= 164 exists.
+
+Options for validation only: -n N, -T T, -g bounds (any valid bounds for k-sets with max <= Mhi
+may be used, e.g. exact brute-force maxima), -nosat (drop SAT1/SAT2), -gmax K.

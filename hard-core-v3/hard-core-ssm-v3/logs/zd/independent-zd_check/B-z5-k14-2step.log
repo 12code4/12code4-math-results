@@ -1,0 +1,12 @@
+d=5 K=14 ranks="3 0 1 2 2 2 2 2 2 2  1 0 0 0 0 0 0 0 0 0 0"
+states (incl. root) = 5115449
+transitions with multiplicity = 40020545
+distinct (state,target) pairs = 36627540
+degree histogram (non-root): 0:0 1:0 2:0 3:889 4:12615 5:90681 6:402529 7:1124397 8:2130983 9:1353354 10:0  root deg 10
+build cpu seconds = 20.4
+a_n: 10 90 810 7130 61930 535050 4616410 39716090 341436410 2930816970 25147727450 215582292890
+dump written: out/z5-k14-2step.dump
+
+real	0m20.985s
+user	0m20.486s
+sys	0m0.317s

@@ -1,0 +1,13 @@
+# /tmp/run3/hbox 12 --auto --part 1 3 on lines 67-100 of undecided_sets_rev.txt (34 sets; SET k = 0-based index, global line = 67+k), hbox_check_claude.c at a28db4b, started 2026-12-14T02:24:29Z, cloud VM 4 cores
+SET 1 M 507 N=2^3[8]*3^2[9]*11^3[121]*13^6[169]*19^6[361]*23^3[45] order=23,2,3,11,13,19 totnodes=513276 OK nodes=128188 leaves=0 mirrorskip=22 t=28.58
+SET 4 M 507 N=2^3[8]*3^1[3]*13^8[169]*17^4[289]*19^3[361]*23^3[45] order=13,2,23,17,19,3 totnodes=31366 OK nodes=31366 leaves=0 mirrorskip=84 t=0.88
+SET 7 M 507 N=2^2[4]*3^1[3]*13^6[169]*17^6[289]*19^3[361]*23^3[45] order=17,2,23,13,19,3 totnodes=11385 OK nodes=11385 leaves=0 mirrorskip=144 t=0.25
+SET 10 M 506 N=2^7[128]*11^8[121]*13^3[169]*19^3[361]*23^4[23] order=11,23,2,13,19 totnodes=16057 OK nodes=1465 leaves=0 mirrorskip=60 t=1.01
+SET 13 M 506 N=2^7[128]*3^1[3]*11^9[121]*13^3[169]*17^3[289]*23^3[23] order=11,23,2,13,17,3 totnodes=1465 OK nodes=1465 leaves=0 mirrorskip=60 t=0.01
+SET 16 M 506 N=2^7[128]*3^1[3]*11^6[121]*13^3[169]*17^3[289]*19^3[361]*23^3[23] order=2,3,23,11,13,17,19 totnodes=25153 OK nodes=4673 leaves=0 mirrorskip=64 t=1.12
+SET 19 M 506 N=2^6[64]*11^8[121]*17^4[289]*19^3[361]*23^3[23] order=11,23,2,17,19 totnodes=17145 OK nodes=1465 leaves=0 mirrorskip=60 t=1.01
+SET 22 M 506 N=2^6[64]*11^7[121]*13^3[169]*17^4[289]*23^4[23] order=23,11,13,17,2 totnodes=521341 OK nodes=202237 leaves=0 mirrorskip=11 t=14.85
+SET 25 M 506 N=2^6[64]*3^1[3]*11^8[121]*13^3[169]*19^4[361]*23^3[23] order=11,23,2,13,19,3 totnodes=1465 OK nodes=1465 leaves=0 mirrorskip=60 t=0.01
+SET 28 M 506 N=2^6[64]*3^1[3]*11^8[121]*13^3[169]*17^3[289]*23^4[23] order=11,23,2,13,17,3 totnodes=1465 OK nodes=1465 leaves=0 mirrorskip=60 t=0.01
+SET 31 M 506 N=2^5[32]*11^7[121]*17^4[289]*19^3[361]*23^4[23] order=11,23,2,17,19 totnodes=422585 OK nodes=38201 leaves=0 mirrorskip=60 t=13.76
+# finished 2026-12-14T02:25:31Z rc=0 wall=62s

@@ -1,0 +1,6 @@
+g(9)>=12  S(3,2): n=9 M=1457 window start=2427451541832877273 (b0=2427451541832878001, 19 digits) relevant elements=193
+   exact h (ILP, HiGHS optimal) = 12; LP bound 12.000; (H1) holds: True; Lemma-H certificate min(no-hub 16, hub 12) = 12; claim g >= 12: HOLDS  (0.0s)
+g(10)>=14 K2,5: n=10 M=6059 window start=50401884072720604664530627644133377 (b0=50401884072720604664530627644136406, 35 digits) relevant elements=605
+   exact h (ILP, HiGHS optimal) = 14; LP bound 11.500; (H1) holds: True; Lemma-H certificate min(no-hub 15, hub 14) = 14; claim g >= 14: HOLDS  (0.0s)
+g(11)>=15 K2,5+2*79: n=11 M=6059 window start=50401884072720604664530627644133377 (b0=50401884072720604664530627644136406, 35 digits) relevant elements=3335
+   exact h (ILP, HiGHS optimal) = 15; LP bound 12.500; (H1) holds: True; Lemma-H certificate min(no-hub 16, hub 15) = 15; claim g >= 15: HOLDS  (0.2s)

@@ -1,0 +1,7 @@
+c_n(brute): 6 30 150 702 3222 14358 64014 281454 1238478 5407614 23623422
+lattice Z^3 kills 40501716 k 18 states 63450713 transitions 234160709 build_cpu 250.6s
+dumped
+
+real	4m13.523s
+user	4m6.721s
+sys	0m4.598s

@@ -1,0 +1,15 @@
+root degree 8, non-root degree <= 7
+dump z4k16.bin: 57807058 states, 320132342 transitions, LEVELS 2, threads 4, load 0.5 s
+it 0 CW-upper 1.116605335  (lower 1.116605335)  per-level 1.056695479  argmax 6169 deg 7  199.7 s
+it 1 CW-upper 1.074148883  (lower 1.074148883)  per-level 1.036411541  argmax 1 deg 7  99.6 s
+it 2 CW-upper 1.041799796  (lower 1.041799796)  per-level 1.020685944  argmax 1 deg 7  90.0 s
+it 3 CW-upper 1.022865600  (lower 1.022865600)  per-level 1.011368182  argmax 1 deg 7  132.0 s
+it 4 CW-upper 1.012337760  (lower 1.012337760)  per-level 1.006149969  argmax 1 deg 7  156.9 s
+it 5 CW-upper 1.006392085  (lower 1.006392085)  per-level 1.003190951  argmax 1 deg 7  131.9 s
+it 6 CW-upper 1.003039848  (lower 1.003039848)  per-level 1.001518771  argmax 1 deg 7  90.1 s
+it 7 CW-upper 1.001331029  (lower 1.001331029)  per-level 1.000665293  argmax 48074463 deg 1  91.5 s
+it 8 CW-upper 1.000488478  (lower 1.000488478)  per-level 1.000244209  argmax 48074463 deg 1  93.1 s
+it 9 CW-upper 1.000105409  (lower 1.000105409)  per-level 1.000052703  argmax 49032965 deg 1  79.2 s
+it 10 CW-upper 0.999941908  (lower 0.999941908)  per-level 0.999970953  argmax 49673633 deg 1  146.7 s
+BISECT lam 0.559000 CW 0.999941908 -> below  (1315 s total)
+it 0 CW-upper 1.002754043  (lower 1.002754043)  per-level 1.001376075  argmax 49672769 deg 1  145.7 s

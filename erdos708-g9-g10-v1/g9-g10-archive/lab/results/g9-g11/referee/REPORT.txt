@@ -1,0 +1,20 @@
+Fresh adversarial AI referee (Claude subagent, 2026-12-13, own code in this folder) of the
+g(9)/g(10)/g(11) relay checks.  Verdicts as returned by the referee (lead's transcription):
+
+- Relay lemma (finite form of Theorem SR/RY): if g(n-1) <= r and every n-set A in GS(M;r)
+  with max A = M has h <= r+2 on every window of length M, then g(n) <= r+2.  HOLDS [proved].
+- GS(L;r) tables and H_p tables: recomputed independently (ref_gs.py), HOLD.
+- TV enumeration: independent re-implementation (ref_tvenum.c) produced byte-identical residues
+  for (n,r,T) = (9,11,13), (10,12,14), (11,14,16).  HOLDS.
+- Demand-vector reduction (dedupe): coverage re-checked (dedupe_cover.py), HOLDS.
+- GX9 (n=9, r=11, T=13): own exact window solver (ref_hmax*.c) on all 1,126 representatives:
+  all h <= 12.  HOLDS.  => g(9) <= 13.
+- GX10 (n=10, r=12, T=14): all 9,719 representatives pass.  HOLDS.  => g(10) <= 14 if g(9) <= 12.
+- GX11 (n=11, r=14, T=16): 14,588 of 60,008 representatives checked by the referee (skewed to
+  M <= 198); partial only.  The lead's two checkers cover all (see JOURNAL).
+- Lower-bound witnesses rebuilt from the recipe in notes/large-n-lower-opus.md: HOLD.
+    g(9) >= 12: S(3,2), M = 1457, window start 2427451541832877273, h = 12.
+    g(10) >= 14: K_{2,5}, M = 6059, window start 50401884072720604664530627644133377, h = 14.
+    g(11) >= 15: K_{2,5} + 2*79, same window, h = 15.
+- Main finding: the g(10), g(11) chain is conditional on g(9) <= 12.  An unconditional chain needs
+  GX at (10,13,15) and (11,15,17); not run at referee time (the lead ran both afterwards).

@@ -1,0 +1,11 @@
+dump d16.bin: states 4520222 transitions 16741091 roots 1 edges-into-roots 0  deg hist: 0:12037 1:111086 2:440500 3:1104262 4:1806747 5:1045589 6:1
+lam = 1909/2000  LAM=[0.9544999999999999,0.95450000000000013]  L=[0.67013440625087206,0.67013440625087295]  theta=1-2^-20  hint=yes threads=4
+precompute 5.65 s
+condition states 4508184 (deg 1..5)  fails 4507302  (z_s<=0: 0)  Phi3=0 exactly (no positive z at depth 3): 882
+max rigorous bound/z_s = 1.000499845053 at state 4210347 (deg 1)
+max float dual Phi3/z_s = 1.000499845052 at state 4210347 ; max float primal/z_s = 1.000499845052
+max (rigorous - float dual)/dual = 2.52e-12 ; max (float dual - float primal)/dual = 7.34e-16
+ratio histogram: <.9 882 | <.99 0 | <.999 0 | <.9999 0 | <.99999 0 | <theta 0 | >=theta 4507302
+counts per state: Deval 4.0 l2 6.2 l1 224.3 wfill 581.2
+check time 388.1 s (86.1 us/state, 4 threads)
+VERDICT FAIL   runtime 393.8 s

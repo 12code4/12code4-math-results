@@ -21,6 +21,7 @@ Only published material is here. Every file was downloaded from the public Zenod
 | [`erdos708-v1/`](erdos708-v1/) | Erdős Problem #708: h ≤ 2n whenever max A ≥ 0.55 n² | 1 | 2026-12-06 | [10.5281/zenodo.24907369](https://doi.org/10.5281/zenodo.24907369) |
 | [`erdos708-v2/`](erdos708-v2/) | Erdős Problem #708: h ≤ 2n whenever max A ≥ n²/2 and n ≠ 15 | 2 | 2026-12-09 | [10.5281/zenodo.24997827](https://doi.org/10.5281/zenodo.24997827) |
 | [`erdos708-v3/`](erdos708-v3/) | Erdős Problem #708: h ≤ 2n whenever max A ≥ n²/2 | 3 | 2026-12-13 | [10.5281/zenodo.25140775](https://doi.org/10.5281/zenodo.25140775) |
+| [`erdos708-g9-g10-v1/`](erdos708-g9-g10-v1/) | g(9) = 12 and g(10) = 14 in Erdős Problem #708 | 1.0 | 2026-12-14 | [10.5281/zenodo.25205691](https://doi.org/10.5281/zenodo.25205691) |
 
 ## Erdős–Surányi window constant
 
@@ -35,6 +36,7 @@ Only published material is here. Every file was downloaded from the public Zenod
 |---|---|---|---|---|
 | [`hard-core-v1/`](hard-core-v1/) | Strong spatial mixing for the hard-core model on all eleven Archimedean lattices | 1 | 2026-12-05 | [10.5281/zenodo.24873474](https://doi.org/10.5281/zenodo.24873474) |
 | [`hard-core-v2/`](hard-core-v2/) | Strong spatial mixing for the hard-core model on the Archimedean lattices and on Z^3, ..., Z^6 (preprint, code and certificates) | 2 | 2026-12-12 | [10.5281/zenodo.25114434](https://doi.org/10.5281/zenodo.25114434) |
+| [`hard-core-v3/`](hard-core-v3/) | Strong spatial mixing for the hard-core model on the Archimedean lattices and on Z^3, ..., Z^6 (preprint, code and certificates) | 3 | 2026-12-13 | [10.5281/zenodo.25150243](https://doi.org/10.5281/zenodo.25150243) |
 | [`hard-square-3d-v1/`](hard-square-3d-v1/) | A diagonal transfer-matrix upper bound for the hard-core entropy of Z^3 | 1 | 2026-12-05 | [10.5281/zenodo.24859666](https://doi.org/10.5281/zenodo.24859666) |
 | [`hard-square-3d-v2/`](hard-square-3d-v2/) | A diagonal transfer-matrix upper bound for the hard-core entropy of Z^3 | 2 | 2026-12-12 | [10.5281/zenodo.25114483](https://doi.org/10.5281/zenodo.25114483) |
 
@@ -58,11 +60,13 @@ Only published material is here. Every file was downloaded from the public Zenod
 |---|---|---|---|---|
 | [`ice-3d-v1/`](ice-3d-v1/) | A certified upper bound for the ice entropy of the cubic lattice | 1 | 2026-12-05 | [10.5281/zenodo.24873314](https://doi.org/10.5281/zenodo.24873314) |
 | [`ice-3d-v2/`](ice-3d-v2/) | Certified bounds for the ice model on Z^3 | 2 | 2026-12-10 | [10.5281/zenodo.25037574](https://doi.org/10.5281/zenodo.25037574) |
+| [`ice-3d-v3/`](ice-3d-v3/) | Certified bounds for the ice model on Z^3 and Z^4 | 3 | 2026-12-13 | [10.5281/zenodo.25140792](https://doi.org/10.5281/zenodo.25140792) |
 | [`colouring-entropy-v1/`](colouring-entropy-v1/) | Certified bounds on the entropy of proper colourings of the honeycomb, square and kagome lattices | 1 | 2026-12-08 | [10.5281/zenodo.24987788](https://doi.org/10.5281/zenodo.24987788) |
 
 ## Large files that stay on Zenodo
 
 - `ice-3d-v2/`: `ice-z3-v2-lower-vectors.zip` (131 MB), https://zenodo.org/records/25037574/files/ice-z3-v2-lower-vectors.zip?download=1
+- `ice-3d-v3/`: the same `ice-z3-v2-lower-vectors.zip` (republished unchanged in version 3), https://zenodo.org/records/25140792/files/ice-z3-v2-lower-vectors.zip?download=1. Version 3 also republishes the other three version 2 files unchanged; they are in `ice-3d-v2/`.
 - `hard-square-3d-v2/`: `v76c3-it14.bin.gz` (288 MB), https://zenodo.org/records/25114483/files/v76c3-it14.bin.gz?download=1
 - `hard-square-3d-v2/`: `v58c2-packed.bin` (915 MB), https://zenodo.org/records/25114483/files/v58c2-packed.bin?download=1
 - `erdos708-v3/`: the full ancillary archive `erdos708-anc.tar.gz` (41 MB), https://zenodo.org/records/25140775/files/erdos708-anc.tar.gz?download=1. The folder here holds only the files that are new in version 3; the rest is identical to `erdos708-v2/erdos708-anc/`.

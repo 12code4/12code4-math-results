@@ -1,0 +1,6 @@
+kill_rank 01 lattice 3-12-12.lat k 40 policy 0 dmax 3 classes 6 bits 2 states 52510896 transitions 72995682
+dumped
+
+real	1m41.985s
+user	1m38.991s
+sys	0m2.301s

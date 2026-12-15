@@ -1,0 +1,38 @@
+# family j=1: rigorous sup <= 0.0824905952939662, best point 0.082490521670105, rel gap 8.93e-07, boxes 488, alive 430, 0.0s
+# family j=2: rigorous sup <= 0.0873620489460121, best point 0.0873619827516786, rel gap 7.58e-07, boxes 524, alive 457, 0.0s
+# family j=3: rigorous sup <= 0.0898889796835712, best point 0.0898889190218153, rel gap 6.75e-07, boxes 572, alive 493, 0.0s
+# family j=4: rigorous sup <= 0.0913795652361538, best point 0.0913794754029629, rel gap 9.83e-07, boxes 656, alive 556, 0.0s
+# family j=5: rigorous sup <= 0.0923291772380064, best point 0.0923290877318265, rel gap 9.69e-07, boxes 748, alive 625, 0.0s
+# family j=6: rigorous sup <= 0.0929649286068438, best point 0.0929648518825124, rel gap 8.25e-07, boxes 816, alive 676, 0.0s
+# family j=7: rigorous sup <= 0.0934047243551405, best point 0.0934046402007151, rel gap 9.01e-07, boxes 888, alive 730, 0.0s
+# family j=8: rigorous sup <= 0.0937153280063453, best point 0.0937152644750783, rel gap 6.78e-07, boxes 992, alive 808, 0.0s
+# family j=10: rigorous sup <= 0.0940962296713881, best point 0.09409614001961, rel gap 9.53e-07, boxes 1164, alive 937, 0.0s
+# family j=9: rigorous sup <= 0.0939372376225644, best point 0.0939371734825205, rel gap 6.83e-07, boxes 1084, alive 877, 0.0s
+# psi_bounds.py lam=2967/10000 q=97/50 Dmax=11 tol=1e-06 (python-flint arb, 80 bits)
+# alpha(1): closed form upper 0.0704119699600708; 1D B&B upper 0.0704120403693926 (closed-form value 0.0704119699600708)
+# family j=1: rigorous sup <= 0.0824905952939662, best point 0.082490521670105, rel gap 8.93e-07, boxes 488, alive 430, 0.0s
+# family j=2: rigorous sup <= 0.0873620489460121, best point 0.0873619827516786, rel gap 7.58e-07, boxes 524, alive 457, 0.0s
+# family j=3: rigorous sup <= 0.0898889796835712, best point 0.0898889190218153, rel gap 6.75e-07, boxes 572, alive 493, 0.0s
+# family j=4: rigorous sup <= 0.0913795652361538, best point 0.0913794754029629, rel gap 9.83e-07, boxes 656, alive 556, 0.0s
+# family j=5: rigorous sup <= 0.0923291772380064, best point 0.0923290877318265, rel gap 9.69e-07, boxes 748, alive 625, 0.0s
+# family j=6: rigorous sup <= 0.0929649286068438, best point 0.0929648518825124, rel gap 8.25e-07, boxes 816, alive 676, 0.0s
+# family j=7: rigorous sup <= 0.0934047243551405, best point 0.0934046402007151, rel gap 9.01e-07, boxes 888, alive 730, 0.0s
+# family j=8: rigorous sup <= 0.0937153280063453, best point 0.0937152644750783, rel gap 6.78e-07, boxes 992, alive 808, 0.0s
+# family j=10: rigorous sup <= 0.0940962296713881, best point 0.09409614001961, rel gap 9.53e-07, boxes 1164, alive 937, 0.0s
+# family j=9: rigorous sup <= 0.0939372376225644, best point 0.0939371734825205, rel gap 6.83e-07, boxes 1084, alive 877, 0.0s
+1 77418779706
+2 90699368708
+3 96055588643
+4 98833978372
+5 100472894519
+6 101517003957
+7 102216019979
+8 102699580518
+9 103041092844
+10 103285085048
+11 103459898654
+# total 0.5s
+
+real	0m0.526s
+user	0m0.891s
+sys	0m0.034s

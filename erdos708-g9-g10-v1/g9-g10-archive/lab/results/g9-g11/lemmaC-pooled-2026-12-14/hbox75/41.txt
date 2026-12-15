@@ -1,0 +1,2 @@
+ID 41 rc=0 secs=165 set: 589 817 961 1178 1271 1333 1558 1634 1763 (capped pre-pass, finished)
+SET 0 M 1763 N=2^3[8]*19^5[361]*31^6[961]*41^3[1681]*43^4[43] order=31,43,19,41,2 totnodes=1546619 OK nodes=1441339 leaves=0 mirrorskip=480 t=80.79

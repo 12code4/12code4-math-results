@@ -1,0 +1,3 @@
+d=1: xi_q(1) in [0.198130316822273914184989, 0.198130316822273914184989], P_1/2^40 = 0.1981303354214105638675392: PROVED alpha(1) <= P_1/2^40 (margin >= 1.85991e-8)
+j=2: PROVED sup Psi^(2) <= P_3/2^40 = 251692560454/2^40 ; boxes examined 2326129, deepest level 18, smallest log-slack of an accepted box 1.3277e-11, 149 s
+done

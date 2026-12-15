@@ -1,0 +1,13 @@
+d=5 K=14 ranks="9 1 3 5 7 5 7 5 7 4 9 5 7 1 3 1 3 1 3 0 0"
+states (incl. root) = 4422595
+transitions with multiplicity = 34252734
+distinct (state,target) pairs = 31322116
+degree histogram (non-root): 0:0 1:0 2:0 3:1390 4:17302 5:105843 6:403599 7:995012 8:1831579 9:1067869 10:0  root deg 10
+build cpu seconds = 18.3
+a_n: 10 90 810 7130
+dump written: out/tmp.dump
+
+real	0m18.603s
+user	0m18.310s
+sys	0m0.216s
+EXACT Collatz-Wielandt bound: growth <= 9814349969421307657 / 1152921504606846977 = 8.512591646704 (attained at state 1)

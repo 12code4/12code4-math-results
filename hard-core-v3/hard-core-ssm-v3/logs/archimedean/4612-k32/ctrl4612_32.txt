@@ -1,0 +1,4 @@
+dump f4612.bin: states 51914556 transitions 79207200, states by degree: 0:3506298 1:17609328 2:30798918 3:12
+weighted float rho 1.000053630423
+refine_passes 8
+max_i (A M x)_i / x_i ~ 1.000053653267 ; exact check A M x <= (1 - 2^-20) x on ALL states: FAIL

@@ -1,0 +1,2 @@
+ID 19 rc=0 secs=142 set: 1369 1591 1739 1849 2021 2738 3182 3478 3698 (capped pre-pass, finished)
+SET 0 M 3698 N=2^4[16]*37^8[1369]*43^7[1849]*47^3[2209] order=37,43,47,2 totnodes=1353395 OK nodes=1267251 leaves=0 mirrorskip=684 t=92.51

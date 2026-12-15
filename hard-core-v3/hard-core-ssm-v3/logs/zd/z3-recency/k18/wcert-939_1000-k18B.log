@@ -1,0 +1,8 @@
+dump d18B.bin: states 63450713 transitions 234160709, states by degree: 0:196244 1:1668665 2:6351489 3:15589524 4:25117192 5:14527598 6:1
+weighted float rho 1.000486963770
+refine_passes 1
+max_i (A M x)_i / x_i ~ 1.000486964592 ; exact check A M x <= (1 - 2^-20) x on ALL states: FAIL
+
+real	1m21.920s
+user	3m55.102s
+sys	0m2.293s

@@ -1,0 +1,2 @@
+# hbox commit a28db4b --auto T=12, line 2 of undecided_sets_rev.txt (SET 0); start 2026-12-14T03:17:54Z
+SET 0 M 529 N=2^2[4]*11^3[121]*13^3[169]*17^3[289]*23^6[529]*29^3[29] order=23,29,11,13,17,2 totnodes=1262124 OK nodes=937836 leaves=0 mirrorskip=264 t=26.56

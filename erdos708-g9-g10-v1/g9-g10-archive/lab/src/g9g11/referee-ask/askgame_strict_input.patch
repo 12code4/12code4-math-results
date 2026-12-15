@@ -1,0 +1,22 @@
+--- a/problems/erdos-708/src/g9g11/twoband/askgame_claude.cpp
++++ b/problems/erdos-708/src/g9g11/twoband/askgame_claude.cpp
+@@ -136,9 +136,17 @@
+     while(getline(cin,line)){
+         istringstream is(line); vector<string> w; string t; while(is>>t) w.push_back(t);
+         if(w.empty()||w[0][0]=='#') continue;
+-        size_t st=0; if(w[0]=="L") st=2; else if(!isdigit((unsigned char)w[0][0])) st=1;
+-        vector<long long> A; for(size_t i=st;i<w.size();i++) A.push_back(atoll(w[i].c_str()));
++        // strict input (referee 284-B-R): every number token all digits; "L M ..." needs M = max A; only
++        // "U" or "L" may lead; NREQ=k in the environment forces exactly k elements
++        auto digits=[](const string&t){ if(t.empty()||t.size()>12) return false; for(char ch:t) if(ch<'0'||ch>'9') return false; return true; };
++        size_t st=0; long long Mg=-1;
++        if(w[0]=="L"){ if(w.size()<2||!digits(w[1])){ fprintf(stderr,"bad line: %s\n",line.c_str()); return 2; } Mg=atoll(w[1].c_str()); st=2; }
++        else if(w[0]=="U") st=1;
++        vector<long long> A;
++        for(size_t i=st;i<w.size();i++){ if(!digits(w[i])){ fprintf(stderr,"bad token in: %s\n",line.c_str()); return 2; } A.push_back(atoll(w[i].c_str())); }
+         sort(A.begin(),A.end());
++        { const char*nr=getenv("NREQ"); int k=nr?atoi(nr):0;
++          if((k>0 && (int)A.size()!=k) || (Mg>=0 && (A.empty() || Mg!=A.back()))){ fprintf(stderr,"bad set: %s\n",line.c_str()); return 2; } }
+         for(size_t i=1;i<A.size();i++) if(A[i]==A[i-1]){ fprintf(stderr,"repeated element in: %s\n",line.c_str()); return 2; }
+         if(A.empty()||A[0]<2){ fprintf(stderr,"bad set: %s\n",line.c_str()); return 2; }
+         M=A.back(); np=0;

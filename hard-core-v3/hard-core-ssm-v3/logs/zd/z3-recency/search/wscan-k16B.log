@@ -1,0 +1,8 @@
+dump d16B.bin: states 4520222 transitions 16741091, states by degree: 0:12037 1:111086 2:440500 3:1104262 4:1806747 5:1045589 6:1
+scan q 1.770000 lam* 0.93438508
+scan q 1.790000 lam* 0.93520461
+scan q 1.810000 lam* 0.93482303
+
+real	0m58.261s
+user	3m28.224s
+sys	0m0.270s

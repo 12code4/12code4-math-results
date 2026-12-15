@@ -1,0 +1,5 @@
+mine: 63450713 states 234160709 transitions ; theirs: 63450713 states 234160709 transitions
+theirs: malformed rows/targets 0, transitions into state 0 (root) 0, zero multiplicities 0, duplicate (state,target) pairs 0
+root fingerprints after 24 rounds: mine 4f30bdb505ad9923 theirs 4f30bdb505ad9923 (equal)
+sorted fingerprint arrays: 0 positions differ ; 43723306 distinct fingerprints among 63450713 states
+RESULT: automata have identical multisets of depth-24 unfolding fingerprints

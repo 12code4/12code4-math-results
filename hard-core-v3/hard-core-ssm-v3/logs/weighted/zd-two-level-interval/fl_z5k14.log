@@ -1,0 +1,71 @@
+root degree 10, non-root degree <= 9
+dump z5k14.bin: 3964560 states, 27382155 transitions, LEVELS 2, threads 4, load 0.1 s
+it 0 CW-upper 1.082705991  (lower 1.082705991)  per-level 1.040531591  argmax 60532 deg 9  14.0 s
+it 1 CW-upper 1.056284918  (lower 1.056284918)  per-level 1.027757227  argmax 1 deg 9  7.4 s
+it 2 CW-upper 1.033799579  (lower 1.033799579)  per-level 1.016759352  argmax 1 deg 9  7.5 s
+it 3 CW-upper 1.019412182  (lower 1.019412182)  per-level 1.009659439  argmax 1 deg 9  7.4 s
+it 4 CW-upper 1.011453648  (lower 1.011453648)  per-level 1.005710519  argmax 1 deg 9  6.1 s
+it 5 CW-upper 1.007504857  (lower 1.007504857)  per-level 1.003745414  argmax 1 deg 9  5.7 s
+it 6 CW-upper 1.005744936  (lower 1.005744936)  per-level 1.002868354  argmax 1 deg 9  5.8 s
+it 7 CW-upper 1.005050221  (lower 1.005050221)  per-level 1.002521930  argmax 1 deg 9  6.2 s
+it 8 CW-upper 1.004809578  (lower 1.004809578)  per-level 1.002401904  argmax 1 deg 9  5.9 s
+it 9 CW-upper 1.004747213  (lower 1.004747213)  per-level 1.002370796  argmax 3175140 deg 3  5.0 s
+it 10 CW-upper 1.004724897  (lower 1.004724897)  per-level 1.002359665  argmax 3175140 deg 3  4.3 s
+it 11 CW-upper 1.004717200  (lower 1.004717200)  per-level 1.002355825  argmax 3063730 deg 3  4.0 s
+it 12 CW-upper 1.004714724  (lower 1.004714724)  per-level 1.002354590  argmax 3063730 deg 3  4.2 s
+it 13 CW-upper 1.004714074  (lower 1.004714074)  per-level 1.002354266  argmax 3007401 deg 5  4.0 s
+it 14 CW-upper 1.004713868  (lower 1.004713868)  per-level 1.002354163  argmax 3007401 deg 5  4.1 s
+it 15 CW-upper 1.004713816  (lower 1.004713816)  per-level 1.002354137  argmax 3 deg 9  4.6 s
+it 16 CW-upper 1.004713801  (lower 1.004713801)  per-level 1.002354130  argmax 2 deg 9  4.9 s
+it 17 CW-upper 1.004713794  (lower 1.004713794)  per-level 1.002354126  argmax 2 deg 9  4.6 s
+it 18 CW-upper 1.004713790  (lower 1.004713790)  per-level 1.002354124  argmax 2 deg 9  6.5 s
+it 19 CW-upper 1.004713789  (lower 1.004713789)  per-level 1.002354124  argmax 3092928 deg 5  9.0 s
+it 20 CW-upper 1.004713789  (lower 1.004713789)  per-level 1.002354123  argmax 3086853 deg 4  4.2 s
+it 21 CW-upper 1.004713789  (lower 1.004713789)  per-level 1.002354123  argmax 3086853 deg 4  7.1 s
+it 22 CW-upper 1.004713789  (lower 1.004713789)  per-level 1.002354123  argmax 3175180 deg 3  6.6 s
+it 23 CW-upper 1.004713789  (lower 1.004713789)  per-level 1.002354123  argmax 3580374 deg 5  6.6 s
+it 24 CW-upper 1.004713789  (lower 1.004713789)  per-level 1.002354123  argmax 3255008 deg 5  4.7 s
+BISECT lam 0.395000 CW 1.004713789 -> above  (151 s total)
+it 0 CW-upper 1.064816150  (lower 1.064816150)  per-level 1.031899293  argmax 31914 deg 9  31.1 s
+it 1 CW-upper 1.038777468  (lower 1.038777468)  per-level 1.019204331  argmax 1 deg 9  7.5 s
+it 2 CW-upper 1.016590291  (lower 1.016590291)  per-level 1.008261023  argmax 1 deg 9  7.7 s
+it 3 CW-upper 1.002392067  (lower 1.002392067)  per-level 1.001195319  argmax 1 deg 9  7.4 s
+it 4 CW-upper 0.994538172  (lower 0.994538172)  per-level 0.997265347  argmax 1 deg 9  6.0 s
+BISECT lam 0.387500 CW 0.994538172 -> below  (211 s total)
+it 0 CW-upper 1.002908730  (lower 1.002908730)  per-level 1.001453309  argmax 1 deg 9  5.4 s
+it 1 CW-upper 0.999006865  (lower 0.999006865)  per-level 0.999503309  argmax 1 deg 9  5.4 s
+BISECT lam 0.391250 CW 0.999006865 -> below  (222 s total)
+it 0 CW-upper 1.003439759  (lower 1.003439759)  per-level 1.001718403  argmax 3852806 deg 6  5.6 s
+it 1 CW-upper 1.001480698  (lower 1.001480698)  per-level 1.000740075  argmax 3092928 deg 5  6.0 s
+it 2 CW-upper 1.000810939  (lower 1.000810939)  per-level 1.000405387  argmax 3092928 deg 5  6.1 s
+it 3 CW-upper 1.000609401  (lower 1.000609401)  per-level 1.000304654  argmax 3175140 deg 3  5.9 s
+it 4 CW-upper 1.000549105  (lower 1.000549105)  per-level 1.000274515  argmax 3175180 deg 3  5.2 s
+it 5 CW-upper 1.000527695  (lower 1.000527695)  per-level 1.000263813  argmax 3063730 deg 3  4.6 s
+it 6 CW-upper 1.000521516  (lower 1.000521516)  per-level 1.000260724  argmax 3239656 deg 4  3.9 s
+it 7 CW-upper 1.000519960  (lower 1.000519960)  per-level 1.000259946  argmax 3702686 deg 4  4.0 s
+it 8 CW-upper 1.000519504  (lower 1.000519504)  per-level 1.000259718  argmax 3229094 deg 5  4.0 s
+it 9 CW-upper 1.000519351  (lower 1.000519351)  per-level 1.000259642  argmax 3229429 deg 6  4.4 s
+it 10 CW-upper 1.000519317  (lower 1.000519317)  per-level 1.000259625  argmax 1937714 deg 8  4.5 s
+it 11 CW-upper 1.000519302  (lower 1.000519302)  per-level 1.000259617  argmax 4 deg 9  4.5 s
+it 12 CW-upper 1.000519295  (lower 1.000519295)  per-level 1.000259614  argmax 2959841 deg 7  4.5 s
+it 13 CW-upper 1.000519292  (lower 1.000519292)  per-level 1.000259612  argmax 3852758 deg 6  4.8 s
+it 14 CW-upper 1.000519290  (lower 1.000519290)  per-level 1.000259611  argmax 3224552 deg 5  4.5 s
+it 15 CW-upper 1.000519290  (lower 1.000519290)  per-level 1.000259611  argmax 3081869 deg 5  4.1 s
+it 16 CW-upper 1.000519290  (lower 1.000519290)  per-level 1.000259611  argmax 2846030 deg 7  3.7 s
+it 17 CW-upper 1.000519290  (lower 1.000519290)  per-level 1.000259611  argmax 3476953 deg 6  3.7 s
+it 18 CW-upper 1.000519290  (lower 1.000519290)  per-level 1.000259611  argmax 3782120 deg 5  3.5 s
+it 19 CW-upper 1.000519290  (lower 1.000519290)  per-level 1.000259611  argmax 3782506 deg 5  3.1 s
+BISECT lam 0.393125 CW 1.000519290 -> above  (313 s total)
+it 0 CW-upper 1.001176965  (lower 1.001176965)  per-level 1.000588309  argmax 3852806 deg 6  6.0 s
+it 1 CW-upper 0.999374857  (lower 0.999374857)  per-level 0.999687380  argmax 1 deg 9  5.8 s
+BISECT lam 0.392188 CW 0.999374857 -> below  (324 s total)
+it 0 CW-upper 1.000500118  (lower 1.000500118)  per-level 1.000250028  argmax 3092928 deg 5  6.1 s
+it 1 CW-upper 0.999777923  (lower 0.999777923)  per-level 0.999888955  argmax 3092928 deg 5  6.2 s
+BISECT lam 0.392656 CW 0.999777923 -> below  (337 s total)
+it 0 CW-upper 1.000362639  (lower 1.000362639)  per-level 1.000181303  argmax 3175049 deg 3  5.9 s
+it 1 CW-upper 1.000114128  (lower 1.000114128)  per-level 1.000057063  argmax 3175180 deg 3  6.1 s
+it 2 CW-upper 1.000031264  (lower 1.000031264)  per-level 1.000015632  argmax 3175180 deg 3  5.5 s
+it 3 CW-upper 1.000004276  (lower 1.000004276)  per-level 1.000002138  argmax 3073560 deg 3  4.7 s
+it 4 CW-upper 0.999997509  (lower 0.999997509)  per-level 0.999998754  argmax 3613358 deg 4  7.3 s
+BISECT lam 0.392891 CW 0.999997509 -> below  (366 s total)
+RESULT LEVELS 2: lam* in [0.392891, 0.393125]

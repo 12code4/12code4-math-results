@@ -1,0 +1,2 @@
+ID 39 rc=0 secs=2 set: 289 323 361 391 437 578 646 722 782 (capped pre-pass, finished)
+SET 0 M 782 N=2^4[16]*17^8[289]*19^7[361]*23^3[529] order=17,19,23,2 totnodes=52491 OK nodes=52491 leaves=0 mirrorskip=144 t=0.65

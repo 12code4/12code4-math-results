@@ -1,0 +1,58 @@
+OWN SMALL-RANGE SEARCH FOR g(9) <= 12, 13 <= M <= 164: RESULT  (Claude subagent, 2026-12-13)
+Rules and proofs: NOTES.txt.  Machine: cloud container, 4 cores shared with other jobs (load 6-7),
+at most 2 cores used.  Lab commit at run time 95d7ddd (new code not yet committed).
+Search source sha256 117fab58ece3ecaf4b0b3cd6a5f9084a83c6f3cdf989b2b80fe08c0c55fa013c
+(src/g9g11/g9small_search_claude.c, built cc -O2), run "g9small 13 164" (defaults: n = 9, T = 12,
+g-table 1,2,4,5,6,8,9,11, gmax = 4).
+
+1. SEARCH  [verified, exhaustive under the lemmas of NOTES.txt; one implementation]
+   M range    DFS nodes      leaves  distinct (M,e)  antichain  search CPU
+   13- 40         8,262        367        365           358          2.2 s
+   41- 80       500,012      2,822      2,787         2,539         41.6 s
+   81-120     5,782,280      1,336      1,327         1,209        177.4 s
+  121-164    26,399,106         99         99            99        469.6 s
+   13-164    32,689,660      4,624      4,578         4,205        690.8 s  (701 s wall, 1 core)
+   Per-M statistics: search_stats_13_164.txt.  Leaves: leaves_13_164.txt
+   (sha256 33e5fd82b0c23d79dbaac380d37065ced072b62b8b24533a1a3a1f0d27c0e49e).
+   For 33 values of M (M prime) nothing is searched; 59 of the 152 M have no leaf.  A leaf is only "not
+   certified by the cheap rules"; it is NOT claimed to be a counterexample.
+   For comparison (third party, not used): 1060 + 48 + 10 + 9 = 1127 leaves with other rules.
+
+2. EXACT CHECK OF THE LEAVES (Lemma DOM: h depends only on (M, e))
+   g7f_window2 12 on all 4,578 distinct (M, e): 4,578 OK, 0 FAIL, 0 CAP, 210 s
+       [verified; g7fw2_T12_all_distinct.txt].  (Also on the 10,376 distinct (M, e) of a weaker
+       preliminary run with gmax = 2, a superset: all OK.)
+   hexact dec 12 on the antichain (4,205 maximal (M, e), leaves_antichain_sets.txt):
+       4,205 OK, 0 FAIL [verified; hexact_T12_antichain.txt].  Two processes (forward and
+       reversed order), 13:09-14:37 UTC, about 2 core-hours on the loaded machine; slowest sets
+       ~1.1e6 nodes (88 <= M <= 120).  By Lemma DOM this covers all 4,578 distinct (M, e).
+   No FAIL anywhere.
+
+3. VALIDATION  [verified; validation.txt]
+   Brute force = every k-set with max M <= Mmax, exact max-window h by "hexact max" on every
+   distinct demand vector.  In a "world" with Mmax fixed, G_k(Mmax) (the brute-force maxima) are
+   valid bounds for g(k) restricted to windows of length <= Mmax, so the search can be run with
+   -g G_1..G_{n-1} and thresholds T where sets with h >= T+1 really exist, and every rule is
+   active (with the real table at T = 12 no set has h >= 13, so a comparison there is vacuous).
+   Worlds: Mmax = 18, n = 5..9, T = 3..n+2 (table 1,2,3,4,6,7,8,9; G_9(18) = 10) and
+           Mmax = 26, n = 5, T = 3..6 (table 1,2,3,5; G_5(26) = 6).
+   Checks per (world, T): (1) every set with h >= T+1 is a leaf of the -nosat run; (2) every such
+   set satisfying SAT1, SAT2 (re-implemented in Python) is a leaf of the default run; (3) for every
+   such set (random sample of 400 when more), the maximal-sum set B in F(A) is again bad and
+   saturated (Lemma SAT on data).
+   Result: 39 of 39 (world, T) pairs PASS; e.g. n = 9, T = 9: 91 bad sets, 83 saturated, all
+   leaves; n = 9, T = 8: 7,124 bad, 828 saturated, all leaves; n = 5, T = 5 at Mmax = 26: 9 bad,
+   all leaves.  Real-world statement at T = 12 for M <= 18: every 9-set has h <= 10 [verified,
+   brute force].
+   Mutation tests (validation must fail on unsound variants): the GAP-1 slot error (cap
+   q <= M/(u+1) for every piece, i.e. ignoring the earlier pieces' positions) is caught in 3
+   worlds (1 to 83 bad sets lost); a false table g(4) <= 4 is caught (5 bad sets lost).
+   Limits: the ELEM/C1 rule (T - g(n-1) >= 1) is active only in the n = 5, Mmax = 18 world
+   (2 bad sets) and at T = 5, Mmax = 26 it is inactive (G_4(26) = 5); every other rule is
+   exercised with hundreds to thousands of bad sets.
+
+4. STATUS OF THE CLAIM
+   Every leaf is OK under both exact programs, so: h(A, I) <= 12 for every 9-set A with
+   13 <= max A = M <= 164 and every window I of length M [verified, exhaustive search + exact
+   window check by two programs; conditional on g(7) <= 9, g(8) <= 11 and g(3..6); one search
+   implementation, unrefereed; resting on the lemmas of NOTES.txt].  It is not upgraded to [proved] here.

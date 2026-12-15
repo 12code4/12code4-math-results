@@ -1,0 +1,27 @@
+root degree 12, non-root degree <= 11
+dump z6k14.bin: 4360800 states, 33137172 transitions, LEVELS 2, threads 1, load 1.1 s
+it 0 CW-upper 1.001754419  (lower 1.001754419)  per-level 1.000876825  argmax 3220443 deg 8  33.2 s
+it 1 CW-upper 1.000376782  (lower 1.000376782)  per-level 1.000188373  argmax 1 deg 11  34.8 s
+it 2 CW-upper 0.999854814  (lower 0.999854814)  per-level 0.999927404  argmax 1 deg 11  36.8 s
+it 3 CW-upper 0.999672479  (lower 0.999672479)  per-level 0.999836226  argmax 1 deg 11  34.1 s
+it 4 CW-upper 0.999614974  (lower 0.999614974)  per-level 0.999807468  argmax 1 deg 11  26.3 s
+it 5 CW-upper 0.999598587  (lower 0.999598587)  per-level 0.999799273  argmax 1 deg 11  21.4 s
+it 6 CW-upper 0.999594378  (lower 0.999594378)  per-level 0.999797168  argmax 1 deg 11  22.5 s
+it 7 CW-upper 0.999593435  (lower 0.999593435)  per-level 0.999796697  argmax 3371642 deg 5  21.6 s
+it 8 CW-upper 0.999593216  (lower 0.999593216)  per-level 0.999796588  argmax 4042097 deg 8  20.6 s
+it 9 CW-upper 0.999593165  (lower 0.999593165)  per-level 0.999796562  argmax 1309185 deg 8  27.2 s
+it 10 CW-upper 0.999593148  (lower 0.999593148)  per-level 0.999796553  argmax 1309185 deg 8  27.9 s
+it 11 CW-upper 0.999593144  (lower 0.999593144)  per-level 0.999796551  argmax 2 deg 11  30.6 s
+it 12 CW-upper 0.999593142  (lower 0.999593142)  per-level 0.999796550  argmax 2595649 deg 10  26.1 s
+it 13 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 2595649 deg 10  25.2 s
+it 14 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 3143251 deg 10  23.2 s
+it 15 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 3474266 deg 8  20.2 s
+it 16 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 3874737 deg 7  18.7 s
+it 17 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 3722219 deg 8  17.6 s
+it 18 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 3371577 deg 6  15.6 s
+it 19 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 3166284 deg 8  15.9 s
+it 20 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 4159581 deg 8  15.5 s
+it 21 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 2425713 deg 7  15.2 s
+it 22 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 2688754 deg 6  14.9 s
+it 23 CW-upper 0.999593141  (lower 0.999593141)  per-level 0.999796550  argmax 499142 deg 8  16.0 s
+FINAL lam 0.303200 LEVELS 2 CW-upper 0.999593141 of the saved z (per level 0.999796550) total 563.0 s

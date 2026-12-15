@@ -1,0 +1,12 @@
+n=16 unsplit_peak_log2=22.510 runs=1 A=[] B=[] peak_run_elems=5971968 (0.04 GiB) work_elems=4.601e+07
+iter 0: sector 8  upper^(1/n) <= 2.639496076396  lower^(1/n) ~ 2.425983763483
+iter 1: sector 8  upper^(1/n) <= 2.555144011053  lower^(1/n) ~ 2.541623357370
+iter 2: sector 8  upper^(1/n) <= 2.552559980364  lower^(1/n) ~ 2.551662884368
+iter 3: sector 8  upper^(1/n) <= 2.552406725217  lower^(1/n) ~ 2.552346367690
+iter 4: sector 8  upper^(1/n) <= 2.552395870719  lower^(1/n) ~ 2.552391841151
+iter 5: sector 8  upper^(1/n) <= 2.552395133205  lower^(1/n) ~ 2.552394864786
+iter 6: sector 8  upper^(1/n) <= 2.552395083777  lower^(1/n) ~ 2.552395065910
+iter 7: sector 8  upper^(1/n) <= 2.552395080480  lower^(1/n) ~ 2.552395079290
+iter 8: sector 8  upper^(1/n) <= 2.552395080260  lower^(1/n) ~ 2.552395080181
+iter 9: sector 8  upper^(1/n) <= 2.552395080246  lower^(1/n) ~ 2.552395080240
+converged: rho(T)^(1/16) rounded up to 10 decimals = 2.5523950803

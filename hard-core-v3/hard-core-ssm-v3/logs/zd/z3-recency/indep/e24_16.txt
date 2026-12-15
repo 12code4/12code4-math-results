@@ -1,0 +1,16 @@
+rule entry24: turn {'S': 3, 'F2': 0, 'B2': 1, 'F3': 2, 'B3': 2, 'O': 2}  straight {'S': 1, 'F2': 0, 'B2': 0, 'F3': 0, 'B3': 0, 'O': 0, 'P': 0}
+selftest (canon complete invariant, step_fn equivariant) ok  [0.2 s]
+(ii) lumped suffix automaton
+  K = 16
+    states (incl. root)        : 4520956
+    transitions (state,target) : 17044252
+    sum of multiplicities      : 17062963
+    out-degree multiset        : 0:9007, 1:89033, 2:397508, 3:1076776, 4:1794575, 5:1154056, 6:1
+    max stored length          : 15
+    a_n, n = 1..16            : [6, 30, 150, 702, 3222, 14406, 64638, 286830, 1274094, 5623494, 24836574, 109252542, 480794238, 2110009182, 9267389334, 40655823246]
+    Perron eigenvalue (power it, 102 its): 4.3889492215   [Collatz-Wielandt on support: 4.388949 .. 4.388949]
+    time                       : 228.0 s
+
+real	3m49.342s
+user	4m2.603s
+sys	0m12.536s

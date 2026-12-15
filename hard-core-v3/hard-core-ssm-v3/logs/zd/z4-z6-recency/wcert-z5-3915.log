@@ -1,0 +1,4 @@
+dump z5r14.bin: states 3964560 transitions 27382155, states by degree: 0:0 1:0 2:0 3:1641 4:22490 5:130579 6:426784 7:1015822 8:1569825 9:797418 10:1
+weighted float rho 0.998967730712
+refine_passes 1
+max_i (A M x)_i / x_i ~ 0.998967730714 ; exact check A M x <= (1 - 2^-20) x on ALL states: PASS

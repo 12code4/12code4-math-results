@@ -1,0 +1,7 @@
+w3cert: dump d16.bin: states 4520222 transitions 16741091 roots 1 bad-edges(incl. into roots) 0 bad-z 0
+lambda_hi 0.95380000000000009 L [0.66977619423670509, 0.6697761942367052] grid 2^-16 (219475 points) theta = 1-2^-20  NU0 0
+float breakpoints 2.6 s
+condition states 4508184  Phi3 = 0 exactly 882  mu-retries 0
+ratio histogram: <.99 0 | <.999 0 | <.9999 4507302 | <.99999 0 | <=theta 0 | FAIL 0
+max rigorous bound/z_s = 0.999507643651 at state 3999012
+VERDICT PASS  failing states 0  (wall 110.2 s)

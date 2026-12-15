@@ -1,0 +1,2 @@
+ID 50 rc=0 secs=31 set: 841 899 961 1073 1682 1798 1922 2146 2294 (capped pre-pass, finished)
+SET 0 M 2294 N=2^5[32]*29^8[841]*31^7[961]*37^3[1369] order=29,31,37,2 totnodes=517899 OK nodes=405003 leaves=0 mirrorskip=420 t=22.98

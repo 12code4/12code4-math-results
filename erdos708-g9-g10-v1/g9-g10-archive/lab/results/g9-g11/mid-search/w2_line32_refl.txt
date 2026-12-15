@@ -1,0 +1,3 @@
+# g7fw2 (5e03aca, /tmp/g7fw2) T=12 --refl --cap 100000000000 on line 32 of undecided_D_rev.txt; start 2026-12-14T06:56:57Z
+# restarted after container reboot (first run killed ~07:16Z, no verdict after ~19 min); restart 2026-12-14T07:19:44Z
+# refl run not restarted: this build's usage line lists no --refl option

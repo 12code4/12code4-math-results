@@ -1,0 +1,6 @@
+supcert: lambda = 47/50 = 0.9400000000, theta = 1 - 2^-20, nst = 63450713, ntr = 234160709, H grid 113590 pts, Gamma grid 63571 pts (step 2^-14)
+integer vector: Z = rint(z * 2^48), max Z = 277390668374945, min positive Z (non-root) = 16533772, max/min+ = 16777216.256215
+checked states: 63254468   zero-Z failures: 0   overflow failures: 0   mu-refined: 1714269 (passed after refinement: 1714269)
+max_s mu*Gamma_ub/(theta z_s) = 0.999449972    max_s mu*Gamma_ub/z_s = 0.999449019
+PASS: 0 failing states   (wall 79.9 s)
+exit 0

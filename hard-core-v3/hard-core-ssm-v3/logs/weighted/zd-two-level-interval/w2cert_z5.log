@@ -1,0 +1,10 @@
+  .. state 1048576, 449 s
+  .. state 2097152, 875 s
+  .. state 3145728, 1296 s
+dump z5k14.bin: states 3964560 transitions 27382155 roots 1 bad-edges(incl. into roots) 0 bad-z 0
+root degree 10; interval: yes (log(lam_hi/lam_lo) <= 0.0033150610494530313, log(1+lam_lo) <= 0.33038230198380847)
+lambda_hi 0.39280000000000004 L [0.3313161094718422, 0.33131610947184226] grid 2^-14 (48857 points) theta = 1-2^-20
+condition states 3964559  Phi2 = 0 exactly 0  mu-retries 0  B&B nodes 1533400624
+ratio histogram: <.99 0 | <.999 0 | <.9999 3964559 | <.99999 0 | <=theta 0 | FAIL 0
+max rigorous bound/z_s = 0.999791601442 at state 2312589
+VERDICT PASS  failing states 0  (wall 1625.4 s)

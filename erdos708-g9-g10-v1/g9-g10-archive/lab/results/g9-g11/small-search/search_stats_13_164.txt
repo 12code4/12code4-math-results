@@ -1,0 +1,152 @@
+S M=13 ELEM(M) kills all
+S M=14 nodes=1 sat2node=0 c1node=0 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=15 nodes=1 sat2node=0 c1node=0 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=16 nodes=6 sat2node=0 c1node=5 c2node=1 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=17 ELEM(M) kills all
+S M=18 nodes=11 sat2node=0 c1node=12 c2node=3 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=19 ELEM(M) kills all
+S M=20 nodes=69 sat2node=6 c1node=8 c2node=0 leaves_dfs=5 sat2=0 cert=0 out=5 secs=0.02
+S M=21 nodes=16 sat2node=5 c1node=35 c2node=16 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=22 nodes=1 sat2node=0 c1node=7 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=23 ELEM(M) kills all
+S M=24 nodes=123 sat2node=26 c1node=51 c2node=16 leaves_dfs=10 sat2=1 cert=0 out=9 secs=0.03
+S M=25 nodes=98 sat2node=54 c1node=84 c2node=45 leaves_dfs=6 sat2=1 cert=4 out=1 secs=0.02
+S M=26 nodes=1 sat2node=0 c1node=9 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=27 nodes=213 sat2node=140 c1node=133 c2node=69 leaves_dfs=17 sat2=4 cert=7 out=6 secs=0.03
+S M=28 nodes=709 sat2node=433 c1node=104 c2node=82 leaves_dfs=81 sat2=21 cert=38 out=22 secs=0.13
+S M=29 ELEM(M) kills all
+S M=30 nodes=1031 sat2node=594 c1node=97 c2node=16 leaves_dfs=190 sat2=55 cert=56 out=79 secs=0.51
+S M=31 ELEM(M) kills all
+S M=32 nodes=1128 sat2node=679 c1node=121 c2node=18 leaves_dfs=204 sat2=63 cert=111 out=30 secs=0.34
+S M=33 nodes=64 sat2node=67 c1node=269 c2node=64 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=34 nodes=1 sat2node=0 c1node=12 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=35 nodes=1078 sat2node=888 c1node=532 c2node=156 leaves_dfs=154 sat2=54 cert=75 out=25 secs=0.16
+S M=36 nodes=1667 sat2node=1602 c1node=752 c2node=194 leaves_dfs=269 sat2=96 cert=99 out=74 secs=0.41
+S M=37 ELEM(M) kills all
+S M=38 nodes=1 sat2node=0 c1node=14 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=39 nodes=128 sat2node=217 c1node=685 c2node=127 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=40 nodes=1915 sat2node=2529 c1node=1527 c2node=474 leaves_dfs=223 sat2=61 cert=46 out=116 secs=0.48
+S M=41 ELEM(M) kills all
+S M=42 nodes=2448 sat2node=3524 c1node=1951 c2node=439 leaves_dfs=449 sat2=152 cert=119 out=178 secs=0.91
+S M=43 ELEM(M) kills all
+S M=44 nodes=2285 sat2node=4564 c1node=1443 c2node=2045 leaves_dfs=229 sat2=66 cert=154 out=9 secs=0.22
+S M=45 nodes=4431 sat2node=7580 c1node=2248 c2node=1857 leaves_dfs=735 sat2=250 cert=172 out=313 secs=1.47
+S M=46 nodes=1 sat2node=0 c1node=14 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=47 ELEM(M) kills all
+S M=48 nodes=5237 sat2node=10539 c1node=3973 c2node=1206 leaves_dfs=774 sat2=272 cert=259 out=243 secs=1.47
+S M=49 nodes=4283 sat2node=10123 c1node=4188 c2node=1398 leaves_dfs=234 sat2=69 cert=157 out=8 secs=0.40
+S M=50 nodes=6787 sat2node=17630 c1node=5991 c2node=1774 leaves_dfs=556 sat2=207 cert=234 out=115 secs=0.92
+S M=51 nodes=910 sat2node=3918 c1node=4999 c2node=428 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=52 nodes=7495 sat2node=26244 c1node=12160 c2node=2814 leaves_dfs=252 sat2=101 cert=149 out=2 secs=0.20
+S M=53 ELEM(M) kills all
+S M=54 nodes=12816 sat2node=38238 c1node=15225 c2node=3438 leaves_dfs=834 sat2=314 cert=431 out=89 secs=1.18
+S M=55 nodes=13767 sat2node=44451 c1node=18607 c2node=3897 leaves_dfs=458 sat2=198 cert=238 out=22 secs=0.36
+S M=56 nodes=21925 sat2node=71432 c1node=26263 c2node=5073 leaves_dfs=1684 sat2=755 cert=825 out=104 secs=1.78
+S M=57 nodes=5173 sat2node=31501 c1node=23501 c2node=1085 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04
+S M=58 nodes=1 sat2node=0 c1node=19 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=59 ELEM(M) kills all
+S M=60 nodes=11576 sat2node=33411 c1node=10879 c2node=2731 leaves_dfs=1314 sat2=546 cert=538 out=230 secs=2.21
+S M=61 ELEM(M) kills all
+S M=62 nodes=1 sat2node=0 c1node=15 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=63 nodes=11414 sat2node=35589 c1node=10537 c2node=2629 leaves_dfs=1516 sat2=642 cert=591 out=283 secs=2.72
+S M=64 nodes=13725 sat2node=47833 c1node=13640 c2node=2965 leaves_dfs=1608 sat2=712 cert=833 out=63 secs=1.89
+S M=65 nodes=13734 sat2node=60966 c1node=17307 c2node=4508 leaves_dfs=571 sat2=171 cert=400 out=0 secs=0.43
+S M=66 nodes=20229 sat2node=88402 c1node=18371 c2node=9050 leaves_dfs=1382 sat2=514 cert=833 out=35 secs=0.88
+S M=67 ELEM(M) kills all
+S M=68 nodes=15949 sat2node=99736 c1node=33520 c2node=3167 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.09
+S M=69 nodes=1 sat2node=0 c1node=22 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=70 nodes=37318 sat2node=163052 c1node=39276 c2node=10791 leaves_dfs=3349 sat2=1363 cert=1693 out=293 secs=4.31
+S M=71 ELEM(M) kills all
+S M=72 nodes=38797 sat2node=180502 c1node=47291 c2node=7983 leaves_dfs=3296 sat2=1297 cert=1813 out=186 secs=5.11
+S M=73 ELEM(M) kills all
+S M=74 nodes=1 sat2node=0 c1node=19 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=75 nodes=37660 sat2node=175816 c1node=48262 c2node=8282 leaves_dfs=2965 sat2=1123 cert=1611 out=231 secs=4.87
+S M=76 nodes=31511 sat2node=207429 c1node=73052 c2node=3010 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.17
+S M=77 nodes=60362 sat2node=306114 c1node=93202 c2node=13286 leaves_dfs=2321 sat2=1092 cert=1164 out=65 secs=1.58
+S M=78 nodes=70948 sat2node=384510 c1node=111045 c2node=16184 leaves_dfs=2251 sat2=881 cert=1344 out=26 secs=1.64
+S M=79 ELEM(M) kills all
+S M=80 nodes=49227 sat2node=224410 c1node=57478 c2node=13225 leaves_dfs=4474 sat2=2068 cert=2079 out=327 secs=6.66
+S M=81 nodes=49298 sat2node=244972 c1node=64642 c2node=12930 leaves_dfs=3720 sat2=1752 cert=1914 out=54 secs=4.36
+S M=82 nodes=1 sat2node=0 c1node=20 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=83 ELEM(M) kills all
+S M=84 nodes=66624 sat2node=350355 c1node=87875 c2node=16801 leaves_dfs=6271 sat2=3082 cert=2980 out=209 secs=7.76
+S M=85 nodes=54224 sat2node=367562 c1node=102572 c2node=22247 leaves_dfs=943 sat2=324 cert=619 out=0 secs=0.76
+S M=86 nodes=1 sat2node=0 c1node=21 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=87 nodes=1 sat2node=0 c1node=28 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=88 nodes=90644 sat2node=563155 c1node=123486 c2node=36482 leaves_dfs=4775 sat2=2454 cert=2190 out=131 secs=3.53
+S M=89 ELEM(M) kills all
+S M=90 nodes=101182 sat2node=662084 c1node=138887 c2node=31325 leaves_dfs=7119 sat2=3433 cert=3427 out=259 secs=9.49
+S M=91 nodes=97303 sat2node=678897 c1node=148432 c2node=30021 leaves_dfs=3139 sat2=1523 cert=1600 out=16 secs=2.15
+S M=92 nodes=5502 sat2node=57196 c1node=46828 c2node=2053 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.06
+S M=93 nodes=1 sat2node=0 c1node=27 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.01
+S M=94 nodes=1 sat2node=0 c1node=23 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=95 nodes=101434 sat2node=822689 c1node=204558 c2node=31320 leaves_dfs=730 sat2=262 cert=468 out=0 secs=0.86
+S M=96 nodes=169126 sat2node=1243319 c1node=273515 c2node=40337 leaves_dfs=7203 sat2=3422 cert=3576 out=205 secs=9.85
+S M=97 ELEM(M) kills all
+S M=98 nodes=174230 sat2node=1295476 c1node=279838 c2node=38694 leaves_dfs=6722 sat2=3261 cert=3444 out=17 secs=7.46
+S M=99 nodes=205418 sat2node=1616172 c1node=336094 c2node=60072 leaves_dfs=5559 sat2=3093 cert=2452 out=14 secs=3.78
+S M=100 nodes=216496 sat2node=1837992 c1node=388859 c2node=59005 leaves_dfs=6217 sat2=3237 cert=2939 out=41 secs=7.38
+S M=101 ELEM(M) kills all
+S M=102 nodes=234878 sat2node=2143855 c1node=452973 c2node=61160 leaves_dfs=2086 sat2=972 cert=1114 out=0 secs=2.25
+S M=103 ELEM(M) kills all
+S M=104 nodes=286529 sat2node=2510515 c1node=536475 c2node=71815 leaves_dfs=4474 sat2=2503 cert=1970 out=1 secs=3.62
+S M=105 nodes=331766 sat2node=2845549 c1node=563181 c2node=96266 leaves_dfs=17729 sat2=9654 cert=7982 out=93 secs=16.05
+S M=106 nodes=1 sat2node=0 c1node=24 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=107 ELEM(M) kills all
+S M=108 nodes=359461 sat2node=3240574 c1node=653291 c2node=70090 leaves_dfs=13628 sat2=7363 cert=6211 out=54 secs=15.49
+S M=109 ELEM(M) kills all
+S M=110 nodes=378681 sat2node=3394874 c1node=651546 c2node=107410 leaves_dfs=11974 sat2=6710 cert=5172 out=92 secs=8.30
+S M=111 nodes=1 sat2node=0 c1node=31 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=112 nodes=410075 sat2node=3695971 c1node=686845 c2node=100371 leaves_dfs=17606 sat2=9812 cert=7751 out=43 secs=20.11
+S M=113 ELEM(M) kills all
+S M=114 nodes=391322 sat2node=3771967 c1node=727141 c2node=93044 leaves_dfs=4746 sat2=2179 cert=2567 out=0 secs=5.01
+S M=115 nodes=303968 sat2node=3418512 c1node=738865 c2node=98954 leaves_dfs=1448 sat2=509 cert=939 out=0 secs=3.11
+S M=116 nodes=37742 sat2node=550206 c1node=300996 c2node=9764 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.36
+S M=117 nodes=575867 sat2node=5547550 c1node=1145842 c2node=144483 leaves_dfs=11775 sat2=6426 cert=5344 out=5 secs=10.37
+S M=118 nodes=1 sat2node=0 c1node=27 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=119 nodes=640352 sat2node=6512239 c1node=1364779 c2node=140001 leaves_dfs=6873 sat2=3547 cert=3326 out=0 secs=8.10
+S M=120 nodes=500150 sat2node=4965750 c1node=927576 c2node=102252 leaves_dfs=21877 sat2=11554 cert=10221 out=102 secs=27.03
+S M=121 nodes=264572 sat2node=2553256 c1node=468339 c2node=148018 leaves_dfs=6477 sat2=3205 cert=3270 out=2 secs=6.97
+S M=122 nodes=1 sat2node=0 c1node=25 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=123 nodes=1 sat2node=0 c1node=33 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=124 nodes=1 sat2node=0 c1node=37 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=125 nodes=465446 sat2node=4927002 c1node=867210 c2node=118663 leaves_dfs=8607 sat2=4579 cert=4006 out=22 secs=13.80
+S M=126 nodes=567512 sat2node=6178674 c1node=1050993 c2node=157701 leaves_dfs=15801 sat2=8690 cert=7098 out=13 secs=20.63
+S M=127 ELEM(M) kills all
+S M=128 nodes=555340 sat2node=6104752 c1node=1070499 c2node=147058 leaves_dfs=11680 sat2=6666 cert=5014 out=0 secs=13.97
+S M=129 nodes=1 sat2node=0 c1node=34 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=130 nodes=627442 sat2node=7038579 c1node=1201682 c2node=168978 leaves_dfs=11428 sat2=6370 cert=5056 out=2 secs=9.63
+S M=131 ELEM(M) kills all
+S M=132 nodes=715876 sat2node=8232826 c1node=1341518 c2node=258216 leaves_dfs=12966 sat2=9247 cert=3717 out=2 secs=9.80
+S M=133 nodes=689178 sat2node=8044837 c1node=1365888 c2node=196994 leaves_dfs=4589 sat2=2467 cert=2122 out=0 secs=7.89
+S M=134 nodes=1 sat2node=0 c1node=28 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02
+S M=135 nodes=824472 sat2node=9807885 c1node=1588789 c2node=248531 leaves_dfs=20921 sat2=13303 cert=7610 out=8 secs=20.76
+S M=136 nodes=882829 sat2node=11030320 c1node=1785420 c2node=252887 leaves_dfs=9217 sat2=5505 cert=3712 out=0 secs=10.66
+S M=137 ELEM(M) kills all
+S M=138 nodes=925311 sat2node=11878234 c1node=1919955 c2node=239491 leaves_dfs=3103 sat2=1317 cert=1786 out=0 secs=8.97
+S M=139 ELEM(M) kills all
+S M=140 nodes=1218807 sat2node=14326783 c1node=2237742 c2node=380697 leaves_dfs=31978 sat2=19474 cert=12491 out=13 secs=32.86
+S M=141 nodes=1 sat2node=0 c1node=38 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03
+S M=142 nodes=1 sat2node=0 c1node=25 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03
+S M=143 nodes=1291981 sat2node=15851976 c1node=2552271 c2node=331602 leaves_dfs=14103 sat2=10008 cert=4091 out=4 secs=14.24
+S M=144 nodes=1410427 sat2node=17770142 c1node=2788153 c2node=350797 leaves_dfs=31138 sat2=18640 cert=12492 out=6 secs=24.25
+S M=145 nodes=890692 sat2node=14177904 c1node=2900203 c2node=135727 leaves_dfs=0 sat2=0 cert=0 out=0 secs=8.02
+S M=146 nodes=1 sat2node=0 c1node=27 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03
+S M=147 nodes=1680364 sat2node=21920163 c1node=3851094 c2node=390472 leaves_dfs=27733 sat2=16756 cert=10968 out=9 secs=35.74
+S M=148 nodes=1 sat2node=0 c1node=45 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03
+S M=149 ELEM(M) kills all
+S M=150 nodes=1383446 sat2node=18139179 c1node=2956048 c2node=382750 leaves_dfs=28748 sat2=17360 cert=11388 out=0 secs=34.86
+S M=151 ELEM(M) kills all
+S M=152 nodes=1352539 sat2node=17788379 c1node=2953499 c2node=366957 leaves_dfs=11763 sat2=6413 cert=5350 out=0 secs=16.38
+S M=153 nodes=1458718 sat2node=19491168 c1node=3224629 c2node=362177 leaves_dfs=14136 sat2=8401 cert=5735 out=0 secs=18.08
+S M=154 nodes=1766405 sat2node=24142839 c1node=3760817 c2node=631005 leaves_dfs=34930 sat2=23392 cert=11536 out=2 secs=26.11
+S M=155 nodes=56136 sat2node=1109114 c1node=679552 c2node=25414 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.71
+S M=156 nodes=1780018 sat2node=24640015 c1node=4310706 c2node=550841 leaves_dfs=31536 sat2=20137 cert=11392 out=7 secs=27.28
+S M=157 ELEM(M) kills all
+S M=158 nodes=1 sat2node=0 c1node=29 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03
+S M=159 nodes=1 sat2node=0 c1node=39 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03
+S M=160 nodes=1772182 sat2node=24716276 c1node=4176320 c2node=539874 leaves_dfs=37518 sat2=23503 cert=14009 out=6 secs=45.83
+S M=161 nodes=1722414 sat2node=25032666 c1node=4416230 c2node=466162 leaves_dfs=5796 sat2=2913 cert=2883 out=0 secs=18.86
+S M=162 nodes=2096987 sat2node=30470101 c1node=5206188 c2node=549032 leaves_dfs=28075 sat2=17551 cert=10521 out=3 secs=42.99
+S M=163 ELEM(M) kills all
+S M=164 nodes=1 sat2node=0 c1node=45 c2node=0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04

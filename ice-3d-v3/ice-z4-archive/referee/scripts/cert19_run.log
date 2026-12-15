@@ -1,0 +1,7 @@
+mod 2^64 done 95.1s
+mod p done 185.0s
+
+real	4m40.328s
+user	3m36.912s
+sys	1m2.637s
+done

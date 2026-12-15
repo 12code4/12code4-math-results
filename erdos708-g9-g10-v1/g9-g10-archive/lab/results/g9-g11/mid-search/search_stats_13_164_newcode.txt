@@ -1,0 +1,152 @@
+S M=13 ELEM(M) kills all
+S M=14 sdead=0/1 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=15 sdead=0/1 nodes=1 adj=0 force=0 c1=0 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=16 sdead=0/1 nodes=2 adj=9 force=0 c1=1 c2=0 fr=0 rq=0 sf=0/0 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 1 0 0 0 0 0 0 0
+S M=17 ELEM(M) kills all
+S M=18 sdead=0/1 nodes=5 adj=11 force=0 c1=2 c2=1 fr=0 rq=0 sf=1/2 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 2 1 1 0 0 0 0 0
+S M=19 ELEM(M) kills all
+S M=20 sdead=0/1 nodes=26 adj=28 force=0 c1=2 c2=0 fr=0 rq=0 sf=8/11 df=0/0 leaves_dfs=5 sat2=0 cert=0 out=5 secs=0.04 drop=0 pc=0/5 depth 1 2 3 2 2 3 4 4 5
+S M=21 sdead=0/1 nodes=14 adj=8 force=1 c1=2 c2=6 fr=0 rq=0 sf=7/29 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 3 5 4 1 0 0 0 0
+S M=22 sdead=0/1 nodes=1 adj=2 force=0 c1=4 c2=0 fr=0 rq=0 sf=1/5 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=23 ELEM(M) kills all
+S M=24 sdead=0/1 nodes=56 adj=36 force=6 c1=6 c2=7 fr=0 rq=0 sf=23/78 df=0/0 leaves_dfs=9 sat2=0 cert=0 out=9 secs=0.06 drop=0 pc=0/9 depth 1 4 7 11 8 5 5 6 9
+S M=25 sdead=0/1 nodes=50 adj=16 force=9 c1=8 c2=13 fr=0 rq=0 sf=30/132 df=0/0 leaves_dfs=5 sat2=0 cert=4 out=1 secs=0.03 drop=0 pc=4/5 depth 1 4 7 8 9 7 5 4 5
+S M=26 sdead=0/1 nodes=1 adj=1 force=0 c1=5 c2=0 fr=0 rq=0 sf=3/22 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=27 sdead=0/1 nodes=103 adj=28 force=28 c1=18 c2=23 fr=0 rq=2 sf=54/270 df=0/0 leaves_dfs=13 sat2=0 cert=7 out=6 secs=0.05 drop=0 pc=7/13 depth 1 4 9 15 19 17 15 10 13
+S M=28 sdead=1/2 nodes=298 adj=58 force=67 c1=34 c2=23 fr=3 rq=1 sf=116/609 df=0/0 leaves_dfs=60 sat2=0 cert=38 out=22 secs=0.11 drop=0 pc=38/60 depth 1 4 10 19 28 43 62 71 60
+S M=29 ELEM(M) kills all
+S M=30 sdead=4/2 nodes=499 adj=81 force=116 c1=37 c2=3 fr=0 rq=0 sf=155/820 df=0/0 leaves_dfs=135 sat2=0 cert=56 out=79 secs=0.34 drop=0 pc=56/135 depth 1 4 12 26 40 63 94 124 135
+S M=31 ELEM(M) kills all
+S M=32 sdead=7/2 nodes=503 adj=81 force=135 c1=56 c2=6 fr=1 rq=1 sf=182/1007 df=0/0 leaves_dfs=141 sat2=0 cert=111 out=30 secs=0.15 drop=0 pc=111/141 depth 1 5 14 31 43 60 91 117 141
+S M=33 sdead=12/2 nodes=54 adj=2 force=10 c1=21 c2=51 fr=0 rq=0 sf=28/373 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 5 12 17 13 5 1 0 0
+S M=34 sdead=13/2 nodes=1 adj=0 force=0 c1=7 c2=0 fr=0 rq=0 sf=5/55 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=35 sdead=14/2 nodes=463 adj=28 force=160 c1=92 c2=62 fr=0 rq=7 sf=208/1647 df=0/0 leaves_dfs=100 sat2=0 cert=75 out=25 secs=0.12 drop=0 pc=75/100 depth 1 6 19 41 61 71 78 86 100
+S M=36 sdead=15/2 nodes=756 adj=59 force=260 c1=145 c2=87 fr=1 rq=12 sf=259/2282 df=0/0 leaves_dfs=173 sat2=0 cert=99 out=74 secs=0.30 drop=0 pc=99/173 depth 1 7 23 57 95 115 135 150 173
+S M=37 ELEM(M) kills all
+S M=38 sdead=10/2 nodes=1 adj=0 force=0 c1=10 c2=0 fr=0 rq=0 sf=4/64 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=39 sdead=10/2 nodes=99 adj=7 force=16 c1=22 c2=93 fr=1 rq=4 sf=30/523 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 7 18 29 25 16 3 0 0
+S M=40 sdead=8/2 nodes=846 adj=122 force=360 c1=161 c2=172 fr=3 rq=26 sf=346/2938 df=0/0 leaves_dfs=162 sat2=0 cert=46 out=116 secs=0.48 drop=0 pc=46/162 depth 1 9 31 71 120 154 152 146 162
+S M=41 ELEM(M) kills all
+S M=42 sdead=10/2 nodes=1291 adj=159 force=552 c1=151 c2=202 fr=7 rq=22 sf=348/3521 df=0/0 leaves_dfs=297 sat2=0 cert=119 out=178 secs=0.73 drop=0 pc=119/297 depth 1 9 36 89 161 212 235 251 297
+S M=43 ELEM(M) kills all
+S M=44 sdead=23/3 nodes=887 adj=65 force=475 c1=110 c2=291 fr=33 rq=60 sf=356/3789 df=0/0 leaves_dfs=163 sat2=0 cert=154 out=9 secs=0.11 drop=0 pc=154/163 depth 1 7 31 74 131 168 171 141 163
+S M=45 sdead=24/3 nodes=2053 adj=194 force=854 c1=200 c2=382 fr=33 rq=72 sf=534/6380 df=0/0 leaves_dfs=485 sat2=0 cert=172 out=313 secs=1.23 drop=0 pc=172/485 depth 1 10 46 124 237 334 403 413 485
+S M=46 sdead=2/2 nodes=1 adj=0 force=0 c1=8 c2=0 fr=0 rq=0 sf=6/60 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=47 ELEM(M) kills all
+S M=48 sdead=30/3 nodes=2225 adj=197 force=1039 c1=499 c2=253 fr=23 rq=108 sf=603/7637 df=0/0 leaves_dfs=502 sat2=0 cert=259 out=243 secs=1.00 drop=0 pc=259/502 depth 1 8 39 119 246 384 472 454 502
+S M=49 sdead=36/3 nodes=1151 adj=125 force=645 c1=898 c2=255 fr=18 rq=171 sf=570/8119 df=0/0 leaves_dfs=165 sat2=0 cert=157 out=8 secs=0.10 drop=0 pc=157/165 depth 1 7 32 88 175 255 258 170 165
+S M=50 sdead=37/3 nodes=2074 adj=118 force=1165 c1=1279 c2=321 fr=34 rq=210 sf=777/12512 df=0/0 leaves_dfs=349 sat2=0 cert=234 out=115 secs=0.50 drop=0 pc=234/349 depth 1 7 36 120 269 424 479 389 349
+S M=51 sdead=42/3 nodes=362 adj=8 force=122 c1=473 c2=171 fr=1 rq=114 sf=83/3636 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 9 31 72 124 105 20 0 0
+S M=52 sdead=43/3 nodes=1503 adj=81 force=1386 c1=1531 c2=228 fr=22 rq=474 sf=618/14797 df=0/0 leaves_dfs=151 sat2=0 cert=149 out=2 secs=0.08 drop=0 pc=149/151 depth 1 9 41 127 286 438 310 140 151
+S M=53 ELEM(M) kills all
+S M=54 sdead=45/3 nodes=3416 adj=141 force=2292 c1=2247 c2=430 fr=63 rq=616 sf=1101/24418 df=0/0 leaves_dfs=520 sat2=0 cert=431 out=89 secs=0.45 drop=0 pc=431/520 depth 1 10 58 191 443 774 833 586 520
+S M=55 sdead=30/2 nodes=2260 adj=102 force=1930 c1=2752 c2=520 fr=28 rq=722 sf=1235/28153 df=0/0 leaves_dfs=260 sat2=0 cert=238 out=22 secs=0.16 drop=0 pc=238/260 depth 1 9 48 157 369 598 513 305 260
+S M=56 sdead=31/2 nodes=5226 adj=338 force=3677 c1=3400 c2=819 fr=102 rq=946 sf=1823/41750 df=0/0 leaves_dfs=929 sat2=0 cert=825 out=104 secs=0.58 drop=0 pc=825/929 depth 1 11 61 225 594 1090 1298 1017 929
+S M=57 sdead=43/2 nodes=1052 adj=33 force=492 c1=1090 c2=405 fr=5 rq=592 sf=356/14479 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 11 56 185 368 343 85 3 0
+S M=58 sdead=14/2 nodes=1 adj=0 force=0 c1=11 c2=0 fr=0 rq=0 sf=8/131 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=59 ELEM(M) kills all
+S M=60 sdead=36/2 nodes=3573 adj=434 force=3002 c1=2010 c2=767 fr=107 rq=283 sf=1359/26554 df=0/0 leaves_dfs=768 sat2=0 cert=538 out=230 secs=1.10 drop=0 pc=538/768 depth 1 9 42 141 346 611 859 796 768
+S M=61 ELEM(M) kills all
+S M=62 sdead=1/2 nodes=1 adj=0 force=0 c1=8 c2=0 fr=0 rq=0 sf=7/77 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=63 sdead=50/2 nodes=3911 adj=510 force=2915 c1=2344 c2=831 fr=120 rq=211 sf=1408/28294 df=0/0 leaves_dfs=874 sat2=0 cert=591 out=283 secs=1.56 drop=0 pc=591/874 depth 1 10 48 161 383 653 879 902 874
+S M=64 sdead=64/2 nodes=4178 adj=582 force=3691 c1=3071 c2=945 fr=147 rq=312 sf=1810/35235 df=0/0 leaves_dfs=896 sat2=0 cert=833 out=63 secs=0.51 drop=0 pc=833/896 depth 1 10 53 166 399 747 977 929 896
+S M=65 sdead=72/2 nodes=2897 adj=340 force=2889 c1=3637 c2=965 fr=70 rq=578 sf=1920/42240 df=0/0 leaves_dfs=400 sat2=0 cert=400 out=0 secs=0.11 drop=0 pc=400/400 depth 1 9 45 153 357 655 762 515 400
+S M=66 sdead=59/2 nodes=4373 adj=538 force=4653 c1=3827 c2=2131 fr=197 rq=588 sf=2474/57076 df=0/0 leaves_dfs=868 sat2=0 cert=833 out=35 secs=0.30 drop=0 pc=833/868 depth 1 11 54 168 403 806 1080 982 868
+S M=67 ELEM(M) kills all
+S M=68 sdead=49/2 nodes=1615 adj=157 force=3231 c1=3635 c2=844 fr=96 rq=750 sf=1355/43424 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 11 57 176 397 542 359 72 0
+S M=69 sdead=21/2 nodes=1 adj=0 force=0 c1=14 c2=0 fr=0 rq=0 sf=8/171 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.02 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=70 sdead=66/2 nodes=9132 adj=699 force=10468 c1=5397 c2=2852 fr=444 rq=1046 sf=3347/97457 df=0/0 leaves_dfs=1986 sat2=0 cert=1693 out=293 secs=1.54 drop=0 pc=1693/1986 depth 1 12 72 278 770 1599 2323 2091 1986
+S M=71 ELEM(M) kills all
+S M=72 sdead=83/2 nodes=9254 adj=838 force=11333 c1=6543 c2=1926 fr=402 rq=1141 sf=3587/101064 df=0/0 leaves_dfs=1999 sat2=0 cert=1813 out=186 secs=1.35 drop=0 pc=1813/1999 depth 1 13 76 294 805 1608 2326 2132 1999
+S M=73 ELEM(M) kills all
+S M=74 sdead=4/2 nodes=1 adj=0 force=0 c1=13 c2=0 fr=0 rq=0 sf=6/125 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=75 sdead=102/3 nodes=8966 adj=659 force=9924 c1=7137 c2=2081 fr=437 rq=1321 sf=3661/102888 df=0/0 leaves_dfs=1842 sat2=0 cert=1611 out=231 secs=1.44 drop=0 pc=1611/1842 depth 1 13 79 298 795 1607 2293 2038 1842
+S M=76 sdead=101/3 nodes=2871 adj=248 force=6216 c1=5965 c2=886 fr=149 rq=1851 sf=2368/77426 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 12 80 296 729 1008 626 119 0
+S M=77 sdead=127/3 nodes=8018 adj=558 force=12362 c1=10148 c2=2747 fr=283 rq=2751 sf=4874/152857 df=0/0 leaves_dfs=1229 sat2=0 cert=1164 out=65 secs=0.61 drop=0 pc=1164/1229 depth 1 13 84 346 988 1802 2073 1482 1229
+S M=78 sdead=131/3 nodes=8510 adj=575 force=12791 c1=10717 c2=2928 fr=219 rq=2749 sf=5306/168881 df=0/0 leaves_dfs=1370 sat2=0 cert=1344 out=26 secs=0.39 drop=0 pc=1344/1370 depth 1 15 96 373 1010 1867 2114 1664 1370
+S M=79 ELEM(M) kills all
+S M=80 sdead=59/2 nodes=10382 adj=554 force=10494 c1=4612 c2=2349 fr=145 rq=1313 sf=2788/76397 df=0/0 leaves_dfs=2406 sat2=0 cert=2079 out=327 secs=2.26 drop=0 pc=2079/2406 depth 1 15 94 345 907 1781 2355 2478 2406
+S M=81 sdead=73/3 nodes=9846 adj=527 force=10214 c1=6436 c2=2523 fr=196 rq=1590 sf=3194/89339 df=0/0 leaves_dfs=1968 sat2=0 cert=1914 out=54 secs=0.70 drop=0 pc=1914/1968 depth 1 16 102 376 979 1853 2367 2184 1968
+S M=82 sdead=0/2 nodes=1 adj=0 force=0 c1=11 c2=0 fr=0 rq=0 sf=9/133 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=83 ELEM(M) kills all
+S M=84 sdead=51/3 nodes=13678 adj=730 force=15004 c1=7818 c2=3304 fr=302 rq=2083 sf=4510/120479 df=0/0 leaves_dfs=3189 sat2=0 cert=2980 out=209 secs=1.90 drop=0 pc=2980/3189 depth 1 16 108 423 1157 2334 3215 3235 3189
+S M=85 sdead=64/2 nodes=5697 adj=136 force=7448 c1=5952 c2=2364 fr=82 rq=2350 sf=1373/75857 df=0/0 leaves_dfs=619 sat2=0 cert=619 out=0 secs=0.12 drop=0 pc=619/619 depth 1 15 94 357 932 1594 1313 772 619
+S M=86 sdead=1/2 nodes=1 adj=0 force=0 c1=12 c2=0 fr=0 rq=0 sf=9/142 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=87 sdead=49/2 nodes=1 adj=0 force=0 c1=18 c2=0 fr=0 rq=0 sf=10/313 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=88 sdead=77/2 nodes=11642 adj=599 force=16484 c1=8390 c2=5220 fr=480 rq=2882 sf=4694/142482 df=0/0 leaves_dfs=2321 sat2=0 cert=2190 out=131 secs=1.09 drop=0 pc=2190/2321 depth 1 15 101 415 1194 2361 2817 2417 2321
+S M=89 ELEM(M) kills all
+S M=90 sdead=73/2 nodes=16513 adj=1517 force=21704 c1=10496 c2=4743 fr=603 rq=3108 sf=5418/157583 df=0/0 leaves_dfs=3686 sat2=0 cert=3427 out=259 secs=2.34 drop=0 pc=3427/3686 depth 1 17 117 492 1448 3067 4093 3592 3686
+S M=91 sdead=97/2 nodes=10154 adj=852 force=16210 c1=12193 c2=3289 fr=393 rq=3210 sf=5052/149068 df=0/0 leaves_dfs=1616 sat2=0 cert=1600 out=16 secs=0.69 drop=0 pc=1600/1616 depth 1 17 118 504 1387 2359 2424 1728 1616
+S M=92 sdead=60/2 nodes=1258 adj=11 force=803 c1=1187 c2=860 fr=1 rq=743 sf=228/21495 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 13 74 242 465 384 78 1 0
+S M=93 sdead=15/2 nodes=1 adj=0 force=0 c1=17 c2=0 fr=0 rq=0 sf=10/233 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=94 sdead=1/2 nodes=1 adj=1 force=0 c1=12 c2=0 fr=0 rq=0 sf=10/125 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=95 sdead=103/2 nodes=6449 adj=132 force=11365 c1=6860 c2=1628 fr=114 rq=3777 sf=1558/95897 df=0/0 leaves_dfs=468 sat2=0 cert=468 out=0 secs=0.09 drop=0 pc=468/468 depth 1 19 132 561 1518 2090 1172 488 468
+S M=96 sdead=96/2 nodes=19768 adj=958 force=33018 c1=13579 c2=4039 fr=636 rq=6268 sf=6568/219189 df=0/0 leaves_dfs=3781 sat2=0 cert=3576 out=205 secs=2.11 drop=0 pc=3576/3781 depth 1 20 162 772 2350 4395 4700 3587 3781
+S M=97 ELEM(M) kills all
+S M=98 sdead=108/2 nodes=18398 adj=656 force=27782 c1=16214 c2=4754 fr=703 rq=6138 sf=5924/247311 df=0/0 leaves_dfs=3461 sat2=0 cert=3444 out=17 secs=0.76 drop=0 pc=3444/3461 depth 1 18 143 678 2131 4069 4425 3472 3461
+S M=99 sdead=92/2 nodes=16509 adj=912 force=31431 c1=18054 c2=7951 fr=1489 rq=7697 sf=8488/319411 df=0/0 leaves_dfs=2466 sat2=0 cert=2452 out=14 secs=0.62 drop=0 pc=2452/2466 depth 1 19 151 715 2275 4375 4102 2405 2466
+S M=100 sdead=56/2 nodes=19383 adj=1148 force=37461 c1=15582 c2=7663 fr=1698 rq=8866 sf=7857/322691 df=0/0 leaves_dfs=2980 sat2=0 cert=2939 out=41 secs=0.96 drop=0 pc=2939/2980 depth 1 18 145 711 2391 5009 5032 3096 2980
+S M=101 ELEM(M) kills all
+S M=102 sdead=74/2 nodes=12532 adj=863 force=30245 c1=15938 c2=5067 fr=1096 rq=8970 sf=6503/302230 df=0/0 leaves_dfs=1114 sat2=0 cert=1114 out=0 secs=0.21 drop=0 pc=1114/1114 depth 1 17 131 641 2161 4032 3052 1383 1114
+S M=103 ELEM(M) kills all
+S M=104 sdead=74/2 nodes=16695 adj=1007 force=37359 c1=22749 c2=6561 fr=1445 rq=10062 sf=9484/410021 df=0/0 leaves_dfs=1971 sat2=0 cert=1970 out=1 secs=0.51 drop=0 pc=1970/1971 depth 1 20 148 695 2373 4805 4366 2316 1971
+S M=105 sdead=80/2 nodes=37971 adj=2341 force=61146 c1=27907 c2=11711 fr=2823 rq=10259 sf=11277/538963 df=0/0 leaves_dfs=8075 sat2=0 cert=7982 out=93 secs=2.17 drop=0 pc=7982/8075 depth 1 20 163 835 3016 7519 10275 8067 8075
+S M=106 sdead=0/2 nodes=1 adj=3 force=0 c1=11 c2=0 fr=0 rq=0 sf=10/122 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=107 ELEM(M) kills all
+S M=108 sdead=97/3 nodes=33324 adj=2414 force=63476 c1=35337 c2=8491 fr=2804 rq=12690 sf=13163/588321 df=0/0 leaves_dfs=6265 sat2=0 cert=6211 out=54 secs=1.64 drop=0 pc=6211/6265 depth 1 20 170 869 3108 7281 9170 6440 6265
+S M=109 ELEM(M) kills all
+S M=110 sdead=88/2 nodes=17742 adj=1946 force=24456 c1=12530 c2=5401 fr=1548 rq=4959 sf=5599/250428 df=0/0 leaves_dfs=5264 sat2=0 cert=5172 out=92 secs=1.43 drop=0 pc=5172/5264 depth 1 14 102 436 1264 2522 3733 4406 5264
+S M=111 sdead=18/2 nodes=1 adj=0 force=0 c1=17 c2=0 fr=0 rq=0 sf=14/382 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=112 sdead=109/2 nodes=38478 adj=4311 force=70894 c1=41005 c2=13949 fr=8769 rq=9667 sf=15174/709286 df=0/0 leaves_dfs=7794 sat2=0 cert=7751 out=43 secs=2.62 drop=0 pc=7751/7794 depth 1 20 173 930 3333 8212 10963 7052 7794
+S M=113 ELEM(M) kills all
+S M=114 sdead=134/2 nodes=20440 adj=2992 force=44926 c1=32756 c2=7758 fr=4481 rq=10614 sf=9313/554305 df=0/0 leaves_dfs=2567 sat2=0 cert=2567 out=0 secs=0.41 drop=0 pc=2567/2567 depth 1 20 163 825 2815 5849 5541 2659 2567
+S M=115 sdead=99/2 nodes=15209 adj=242 force=33348 c1=23083 c2=5398 fr=3084 rq=11053 sf=4594/432495 df=0/0 leaves_dfs=939 sat2=0 cert=939 out=0 secs=0.22 drop=0 pc=939/939 depth 1 21 180 896 2917 5312 3803 1140 939
+S M=116 sdead=94/2 nodes=3446 adj=1 force=3374 c1=4268 c2=2207 fr=36 rq=3687 sf=350/81532 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.06 drop=0 pc=0/0 depth 1 17 122 503 1234 1290 265 14 0
+S M=117 sdead=125/2 nodes=36484 adj=2418 force=76217 c1=47465 c2=13084 fr=7756 rq=16392 sf=14722/913506 df=0/0 leaves_dfs=5349 sat2=0 cert=5344 out=5 secs=1.18 drop=0 pc=5344/5349 depth 1 21 212 1195 4320 9346 10280 5760 5349
+S M=118 sdead=1/2 nodes=1 adj=2 force=0 c1=14 c2=0 fr=0 rq=0 sf=11/166 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=119 sdead=131/2 nodes=28434 adj=2287 force=82331 c1=54375 c2=10972 fr=6578 rq=18311 sf=14415/995332 df=0/0 leaves_dfs=3326 sat2=0 cert=3326 out=0 secs=0.60 drop=0 pc=3326/3326 depth 1 21 200 1123 4062 8482 7718 3501 3326
+S M=120 sdead=88/2 nodes=47832 adj=3863 force=105942 c1=53205 c2=12447 fr=8105 rq=12986 sf=16872/970850 df=0/0 leaves_dfs=10323 sat2=0 cert=10221 out=102 secs=3.53 drop=0 pc=10221/10323 depth 1 21 197 1139 4047 9667 12917 9520 10323
+S M=121 sdead=141/3 nodes=23176 adj=2793 force=70664 c1=61837 c2=12864 fr=3672 rq=8746 sf=14906/853081 df=0/0 leaves_dfs=3272 sat2=0 cert=3270 out=2 secs=0.73 drop=0 pc=3270/3272 depth 1 19 161 819 2804 6337 6397 3366 3272
+S M=122 sdead=0/2 nodes=1 adj=5 force=0 c1=13 c2=0 fr=0 rq=0 sf=7/84 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=123 sdead=9/2 nodes=1 adj=0 force=0 c1=21 c2=0 fr=0 rq=0 sf=12/309 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=124 sdead=35/2 nodes=1 adj=0 force=0 c1=22 c2=0 fr=0 rq=0 sf=15/461 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.03 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=125 sdead=147/3 nodes=31873 adj=1087 force=98045 c1=71064 c2=13267 fr=6274 rq=13693 sf=16884/1097764 df=0/0 leaves_dfs=4028 sat2=0 cert=4006 out=22 secs=1.29 drop=0 pc=4006/4028 depth 1 21 200 1094 3765 8800 9550 4414 4028
+S M=126 sdead=154/3 nodes=45058 adj=2789 force=129844 c1=83258 c2=17462 fr=8329 rq=15173 sf=23383/1378462 df=0/0 leaves_dfs=7111 sat2=0 cert=7098 out=13 secs=2.09 drop=0 pc=7098/7111 depth 1 22 198 1101 4170 10822 13922 7711 7111
+S M=127 ELEM(M) kills all
+S M=128 sdead=188/3 nodes=37879 adj=2555 force=129850 c1=96225 c2=17553 fr=7397 rq=16519 sf=25379/1417439 df=0/0 leaves_dfs=5014 sat2=0 cert=5014 out=0 secs=0.96 drop=0 pc=5014/5014 depth 1 22 200 1088 4013 10007 12017 5517 5014
+S M=129 sdead=24/3 nodes=1 adj=0 force=0 c1=20 c2=0 fr=0 rq=0 sf=14/404 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=130 sdead=204/3 nodes=37722 adj=2021 force=119974 c1=89007 c2=16697 fr=5749 rq=18289 sf=26096/1474769 df=0/0 leaves_dfs=5058 sat2=0 cert=5056 out=2 secs=1.02 drop=0 pc=5056/5058 depth 1 20 174 984 3846 9755 11600 6284 5058
+S M=131 ELEM(M) kills all
+S M=132 sdead=179/3 nodes=20115 adj=1076 force=57935 c1=29961 c2=11636 fr=1997 rq=10286 sf=11727/653094 df=0/0 leaves_dfs=3719 sat2=0 cert=3717 out=2 secs=0.48 drop=0 pc=3717/3719 depth 1 20 168 711 1989 3912 4913 4682 3719
+S M=133 sdead=193/3 nodes=12836 adj=294 force=36848 c1=22379 c2=5811 fr=1330 rq=8048 sf=6466/455818 df=0/0 leaves_dfs=2122 sat2=0 cert=2122 out=0 secs=0.28 drop=0 pc=2122/2122 depth 1 21 182 714 1725 2698 2965 2408 2122
+S M=134 sdead=0/2 nodes=1 adj=3 force=0 c1=15 c2=0 fr=0 rq=0 sf=10/137 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=135 sdead=196/3 nodes=52278 adj=3429 force=172323 c1=118919 c2=26563 fr=10588 rq=21657 sf=36368/2036455 df=0/0 leaves_dfs=7618 sat2=0 cert=7610 out=8 secs=1.64 drop=0 pc=7610/7618 depth 1 24 237 1337 5036 12643 16101 9281 7618
+S M=136 sdead=216/3 nodes=36445 adj=2670 force=143040 c1=115520 c2=19236 fr=8082 rq=20099 sf=34950/1880899 df=0/0 leaves_dfs=3712 sat2=0 cert=3712 out=0 secs=0.68 drop=0 pc=3712/3712 depth 1 23 210 1173 4448 10850 11095 4933 3712
+S M=137 ELEM(M) kills all
+S M=138 sdead=201/3 nodes=28855 adj=623 force=117149 c1=72868 c2=15764 fr=6905 rq=22314 sf=22479/1620572 df=0/0 leaves_dfs=1786 sat2=0 cert=1786 out=0 secs=0.46 drop=0 pc=1786/1786 depth 1 24 230 1286 4781 10410 8069 2268 1786
+S M=139 ELEM(M) kills all
+S M=140 sdead=153/3 nodes=75955 adj=7159 force=230173 c1=125807 c2=31495 fr=15239 rq=27758 sf=42120/2530947 df=0/0 leaves_dfs=12504 sat2=0 cert=12491 out=13 secs=2.58 drop=0 pc=12491/12504 depth 1 26 260 1598 6574 17811 23026 14155 12504
+S M=141 sdead=27/2 nodes=1 adj=0 force=0 c1=24 c2=0 fr=0 rq=0 sf=14/487 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=142 sdead=0/2 nodes=1 adj=6 force=0 c1=10 c2=0 fr=0 rq=0 sf=9/102 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=143 sdead=197/3 nodes=46003 adj=5290 force=167478 c1=124996 c2=24273 fr=13083 rq=29925 sf=37483/2361744 df=0/0 leaves_dfs=4095 sat2=0 cert=4091 out=4 secs=1.02 drop=0 pc=4091/4095 depth 1 25 246 1459 5785 13952 14932 5508 4095
+S M=144 sdead=194/3 nodes=80444 adj=8935 force=248961 c1=155016 c2=28970 fr=18431 rq=35622 sf=49555/2968834 df=0/0 leaves_dfs=12498 sat2=0 cert=12492 out=6 secs=1.92 drop=0 pc=12492/12498 depth 1 27 287 1751 7198 19263 25127 14292 12498
+S M=145 sdead=180/3 nodes=24947 adj=437 force=94237 c1=74980 c2=14828 fr=6473 rq=30851 sf=10469/1440903 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.37 drop=0 pc=0/0 depth 1 26 273 1616 6035 11044 5588 364 0
+S M=146 sdead=0/2 nodes=1 adj=6 force=0 c1=11 c2=0 fr=0 rq=0 sf=10/116 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.05 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=147 sdead=225/3 nodes=85538 adj=8156 force=264477 c1=177306 c2=37010 fr=21787 rq=49508 sf=48151/3571863 df=0/0 leaves_dfs=10977 sat2=0 cert=10968 out=9 secs=2.35 drop=0 pc=10968/10977 depth 1 26 288 1880 8223 23087 27670 13386 10977
+S M=148 sdead=50/2 nodes=1 adj=0 force=0 c1=27 c2=0 fr=0 rq=0 sf=18/761 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.04 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=149 ELEM(M) kills all
+S M=150 sdead=166/2 nodes=81519 adj=9877 force=247150 c1=153611 c2=35233 fr=17687 rq=41909 sf=49795/3047532 df=0/0 leaves_dfs=11388 sat2=0 cert=11388 out=0 secs=2.13 drop=0 pc=11388/11388 depth 1 26 281 1799 7637 20591 26109 13687 11388
+S M=151 ELEM(M) kills all
+S M=152 sdead=202/3 nodes=54384 adj=7353 force=181730 c1=138691 c2=25916 fr=13442 rq=37527 sf=40875/2665871 df=0/0 leaves_dfs=5350 sat2=0 cert=5350 out=0 secs=0.87 drop=0 pc=5350/5350 depth 1 26 288 1767 7136 16832 16500 6484 5350
+S M=153 sdead=204/3 nodes=58617 adj=8441 force=204026 c1=168768 c2=27114 fr=12580 rq=41173 sf=40924/3108965 df=0/0 leaves_dfs=5735 sat2=0 cert=5735 out=0 secs=1.01 drop=0 pc=5735/5735 depth 1 26 283 1749 7238 17468 18391 7726 5735
+S M=154 sdead=148/3 nodes=45963 adj=5665 force=114707 c1=53294 c2=23644 fr=3863 rq=18012 sf=19678/1361592 df=0/0 leaves_dfs=11538 sat2=0 cert=11536 out=2 secs=0.98 drop=0 pc=11536/11538 depth 1 23 216 1029 3249 7025 10988 11894 11538
+S M=155 sdead=92/3 nodes=1 adj=0 force=0 c1=11 c2=1 fr=0 rq=18 sf=17/849 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.05 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=156 sdead=168/3 nodes=43693 adj=5193 force=116212 c1=51408 c2=17512 fr=4229 rq=19204 sf=18613/1318873 df=0/0 leaves_dfs=11399 sat2=0 cert=11392 out=7 secs=1.15 drop=0 pc=11392/11399 depth 1 23 215 1026 3165 6777 10061 11026 11399
+S M=157 ELEM(M) kills all
+S M=158 sdead=1/2 nodes=1 adj=6 force=0 c1=16 c2=0 fr=0 rq=0 sf=7/83 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.05 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=159 sdead=4/2 nodes=1 adj=0 force=0 c1=22 c2=0 fr=0 rq=0 sf=17/410 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.05 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
+S M=160 sdead=182/3 nodes=94202 adj=15693 force=315869 c1=152861 c2=48980 fr=17828 rq=52643 sf=53195/3700034 df=0/0 leaves_dfs=14015 sat2=0 cert=14009 out=6 secs=2.67 drop=0 pc=14009/14015 depth 1 28 337 2238 9461 24139 28294 15689 14015
+S M=161 sdead=167/3 nodes=52678 adj=2552 force=218805 c1=154135 c2=34719 fr=14276 rq=48794 sf=43069/3400760 df=0/0 leaves_dfs=2883 sat2=0 cert=2883 out=0 secs=0.82 drop=0 pc=2883/2883 depth 1 28 333 2077 8417 18844 15644 4451 2883
+S M=162 sdead=204/3 nodes=93574 adj=15140 force=349550 c1=234307 c2=54159 fr=21926 rq=61595 sf=63567/4923294 df=0/0 leaves_dfs=10524 sat2=0 cert=10521 out=3 secs=2.30 drop=0 pc=10521/10524 depth 1 28 352 2327 10022 26446 30072 13802 10524
+S M=163 ELEM(M) kills all
+S M=164 sdead=27/2 nodes=1 adj=0 force=0 c1=26 c2=0 fr=0 rq=0 sf=19/636 df=0/0 leaves_dfs=0 sat2=0 cert=0 out=0 secs=0.05 drop=0 pc=0/0 depth 1 0 0 0 0 0 0 0 0
